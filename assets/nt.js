@@ -1,0 +1,200 @@
+/* NEXORA Tools engine: search, favourites, recents, and the calculator / text / unit runtimes. No login, everything runs in the browser. */
+(() => {
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ROOT = document.body.dataset.root || './';
+const store = { get(k, d) { try { const v = localStorage.getItem('nt.' + k); return v ? JSON.parse(v) : d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('nt.' + k, JSON.stringify(v)); } catch { } } };
+function fmt(n, d = 4) {
+  if (n === '' || n === null || n === undefined || Number.isNaN(n)) return '—';
+  if (typeof n !== 'number') return String(n);
+  if (!isFinite(n)) return '∞';
+  const a = Math.abs(n);
+  if (a !== 0 && (a >= 1e15 || a < 1e-6)) return n.toExponential(Math.min(d, 6)).replace('e+', ' × 10^').replace('e-', ' × 10^-');
+  return n.toLocaleString('en-US', { maximumFractionDigits: d });
+}
+const money = (n, c = '') => { if (!isFinite(n)) return '—'; const r = Math.round(n * 100) / 100; return (c ? c + ' ' : '') + r.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(r) ? 0 : 2, maximumFractionDigits: 2 }); };
+let tt; function toast(m) { $('.toast')?.remove(); const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = m; document.body.append(d); clearTimeout(tt); tt = setTimeout(() => d.remove(), 2200); }
+async function copy(t, m = 'Copied') { try { await navigator.clipboard.writeText(t); toast(m); } catch { const a = document.createElement('textarea'); a.value = t; document.body.append(a); a.select(); try { document.execCommand('copy'); toast(m); } catch { toast('Select and copy the text'); } a.remove(); } }
+function download(name, data, type = 'text/plain') { const b = data instanceof Blob ? data : new Blob([data], { type }); const u = URL.createObjectURL(b); const a = document.createElement('a'); a.href = u; a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); }
+const ICON = { copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>', dl: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>', reset: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>', swap: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4"/></svg>' };
+
+/* ---------- search ---------- */
+let IDX = null;
+async function index() { if (IDX) return IDX; try { IDX = await fetch(ROOT + 'search.json').then(r => r.json()); } catch { IDX = []; } return IDX; }
+function score(t, q) {
+  const n = t.n.toLowerCase(), k = (t.k || '').toLowerCase(); let s = 0;
+  for (const w of q.split(/\s+/).filter(Boolean)) {
+    if (n === w) s += 100; else if (n.startsWith(w)) s += 40; else if (new RegExp('\\b' + w.replace(/[^\w]/g, '')).test(n)) s += 25; else if (n.includes(w)) s += 12; else if (k.includes(w)) s += 6; else return 0;
+  }
+  return s + (t.p || 0);
+}
+function bindSearch(box) {
+  const inp = $('input', box), res = $('.sres', box); let sel = -1, items = [];
+  const close = () => { res.classList.remove('on'); sel = -1; };
+  const paint = async () => {
+    const q = inp.value.trim().toLowerCase(); if (!q) return close();
+    const idx = await index(); items = idx.map(t => [score(t, q), t]).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, 9).map(x => x[1]);
+    res.innerHTML = items.length ? items.map((t, i) => `<a href="${ROOT}${t.u}" role="option" aria-selected="${i === sel}"><b>${esc(t.n)}</b><span class="tag" style="background:var(--c-${t.c});color:var(--k-${t.c})">${esc(t.cn)}</span></a>`).join('') : `<div class="none">No tool matches “${esc(inp.value)}”. Try a shorter word.</div>`;
+    res.classList.add('on');
+  };
+  inp.addEventListener('input', () => { sel = -1; paint(); });
+  inp.addEventListener('focus', () => { index(); if (inp.value) paint(); });
+  inp.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown') { sel = Math.min(items.length - 1, sel + 1); paint(); e.preventDefault(); }
+    else if (e.key === 'ArrowUp') { sel = Math.max(0, sel - 1); paint(); e.preventDefault(); }
+    else if (e.key === 'Enter') { const t = items[Math.max(0, sel)]; if (t) location.href = ROOT + t.u; }
+    else if (e.key === 'Escape') { close(); inp.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.contains(e.target)) close(); });
+}
+$$('.sbox').forEach(bindSearch);
+document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { const i = $('.sbox input'); if (i) { e.preventDefault(); i.focus(); } } });
+
+/* ---------- recents + favourites ---------- */
+const page = document.body.dataset.tool ? { u: document.body.dataset.tool, n: document.body.dataset.name, c: document.body.dataset.cat } : null;
+if (page) { const r = store.get('recent', []).filter(x => x.u !== page.u); r.unshift(page); store.set('recent', r.slice(0, 12)); }
+const fav = $('.fav');
+if (fav && page) {
+  const on = () => store.get('fav', []).some(x => x.u === page.u);
+  fav.setAttribute('aria-pressed', on());
+  fav.onclick = () => { let f = store.get('fav', []); if (on()) f = f.filter(x => x.u !== page.u); else f.unshift(page); store.set('fav', f); fav.setAttribute('aria-pressed', on()); toast(on() ? 'Saved to your favourites' : 'Removed from favourites'); };
+}
+const mine = $('#mine');
+if (mine) {
+  const f = store.get('fav', []), r = store.get('recent', []);
+  const list = (a) => a.map(t => `<a class="chip" href="${ROOT}${t.u}"><i style="background:var(--k-${t.c})"></i>${esc(t.n)}</a>`).join('');
+  if (f.length || r.length) { mine.hidden = false; $('#mine-list').innerHTML = (f.length ? `<p class="small mute" style="width:100%">Favourites</p>${list(f)}` : '') + (r.length ? `<p class="small mute" style="width:100%;margin-top:6px">Recently Used</p>${list(r.slice(0, 8))}` : ''); }
+}
+
+/* ---------- shared bits for tools ---------- */
+const flash = el => { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); };
+function outRows(rows) {
+  return rows.map((r, i) => i === 0 && r[2] !== 'row' ? `<p class="lbl">${esc(r[0])}</p><p class="big num">${esc(r[1])}</p>${r[2] && r[2] !== 'row' ? `<p class="small mute" style="margin-top:4px">${esc(r[2])}</p>` : ''}<div style="height:10px"></div>` : `<div class="r"><span class="mute">${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join('');
+}
+function remember(id, v) { if (!page) return; const m = store.get('inp', {}); m[page.u] = { ...(m[page.u] || {}), [id]: v }; store.set('inp', m); }
+function recalled(id) { if (!page) return undefined; return (store.get('inp', {})[page.u] || {})[id]; }
+
+/* calculator runtime: cfg = {inputs:[{id,label,type,value,options,unit,step,min,hint}], run(v) -> [[label,value,note?],...]} */
+function calc(cfg) {
+  const host = $('#tool-in'), out = $('#tool-out');
+  host.innerHTML = cfg.inputs.map(f => {
+    const val = recalled(f.id) ?? f.value ?? '';
+    let ctl;
+    if (f.type === 'select') ctl = `<select class="inp" id="f-${f.id}">${f.options.map(o => { const [v, l] = Array.isArray(o) ? o : [o, o]; return `<option value="${esc(v)}" ${String(v) === String(val) ? 'selected' : ''}>${esc(l)}</option>`; }).join('')}</select>`;
+    else if (f.type === 'textarea') ctl = `<textarea class="inp prose" id="f-${f.id}" rows="4" placeholder="${esc(f.ph || '')}">${esc(val)}</textarea>`;
+    else ctl = `<input class="inp" id="f-${f.id}" type="${f.type || 'number'}" ${f.type === 'text' || f.type === 'date' || f.type === 'time' || f.type === 'datetime-local' ? '' : 'inputmode="decimal"'} step="${f.step ?? 'any'}" ${f.min !== undefined ? `min="${f.min}"` : ''} value="${esc(val)}" placeholder="${esc(f.ph || '')}">`;
+    const unit = f.units ? `<select class="inp unit" id="u-${f.id}" aria-label="${esc(f.label)} unit">${f.units.map(u => `<option ${String(recalled('u-' + f.id) ?? f.unit) === u ? 'selected' : ''}>${u}</option>`).join('')}</select>` : f.unit ? `<span class="inp unit" style="display:grid;place-items:center;background:var(--soft);border-color:var(--soft)">${esc(f.unit)}</span>` : '';
+    return `<label class="fld"><span>${esc(f.label)}</span>${unit ? `<div class="inrow">${ctl}${unit}</div>` : ctl}${f.hint ? `<p class="tiny mute" style="margin-top:5px">${esc(f.hint)}</p>` : ''}</label>`;
+  }).join('') + `<div class="row" style="margin-top:4px"><button class="btn ghost sm" type="button" id="t-reset">${ICON.reset} Reset</button></div>`;
+  const read = () => { const v = {}; cfg.inputs.forEach(f => { const el = $('#f-' + f.id); v[f.id] = (f.type || 'number') === 'number' ? (el.value === '' ? NaN : parseFloat(el.value)) : el.value; if (f.units) v[f.id + '_u'] = $('#u-' + f.id).value; }); return v; };
+  const run = () => {
+    let rows; try { rows = cfg.run(read()); } catch (e) { out.innerHTML = `<p class="lbl">Result</p><p class="err">${esc(e.message)}</p>`; return; }
+    if (!rows || !rows.length) { out.innerHTML = `<p class="lbl">Result</p><p class="mute" style="margin-top:6px">${esc(cfg.empty || 'Fill in the fields to see the result.')}</p>`; return; }
+    out.innerHTML = outRows(rows) + `<div class="row" style="margin-top:14px"><button class="btn sm" type="button" id="t-copy">${ICON.copy} Copy Result</button></div>`;
+    flash(out); $('#t-copy').onclick = () => copy(rows.map(r => r[0] + ': ' + r[1]).join('\n'), 'Result copied');
+  };
+  host.addEventListener('input', e => { const id = e.target.id.replace(/^[fu]-/, ''); remember(e.target.id.startsWith('u-') ? 'u-' + id : id, e.target.value); run(); });
+  host.addEventListener('change', run);
+  $('#t-reset').onclick = () => { const m = store.get('inp', {}); delete m[page?.u]; store.set('inp', m); cfg.inputs.forEach(f => { const el = $('#f-' + f.id); el.value = f.value ?? ''; if (f.units) $('#u-' + f.id).value = f.unit; }); run(); };
+  run();
+}
+
+/* text runtime: cfg = {opts:[{id,label,type:'check'|'select'|'text'|'number',value,options}], run(text,o) -> string | {out, stats:[[label,value]]}, ph, outLabel, live, noOutput} */
+function text(cfg) {
+  const host = $('#tool-in'), out = $('#tool-out');
+  const opts = (cfg.opts || []).map(o => o.type === 'check' ? `<label class="row small" style="gap:8px;cursor:pointer"><input type="checkbox" id="o-${o.id}" ${o.value ? 'checked' : ''} style="width:18px;height:18px;accent-color:var(--blue)">${esc(o.label)}</label>`
+    : o.type === 'select' ? `<label class="small" style="display:flex;gap:8px;align-items:center">${esc(o.label)} <select class="inp" style="height:40px;width:auto" id="o-${o.id}">${o.options.map(x => { const [v, l] = Array.isArray(x) ? x : [x, x]; return `<option value="${esc(v)}" ${v === o.value ? 'selected' : ''}>${esc(l)}</option>`; }).join('')}</select></label>`
+    : `<label class="small" style="display:flex;gap:8px;align-items:center">${esc(o.label)} <input class="inp" style="height:40px;width:${o.type === 'number' ? '90px' : '160px'}" id="o-${o.id}" type="${o.type === 'number' ? 'number' : 'text'}" value="${esc(o.value ?? '')}"></label>`).join('');
+  host.innerHTML = `<label class="fld"><span>${esc(cfg.inLabel || 'Your Text')}</span><textarea class="inp ${cfg.mono ? '' : 'prose'}" id="t-in" placeholder="${esc(cfg.ph || 'Type or paste your text here…')}" spellcheck="false">${esc(recalled('t-in') ?? cfg.sample ?? '')}</textarea></label>
+    ${opts ? `<div class="row" style="gap:14px;margin-bottom:12px">${opts}</div>` : ''}
+    <div class="row"><button class="btn ghost sm" type="button" id="t-clear">${ICON.reset} Clear</button><label class="btn ghost sm" style="cursor:pointer">${ICON.dl} Open File<input type="file" accept=".txt,.csv,.json,.md,.html,.xml,.js,.css,text/*" id="t-file" hidden></label></div>`;
+  const read = () => { const o = {}; (cfg.opts || []).forEach(x => { const el = $('#o-' + x.id); o[x.id] = x.type === 'check' ? el.checked : x.type === 'number' ? parseFloat(el.value) : el.value; }); return o; };
+  let seq = 0;
+  const run = async () => {
+    const t = $('#t-in').value, my = ++seq; let r;
+    try { r = await cfg.run(t, read()); } catch (e) { if (my === seq) out.innerHTML = `<p class="err">${esc(e.message)}</p>`; return; }
+    if (my !== seq) return;
+    if (typeof r === 'string') r = { out: r };
+    const stats = r.stats ? `<div class="stat-row" style="margin-bottom:${cfg.noOutput ? 0 : 14}px">${r.stats.map(([l, v]) => `<div class="stat"><b class="num">${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>` : '';
+    out.innerHTML = stats + (cfg.noOutput ? '' : `<label class="fld" style="margin:0"><span>${esc(cfg.outLabel || 'Result')}</span><textarea class="inp ${cfg.mono ? '' : 'prose'}" id="t-out" readonly spellcheck="false">${esc(r.out ?? '')}</textarea></label>
+      <div class="row" style="margin-top:12px"><button class="btn sm" type="button" id="t-copy">${ICON.copy} Copy</button><button class="btn ghost sm" type="button" id="t-dl">${ICON.dl} Download</button></div>`) + (r.html || '');
+    if (!cfg.noOutput) { $('#t-copy').onclick = () => copy($('#t-out').value); $('#t-dl').onclick = () => download((cfg.file || 'result') + '.txt', $('#t-out').value); }
+  };
+  let deb; host.addEventListener('input', e => { if (e.target.id === 't-in') remember('t-in', e.target.value.slice(0, 20000)); clearTimeout(deb); deb = setTimeout(run, 120); });
+  host.addEventListener('change', run);
+  $('#t-clear').onclick = () => { $('#t-in').value = ''; remember('t-in', ''); run(); $('#t-in').focus(); };
+  $('#t-file').onchange = async e => { const f = e.target.files[0]; if (!f) return; $('#t-in').value = await f.text(); run(); };
+  run();
+}
+
+/* unit runtime: cfg = {units:[[key,label,factor|{to,from}]], from, to, digits} */
+function unit(cfg) {
+  const host = $('#tool-in'), out = $('#tool-out');
+  const U = Object.fromEntries(cfg.units.map(u => [u[0], u]));
+  const toBase = (v, k) => typeof U[k][2] === 'number' ? v * U[k][2] : U[k][2].to(v);
+  const fromBase = (v, k) => typeof U[k][2] === 'number' ? v / U[k][2] : U[k][2].from(v);
+  const sel = (id, v) => `<select class="inp" id="${id}">${cfg.units.map(u => `<option value="${u[0]}" ${u[0] === v ? 'selected' : ''}>${esc(u[1])}</option>`).join('')}</select>`;
+  host.innerHTML = `<label class="fld"><span>Value</span><input class="inp" id="u-v" type="number" inputmode="decimal" step="any" value="${esc(recalled('u-v') ?? cfg.value ?? 1)}" style="font-size:22px;height:58px"></label>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:end"><label class="fld" style="margin:0"><span>From</span>${sel('u-f', recalled('u-f') ?? cfg.from)}</label>
+    <button class="btn ghost" type="button" id="u-sw" aria-label="Swap units" style="width:48px;padding:0">${ICON.swap}</button><label class="fld" style="margin:0"><span>To</span>${sel('u-t', recalled('u-t') ?? cfg.to)}</label></div>`;
+  const run = () => {
+    const v = parseFloat($('#u-v').value), f = $('#u-f').value, t = $('#u-t').value;
+    if (Number.isNaN(v)) { out.innerHTML = '<p class="mute">Enter a value to convert.</p>'; return; }
+    const r = fromBase(toBase(v, f), t), one = fromBase(toBase(1, f), t);
+    const all = cfg.units.filter(u => u[0] !== f).map(u => [u[1], fmt(fromBase(toBase(v, f), u[0]), cfg.digits ?? 6)]);
+    out.innerHTML = `<p class="lbl">${esc(fmt(v, 8))} ${esc(U[f][1])} equals</p><p class="big num">${esc(fmt(r, cfg.digits ?? 6))}</p><p class="small mute">${esc(U[t][1])}</p>
+      <p class="small mute" style="margin-top:8px">1 ${esc(U[f][1])} = ${esc(fmt(one, 8))} ${esc(U[t][1])}</p>
+      <div class="row" style="margin:14px 0"><button class="btn sm" type="button" id="t-copy">${ICON.copy} Copy</button></div>
+      <details><summary class="small" style="cursor:pointer;font-weight:600">See ${esc(fmt(v, 8))} ${esc(U[f][1])} in every unit</summary><div style="margin-top:8px">${all.map(r => `<div class="r" style="display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14.5px"><span class="mute">${esc(r[0])}</span><b class="num">${esc(r[1])}</b></div>`).join('')}</div></details>`;
+    flash(out); $('#t-copy').onclick = () => copy(fmt(r, cfg.digits ?? 6).replace(/,/g, ''), 'Copied');
+  };
+  host.addEventListener('input', e => { remember(e.target.id, e.target.value); run(); });
+  $('#u-sw').onclick = () => { const a = $('#u-f').value; $('#u-f').value = $('#u-t').value; $('#u-t').value = a; remember('u-f', $('#u-f').value); remember('u-t', $('#u-t').value); run(); };
+  run();
+}
+
+/* file helper for image/pdf tools */
+function fileDrop(el, accept, onFiles, multiple) {
+  el.innerHTML = `<label class="drop" style="display:block;position:relative"><input type="file" accept="${accept}" ${multiple ? 'multiple' : ''}><b style="font:600 18px Sora">Choose ${multiple ? 'Files' : 'A File'}</b><p class="small mute" style="margin-top:6px">or drag and drop here. Files stay on your device — nothing is uploaded.</p></label>`;
+  const d = $('.drop', el), i = $('input', el);
+  i.onchange = () => i.files.length && onFiles([...i.files]);
+  ['dragenter', 'dragover'].forEach(ev => d.addEventListener(ev, e => { e.preventDefault(); d.classList.add('over'); }));
+  ['dragleave', 'drop'].forEach(ev => d.addEventListener(ev, e => { e.preventDefault(); d.classList.remove('over'); }));
+  d.addEventListener('drop', e => { const f = [...e.dataTransfer.files]; if (f.length) onFiles(multiple ? f : [f[0]]); });
+}
+const loadImg = f => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error('This file is not an image we can read.')); i.src = URL.createObjectURL(f); });
+const canvasBlob = (c, type = 'image/png', q = .92) => new Promise(r => c.toBlob(r, type, q));
+const kb = b => b > 1048576 ? (b / 1048576).toFixed(2) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
+
+
+/* image runtime: cfg = {controls:[{id,label,type:'number'|'range'|'select'|'check'|'text'|'color',value,min,max,step,options}], process(img,o,file) -> canvas | {canvas, extra}, type:'image/png'|..|'keep', quality id, suffix, multi} */
+function img(cfg) {
+  const host = $('#tool-in'), out = $('#tool-out'); let file = null, image = null, url = null;
+  const ctl = (cfg.controls || []).map(c => c.type === 'check' ? `<label class="row small" style="gap:8px;cursor:pointer;margin-bottom:10px"><input type="checkbox" id="c-${c.id}" ${c.value ? 'checked' : ''} style="width:18px;height:18px;accent-color:var(--blue)">${esc(c.label)}</label>`
+    : c.type === 'select' ? `<label class="fld"><span>${esc(c.label)}</span><select class="inp" id="c-${c.id}">${c.options.map(x => { const [v, l] = Array.isArray(x) ? x : [x, x]; return `<option value="${esc(v)}" ${v == c.value ? 'selected' : ''}>${esc(l)}</option>`; }).join('')}</select></label>`
+    : c.type === 'range' ? `<label class="fld"><span>${esc(c.label)}: <b id="v-${c.id}">${c.value}</b>${esc(c.unit || '')}</span><input type="range" id="c-${c.id}" min="${c.min}" max="${c.max}" step="${c.step || 1}" value="${c.value}" style="width:100%;accent-color:var(--blue)"></label>`
+    : `<label class="fld"><span>${esc(c.label)}</span><input class="inp" id="c-${c.id}" type="${c.type || 'number'}" value="${esc(c.value ?? '')}" ${c.min !== undefined ? `min="${c.min}"` : ''}></label>`).join('');
+  host.innerHTML = `<div id="dz"></div><div id="ctl" style="margin-top:16px" hidden>${ctl}</div>`;
+  out.innerHTML = `<p class="mute">Your result will appear here.</p>`;
+  const read = () => { const o = {}; (cfg.controls || []).forEach(c => { const el = $('#c-' + c.id); o[c.id] = c.type === 'check' ? el.checked : (c.type === 'number' || c.type === 'range') ? parseFloat(el.value) : el.value; }); return o; };
+  const run = async () => {
+    if (!image) return; const o = read();
+    (cfg.controls || []).forEach(c => { if (c.type === 'range') $('#v-' + c.id).textContent = o[c.id]; });
+    let r; try { r = await cfg.process(image, o, file); } catch (e) { out.innerHTML = `<p class="err">${esc(e.message)}</p>`; return; }
+    if (!r) return; const cv = r.canvas || r;
+    const type = (o.fmt || cfg.type) === 'keep' ? (file.type === 'image/jpeg' ? 'image/jpeg' : file.type === 'image/webp' ? 'image/webp' : 'image/png') : (o.fmt || cfg.type || 'image/png');
+    const blob = await canvasBlob(cv, type, o.q !== undefined ? o.q / 100 : .92); if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(blob);
+    const ext = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/webp': 'webp' }[type] || 'png';
+    const name = file.name.replace(/\.[^.]+$/, '') + (cfg.suffix || '') + '.' + ext;
+    out.innerHTML = `<img class="preview" src="${url}" alt="Result preview" style="max-height:420px">
+      <div class="stat-row" style="margin-top:12px"><div class="stat"><b class="num">${cv.width} × ${cv.height}</b><span>Pixels</span></div><div class="stat"><b class="num">${kb(blob.size)}</b><span>New size</span></div><div class="stat"><b class="num">${kb(file.size)}</b><span>Original</span></div></div>${r.extra || ''}
+      <div class="row" style="margin-top:14px"><button class="btn" id="i-dl">${ICON.dl} Download ${ext.toUpperCase()}</button><button class="btn ghost" id="i-new">Choose Another</button></div>`;
+    $('#i-dl').onclick = () => download(name, blob); $('#i-new').onclick = () => $('#dz input').click();
+  };
+  fileDrop($('#dz'), cfg.accept || 'image/*', async f => { file = f[0]; try { image = await loadImg(file); } catch (e) { out.innerHTML = `<p class="err">${esc(e.message)}</p>`; return; } $('#ctl').hidden = false; cfg.onload && cfg.onload(image, read()); $('#dz .drop b').textContent = file.name; run(); });
+  host.addEventListener('input', () => run()); host.addEventListener('change', e => { if (e.target.type !== 'file') run(); });
+}
+const canvasOf = (w, h) => { const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); return c; };
+
+window.NT = { img, canvasOf, $, $$, esc, fmt, money, toast, copy, download, calc, text, unit, fileDrop, loadImg, canvasBlob, kb, store, ICON, flash };
+})();

@@ -1,0 +1,129 @@
+"""Unit converters: one page per quantity, plus popular pair pages with a conversion table."""
+import json, math
+L = lambda f: f  # factor to base unit (number) or ('js to', 'js from', py_to, py_from)
+Q = {
+ 'length': ('Length Converter', 'length-converter', 'm', [
+   ('mm','Millimeters',.001),('cm','Centimeters',.01),('m','Meters',1),('km','Kilometers',1000),('in','Inches',.0254),('ft','Feet',.3048),('yd','Yards',.9144),('mi','Miles',1609.344),('nmi','Nautical Miles',1852),('um','Micrometers',1e-6)],
+   'Convert between metric and imperial lengths — millimeters, centimeters, meters, kilometers, inches, feet, yards and miles.'),
+ 'weight': ('Weight Converter', 'weight-converter', 'kg', [
+   ('mg','Milligrams',1e-6),('g','Grams',.001),('kg','Kilograms',1),('t','Metric Tons',1000),('oz','Ounces',.028349523125),('lb','Pounds',.45359237),('st','Stones',6.35029318),('tola','Tola',.0116638125),('maund','Maund',37.3242),('ct','Carats',.0002)],
+   'Convert kilograms, grams, pounds, ounces, stones and the South Asian tola and maund.'),
+ 'temperature': ('Temperature Converter', 'temperature-converter', 'C', [
+   ('C','Celsius',None),('F','Fahrenheit',('v=>(v-32)*5/9','c=>c*9/5+32',lambda v:(v-32)*5/9,lambda c:c*9/5+32)),('K','Kelvin',('v=>v-273.15','c=>c+273.15',lambda v:v-273.15,lambda c:c+273.15))],
+   'Convert between Celsius, Fahrenheit and Kelvin instantly, in both directions.'),
+ 'area': ('Area Converter', 'area-converter', 'm2', [
+   ('mm2','Square Millimeters',1e-6),('cm2','Square Centimeters',1e-4),('m2','Square Meters',1),('km2','Square Kilometers',1e6),('in2','Square Inches',.00064516),('ft2','Square Feet',.09290304),('yd2','Square Yards',.83612736),('ac','Acres',4046.8564224),('ha','Hectares',1e4),('mi2','Square Miles',2589988.110336),('marla','Marla (272.25 sq ft)',25.29285264),('kanal','Kanal (20 Marla)',505.8570528)],
+   'Convert square feet, square meters, acres, hectares and Pakistani land units marla and kanal.'),
+ 'volume': ('Volume Converter', 'volume-converter', 'L', [
+   ('ml','Milliliters',.001),('L','Liters',1),('m3','Cubic Meters',1000),('tsp','Teaspoons (US)',.00492892159375),('tbsp','Tablespoons (US)',.01478676478125),('floz','Fluid Ounces (US)',.0295735295625),('cup','Cups (US)',.2365882365),('pt','Pints (US)',.473176473),('qt','Quarts (US)',.946352946),('gal','Gallons (US)',3.785411784),('galuk','Gallons (UK)',4.54609),('in3','Cubic Inches',.016387064),('ft3','Cubic Feet',28.316846592)],
+   'Convert liters, milliliters, gallons, cups, tablespoons, fluid ounces and cubic units.'),
+ 'speed': ('Speed Converter', 'speed-converter', 'ms', [
+   ('ms','Meters Per Second',1),('kmh','Kilometers Per Hour',1/3.6),('mph','Miles Per Hour',.44704),('kn','Knots',1852/3600),('fts','Feet Per Second',.3048),('mach','Mach (Sea Level)',340.29)],
+   'Convert km/h, mph, meters per second, knots and feet per second.'),
+ 'time': ('Time Converter', 'time-converter', 's', [
+   ('ms','Milliseconds',.001),('s','Seconds',1),('min','Minutes',60),('h','Hours',3600),('d','Days',86400),('wk','Weeks',604800),('mo','Months (Average)',2629746),('yr','Years (Average)',31556952)],
+   'Convert seconds, minutes, hours, days, weeks, months and years.'),
+ 'data': ('Data Storage Converter', 'data-storage-converter', 'B', [
+   ('bit','Bits',.125),('B','Bytes',1),('KB','Kilobytes (1000)',1e3),('MB','Megabytes (1000)',1e6),('GB','Gigabytes (1000)',1e9),('TB','Terabytes (1000)',1e12),('KiB','Kibibytes (1024)',1024),('MiB','Mebibytes (1024)',1048576),('GiB','Gibibytes (1024)',1073741824),('TiB','Tebibytes (1024)',1099511627776)],
+   'Convert bytes, KB, MB, GB and TB in both decimal (1000) and binary (1024) units.'),
+ 'pressure': ('Pressure Converter', 'pressure-converter', 'Pa', [
+   ('Pa','Pascals',1),('kPa','Kilopascals',1000),('bar','Bar',1e5),('psi','PSI',6894.757293168),('atm','Atmospheres',101325),('mmHg','mmHg',133.322387415)],
+   'Convert PSI, bar, pascals, kilopascals, atmospheres and mmHg — handy for tyres and weather.'),
+ 'energy': ('Energy Converter', 'energy-converter', 'J', [
+   ('J','Joules',1),('kJ','Kilojoules',1000),('cal','Calories',4.184),('kcal','Kilocalories',4184),('Wh','Watt Hours',3600),('kWh','Kilowatt Hours',3.6e6),('BTU','BTU',1055.05585262)],
+   'Convert joules, calories, kilocalories, watt-hours, kWh and BTU.'),
+ 'power': ('Power Converter', 'power-converter', 'W', [
+   ('W','Watts',1),('kW','Kilowatts',1000),('MW','Megawatts',1e6),('hp','Horsepower (Mechanical)',745.69987158227),('BTUh','BTU Per Hour',.29307107)],
+   'Convert watts, kilowatts, horsepower and BTU per hour.'),
+ 'fuel': ('Fuel Economy Converter', 'fuel-economy-converter', 'kml', [
+   ('kml','Kilometers Per Liter',None),('l100','Liters Per 100 km',('v=>100/v','x=>100/x',lambda v:100/v,lambda x:100/x)),('mpg','Miles Per Gallon (US)',.425143707),('mpguk','Miles Per Gallon (UK)',.354006189)],
+   'Convert km per liter, liters per 100 km and miles per gallon (US and UK).'),
+ 'angle': ('Angle Converter', 'angle-converter', 'deg', [
+   ('deg','Degrees',1),('rad','Radians',180/math.pi),('grad','Gradians',.9),('arcmin','Arcminutes',1/60),('arcsec','Arcseconds',1/3600),('turn','Turns',360)],
+   'Convert degrees, radians, gradians, arcminutes and turns.'),
+ 'frequency': ('Frequency Converter', 'frequency-converter', 'Hz', [
+   ('Hz','Hertz',1),('kHz','Kilohertz',1e3),('MHz','Megahertz',1e6),('GHz','Gigahertz',1e9),('rpm','Revolutions Per Minute',1/60)],
+   'Convert hertz, kHz, MHz, GHz and RPM.'),
+}
+def js_units(units):
+    out = []
+    for k, label, f in units:
+        if f is None: fj = '1'
+        elif isinstance(f, tuple): fj = '{to:' + f[0] + ',from:' + f[1] + '}'
+        else: fj = repr(float(f))
+        out.append(f'[{json.dumps(k)},{json.dumps(label)},{fj}]')
+    return '[' + ','.join(out) + ']'
+def conv(units, v, a, b):
+    U = {u[0]: u for u in units}
+    def tb(v, k):
+        f = U[k][2]; return v if f is None else f[2](v) if isinstance(f, tuple) else v * f
+    def fb(v, k):
+        f = U[k][2]; return v if f is None else f[3](v) if isinstance(f, tuple) else v / f
+    return fb(tb(v, a), b)
+def nice(x):
+    if x == 0: return '0'
+    a = abs(x)
+    if a >= 1e9 or a < 1e-5: return f'{x:.6g}'
+    s = f'{x:,.6f}'.rstrip('0').rstrip('.')
+    return s
+
+TOOLS = []
+POP = {'length': 30, 'weight': 32, 'temperature': 28, 'area': 22, 'volume': 18, 'speed': 14, 'time': 14, 'data': 16}
+for key, (name, slug, base, units, desc) in Q.items():
+    first, second = units[2][0] if len(units) > 2 else units[0][0], units[4][0] if len(units) > 4 else units[1][0]
+    TOOLS.append({'slug': slug, 'name': name, 'cat': 'units', 'kind': 'unit', 'pop': POP.get(key, 8), 'desc': desc,
+      'kw': key + ' ' + ' '.join(u[1] for u in units),
+      'cfg': '{units:' + js_units(units) + f',from:{json.dumps(first)},to:{json.dumps(second)}}}',
+      'intro': [f'This {name.lower()} converts between {len(units)} units of {key}: ' + ', '.join(u[1] for u in units) + '.',
+                'Type a value, pick the units, and the answer appears instantly. Open the full list to see your value in every unit at once — useful when you are not sure which unit you need.'],
+      'faq': [(f'Which {key} units are supported?', ', '.join(u[1] for u in units) + '.'), ('How accurate are the conversions?', 'We use the official definitions of each unit (for example 1 inch = 2.54 cm exactly) and show up to six decimal places.')]})
+
+PAIRS = [
+ ('weight','kg','lb','kg-to-lbs','Kg To Lbs',40),('weight','lb','kg','lbs-to-kg','Lbs To Kg',40),('length','cm','in','cm-to-inches','Cm To Inches',38),('length','in','cm','inches-to-cm','Inches To Cm',38),
+ ('length','ft','m','feet-to-meters','Feet To Meters',30),('length','m','ft','meters-to-feet','Meters To Feet',30),('length','km','mi','km-to-miles','Km To Miles',30),('length','mi','km','miles-to-km','Miles To Km',30),
+ ('temperature','C','F','celsius-to-fahrenheit','Celsius To Fahrenheit',38),('temperature','F','C','fahrenheit-to-celsius','Fahrenheit To Celsius',38),('temperature','K','C','kelvin-to-celsius','Kelvin To Celsius',10),('temperature','C','K','celsius-to-kelvin','Celsius To Kelvin',10),
+ ('length','mm','in','mm-to-inches','Mm To Inches',22),('length','in','mm','inches-to-mm','Inches To Mm',22),('length','ft','cm','feet-to-cm','Feet To Cm',22),('length','cm','ft','cm-to-feet','Cm To Feet',24),
+ ('length','yd','m','yards-to-meters','Yards To Meters',12),('length','m','yd','meters-to-yards','Meters To Yards',10),('length','ft','in','feet-to-inches','Feet To Inches',14),('length','in','ft','inches-to-feet','Inches To Feet',14),
+ ('length','mm','cm','mm-to-cm','Mm To Cm',12),('length','cm','mm','cm-to-mm','Cm To Mm',10),('length','m','cm','meters-to-cm','Meters To Cm',10),('length','km','m','km-to-meters','Km To Meters',8),('length','nmi','km','nautical-miles-to-km','Nautical Miles To Km',6),
+ ('weight','g','oz','grams-to-ounces','Grams To Ounces',20),('weight','oz','g','ounces-to-grams','Ounces To Grams',20),('weight','tola','g','tola-to-grams','Tola To Grams',18),('weight','g','tola','grams-to-tola','Grams To Tola',16),
+ ('weight','maund','kg','maund-to-kg','Maund To Kg',10),('weight','st','kg','stones-to-kg','Stones To Kg',12),('weight','kg','st','kg-to-stones','Kg To Stones',12),('weight','mg','g','mg-to-grams','Mg To Grams',10),('weight','g','kg','grams-to-kg','Grams To Kg',10),
+ ('weight','lb','oz','lbs-to-ounces','Lbs To Ounces',10),('weight','oz','lb','ounces-to-lbs','Ounces To Lbs',10),('weight','ct','g','carats-to-grams','Carats To Grams',6),
+ ('volume','L','gal','liters-to-gallons','Liters To Gallons',16),('volume','gal','L','gallons-to-liters','Gallons To Liters',16),('volume','ml','floz','ml-to-oz','Ml To Oz',16),('volume','floz','ml','oz-to-ml','Oz To Ml',16),
+ ('volume','cup','ml','cups-to-ml','Cups To Ml',14),('volume','ml','cup','ml-to-cups','Ml To Cups',12),('volume','tbsp','ml','tablespoons-to-ml','Tablespoons To Ml',10),('volume','tsp','ml','teaspoons-to-ml','Teaspoons To Ml',10),
+ ('volume','pt','L','pints-to-liters','Pints To Liters',6),('volume','qt','L','quarts-to-liters','Quarts To Liters',6),('volume','ft3','m3','cubic-feet-to-cubic-meters','Cubic Feet To Cubic Meters',8),('volume','L','ml','liters-to-ml','Liters To Ml',8),
+ ('speed','kmh','mph','kmh-to-mph','Km/h To Mph',18),('speed','mph','kmh','mph-to-kmh','Mph To Km/h',18),('speed','kn','kmh','knots-to-kmh','Knots To Km/h',8),('speed','ms','kmh','ms-to-kmh','M/s To Km/h',8),
+ ('area','ft2','m2','sq-ft-to-sq-m','Sq Ft To Sq M',18),('area','m2','ft2','sq-m-to-sq-ft','Sq M To Sq Ft',18),('area','ac','ha','acres-to-hectares','Acres To Hectares',12),('area','ha','ac','hectares-to-acres','Hectares To Acres',12),
+ ('area','marla','ft2','marla-to-sq-ft','Marla To Sq Ft',20),('area','kanal','marla','kanal-to-marla','Kanal To Marla',16),('area','ac','kanal','acre-to-kanal','Acre To Kanal',14),('area','ft2','marla','sq-ft-to-marla','Sq Ft To Marla',16),('area','ac','ft2','acres-to-sq-ft','Acres To Sq Ft',10),
+ ('data','MB','GB','mb-to-gb','MB To GB',14),('data','GB','MB','gb-to-mb','GB To MB',14),('data','KB','MB','kb-to-mb','KB To MB',12),('data','TB','GB','tb-to-gb','TB To GB',10),('data','GiB','GB','gib-to-gb','GiB To GB',6),
+ ('pressure','psi','bar','psi-to-bar','Psi To Bar',12),('pressure','bar','psi','bar-to-psi','Bar To Psi',12),('pressure','kPa','psi','kpa-to-psi','Kpa To Psi',8),
+ ('energy','kcal','kJ','kcal-to-kj','Kcal To Kj',10),('energy','kJ','kcal','kj-to-kcal','Kj To Kcal',10),('energy','kWh','J','kwh-to-joules','Kwh To Joules',4),
+ ('power','hp','kW','hp-to-kw','Hp To Kw',12),('power','kW','hp','kw-to-hp','Kw To Hp',12),('power','W','BTUh','watts-to-btu','Watts To BTU/h',6),
+ ('fuel','mpg','l100','mpg-to-l100km','Mpg To L/100km',8),('fuel','l100','mpg','l100km-to-mpg','L/100km To Mpg',6),('fuel','kml','l100','km-per-liter-to-l100km','Km/L To L/100km',6),
+ ('angle','rad','deg','radians-to-degrees','Radians To Degrees',10),('angle','deg','rad','degrees-to-radians','Degrees To Radians',10),
+ ('time','h','min','hours-to-minutes','Hours To Minutes',12),('time','min','h','minutes-to-hours','Minutes To Hours',12),('time','d','h','days-to-hours','Days To Hours',8),('time','s','min','seconds-to-minutes','Seconds To Minutes',8),('time','wk','d','weeks-to-days','Weeks To Days',6),('time','yr','d','years-to-days','Years To Days',6),
+]
+VALS = [0.1, 0.25, 0.5, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 40, 50, 75, 100, 250, 500, 1000]
+for key, a, b, slug, name, pop in PAIRS:
+    qname, qslug, base, units, _ = Q[key]
+    U = {u[0]: u for u in units}
+    la, lb_ = U[a][1], U[b][1]
+    one = conv(units, 1, a, b)
+    vals = VALS if key != 'temperature' else [-40, -20, -10, 0, 10, 20, 25, 30, 35, 37, 40, 50, 60, 70, 80, 90, 100, 150, 200]
+    rows = ''.join(f'<tr><td class="n">{nice(v)} {la}</td><td class="n"><b>{nice(conv(units, v, a, b))}</b> {lb_}</td></tr>' for v in vals)
+    linear = not isinstance(U[a][2], tuple) and not isinstance(U[b][2], tuple)
+    if linear:
+        formula = f'{lb_} = {la} × {nice(one)}' if one >= 1 else f'{lb_} = {la} ÷ {nice(1/one)}'
+    else:
+        formula = {('C','F'): '°F = °C × 9/5 + 32', ('F','C'): '°C = (°F − 32) × 5/9', ('K','C'): '°C = K − 273.15', ('C','K'): 'K = °C + 273.15', ('mpg','l100'): 'L/100km = 235.215 ÷ mpg (US)', ('l100','mpg'): 'mpg (US) = 235.215 ÷ L/100km', ('kml','l100'): 'L/100km = 100 ÷ km/L'}.get((a, b), '')
+    ex = 10 if key != 'temperature' else 30
+    TOOLS.append({'slug': slug, 'name': name.replace(' To ', ' To ') + ' Converter', 'cat': 'units', 'kind': 'unit', 'pop': pop, 'rel': [qslug],
+      'desc': f'Convert {la.lower()} to {lb_.lower()} instantly. 1 {la.rstrip("s") if la.endswith("s") else la} = {nice(one)} {lb_.lower()}.' if linear else f'Convert {la} to {lb_} instantly, with the formula and a ready table.',
+      'kw': f'{a} {b} {la} {lb_} {name}',
+      'cfg': '{units:' + js_units(units) + f',from:{json.dumps(a)},to:{json.dumps(b)}}}',
+      'formula': formula,
+      'intro': [f'Use this converter to change {la.lower()} into {lb_.lower()}. Enter any number and the result appears as you type — you can also swap the direction or switch to any other {key} unit.',
+                f'For example, {nice(ex)} {la.lower()} is {nice(conv(units, ex, a, b))} {lb_.lower()}. The table below lists the values people look up most often.'],
+      'extra': f'<h2>{la} To {lb_} Table</h2><div class="tbl"><table><thead><tr><th class="n">{la}</th><th class="n">{lb_}</th></tr></thead><tbody>{rows}</tbody></table></div>',
+      'faq': ([(f'How many {lb_.lower()} are in one {la.lower().rstrip("s")}?', f'One {la.lower().rstrip("s")} equals {nice(one)} {lb_.lower()}.'), (f'How do I convert {la.lower()} to {lb_.lower()}?', f'Use the formula {formula}. Or just type the value above and the tool does it for you.')] if linear else [(f'How do I convert {la} to {lb_}?', f'Use the formula {formula}.')]) +
+             ([('How big is a marla?', 'This converter uses the standard marla of 272.25 square feet (30.25 square yards). Some areas use 225 square feet — check what your local land record uses.')] if 'marla' in (a, b) or 'kanal' in (a, b) else []) +
+             ([('How much is one tola?', 'One tola is 11.6638 grams, the standard used for gold in Pakistan and India.')] if 'tola' in (a, b) else [])})
