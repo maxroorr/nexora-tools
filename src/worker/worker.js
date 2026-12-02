@@ -30,13 +30,60 @@ async function stats(env) {
   return { online: Math.max(1, on.results[0].n), today: td.results[0].n, total: tt.results[0].n, onlineCountries: oc.results, countries: cs.results };
 }
 
+
+import { EmailMessage } from 'cloudflare:email';
+const OWNER = 'masroorshahani@gmail.com';
+const FROM = 'tools@nexorallc.co';
+const rnd = () => [...crypto.getRandomValues(new Uint8Array(24))].map(x => x.toString(16).padStart(2, '0')).join('');
+const page = (title, body) => new Response(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title}</title><style>body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#F6F7FB;color:#0E1020}.w{max-width:1000px;margin:0 auto;padding:28px 18px}h1{margin:0 0 4px;font-size:28px}.m{color:#5B6075}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:22px 0}.c{background:#fff;border:1px solid #E4E6EF;border-radius:18px;padding:16px}.c b{display:block;font-size:30px}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:26px 0 10px}.btn{background:#5B3DF5;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;border:0;font-size:15px;cursor:pointer}input{height:40px;border:1px solid #E4E6EF;border-radius:10px;padding:0 12px;min-width:240px}table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;border:1px solid #E4E6EF}th,td{text-align:left;padding:10px 14px;border-bottom:1px solid #EEF0F7}th{background:#EEF0F7}.box{max-width:440px;margin:12vh auto;background:#fff;border:1px solid #E4E6EF;border-radius:22px;padding:30px;text-align:center}</style></head><body>${body}</body></html>`, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex', 'Referrer-Policy': 'no-referrer' } });
+const cookieOf = req => ((req.headers.get('Cookie') || '').match(/(?:^|;\s*)nxadm=([a-f0-9]{48})/) || [])[1];
+
+async function admin(req, env, p, url) {
+  await env.DB.batch([env.DB.prepare('CREATE TABLE IF NOT EXISTS admin_tokens (token TEXT PRIMARY KEY, kind TEXT, exp INTEGER)'), env.DB.prepare('DELETE FROM admin_tokens WHERE exp < ?').bind(Date.now())]);
+  // 1) request a login link (only ever sent to the owner's inbox)
+  if (p === '/admin/send' && req.method === 'POST') {
+    const recent = await env.DB.prepare("SELECT COUNT(*) n FROM admin_tokens WHERE kind = 'link' AND exp > ?").bind(Date.now() + 14 * 60000).first();
+    if (recent.n < 1) {
+      const t = rnd();
+      await env.DB.prepare("INSERT INTO admin_tokens (token, kind, exp) VALUES (?, 'link', ?)").bind(t, Date.now() + 15 * 60000).run();
+      const link = `${url.origin}/admin/login?t=${t}`;
+      const raw = [`From: NEXORA Tools <${FROM}>`, `To: ${OWNER}`, 'Subject: Your NEXORA Tools admin login link', `Message-ID: <${rnd()}@nexorallc.co>`, `Date: ${new Date().toUTCString()}`, 'MIME-Version: 1.0', 'Content-Type: text/plain; charset=utf-8', '', 'Click this link to open the NEXORA Tools admin page:', '', link, '', 'The link works once and expires in 15 minutes.', 'If you did not request it, ignore this email.'].join('\r\n');
+      await env.MAILER.send(new EmailMessage(FROM, OWNER, raw));
+    }
+    return page('Check Your Email', `<div class="box"><h1>Check Your Email</h1><p class="m">If a login was requested, a link has been sent to the owner’s inbox. It expires in 15 minutes.</p></div>`);
+  }
+  // 2) open the link -> 7-day session cookie
+  if (p === '/admin/login') {
+    const t = (url.searchParams.get('t') || '').slice(0, 48);
+    const ok = /^[a-f0-9]{48}$/.test(t) && await env.DB.prepare("DELETE FROM admin_tokens WHERE token = ? AND kind = 'link' AND exp > ? RETURNING token").bind(t, Date.now()).first();
+    if (!ok) return page('Link Expired', `<div class="box"><h1>Link Expired</h1><p class="m">This login link was already used or has expired.</p><p><a class="btn" href="/admin">Get A New Link</a></p></div>`);
+    const s = rnd();
+    await env.DB.prepare("INSERT INTO admin_tokens (token, kind, exp) VALUES (?, 'session', ?)").bind(s, Date.now() + 7 * 864e5).run();
+    return new Response(null, { status: 302, headers: { Location: '/admin', 'Set-Cookie': `nxadm=${s}; Path=/admin; Max-Age=604800; HttpOnly; Secure; SameSite=Lax` } });
+  }
+  const sess = cookieOf(req);
+  const valid = sess && await env.DB.prepare("SELECT token FROM admin_tokens WHERE token = ? AND kind = 'session' AND exp > ?").bind(sess, Date.now()).first();
+  if (p === '/admin/logout') { if (sess) await env.DB.prepare('DELETE FROM admin_tokens WHERE token = ?').bind(sess).run(); return new Response(null, { status: 302, headers: { Location: '/admin', 'Set-Cookie': 'nxadm=; Path=/admin; Max-Age=0; HttpOnly; Secure; SameSite=Lax' } }); }
+  if (!valid) return page('NEXORA Tools Admin', `<div class="box"><h1>NEXORA Tools Admin</h1><p class="m">Press the button and a secure login link will be emailed to the owner’s inbox.</p><form method="POST" action="/admin/send"><button class="btn">Email Me A Login Link</button></form></div>`);
+  const rows = (await env.DB.prepare('SELECT email, ts, country FROM subscribers ORDER BY ts DESC').all()).results;
+  if (p === '/admin/subscribers.csv') {
+    const csv = 'Email,Subscribed At (UTC),Country\n' + rows.map(r => `${r.email},${new Date(r.ts).toISOString().replace('T', ' ').slice(0, 19)},${r.country}`).join('\n');
+    return new Response(csv, { headers: { 'Content-Type': 'text/csv', 'Content-Disposition': 'attachment; filename="nexora-tools-subscribers.csv"', 'Cache-Control': 'no-store' } });
+  }
+  const st = await stats(env);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const flag = c => c && c.length === 2 && c !== 'XX' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
+  return page('NEXORA Tools Admin', `<div class="w"><div class="row" style="margin-top:0"><div><h1>NEXORA Tools Admin</h1><p class="m">Subscribers and live visitors for tools.nexorallc.co</p></div><a class="m" href="/admin/logout">Log Out</a></div><div class="g"><div class="c"><b>${rows.length}</b><span class="m">Email Subscribers</span></div><div class="c"><b>${st.online}</b><span class="m">Online Now</span></div><div class="c"><b>${st.today}</b><span class="m">Visitors Today</span></div><div class="c"><b>${st.total}</b><span class="m">Total Visitors</span></div></div><div class="c"><b style="font-size:18px">Top Countries</b><p>${st.countries.map(x => `${flag(x.c)} ${esc(x.c)}: ${x.n}`).join(' &nbsp;·&nbsp; ') || 'No visits yet'}</p></div><div class="row"><h2 style="margin:0">Subscribers</h2><span><input id="q" placeholder="Search Emails" oninput="for(const r of document.querySelectorAll('tbody tr'))r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase())"> <a class="btn" href="/admin/subscribers.csv">Download CSV</a></span></div><table><thead><tr><th>#</th><th>Email</th><th>Country</th><th>Subscribed</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${rows.length - i}</td><td>${esc(r.email)}</td><td>${flag(r.country)} ${esc(r.country)}</td><td>${new Date(r.ts).toLocaleString('en-GB', { timeZone: 'Asia/Karachi' })}</td></tr>`).join('') || '<tr><td colspan="4" class="m">No subscribers yet.</td></tr>'}</tbody></table></div>`);
+}
+
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url), p = url.pathname;
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors(req) });
     const cf = req.cf || {}, country = cf.country || 'XX';
     try {
-      if (p === '/setup') { await env.DB.batch(SCHEMA.map(s => env.DB.prepare(s))); return json(req, { ok: true }); }
+      if (p === '/admin' || p.startsWith('/admin/')) return admin(req, env, p, url);
+      if (p === '/setup' && url.hostname.endsWith('.workers.dev')) { await env.DB.batch(SCHEMA.map(s => env.DB.prepare(s))); return json(req, { ok: true }); }
       if (p === '/whoami') {
         return json(req, { ip: req.headers.get('CF-Connecting-IP'), country, city: cf.city || '', region: cf.region || '', postal: cf.postalCode || '', continent: cf.continent || '', lat: cf.latitude || '', lon: cf.longitude || '', timezone: cf.timezone || '', asn: cf.asn || '', isp: cf.asOrganization || '', colo: cf.colo || '', http: cf.httpProtocol || '', tls: cf.tlsVersion || '', ua: req.headers.get('User-Agent') || '' });
       }
