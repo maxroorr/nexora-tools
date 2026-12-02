@@ -266,7 +266,7 @@ window.NT = { img, canvasOf, $, $$, esc, fmt, money, toast, copy, download, calc
 (() => {
   const API = window.NT_API; if (!API) return;
   const $$ = (s) => [...document.querySelectorAll(s)];
-  const flag = c => (!c || c === 'XX' || c === 'T1') ? '🌐' : String.fromCodePoint(...[...c.toUpperCase()].map(x => 127397 + x.charCodeAt(0)));
+  const flag = c => (!c || c.length !== 2 || c === 'XX' || c === 'T1') ? '<span class="fl">🌐</span>' : `<img class="fl" src="https://flagcdn.com/w40/${c.toLowerCase()}.png" width="22" height="16" alt="" loading="lazy">`;
   let names; try { names = new Intl.DisplayNames(['en'], { type: 'region' }); } catch {}
   const cname = c => { try { return names ? names.of(c) : c; } catch { return c; } };
   const fmt = n => Number(n || 0).toLocaleString('en-US');
