@@ -7,6 +7,8 @@
 //   GET  /trending                  -> most used tools in the last 7 days
 //   POST /feedback    {t, v, note}  -> 👍/👎 per tool
 //   POST /request     {tool, email} -> tool request from visitors
+//   GET  /fetch?url=                -> page HTML + headers + timing (SEO analyzer, tech detector)
+//   GET  /ssl?host=                 -> SSL certificate details (via certificate transparency logs)
 //   GET  /og?url=                   -> Open Graph / Twitter meta of a public page
 //   GET  /setup                      -> creates tables (idempotent)
 const ALLOW = ['https://tools.nexorallc.co', 'http://tools.nexorallc.co', 'http://localhost:8000'];
@@ -146,6 +148,49 @@ async function yt(req, url) {
   return res;
 }
 
+// ---- shared safe page fetcher ----
+const safeURL = (u) => { u = String(u || '').trim(); if (!/^https?:\/\//i.test(u)) u = 'https://' + u; const t = new URL(u); if (!/^https?:$/.test(t.protocol) || /^(localhost|127\.|10\.|192\.168\.|169\.254\.|0\.|\[)/.test(t.hostname) || /^172\.(1[6-9]|2\d|3[01])\./.test(t.hostname) || t.hostname.endsWith('.local') || !t.hostname.includes('.')) throw Error('Only public websites can be checked.'); return t; };
+async function fetchPage(req, url) {
+  let t; try { t = safeURL(url.searchParams.get('url')); } catch (e) { return json(req, { error: e.message || 'Please enter a valid URL.' }, 400); }
+  const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36 NEXORA-Tools', 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'en-US,en;q=0.9' };
+  const t0 = Date.now(); let r;
+  try { r = await fetch(t.href, { headers: UA, redirect: 'follow' }); } catch { return json(req, { error: 'Could not reach that website.' }, 502); }
+  const ms = Date.now() - t0; const buf = await r.arrayBuffer(); const html = new TextDecoder().decode(buf.slice(0, 1500000));
+  const headers = {}; r.headers.forEach((v, k) => headers[k] = v);
+  const out = { url: r.url, requested: t.href, status: r.status, ms, bytes: buf.byteLength, headers, html, redirected: r.url !== t.href };
+  if (url.searchParams.has('extra')) {
+    const o = new URL(r.url).origin;
+    const [rb, sm, http] = await Promise.all([
+      fetch(o + '/robots.txt', { headers: UA }).then(async x => ({ status: x.status, text: x.ok ? (await x.text()).slice(0, 5000) : '' })).catch(() => ({ status: 0, text: '' })),
+      fetch(o + '/sitemap.xml', { headers: UA, method: 'GET' }).then(x => x.status).catch(() => 0),
+      fetch('http://' + new URL(r.url).host + '/', { headers: UA, redirect: 'manual' }).then(x => ({ status: x.status, location: x.headers.get('location') || '' })).catch(() => ({ status: 0 })),
+    ]);
+    Object.assign(out, { robots: rb, sitemapStatus: sm, httpRedirect: http });
+  }
+  return json(req, out);
+}
+async function sslInfo(req, url) {
+  let host = String(url.searchParams.get('host') || '').trim().replace(/^https?:\/\//i, '').replace(/[\/:?#].*$/, '').toLowerCase();
+  try { safeURL(host); } catch (e) { return json(req, { error: e.message }, 400); }
+  const UA = { 'User-Agent': 'NEXORA-Tools-SSL-Checker' };
+  const t0 = Date.now();
+  const live = await fetch('https://' + host + '/', { headers: UA, redirect: 'manual' }).then(x => ({ ok: true, status: x.status, hsts: x.headers.get('strict-transport-security') || '', server: x.headers.get('server') || '', ms: Date.now() - t0 })).catch(e => ({ ok: false, error: String(e && e.message || e) }));
+  const http = await fetch('http://' + host + '/', { headers: UA, redirect: 'manual' }).then(x => ({ status: x.status, location: x.headers.get('location') || '' })).catch(() => ({ status: 0 }));
+  let certs = [];
+  try {
+    const base = host.split('.').slice(-2).join('.');
+    const r = await fetch('https://crt.sh/?q=' + encodeURIComponent(host) + '&output=json&exclude=expired', { headers: UA, cf: { cacheTtl: 3600 } });
+    if (r.ok) certs = await r.json();
+    if (!certs.length && base !== host) { const r2 = await fetch('https://crt.sh/?q=' + encodeURIComponent('*.' + base) + '&output=json&exclude=expired', { headers: UA }); if (r2.ok) certs = await r2.json(); }
+  } catch {}
+  const now = Date.now();
+  const match = n => n.split('\n').some(x => x === host || (x.startsWith('*.') && host.endsWith(x.slice(1)) && host.split('.').length === x.split('.').length));
+  const valid = certs.filter(c => match(c.name_value || '') && Date.parse(c.not_after + 'Z') > now && Date.parse(c.not_before + 'Z') < now).sort((a, b) => Date.parse(b.not_before) - Date.parse(a.not_before));
+  const c = valid[0];
+  const cert = c ? { issuer: c.issuer_name, commonName: c.common_name, names: [...new Set(valid.slice(0, 3).flatMap(x => x.name_value.split('\n')))].slice(0, 40), validFrom: c.not_before + 'Z', validTo: c.not_after + 'Z', serial: c.serial_number, id: c.id } : null;
+  return json(req, { host, live, http, cert, found: valid.length });
+}
+
 // ---- Open Graph preview checker ----
 async function og(req, url) {
   let u = (url.searchParams.get('url') || '').trim();
@@ -214,6 +259,8 @@ export default {
         return json(req, { ok: true });
       }
       if (p === '/og') return og(req, url);
+      if (p === '/fetch') return fetchPage(req, url);
+      if (p === '/ssl') return sslInfo(req, url);
       if (p === '/stats') return json(req, await stats(env));
       if (p === '/subscribe' && req.method === 'POST') {
         const b = await req.json().catch(() => ({}));
