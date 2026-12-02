@@ -34,7 +34,7 @@ function bindSearch(box) {
   const paint = async () => {
     const q = inp.value.trim().toLowerCase(); if (!q) return close();
     const idx = await index(); items = idx.map(t => [score(t, q), t]).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, 9).map(x => x[1]);
-    res.innerHTML = items.length ? items.map((t, i) => `<a href="${ROOT}${t.u}" role="option" aria-selected="${i === sel}"><b>${esc(t.n)}</b><span class="tag" style="background:var(--c-${t.c});color:var(--k-${t.c})">${esc(t.cn)}</span></a>`).join('') : `<div class="none">No tool matches “${esc(inp.value)}”. Try a shorter word.</div>`;
+    res.innerHTML = items.length ? items.map((t, i) => `<a href="${ROOT}${t.u}" role="option" aria-selected="${i === sel}"><b>${esc(t.n)}</b><span class="tag" data-c="${t.c}" style="background:var(--c);color:var(--k)">${esc(t.cn)}</span></a>`).join('') : `<div class="none">No tool matches “${esc(inp.value)}”. Try a shorter word.</div>`;
     res.classList.add('on');
   };
   inp.addEventListener('input', () => { sel = -1; paint(); });
@@ -69,7 +69,7 @@ if (mine) {
 /* ---------- shared bits for tools ---------- */
 const flash = el => { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); };
 function outRows(rows) {
-  return rows.map((r, i) => i === 0 && r[2] !== 'row' ? `<p class="lbl">${esc(r[0])}</p><p class="big num">${esc(r[1])}</p>${r[2] && r[2] !== 'row' ? `<p class="small mute" style="margin-top:4px">${esc(r[2])}</p>` : ''}<div style="height:10px"></div>` : `<div class="r"><span class="mute">${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join('');
+  return rows.map((r, i) => i === 0 && r[2] !== 'row' ? `<p class="lbl">${esc(r[0])}</p><p class="big num">${esc(r[1])}</p>${r[2] && r[2] !== 'row' ? `<p class="small mute" style="margin-top:4px">${esc(r[2])}</p>` : ''}<div style="height:10px"></div>` : `<div class="r" style="--i:${i}"><span class="mute">${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join('');
 }
 function remember(id, v) { if (!page) return; const m = store.get('inp', {}); m[page.u] = { ...(m[page.u] || {}), [id]: v }; store.set('inp', m); }
 function recalled(id) { if (!page) return undefined; return (store.get('inp', {})[page.u] || {})[id]; }
@@ -155,7 +155,7 @@ function unit(cfg) {
 
 /* file helper for image/pdf tools */
 function fileDrop(el, accept, onFiles, multiple) {
-  el.innerHTML = `<label class="drop" style="display:block;position:relative"><input type="file" accept="${accept}" ${multiple ? 'multiple' : ''}><b style="font:600 18px Sora">Choose ${multiple ? 'Files' : 'A File'}</b><p class="small mute" style="margin-top:6px">or drag and drop here. Files stay on your device — nothing is uploaded.</p></label>`;
+  el.innerHTML = `<label class="drop" style="display:block;position:relative"><input type="file" accept="${accept}" ${multiple ? 'multiple' : ''}><b style="font:600 18px Bricolage Grotesque">Choose ${multiple ? 'Files' : 'A File'}</b><p class="small mute" style="margin-top:6px">or drag and drop here. Files stay on your device — nothing is uploaded.</p></label>`;
   const d = $('.drop', el), i = $('input', el);
   i.onchange = () => i.files.length && onFiles([...i.files]);
   ['dragenter', 'dragover'].forEach(ev => d.addEventListener(ev, e => { e.preventDefault(); d.classList.add('over'); }));
@@ -197,4 +197,67 @@ function img(cfg) {
 const canvasOf = (w, h) => { const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); return c; };
 
 window.NT = { img, canvasOf, $, $$, esc, fmt, money, toast, copy, download, calc, text, unit, fileDrop, loadImg, canvasBlob, kb, store, ICON, flash };
+})();
+
+/* ---------- motion + ads (NEXORA Tools FX) ---------- */
+(() => {
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.remove('no-js');
+  // ripple
+  document.addEventListener('pointerdown', e => {
+    const b = e.target.closest('.btn'); if (!b || RM) return;
+    const r = b.getBoundingClientRect(), s = Math.max(r.width, r.height), i = document.createElement('span');
+    i.className = 'rip'; i.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - r.left - s / 2}px;top:${e.clientY - r.top - s / 2}px`;
+    b.appendChild(i); setTimeout(() => i.remove(), 650);
+  });
+  // reveal on scroll
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' }) : null;
+  $$('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+  // tilt cards
+  if (!RM && matchMedia('(hover:hover)').matches) $$('.cat').forEach(c => {
+    c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height; c.style.transform = `perspective(900px) rotateX(${(.5 - y) * 9}deg) rotateY(${(x - .5) * 11}deg) translateY(-4px)`; c.style.setProperty('--mx', x * 100 + '%'); c.style.setProperty('--my', y * 100 + '%'); });
+    c.addEventListener('pointerleave', () => { c.style.transform = ''; });
+  });
+  // hero constellation parallax
+  const stage = document.querySelector('.stage .orbit');
+  if (stage && !RM) {
+    let tx = 0, ty = 0, cx = 0, cy = 0, t0 = performance.now();
+    addEventListener('pointermove', e => { tx = (e.clientX / innerWidth - .5); ty = (e.clientY / innerHeight - .5); }, { passive: true });
+    const loop = t => { cx += (tx - cx) * .06; cy += (ty - cy) * .06; const a = Math.sin((t - t0) / 4000) * 4; stage.style.transform = `rotateX(${8 - cy * 14}deg) rotateY(${cx * 22 + a}deg)`; requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+  }
+  // rotating word
+  $$('.rot').forEach(r => {
+    const w = $$('span', r); if (w.length < 2 || RM) return; let i = 0;
+    setInterval(() => { const a = w[i]; a.classList.remove('on'); a.classList.add('out'); setTimeout(() => a.classList.remove('out'), 600); i = (i + 1) % w.length; w[i].classList.add('on'); }, 2300);
+  });
+  // count up
+  $$('[data-count]').forEach(el => {
+    const end = +el.dataset.count, suf = el.dataset.suf || ''; if (RM) { el.textContent = end + suf; return; }
+    const go = () => { const t0 = performance.now(); const f = t => { const k = Math.min(1, (t - t0) / 1400), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(end * e) + suf; if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
+    io ? new IntersectionObserver((es, o) => es.forEach(x => { if (x.isIntersecting) { go(); o.disconnect(); } })).observe(el) : go();
+  });
+  // directory tabs + filter
+  const dir = document.querySelector('.dir');
+  if (dir) {
+    const links = $$('.dir-list a', dir), inp = dir.querySelector('.dir-filter'); let cat = 'all';
+    const apply = () => { const q = (inp.value || '').toLowerCase().trim(); links.forEach(a => a.hidden = !((cat === 'all' || a.dataset.c === cat) && (!q || a.textContent.toLowerCase().includes(q)))); };
+    dir.querySelector('.dir-tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.cat; $$('.dir-tabs button', dir).forEach(x => x.setAttribute('aria-pressed', x === b)); apply(); });
+    inp.addEventListener('input', apply);
+  }
+  // Adsterra banners (each in its own frame so units never clash)
+  const AD = window.NT_ADS; if (!AD) return;
+  const banner = (slot) => {
+    const w = slot.clientWidth || innerWidth;
+    const u = slot.dataset.ad === 'box' ? AD.b300 : (w >= 740 ? AD.b728 : AD.b320);
+    if (!u) return;
+    const f = document.createElement('iframe');
+    f.width = u.w; f.height = u.h; f.loading = 'lazy'; f.title = 'Advertisement'; f.setAttribute('scrolling', 'no');
+    f.srcdoc = `<!DOCTYPE html><html><body style="margin:0"><script>atOptions={'key':'${u.k}','format':'iframe','height':${u.h},'width':${u.w},'params':{}};<\/script><script src="${AD.base}${u.k}"><\/script></body></html>`;
+    slot.appendChild(f);
+  };
+  const slots = $$('.ad-slot[data-ad]');
+  const lazy = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { banner(x.target); lazy.unobserve(x.target); } }), { rootMargin: '300px' }) : null;
+  slots.forEach(s => lazy ? lazy.observe(s) : banner(s));
 })();
