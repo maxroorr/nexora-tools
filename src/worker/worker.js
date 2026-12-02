@@ -76,6 +76,39 @@ async function admin(req, env, p, url) {
   return page('NEXORA Tools Admin', `<div class="w"><div class="row" style="margin-top:0"><div><h1>NEXORA Tools Admin</h1><p class="m">Subscribers and live visitors for tools.nexorallc.co</p></div><a class="m" href="/admin/logout">Log Out</a></div><div class="g"><div class="c"><b>${rows.length}</b><span class="m">Email Subscribers</span></div><div class="c"><b>${st.online}</b><span class="m">Online Now</span></div><div class="c"><b>${st.today}</b><span class="m">Visitors Today</span></div><div class="c"><b>${st.total}</b><span class="m">Total Visitors</span></div></div><div class="c"><b style="font-size:18px">Top Countries</b><p>${st.countries.map(x => `${flag(x.c)} ${esc(x.c)}: ${x.n}`).join(' &nbsp;·&nbsp; ') || 'No visits yet'}</p></div><div class="row"><h2 style="margin:0">Subscribers</h2><span><input id="q" placeholder="Search Emails" oninput="for(const r of document.querySelectorAll('tbody tr'))r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase())"> <a class="btn" href="/admin/subscribers.csv">Download CSV</a></span></div><table><thead><tr><th>#</th><th>Email</th><th>Country</th><th>Subscribed</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${rows.length - i}</td><td>${esc(r.email)}</td><td>${flag(r.country)} ${esc(r.country)}</td><td>${new Date(r.ts).toLocaleString('en-GB', { timeZone: 'Asia/Karachi' })}</td></tr>`).join('') || '<tr><td colspan="4" class="m">No subscribers yet.</td></tr>'}</tbody></table></div>`);
 }
 
+
+// ---- YouTube public data (tag extractor, video data viewer, channel ID finder) ----
+async function yt(req, url) {
+  const q = (url.searchParams.get('q') || '').trim().slice(0, 300);
+  const cache = caches.default, key = new Request('https://cache.nexora/yt?' + encodeURIComponent(q));
+  const hit = await cache.match(key); if (hit) { const r = new Response(hit.body, hit); Object.entries(cors(req)).forEach(([k, v]) => r.headers.set(k, v)); return r; }
+  const H = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36', 'Accept-Language': 'en-US,en;q=0.9', 'Cookie': 'CONSENT=YES+1' };
+  const vid = (q.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/) || q.match(/^([\w-]{11})$/) || [])[1];
+  let out;
+  if (vid) {
+    const html = await (await fetch('https://www.youtube.com/watch?v=' + vid + '&hl=en', { headers: H })).text();
+    const m = html.match(/ytInitialPlayerResponse\s*=\s*(\{.+?\})\s*;\s*(?:var\s|<\/script)/s);
+    if (!m) return json(req, { error: 'Video not found or not public.' }, 404);
+    const d = JSON.parse(m[1]), v = d.videoDetails || {}, mf = (d.microformat || {}).playerMicroformatRenderer || {};
+    const likes = (html.match(/"label":"([\d,.]+[KMB]?) likes"/) || html.match(/like this video along with ([\d,]+) other/) || [])[1] || '';
+    out = { type: 'video', id: vid, title: v.title, channel: v.author, channelId: v.channelId, tags: v.keywords || [], views: +v.viewCount || 0, lengthSeconds: +v.lengthSeconds || 0, description: v.shortDescription || '', isLive: !!v.isLiveContent, category: mf.category || '', uploadDate: mf.uploadDate || mf.publishDate || '', isFamilySafe: mf.isFamilySafe, availableCountries: (mf.availableCountries || []).length, likes, thumbnails: (v.thumbnail || {}).thumbnails || [] };
+  } else {
+    let u = q;
+    if (/^@[\w.-]+$/.test(q)) u = 'https://www.youtube.com/' + q;
+    else if (/^UC[\w-]{22}$/.test(q)) u = 'https://www.youtube.com/channel/' + q;
+    else if (!/^https?:\/\/(www\.|m\.)?youtube\.com\//.test(q)) u = 'https://www.youtube.com/@' + q.replace(/^@/, '').replace(/\s+/g, '');
+    const html = await (await fetch(u + (u.includes('?') ? '&' : '?') + 'hl=en', { headers: H })).text();
+    const id = (html.match(/"externalId":"(UC[\w-]{22})"/) || html.match(/"channelId":"(UC[\w-]{22})"/) || [])[1];
+    if (!id) return json(req, { error: 'Channel not found.' }, 404);
+    const g = re => (html.match(re) || [])[1] || '';
+    out = { type: 'channel', channelId: id, title: g(/<meta property="og:title" content="([^"]*)"/), description: g(/<meta property="og:description" content="([^"]*)"/), avatar: g(/<meta property="og:image" content="([^"]*)"/), handle: g(/"canonicalBaseUrl":"\/(@[^"]+)"/), subscribers: g(/"subscriberCountText":\{[^}]*?"simpleText":"([^"]+)"/) || g(/([\d.,]+[KMB]? subscribers)/), videos: g(/([\d,]+ videos)/), keywords: g(/"keywords":"([^"]*)"/), url: 'https://www.youtube.com/channel/' + id };
+  }
+  const res = json(req, out);
+  const store = new Response(res.clone().body, res); store.headers.set('Cache-Control', 'public, max-age=3600');
+  await cache.put(key, store);
+  return res;
+}
+
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url), p = url.pathname;
@@ -84,6 +117,7 @@ export default {
     try {
       if (p === '/admin' || p.startsWith('/admin/')) return admin(req, env, p, url);
       if (p === '/setup' && url.hostname.endsWith('.workers.dev')) { await env.DB.batch(SCHEMA.map(s => env.DB.prepare(s))); return json(req, { ok: true }); }
+      if (p === '/yt') return yt(req, url);
       if (p === '/whoami') {
         return json(req, { ip: req.headers.get('CF-Connecting-IP'), country, city: cf.city || '', region: cf.region || '', postal: cf.postalCode || '', continent: cf.continent || '', lat: cf.latitude || '', lon: cf.longitude || '', timezone: cf.timezone || '', asn: cf.asn || '', isp: cf.asOrganization || '', colo: cf.colo || '', http: cf.httpProtocol || '', tls: cf.tlsVersion || '', ua: req.headers.get('User-Agent') || '' });
       }

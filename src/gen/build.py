@@ -20,9 +20,10 @@ CATS = {
   'gen':     ('Generators', 'Generators', 'Passwords, QR codes, barcodes, names, colours and random picks.'),
   'net':     ('Live & Network Tools', 'Live & Network', 'Internet speed test, IP lookup, live currency, crypto, weather and prayer times.'),
   'media':   ('Audio & Video Tools', 'Audio & Video', 'Convert, compress, trim and record video and audio right in your browser.'),
+  'youtube': ('YouTube Creator Tools', 'YouTube', 'Tag extractor, money calculator, video data, thumbnails, titles and more for creators.'),
   'life':    ('Everyday Utilities', 'Everyday', 'Timers, stopwatch, typing test, dice, coin flip and more.'),
 }
-MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶'}
+MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶'}
 
 def load_tools():
     tools = []
@@ -65,6 +66,7 @@ G = {  # white glyphs drawn on the clay icons (24x24, stroke)
  'gen': '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>',
  'net': '<path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19.3" r="1.2"/>',
  'media': '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/>',
+ 'youtube': '<path d="M21.5 8.2a2.7 2.7 0 0 0-1.9-1.9C17.9 5.9 12 5.9 12 5.9s-5.9 0-7.6.4a2.7 2.7 0 0 0-1.9 1.9C2.1 9.9 2.1 12 2.1 12s0 2.1.4 3.8a2.7 2.7 0 0 0 1.9 1.9c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-3.8.4-3.8s0-2.1-.4-3.8z"/><path d="m10 9.3 5 2.7-5 2.7z" fill="currentColor"/>',
  'life': '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M10 2.5h4M18.5 5.5l1.5 1.5"/>',
 }
 def ic(cat, cls=''):
@@ -143,8 +145,8 @@ def tool_page(t):
 
 def home():
     root = './'
-    order = ['calc', 'finance', 'net', 'media', 'units', 'text', 'dev', 'pdf', 'image', 'date', 'health', 'gen', 'life']
-    big = {'calc', 'finance', 'net', 'media'}
+    order = ['calc', 'finance', 'net', 'media', 'youtube', 'units', 'pdf', 'image', 'text', 'dev', 'date', 'health', 'gen', 'life']
+    big = {'calc', 'finance', 'net', 'media', 'youtube', 'units', 'pdf', 'image'}
     cats = ''
     for i, k in enumerate(order):
         ts = sorted([t for t in TOOLS if t['cat'] == k], key=lambda t: -t.get('pop', 0))
