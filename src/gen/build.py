@@ -18,9 +18,11 @@ CATS = {
   'image':   ('Image Tools', 'Image', 'Resize, compress, crop and convert images in your browser.'),
   'pdf':     ('PDF Tools', 'PDF', 'Merge, split, rotate and create PDFs without uploading them.'),
   'gen':     ('Generators', 'Generators', 'Passwords, QR codes, barcodes, names, colours and random picks.'),
+  'net':     ('Live & Network Tools', 'Live & Network', 'Internet speed test, IP lookup, live currency, crypto, weather and prayer times.'),
+  'media':   ('Audio & Video Tools', 'Audio & Video', 'Convert, compress, trim and record video and audio right in your browser.'),
   'life':    ('Everyday Utilities', 'Everyday', 'Timers, stopwatch, typing test, dice, coin flip and more.'),
 }
-MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷'}
+MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶'}
 
 def load_tools():
     tools = []
@@ -42,6 +44,7 @@ ICON_SEARCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
 STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg>'
 
 # Adsterra units (publisher account "nexoratools", site 6245158)
+API = 'https://tools-api.nexorallc.co'
 ADS = {'base': 'https://bauval.org/22/',
        'b728': {'k': 'fbd3af7e41a6933a4688d9493ed41710', 'w': 728, 'h': 90},
        'b320': {'k': 'b19f8f986f3d6a299be2ea5d40ba4e74', 'w': 320, 'h': 50},
@@ -60,6 +63,8 @@ G = {  # white glyphs drawn on the clay icons (24x24, stroke)
  'image': '<rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 5-5 4 4 2-2 5 5"/>',
  'pdf': '<path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v5h5M8.5 13.5h7M8.5 17h5"/>',
  'gen': '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>',
+ 'net': '<path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19.3" r="1.2"/>',
+ 'media': '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/>',
  'life': '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M10 2.5h4M18.5 5.5l1.5 1.5"/>',
 }
 def ic(cat, cls=''):
@@ -75,7 +80,7 @@ def head(title, desc, path, root, extra=''):
 <meta name="theme-color" content="#F6F7FB"><link rel="icon" href="{root}assets/nexora-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{root}assets/nt.css?v={VER}"><script>window.NT_ADS={json.dumps(ADS)}</script>{extra}</head>'''
+<link rel="stylesheet" href="{root}assets/nt.css?v={VER}"><script>window.NT_ADS={json.dumps(ADS)};window.NT_API='{API}'</script>{extra}</head>'''
 
 def header(root, active=None):
     nav = ''.join(f'<a href="{root}{k}/" data-c="{k}" {"aria-current=page" if k == active else ""}>{ic(k)}{e(v[1])}</a>' for k, v in CATS.items())
@@ -85,9 +90,10 @@ def header(root, active=None):
 
 def footer(root):
     cols = ''.join(f'<div><h3>{e(v[1])}</h3><ul>' + ''.join(f'<li><a href="{root}{t["slug"]}/">{e(t["name"])}</a></li>' for t in sorted([t for t in TOOLS if t['cat'] == k], key=lambda t: -t.get('pop', 0))[:5]) + f'<li><a href="{root}{k}/">All {e(v[1])} Tools</a></li></ul></div>' for k, v in list(CATS.items()))
-    return f'''<footer class="ft"><div class="wrap"><div class="top"><h2>{len(TOOLS)}+ Free Tools. Zero Sign-Ups. Always.</h2><a class="btn" href="{root}#all">Browse Every Tool</a></div><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="{root}sitemap.xml">Sitemap</a></li></ul></div></div>
+    return f'''<footer class="ft"><div class="wrap"><div class="top"><div><h2>{len(TOOLS)}+ Free Tools. Zero Sign-Ups. Always.</h2><p style="margin-top:10px">Get new tools in your inbox — one short email when we launch something useful. No spam, unsubscribe any time.</p></div>{SUB.replace("{{id}}","ft")}</div><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="{root}sitemap.xml">Sitemap</a></li></ul></div></div>
 <div class="bar"><span>© {datetime.date.today().year} NEXORA Tools. Free tools, no sign-up, your files never leave your device.</span><span>Made by <a href="https://www.linkedin.com/company/nexorallc-official" rel="noopener">NEXORA LLC</a></span></div></div></footer>'''
 
+SUB = '''<form class="subscribe" novalidate><label class="sr" for="sub-{id}">Email Address</label><input id="sub-{id}" type="email" required placeholder="Your Email Address" autocomplete="email"><button class="btn" type="submit">Subscribe Free</button><p class="sub-msg small" aria-live="polite"></p></form>'''
 def ad(kind='banner'):
     return '<div class="nx-sp" data-sp="box"></div>' if kind == 'box' else '<div class="nx-sp" data-sp="banner"></div>'
 
@@ -137,15 +143,15 @@ def tool_page(t):
 
 def home():
     root = './'
-    order = ['calc', 'finance', 'units', 'text', 'dev', 'date', 'health', 'image', 'pdf', 'gen', 'life']
-    big = {'calc', 'finance'}
+    order = ['calc', 'finance', 'net', 'media', 'units', 'text', 'dev', 'pdf', 'image', 'date', 'health', 'gen', 'life']
+    big = {'calc', 'finance', 'net', 'media'}
     cats = ''
     for i, k in enumerate(order):
         ts = sorted([t for t in TOOLS if t['cat'] == k], key=lambda t: -t.get('pop', 0))
         cats += f'<a class="cat rv {"big" if k in big else ""}" style="--i:{i % 6}" data-c="{k}" href="{k}/"><span class="glare"></span><span class="blob"></span><span class="n">{len(ts)} Tools</span>{ic(k, "l")}<h3>{e(CATS[k][0])}</h3><p>{e(CATS[k][2])}</p><ul>{"".join(f"<li>{e(t['name'])}</li>" for t in ts[:3])}</ul></a>'
     pop = sorted(TOOLS, key=lambda t: -t.get('pop', 0))
     # constellation: 8 satellites around the NEXORA core
-    sats_cfg = [('calc', 18, 22, 60), ('finance', 50, 8, -40), ('units', 82, 22, 50), ('pdf', 92, 55, -20), ('image', 78, 86, 70), ('text', 46, 94, -30), ('dev', 14, 80, 40), ('health', 6, 50, -50)]
+    sats_cfg = [('calc', 18, 22, 60), ('finance', 50, 8, -40), ('net', 82, 22, 50), ('pdf', 92, 55, -20), ('image', 78, 86, 70), ('text', 46, 94, -30), ('dev', 14, 80, 40), ('media', 6, 50, -50)]
     sats = ''.join(f'<a class="sat" href="{k}/" style="--x:{x}%;--y:{y}%;--z:{z}px;--t:{6 + i % 3}s;--dl:-{i * .7}s">{ic(k)}<small>{e(CATS[k][1])}</small></a>' for i, (k, x, y, z) in enumerate(sats_cfg))
     words = ['Calculate', 'Convert', 'Compress', 'Create', 'Count', 'Merge']
     rot = '<span class="rot">' + ''.join(f'<span class="{"on" if i == 0 else ""}">{w}</span>' for i, w in enumerate(words)) + '</span>'
@@ -173,6 +179,8 @@ def home():
 {ad()}
 <section class="sec"><div class="sec-h rv"><div><h2>Most Popular Right Now</h2><p class="mute">The tools people open the most — one tap and you are in.</p></div><a class="more" href="#all">See All {len(TOOLS)} Tools</a></div><div class="grid">{"".join(card(t, root, i, i < 6) for i, t in enumerate(pop[:24]))}</div></section>
 <section class="sec"><div class="sec-h rv"><div><h2>Why People Love NEXORA Tools</h2></div></div><div class="feats">{feat_html}</div></section>
+<section class="sec live-box" hidden><div class="live rv"><div class="live-l"><span class="pill"><span class="dot"></span>Live Right Now</span><h2 style="margin-top:14px">People From Around The World Are Using These Tools</h2><div class="live-nums"><div><b data-live="online">1</b><span>Online Now</span></div><div><b data-live="today">0</b><span>Visitors Today</span></div><div><b data-live="total">0</b><span>Total Visitors</span></div></div><div class="live-now" data-live="now"></div></div><div class="live-r"><h3>Top Countries</h3><div class="ctrys" data-live="countries"></div></div></div></section>
+<section class="sec"><div class="news rv"><div><h2>Get New Tools First</h2><p>We add new free tools every week. Leave your email and we will send you one short note when something useful launches.</p></div>{SUB.replace("{{id}}","home")}</div></section>
 {NATIVE}
 <section class="sec" id="all"><div class="sec-h rv"><div><h2>Every Tool, A To Z</h2><p class="mute">Filter by category or type a few letters to find any of the {len(TOOLS)} tools.</p></div></div>
 <div class="dir rv"><div class="dir-tabs" role="group" aria-label="Filter by category">{tabs}</div><input class="dir-filter" type="search" placeholder="Filter Tools" aria-label="Filter tools"><div class="dir-list">{dirl}</div></div></section>

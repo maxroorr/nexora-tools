@@ -261,3 +261,37 @@ window.NT = { img, canvasOf, $, $$, esc, fmt, money, toast, copy, download, calc
   const lazy = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { banner(x.target); lazy.unobserve(x.target); } }), { rootMargin: '300px' }) : null;
   slots.forEach(s => lazy ? lazy.observe(s) : banner(s));
 })();
+
+/* ---------- live visitors + newsletter (NEXORA Tools API) ---------- */
+(() => {
+  const API = window.NT_API; if (!API) return;
+  const $$ = (s) => [...document.querySelectorAll(s)];
+  const flag = c => (!c || c === 'XX' || c === 'T1') ? '🌐' : String.fromCodePoint(...[...c.toUpperCase()].map(x => 127397 + x.charCodeAt(0)));
+  let names; try { names = new Intl.DisplayNames(['en'], { type: 'region' }); } catch {}
+  const cname = c => { try { return names ? names.of(c) : c; } catch { return c; } };
+  const fmt = n => Number(n || 0).toLocaleString('en-US');
+  let sid = ''; try { sid = sessionStorage.getItem('nt_sid') || ''; if (!sid) { sid = (crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36)).replace(/-/g, '').slice(0, 24); sessionStorage.setItem('nt_sid', sid); } } catch { sid = Math.random().toString(36).slice(2, 14) + 'x'; }
+  const paint = d => {
+    if (!d || d.error) return;
+    $$('[data-live=online]').forEach(e => e.textContent = fmt(d.online));
+    $$('[data-live=today]').forEach(e => e.textContent = fmt(d.today));
+    $$('[data-live=total]').forEach(e => e.textContent = fmt(d.total));
+    $$('[data-live=countries]').forEach(e => { const list = (d.countries || []).filter(x => x.c); e.innerHTML = list.length ? list.map(x => `<span class="ctry" title="${cname(x.c)}">${flag(x.c)} <b>${cname(x.c)}</b> ${fmt(x.n)}</span>`).join('') : '<span class="mute small">Counting visitors…</span>'; });
+    $$('[data-live=now]').forEach(e => { e.innerHTML = (d.onlineCountries || []).map(x => `<span class="ctry">${flag(x.c)} ${fmt(x.n)}</span>`).join(''); });
+    $$('.live-box').forEach(b => b.hidden = false);
+  };
+  const ping = () => { if (document.hidden) return; fetch(API + '/ping', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid, path: location.pathname }) }).then(r => r.json()).then(paint).catch(() => {}); };
+  ping(); setInterval(ping, 60000); document.addEventListener('visibilitychange', () => { if (!document.hidden) ping(); });
+  document.addEventListener('submit', async e => {
+    const f = e.target.closest('.subscribe'); if (!f) return; e.preventDefault();
+    const inp = f.querySelector('input[type=email]'), btn = f.querySelector('button'), msg = f.querySelector('.sub-msg');
+    btn.disabled = true; msg.textContent = 'Subscribing…';
+    try {
+      const r = await fetch(API + '/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: inp.value }) });
+      const d = await r.json();
+      if (d.ok) { msg.textContent = d.already ? 'You are already subscribed. Thank you!' : 'You are subscribed! New tools will land in your inbox.'; f.classList.add('done'); inp.value = ''; }
+      else msg.textContent = d.error || 'Something went wrong. Please try again.';
+    } catch { msg.textContent = 'Could not connect. Please try again in a moment.'; }
+    btn.disabled = false;
+  });
+})();
