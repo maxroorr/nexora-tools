@@ -4,7 +4,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '2.0.0'
+VER = '2.0.1'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -46,7 +46,7 @@ ADS = {'base': 'https://bauval.org/22/',
        'b728': {'k': 'fbd3af7e41a6933a4688d9493ed41710', 'w': 728, 'h': 90},
        'b320': {'k': 'b19f8f986f3d6a299be2ea5d40ba4e74', 'w': 320, 'h': 50},
        'b300': {'k': '85505872b5743e3e52b601b2a09dd48a', 'w': 300, 'h': 250}}
-NATIVE = '<div class="ad-native"><script async data-cfasync="false" src="https://bauval.org/21/55e7fddcb1fd33f93421b91bd8490cd6"></script><div id="container-55e7fddcb1fd33f93421b91bd8490cd6"></div></div>'
+NATIVE = '<div class="nx-nt"><script async data-cfasync="false" src="https://bauval.org/21/55e7fddcb1fd33f93421b91bd8490cd6"></script><div id="container-55e7fddcb1fd33f93421b91bd8490cd6"></div></div>'
 SOCIALBAR = '<script data-cfasync="false" src="https://bauval.org/14/2cac1128f5c9fa7020cbdf5e044421d7"></script>'
 
 G = {  # white glyphs drawn on the clay icons (24x24, stroke)
@@ -89,7 +89,7 @@ def footer(root):
 <div class="bar"><span>© {datetime.date.today().year} NEXORA Tools. Free tools, no sign-up, your files never leave your device.</span><span>Made by <a href="https://www.linkedin.com/company/nexorallc-official" rel="noopener">NEXORA LLC</a></span></div></div></footer>'''
 
 def ad(kind='banner'):
-    return '<div class="ad-slot" data-ad="box"></div>' if kind == 'box' else '<div class="ad-slot" data-ad="banner"></div>'
+    return '<div class="nx-sp" data-sp="box"></div>' if kind == 'box' else '<div class="nx-sp" data-sp="banner"></div>'
 
 def body(root, inner, attrs=''):
     return f'<body data-root="{root}" {attrs}>{inner}<script src="{root}assets/nt.js?v={VER}"></script>{SOCIALBAR}'

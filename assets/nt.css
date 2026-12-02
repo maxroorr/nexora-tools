@@ -283,11 +283,11 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .tbl{overflow-x:auto;border-radius:16px;border:1px solid var(--line);background:#fff}
 
 /* ads */
-.ad-slot{margin:30px auto;display:flex;justify-content:center;align-items:center;flex-direction:column;gap:6px;max-width:100%;overflow:hidden}
-.ad-slot::before{content:"Advertisement";font-size:11px;color:#9AA0B4;font-weight:700;letter-spacing:.04em}
-.ad-slot iframe{border:0;display:block;max-width:100%}
-.ad-slot:empty{display:none}
-.ad-native{margin:30px 0;min-height:10px}
+.nx-sp{margin:30px auto;min-height:70px;display:flex;justify-content:center;align-items:center;flex-direction:column;gap:6px;max-width:100%;overflow:hidden}
+.nx-sp::before{content:"Sponsored";font-size:11px;color:#9AA0B4;font-weight:700;letter-spacing:.04em}
+.nx-sp iframe{border:0;display:block;max-width:100%}
+
+.nx-nt{margin:30px 0;min-height:10px}
 
 .guide{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(22px,4vw,52px);padding:40px 0}
 .guide article{max-width:74ch}

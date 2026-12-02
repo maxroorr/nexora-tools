@@ -250,14 +250,14 @@ window.NT = { img, canvasOf, $, $$, esc, fmt, money, toast, copy, download, calc
   const AD = window.NT_ADS; if (!AD) return;
   const banner = (slot) => {
     const w = slot.clientWidth || innerWidth;
-    const u = slot.dataset.ad === 'box' ? AD.b300 : (w >= 740 ? AD.b728 : AD.b320);
+    const u = slot.dataset.sp === 'box' ? AD.b300 : (w >= 740 ? AD.b728 : AD.b320);
     if (!u) return;
     const f = document.createElement('iframe');
     f.width = u.w; f.height = u.h; f.loading = 'lazy'; f.title = 'Advertisement'; f.setAttribute('scrolling', 'no');
     f.srcdoc = `<!DOCTYPE html><html><body style="margin:0"><script>atOptions={'key':'${u.k}','format':'iframe','height':${u.h},'width':${u.w},'params':{}};<\/script><script src="${AD.base}${u.k}"><\/script></body></html>`;
     slot.appendChild(f);
   };
-  const slots = $$('.ad-slot[data-ad]');
+  const slots = $$('.nx-sp[data-sp]');
   const lazy = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { banner(x.target); lazy.unobserve(x.target); } }), { rootMargin: '300px' }) : null;
   slots.forEach(s => lazy ? lazy.observe(s) : banner(s));
 })();
