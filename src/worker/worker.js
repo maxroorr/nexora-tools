@@ -86,12 +86,25 @@ async function yt(req, url) {
   const vid = (q.match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/) || q.match(/^([\w-]{11})$/) || [])[1];
   let out;
   if (vid) {
-    const html = await (await fetch('https://www.youtube.com/watch?v=' + vid + '&hl=en', { headers: H })).text();
-    const m = html.match(/ytInitialPlayerResponse\s*=\s*(\{.+?\})\s*;\s*(?:var\s|<\/script)/s);
-    if (!m) return json(req, { error: 'Video not found or not public.' }, 404);
-    const d = JSON.parse(m[1]), v = d.videoDetails || {}, mf = (d.microformat || {}).playerMicroformatRenderer || {};
+    const grab = (html, name) => { const i = html.indexOf(name); if (i < 0) return null; let j = html.indexOf('{', i), d = 0, str = false, esc = false; for (let k = j; k < html.length; k++) { const c = html[k]; if (str) { if (esc) esc = false; else if (c === '\\') esc = true; else if (c === '"') str = false; continue; } if (c === '"') str = true; else if (c === '{') d++; else if (c === '}' && --d === 0) { try { return JSON.parse(html.slice(j, k + 1)); } catch { return null; } } } return null; };
+    const r1 = await fetch('https://www.youtube.com/watch?v=' + vid + '&hl=en&bpctr=9999999999&has_verified=1', { headers: H });
+    const html = await r1.text();
+    let d = grab(html, 'ytInitialPlayerResponse') || {};
+    if (!d.videoDetails) {
+      for (const client of [{ clientName: 'WEB', clientVersion: '2.20241126.01.00' }, { clientName: 'ANDROID', clientVersion: '19.44.38', androidSdkVersion: 34 }, { clientName: 'TVHTML5_SIMPLY_EMBEDDED_PLAYER', clientVersion: '2.0' }]) {
+        try { const r = await fetch('https://www.youtube.com/youtubei/v1/player?prettyPrint=false', { method: 'POST', headers: { 'Content-Type': 'application/json', 'User-Agent': H['User-Agent'] }, body: JSON.stringify({ context: { client: { ...client, hl: 'en', gl: 'US' } }, videoId: vid }) }); const j = await r.json(); if (j.videoDetails) { d = { ...j, microformat: d.microformat || j.microformat }; break; } } catch {}
+      }
+    }
+    let v = d.videoDetails || {}; const mf = (d.microformat || {}).playerMicroformatRenderer || {};
+    const meta = re => (html.match(re) || [])[1] || '';
+    if (!v.title) {
+      const o = await fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + vid)).then(r => r.ok ? r.json() : null).catch(() => null);
+      if (!o) return json(req, { error: 'Video not found or not public.', debug: url.searchParams.has('debug') ? { status: r1.status, len: html.length, head: html.slice(0, 300) } : undefined }, 404);
+      const kw = meta(/<meta name="keywords" content="([^"]*)"/);
+      v = { title: o.title, author: o.author_name, channelId: meta(/"channelId":"(UC[\w-]{22})"/) || meta(/"externalChannelId":"(UC[\w-]{22})"/), keywords: kw ? kw.split(', ') : [], viewCount: meta(/"viewCount":"(\d+)"/) || meta(/<meta itemprop="interactionCount" content="(\d+)"/), lengthSeconds: meta(/"lengthSeconds":"(\d+)"/), shortDescription: meta(/<meta name="description" content="([^"]*)"/) };
+    }
     const likes = (html.match(/"label":"([\d,.]+[KMB]?) likes"/) || html.match(/like this video along with ([\d,]+) other/) || [])[1] || '';
-    out = { type: 'video', id: vid, title: v.title, channel: v.author, channelId: v.channelId, tags: v.keywords || [], views: +v.viewCount || 0, lengthSeconds: +v.lengthSeconds || 0, description: v.shortDescription || '', isLive: !!v.isLiveContent, category: mf.category || '', uploadDate: mf.uploadDate || mf.publishDate || '', isFamilySafe: mf.isFamilySafe, availableCountries: (mf.availableCountries || []).length, likes, thumbnails: (v.thumbnail || {}).thumbnails || [] };
+    out = { type: 'video', id: vid, title: v.title, channel: v.author, channelId: v.channelId, tags: v.keywords || [], views: +v.viewCount || 0, lengthSeconds: +v.lengthSeconds || 0, description: v.shortDescription || '', isLive: !!v.isLiveContent, category: mf.category || meta(/"category":"([^"]+)"/), uploadDate: mf.uploadDate || mf.publishDate || meta(/<meta itemprop="uploadDate" content="([^"]+)"/) || meta(/"uploadDate":"([^"]+)"/), isFamilySafe: mf.isFamilySafe, availableCountries: (mf.availableCountries || []).length, likes, thumbnails: (v.thumbnail || {}).thumbnails || [] };
   } else {
     let u = q;
     if (/^@[\w.-]+$/.test(q)) u = 'https://www.youtube.com/' + q;
