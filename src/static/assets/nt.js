@@ -188,8 +188,20 @@ function img(cfg) {
     const name = file.name.replace(/\.[^.]+$/, '') + (cfg.suffix || '') + '.' + ext;
     out.innerHTML = `<img class="preview" src="${url}" alt="Result preview" style="max-height:420px">
       <div class="stat-row" style="margin-top:12px"><div class="stat"><b class="num">${cv.width} × ${cv.height}</b><span>Pixels</span></div><div class="stat"><b class="num">${kb(blob.size)}</b><span>New size</span></div><div class="stat"><b class="num">${kb(file.size)}</b><span>Original</span></div></div>${r.extra || ''}
-      <div class="row" style="margin-top:14px"><button class="btn" id="i-dl">${ICON.dl} Download ${ext.toUpperCase()}</button><button class="btn ghost" id="i-new">Choose Another</button></div>`;
+      <div class="row" style="margin-top:14px"><button class="btn" id="i-dl">${ICON.dl} Download ${ext.toUpperCase()}</button><button class="btn ghost" id="i-new">Choose Another</button><label class="btn ghost" style="cursor:pointer" title="Apply the same settings to many images and download a ZIP">⚡ Batch Process Many Images<input type="file" id="i-batch" accept="${cfg.accept || 'image/*'}" multiple hidden></label></div><p class="small mute" id="i-bst" style="margin-top:8px"></p>`;
     $('#i-dl').onclick = () => download(name, blob); $('#i-new').onclick = () => $('#dz input').click();
+    $('#i-batch').onchange = async e => {
+      const fs = [...e.target.files]; if (!fs.length) return; const st = $('#i-bst'), res = [], used = {};
+      for (const [k, f] of fs.entries()) {
+        st.textContent = `Processing ${k + 1} of ${fs.length}: ${f.name}`;
+        try { const im = await loadImg(f); const rr = await cfg.process(im, read(), f); if (!rr) continue; const c2 = rr.canvas || rr;
+          const t2 = (o.fmt || cfg.type) === 'keep' ? (f.type === 'image/jpeg' ? 'image/jpeg' : f.type === 'image/webp' ? 'image/webp' : 'image/png') : (o.fmt || cfg.type || 'image/png');
+          let nm = f.name.replace(/\.[^.]+$/, '') + (cfg.suffix || '') + '.' + ({ 'image/png': 'png', 'image/jpeg': 'jpg', 'image/webp': 'webp' }[t2] || 'png');
+          if (used[nm]) nm = nm.replace(/(\.[^.]+)$/, `-${k + 1}$1`); used[nm] = 1;
+          res.push({ name: nm, blob: await canvasBlob(c2, t2, o.q !== undefined ? o.q / 100 : .92) }); } catch (err) { }
+      }
+      st.textContent = `Done — ${res.length} of ${fs.length} images processed.`; if (res.length) zip(res, (cfg.suffix || '-batch').replace(/^-/, '') + '-images.zip'); e.target.value = '';
+    };
   };
   fileDrop($('#dz'), cfg.accept || 'image/*', async f => { file = f[0]; try { image = await loadImg(file); } catch (e) { out.innerHTML = `<p class="err">${esc(e.message)}</p>`; return; } $('#ctl').hidden = false; cfg.onload && cfg.onload(image, read()); $('#dz .drop b').textContent = file.name; run(); });
   host.addEventListener('input', () => run()); host.addEventListener('change', e => { if (e.target.type !== 'file') run(); });
@@ -293,7 +305,7 @@ window.NT = { zip, lib, snap, toPNG, toPDF, img, canvasOf, $, $$, esc, fmt, mone
     $$('[data-live=now]').forEach(e => { e.innerHTML = (d.onlineCountries || []).map(x => `<span class="ctry">${flag(x.c)} ${fmt(x.n)}</span>`).join(''); });
     $$('.live-box').forEach(b => b.hidden = false);
   };
-  const ping = () => { if (document.hidden) return; fetch(API + '/ping', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid, path: location.pathname }) }).then(r => r.json()).then(paint).catch(() => {}); };
+  const ping = () => { if (document.hidden) return; fetch(API + '/ping', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid, path: location.pathname, tool: !!document.body.dataset.tool }) }).then(r => r.json()).then(paint).catch(() => {}); };
   ping(); setInterval(ping, 60000); document.addEventListener('visibilitychange', () => { if (!document.hidden) ping(); });
   document.addEventListener('submit', async e => {
     const f = e.target.closest('.subscribe'); if (!f) return; e.preventDefault();

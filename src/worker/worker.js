@@ -4,6 +4,10 @@
 //   GET  /stats                      -> {online, today, total, countries:[{c,n}], onlineCountries:[...]}
 //   GET  /whoami                     -> visitor IP, country, city, region, ISP (ASN), timezone, lat/lon
 //   POST /subscribe   {email}        -> stores newsletter subscriber
+//   GET  /trending                  -> most used tools in the last 7 days
+//   POST /feedback    {t, v, note}  -> 👍/👎 per tool
+//   POST /request     {tool, email} -> tool request from visitors
+//   GET  /og?url=                   -> Open Graph / Twitter meta of a public page
 //   GET  /setup                      -> creates tables (idempotent)
 const ALLOW = ['https://tools.nexorallc.co', 'http://tools.nexorallc.co', 'http://localhost:8000'];
 const SCHEMA = [
@@ -12,6 +16,14 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS seen (sid TEXT, day TEXT, PRIMARY KEY(sid, day))`,
   `CREATE TABLE IF NOT EXISTS subscribers (email TEXT PRIMARY KEY, ts INTEGER, country TEXT)`,
 ];
+const EXTRA = [
+  `CREATE TABLE IF NOT EXISTS toolhits (day TEXT, path TEXT, n INTEGER, PRIMARY KEY(day, path))`,
+  `CREATE TABLE IF NOT EXISTS feedback (path TEXT PRIMARY KEY, up INTEGER DEFAULT 0, down INTEGER DEFAULT 0)`,
+  `CREATE TABLE IF NOT EXISTS feedback_notes (ts INTEGER, path TEXT, v INTEGER, note TEXT, country TEXT)`,
+  `CREATE TABLE IF NOT EXISTS requests (ts INTEGER, tool TEXT, email TEXT, country TEXT)`,
+];
+let extraReady = false;
+const ensure = async (env) => { if (!extraReady) { await env.DB.batch(EXTRA.map(s => env.DB.prepare(s))); extraReady = true; } };
 const cors = (req) => {
   const o = req.headers.get('Origin') || '';
   return { 'Access-Control-Allow-Origin': ALLOW.includes(o) ? o : ALLOW[0], 'Access-Control-Allow-Methods': 'GET,POST,OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Vary': 'Origin' };
@@ -71,9 +83,21 @@ async function admin(req, env, p, url) {
     return new Response(csv, { headers: { 'Content-Type': 'text/csv', 'Content-Disposition': 'attachment; filename="nexora-tools-subscribers.csv"', 'Cache-Control': 'no-store' } });
   }
   const st = await stats(env);
+  await ensure(env);
+  const since = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  const [rq, fb, fn, th] = (await env.DB.batch([
+    env.DB.prepare('SELECT ts, tool, email, country FROM requests ORDER BY ts DESC LIMIT 300'),
+    env.DB.prepare('SELECT path, up, down FROM feedback ORDER BY (up + down) DESC LIMIT 60'),
+    env.DB.prepare('SELECT ts, path, v, note, country FROM feedback_notes ORDER BY ts DESC LIMIT 100'),
+    env.DB.prepare('SELECT path p, SUM(n) n FROM toolhits WHERE day >= ? GROUP BY path ORDER BY n DESC LIMIT 25').bind(since),
+  ])).map(x => x.results);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const flag = c => c && c.length === 2 && c !== 'XX' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
-  return page('NEXORA Tools Admin', `<div class="w"><div class="row" style="margin-top:0"><div><h1>NEXORA Tools Admin</h1><p class="m">Subscribers and live visitors for tools.nexorallc.co</p></div><a class="m" href="/admin/logout">Log Out</a></div><div class="g"><div class="c"><b>${rows.length}</b><span class="m">Email Subscribers</span></div><div class="c"><b>${st.online}</b><span class="m">Online Now</span></div><div class="c"><b>${st.today}</b><span class="m">Visitors Today</span></div><div class="c"><b>${st.total}</b><span class="m">Total Visitors</span></div></div><div class="c"><b style="font-size:18px">Top Countries</b><p>${st.countries.map(x => `${flag(x.c)} ${esc(x.c)}: ${x.n}`).join(' &nbsp;·&nbsp; ') || 'No visits yet'}</p></div><div class="row"><h2 style="margin:0">Subscribers</h2><span><input id="q" placeholder="Search Emails" oninput="for(const r of document.querySelectorAll('tbody tr'))r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase())"> <a class="btn" href="/admin/subscribers.csv">Download CSV</a></span></div><table><thead><tr><th>#</th><th>Email</th><th>Country</th><th>Subscribed</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${rows.length - i}</td><td>${esc(r.email)}</td><td>${flag(r.country)} ${esc(r.country)}</td><td>${new Date(r.ts).toLocaleString('en-GB', { timeZone: 'Asia/Karachi' })}</td></tr>`).join('') || '<tr><td colspan="4" class="m">No subscribers yet.</td></tr>'}</tbody></table></div>`);
+  return page('NEXORA Tools Admin', `<div class="w"><div class="row" style="margin-top:0"><div><h1>NEXORA Tools Admin</h1><p class="m">Subscribers, tool requests, ratings and live visitors for tools.nexorallc.co</p></div><a class="m" href="/admin/logout">Log Out</a></div><div class="g"><div class="c"><b>${rows.length}</b><span class="m">Email Subscribers</span></div><div class="c"><b>${st.online}</b><span class="m">Online Now</span></div><div class="c"><b>${st.today}</b><span class="m">Visitors Today</span></div><div class="c"><b>${st.total}</b><span class="m">Total Visitors</span></div></div><div class="c"><b style="font-size:18px">Top Countries</b><p>${st.countries.map(x => `${flag(x.c)} ${esc(x.c)}: ${x.n}`).join(' &nbsp;·&nbsp; ') || 'No visits yet'}</p></div><div class="row"><h2 style="margin:0">Subscribers</h2><span><input id="q" placeholder="Search Emails" oninput="for(const r of document.querySelectorAll('tbody tr'))r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase())"> <a class="btn" href="/admin/subscribers.csv">Download CSV</a></span></div><table><thead><tr><th>#</th><th>Email</th><th>Country</th><th>Subscribed</th></tr></thead><tbody>${rows.map((r, i) => `<tr><td>${rows.length - i}</td><td>${esc(r.email)}</td><td>${flag(r.country)} ${esc(r.country)}</td><td>${new Date(r.ts).toLocaleString('en-GB', { timeZone: 'Asia/Karachi' })}</td></tr>`).join('') || '<tr><td colspan="4" class="m">No subscribers yet.</td></tr>'}</tbody></table>
+<h2>Tool Requests</h2><table><thead><tr><th>Requested Tool</th><th>Email</th><th>Country</th><th>Date</th></tr></thead><tbody>${rq.map(r => `<tr><td>${esc(r.tool)}</td><td>${esc(r.email || '—')}</td><td>${flag(r.country)} ${esc(r.country)}</td><td>${new Date(r.ts).toLocaleString('en-GB', { timeZone: 'Asia/Karachi' })}</td></tr>`).join('') || '<tr><td colspan="4" class="m">No requests yet.</td></tr>'}</tbody></table>
+<h2>Most Used Tools (Last 7 Days)</h2><table><thead><tr><th>Tool</th><th>Opens</th></tr></thead><tbody>${th.map(r => `<tr><td><a href="https://tools.nexorallc.co${esc(r.p)}" target="_blank">${esc(r.p)}</a></td><td>${r.n}</td></tr>`).join('') || '<tr><td colspan="2" class="m">No data yet.</td></tr>'}</tbody></table>
+<h2>Tool Ratings</h2><table><thead><tr><th>Tool</th><th>👍 Helpful</th><th>👎 Not Helpful</th></tr></thead><tbody>${fb.map(r => `<tr><td>${esc(r.path)}</td><td>${r.up}</td><td>${r.down}</td></tr>`).join('') || '<tr><td colspan="3" class="m">No ratings yet.</td></tr>'}</tbody></table>
+<h2>Feedback Messages</h2><table><thead><tr><th>Tool</th><th>Rating</th><th>Message</th><th>Date</th></tr></thead><tbody>${fn.map(r => `<tr><td>${esc(r.path)}</td><td>${r.v > 0 ? '👍' : r.v < 0 ? '👎' : '—'}</td><td>${esc(r.note)}</td><td>${new Date(r.ts).toLocaleString('en-GB', { timeZone: 'Asia/Karachi' })}</td></tr>`).join('') || '<tr><td colspan="4" class="m">No messages yet.</td></tr>'}</tbody></table></div>`);
 }
 
 
@@ -122,6 +146,22 @@ async function yt(req, url) {
   return res;
 }
 
+// ---- Open Graph preview checker ----
+async function og(req, url) {
+  let u = (url.searchParams.get('url') || '').trim();
+  if (!/^https?:\/\//i.test(u)) u = 'https://' + u;
+  let t; try { t = new URL(u); } catch { return json(req, { error: 'Please enter a valid URL.' }, 400); }
+  if (/^(localhost|127\.|10\.|192\.168\.|169\.254\.|0\.)/.test(t.hostname) || t.hostname.endsWith('.local')) return json(req, { error: 'Only public websites can be checked.' }, 400);
+  let r; try { r = await fetch(t.href, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; facebookexternalhit/1.1; NEXORA-Tools-OG-Checker)', 'Accept': 'text/html' }, redirect: 'follow', cf: { cacheTtl: 300 } }); } catch { return json(req, { error: 'Could not reach that website.' }, 502); }
+  const html = (await r.text()).slice(0, 400000);
+  const dec = s => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+  const metas = {}; for (const m of html.matchAll(/<meta\s[^>]*>/gi)) { const tag = m[0]; const k = (tag.match(/(?:property|name|itemprop)\s*=\s*["']([^"']+)["']/i) || [])[1]; const v = (tag.match(/content\s*=\s*"([^"]*)"/i) || tag.match(/content\s*=\s*'([^']*)'/i) || [])[1]; if (k && v !== undefined && !(k.toLowerCase() in metas)) metas[k.toLowerCase()] = dec(v.trim()); }
+  const abs = v => { try { return v ? new URL(v, r.url).href : ''; } catch { return v; } };
+  const title = dec(((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '').trim());
+  const icon = abs((html.match(/<link[^>]+rel=["'][^"']*icon[^"']*["'][^>]*href=["']([^"']+)["']/i) || [])[1] || '/favicon.ico');
+  return json(req, { url: r.url, status: r.status, title, description: metas['description'] || '', ogTitle: metas['og:title'] || '', ogDescription: metas['og:description'] || '', ogImage: abs(metas['og:image'] || metas['og:image:url'] || ''), ogSite: metas['og:site_name'] || '', ogType: metas['og:type'] || '', ogUrl: metas['og:url'] || '', twitterCard: metas['twitter:card'] || '', twitterTitle: metas['twitter:title'] || '', twitterDescription: metas['twitter:description'] || '', twitterImage: abs(metas['twitter:image'] || metas['twitter:image:src'] || ''), themeColor: metas['theme-color'] || '', icon, all: metas });
+}
+
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url), p = url.pathname;
@@ -140,11 +180,40 @@ export default {
         const now = Date.now(), day = new Date().toISOString().slice(0, 10);
         const ins = await env.DB.prepare('INSERT OR IGNORE INTO seen (sid, day) VALUES (?, ?)').bind(sid, day).run();
         const q = [env.DB.prepare('INSERT INTO presence (sid, ts, country, path) VALUES (?, ?, ?, ?) ON CONFLICT(sid) DO UPDATE SET ts = excluded.ts, path = excluded.path').bind(sid, now, country, String(b.path || '/').slice(0, 120))];
+        const tp = String(b.path || '/').slice(0, 120);
+        if (b.tool && /^\/[a-z0-9-]+\/$/.test(tp)) { await ensure(env); q.push(env.DB.prepare('INSERT INTO toolhits (day, path, n) VALUES (?, ?, 1) ON CONFLICT(day, path) DO UPDATE SET n = n + 1').bind(day, tp)); }
         if (ins.meta.changes) q.push(env.DB.prepare('INSERT INTO visits (day, country, n) VALUES (?, ?, 1) ON CONFLICT(day, country) DO UPDATE SET n = n + 1').bind(day, country));
         if (Math.random() < 0.02) { q.push(env.DB.prepare('DELETE FROM presence WHERE ts < ?').bind(now - 3600000)); q.push(env.DB.prepare('DELETE FROM seen WHERE day < ?').bind(day)); }
         await env.DB.batch(q);
         return json(req, await stats(env));
       }
+      if (p === '/trending') {
+        await ensure(env);
+        const since = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+        const r = (await env.DB.prepare('SELECT path p, SUM(n) n FROM toolhits WHERE day >= ? GROUP BY path ORDER BY n DESC LIMIT 12').bind(since).all()).results;
+        return new Response(JSON.stringify({ tools: r }), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=600', ...cors(req) } });
+      }
+      if (p === '/feedback' && req.method === 'POST') {
+        await ensure(env);
+        const b = await req.json().catch(() => ({}));
+        const path = String(b.t || '').slice(0, 120), v = b.v === 1 ? 1 : b.v === -1 ? -1 : 0, note = String(b.note || '').trim().slice(0, 600);
+        if (!/^\/[a-z0-9-]+\/$/.test(path)) return json(req, { error: 'Bad tool' }, 400);
+        const q = [];
+        if (v) q.push(env.DB.prepare(`INSERT INTO feedback (path, up, down) VALUES (?, ?, ?) ON CONFLICT(path) DO UPDATE SET ${v > 0 ? 'up = up + 1' : 'down = down + 1'}`).bind(path, v > 0 ? 1 : 0, v < 0 ? 1 : 0));
+        if (note) q.push(env.DB.prepare('INSERT INTO feedback_notes (ts, path, v, note, country) VALUES (?, ?, ?, ?, ?)').bind(Date.now(), path, v, note, country));
+        if (q.length) await env.DB.batch(q);
+        return json(req, { ok: true });
+      }
+      if (p === '/request' && req.method === 'POST') {
+        await ensure(env);
+        const b = await req.json().catch(() => ({}));
+        const tool = String(b.tool || '').trim().slice(0, 500), email = String(b.email || '').trim().toLowerCase().slice(0, 200);
+        if (tool.length < 3) return json(req, { error: 'Please describe the tool you need.' }, 400);
+        if (email && !/^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,24}$/.test(email)) return json(req, { error: 'Please enter a valid email address or leave it empty.' }, 400);
+        await env.DB.prepare('INSERT INTO requests (ts, tool, email, country) VALUES (?, ?, ?, ?)').bind(Date.now(), tool, email, country).run();
+        return json(req, { ok: true });
+      }
+      if (p === '/og') return og(req, url);
       if (p === '/stats') return json(req, await stats(env));
       if (p === '/subscribe' && req.method === 'POST') {
         const b = await req.json().catch(() => ({}));

@@ -4,7 +4,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '2.1.0'
+VER = '2.2.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -89,7 +89,8 @@ def head(title, desc, path, root, extra=''):
     return f'''<!DOCTYPE html><html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="NEXORA Tools"><meta property="og:image" content="{SITE}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F6F7FB"><link rel="icon" href="{root}assets/nexora-logo.png">
+<meta name="theme-color" content="#F6F7FB"><link rel="icon" href="{root}assets/nexora-logo.png"><link rel="manifest" href="{root}manifest.webmanifest"><link rel="apple-touch-icon" href="{root}assets/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
+<script>(function(){{try{{var q=new URLSearchParams(location.search).get('theme'),t=q||JSON.parse(localStorage.getItem('nt.theme')||'null')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}}catch(e){{}}}})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}assets/nt.css?v={VER}"><script>window.NT_ADS={json.dumps(ADS)};window.NT_API='{API}'</script>{extra}</head>'''
@@ -102,7 +103,7 @@ def header(root, active=None):
 
 def footer(root):
     cols = ''.join(f'<div><h3>{e(v[1])}</h3><ul>' + ''.join(f'<li><a href="{root}{t["slug"]}/">{e(t["name"])}</a></li>' for t in sorted([t for t in TOOLS if t['cat'] == k], key=lambda t: -t.get('pop', 0))[:5]) + f'<li><a href="{root}{k}/">All {e(v[1])} Tools</a></li></ul></div>' for k, v in list(CATS.items()))
-    return f'''<footer class="ft"><div class="wrap"><div class="top"><div><h2>{len(TOOLS)}+ Free Tools. Zero Sign-Ups. Always.</h2><p style="margin-top:10px">Get new tools in your inbox — one short email when we launch something useful. No spam, unsubscribe any time.</p></div>{SUB.replace("{{id}}","ft")}</div><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="{root}sitemap.xml">Sitemap</a></li></ul></div></div>
+    return f'''<footer class="ft"><div class="wrap"><div class="top"><div><h2>{len(TOOLS)}+ Free Tools. Zero Sign-Ups. Always.</h2><p style="margin-top:10px">Get new tools in your inbox — one short email when we launch something useful. No spam, unsubscribe any time.</p></div>{SUB.replace("{{id}}","ft")}</div><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="#" data-x-request>Request A Tool</a></li><li><a href="{root}sitemap.xml">Sitemap</a></li></ul></div></div>
 <div class="bar"><span>© {datetime.date.today().year} NEXORA Tools. Free tools, no sign-up, your files never leave your device.</span><span>Made by <a href="https://www.linkedin.com/company/nexorallc-official" rel="noopener">NEXORA LLC</a></span></div></div></footer>'''
 
 SUB = '''<form class="subscribe" novalidate><label class="sr" for="sub-{id}">Email Address</label><input id="sub-{id}" type="email" required placeholder="Your Email Address" autocomplete="email"><button class="btn" type="submit">Subscribe Free</button><p class="sub-msg small" aria-live="polite"></p></form>'''
@@ -110,7 +111,7 @@ def ad(kind='banner'):
     return '<div class="nx-sp" data-sp="box"></div>' if kind == 'box' else '<div class="nx-sp" data-sp="banner"></div>'
 
 def body(root, inner, attrs=''):
-    return f'<body data-root="{root}" {attrs}>{inner}<script src="{root}assets/nt.js?v={VER}"></script>{SOCIALBAR}'
+    return f'<body data-root="{root}" {attrs}>{inner}<script src="{root}assets/nt.js?v={VER}"></script><script src="{root}assets/nt-x.js?v={VER}"></script>{SOCIALBAR}'
 
 def card(t, root, i=0, hot=False):
     return f'<a class="card rv" style="--i:{i % 8}" href="{root}{t["slug"]}/">{ic(t["cat"])}<span><b>{e(t["name"])}</b><span class="d">{e(t["desc"])}</span></span>{"<em class=hot>Popular</em>".replace("em class","span class").replace("</em>","</span>") if hot else ""}</a>'
@@ -187,6 +188,7 @@ def home():
 <div class="marq" aria-label="Trending tools"><div class="tr">{marq_items}{marq_items}</div></div>
 <div class="wrap">
 <section class="sec" id="mine" hidden><div class="sec-h"><div><h2>Your Tools</h2><p class="mute">Your favourites and recently used tools, saved on this device.</p></div></div><div class="chips" id="mine-list"></div></section>
+<section class="sec" id="trend" hidden><div class="sec-h"><div><h2>Trending This Week</h2><p class="mute">The tools people opened most in the last 7 days.</p></div></div><div id="trend-list"></div></section>
 <section class="sec"><div class="sec-h rv"><div><h2>Pick A Toolbox</h2><p class="mute">Nineteen organised categories, each one packed with tools people search for every day.</p></div></div><div class="cats">{cats}</div></section>
 {ad()}
 <section class="sec"><div class="sec-h rv"><div><h2>Most Popular Right Now</h2><p class="mute">The tools people open the most — one tap and you are in.</p></div><a class="more" href="#all">See All {len(TOOLS)} Tools</a></div><div class="grid">{"".join(card(t, root, i, i < 6) for i, t in enumerate(pop[:24]))}</div></section>
@@ -194,6 +196,7 @@ def home():
 <section class="sec live-box" hidden><div class="live rv"><div class="live-l"><span class="pill"><span class="dot"></span>Live Right Now</span><h2 style="margin-top:14px">People From Around The World Are Using These Tools</h2><div class="live-nums"><div><b data-live="online">1</b><span>Online Now</span></div><div><b data-live="today">0</b><span>Visitors Today</span></div><div><b data-live="total">0</b><span>Total Visitors</span></div></div><div class="live-now" data-live="now"></div></div><div class="live-r"><h3>Top Countries</h3><div class="ctrys" data-live="countries"></div></div></div></section>
 <section class="sec"><div class="news rv"><div><h2>Get New Tools First</h2><p>We add new free tools every week. Leave your email and we will send you one short note when something useful launches.</p></div>{SUB.replace("{{id}}","home")}</div></section>
 {NATIVE}
+<section class="sec"><div class="req-sec rv"><div><h2>Need A Tool We Do Not Have?</h2><p class="mute" style="margin-top:8px">Tell us what you need. We read every request and build the most wanted tools first — free for everyone, with no sign-up.</p></div><form class="x-req" id="req-home"><label class="fld"><span>Which tool do you need?</span><textarea class="inp" name="tool" required minlength="3" maxlength="500" placeholder="For example: Convert HEIC photos to PDF in one go" style="min-height:90px"></textarea></label><label class="fld"><span>Your Email (Optional — We Will Tell You When It Is Live)</span><input class="inp" type="email" name="email" placeholder="you@example.com" autocomplete="email"></label><button class="btn" type="submit">Send Request</button><p class="small x-msg" aria-live="polite" style="margin-top:8px"></p></form></div></section>
 <section class="sec" id="all"><div class="sec-h rv"><div><h2>Every Tool, A To Z</h2><p class="mute">Filter by category or type a few letters to find any of the {len(TOOLS)} tools.</p></div></div>
 <div class="dir rv"><div class="dir-tabs" role="group" aria-label="Filter by category">{tabs}</div><input class="dir-filter" type="search" placeholder="Filter Tools" aria-label="Filter tools"><div class="dir-list">{dirl}</div></div></section>
 </div></main>''' + footer(root)
@@ -218,6 +221,23 @@ def info_page(slug):
     inner = header(root) + f'<main class="wrap"><div class="prose-page"><h1>{e(title)}</h1><p class="mute" style="margin-top:8px">Last updated {datetime.date.today():%d %B %Y}</p>' + ''.join(f'<h2>{e(h)}</h2><p>{e(p)}</p>' for h, p in secs) + '</div></main>' + footer(root)
     return head(f'{title} | NEXORA Tools', desc, slug + '/', root) + body(root, inner) + '</body></html>'
 
+SW = """// NEXORA Tools service worker: works offline for pages and tools you have opened before.
+const C = 'nt-__VER__';
+self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['/', '/assets/nt.css?v=__VER__', '/assets/nt.js?v=__VER__', '/assets/nt-x.js?v=__VER__', '/assets/nexora-logo.png', '/search.json'])).then(() => self.skipWaiting())); });
+self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', e => {
+  const r = e.request, u = new URL(r.url);
+  if (r.method !== 'GET' || u.origin !== location.origin) return;
+  if (r.mode === 'navigate' || u.pathname.endsWith('.json')) {
+    e.respondWith(fetch(r).then(res => { const cp = res.clone(); caches.open(C).then(c => c.put(r, cp)); return res; }).catch(() => caches.match(r).then(m => m || caches.match('/'))));
+    return;
+  }
+  if (u.pathname.startsWith('/assets/')) {
+    e.respondWith(caches.match(r).then(m => m || fetch(r).then(res => { if (res.ok && !u.pathname.includes('/lib/opencv') && !u.pathname.includes('ffmpeg')) { const cp = res.clone(); caches.open(C).then(c => c.put(r, cp)); } return res; })));
+  }
+});
+"""
+
 def build():
     if OUT.exists():
         for p in OUT.iterdir():
@@ -235,6 +255,8 @@ def build():
     today = datetime.date.today().isoformat()
     urls = [''] + [k + '/' for k in CATS] + [t['slug'] + '/' for t in TOOLS] + [s + '/' for s in PAGES]
     w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>' for u in urls) + '</urlset>')
+    w('manifest.webmanifest', json.dumps({'name': 'NEXORA Tools — Free Online Tools', 'short_name': 'NEXORA Tools', 'description': f'{len(TOOLS)}+ free online tools. No sign-up.', 'start_url': '/?source=pwa', 'scope': '/', 'display': 'standalone', 'background_color': '#F6F7FB', 'theme_color': '#5B3DF5', 'icons': [{'src': '/assets/icon-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any maskable'}, {'src': '/assets/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}], 'shortcuts': [{'name': BY[s2]['name'], 'url': f'/{s2}/'} for s2 in ['merge-pdf', 'image-compressor', 'photo-editor-pro', 'bmi-calculator'] if s2 in BY]}))
+    w('sw.js', SW.replace('__VER__', VER))
     w('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
     w('CNAME', 'tools.nexorallc.co\n')
     w('.nojekyll', '')

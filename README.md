@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-728+ free everyday online tools — calculators, converters, text, developer, image and PDF tools. No sign-up; everything runs in the browser.
+743+ free everyday online tools — calculators, converters, text, developer, image and PDF tools. No sign-up; everything runs in the browser.
 
 **Live:** https://tools.nexorallc.co
 
