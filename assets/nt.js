@@ -196,7 +196,20 @@ function img(cfg) {
 }
 const canvasOf = (w, h) => { const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); return c; };
 
-window.NT = { img, canvasOf, $, $$, esc, fmt, money, toast, copy, download, calc, text, unit, fileDrop, loadImg, canvasBlob, kb, store, ICON, flash };
+
+const libP = {};
+function lib(...names) { return Promise.all(names.map(n => libP[n] || (libP[n] = new Promise((res, rej) => { const s = document.createElement('script'); s.src = ROOT + 'assets/lib/' + n; s.onload = res; s.onerror = () => { delete libP[n]; rej(new Error('Could not load ' + n)); }; document.head.append(s); })))); }
+async function snap(el, scale = 2) { await lib('html2canvas.min.js'); return html2canvas(el, { scale, backgroundColor: '#ffffff', useCORS: true, logging: false }); }
+async function toPNG(el, name = 'download.png') { const c = await snap(el); download(name, await canvasBlob(c)); toast('Image downloaded'); }
+async function toPDF(el, name = 'document.pdf', opt = {}) {
+  await lib('jspdf.umd.min.js'); const c = await snap(el, opt.scale || 2); const { jsPDF } = window.jspdf;
+  const land = opt.landscape ?? c.width > c.height * 1.15; const pdf = new jsPDF({ orientation: land ? 'l' : 'p', unit: 'pt', format: opt.format || 'a4' });
+  const W = pdf.internal.pageSize.getWidth(), H = pdf.internal.pageSize.getHeight(), m = opt.margin ?? 0, w = W - 2 * m, ph = c.width * (H - 2 * m) / w;
+  for (let y = 0, i = 0; y < c.height; y += ph, i++) { const part = canvasOf(c.width, Math.min(ph, c.height - y)); part.getContext('2d').drawImage(c, 0, -y); if (i) pdf.addPage(); pdf.addImage(part.toDataURL('image/jpeg', .95), 'JPEG', m, m, w, part.height * w / c.width); }
+  pdf.save(name); toast('PDF downloaded');
+}
+async function zip(files, name = 'files.zip') { await lib('fflate.js'); const o = {}; for (const f of files) o[f.name] = [new Uint8Array(await f.blob.arrayBuffer()), { level: 0 }]; download(name, new Blob([fflate.zipSync(o)], { type: 'application/zip' })); toast('ZIP downloaded'); }
+window.NT = { zip, lib, snap, toPNG, toPDF, img, canvasOf, $, $$, esc, fmt, money, toast, copy, download, calc, text, unit, fileDrop, loadImg, canvasBlob, kb, store, ICON, flash };
 })();
 
 /* ---------- motion + ads (NEXORA Tools FX) ---------- */

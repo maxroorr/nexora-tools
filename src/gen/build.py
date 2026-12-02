@@ -21,9 +21,14 @@ CATS = {
   'net':     ('Live & Network Tools', 'Live & Network', 'Internet speed test, IP lookup, live currency, crypto, weather and prayer times.'),
   'media':   ('Audio & Video Tools', 'Audio & Video', 'Convert, compress, trim and record video and audio right in your browser.'),
   'youtube': ('YouTube Creator Tools', 'YouTube', 'Tag extractor, money calculator, video data, thumbnails, titles and more for creators.'),
+  'pro':     ('Pro Studio', 'Pro Studio', 'Premium-grade editors and AI tools that others charge for: photo editor, upscaler, magic eraser, subtitles and more.'),
+  'business':('Business Tools', 'Business', 'Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce profit tools.'),
+  'social':  ('Social Media Tools', 'Social Media', 'Instagram, TikTok, LinkedIn and X tools: captions, bios, grid splitters, engagement and more.'),
+  'edu':     ('Education & Science', 'Education', 'Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and quizzes.'),
+  'pk':      ('Pakistan & Islamic Tools', 'Pakistan & Islamic', 'PTA tax, MDCAT aggregate, pay scales, Qibla, Sehri & Iftar, inheritance and more.'),
   'life':    ('Everyday Utilities', 'Everyday', 'Timers, stopwatch, typing test, dice, coin flip and more.'),
 }
-MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶'}
+MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶', 'pro': '★', 'business': 'B', 'social': '#', 'edu': 'E', 'pk': '☾'}
 
 def load_tools():
     tools = []
@@ -67,6 +72,11 @@ G = {  # white glyphs drawn on the clay icons (24x24, stroke)
  'net': '<path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19.3" r="1.2"/>',
  'media': '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/>',
  'youtube': '<path d="M21.5 8.2a2.7 2.7 0 0 0-1.9-1.9C17.9 5.9 12 5.9 12 5.9s-5.9 0-7.6.4a2.7 2.7 0 0 0-1.9 1.9C2.1 9.9 2.1 12 2.1 12s0 2.1.4 3.8a2.7 2.7 0 0 0 1.9 1.9c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-3.8.4-3.8s0-2.1-.4-3.8z"/><path d="m10 9.3 5 2.7-5 2.7z" fill="currentColor"/>',
+ 'pro': '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/><path d="M19 2.5v3M17.5 4h3"/>',
+ 'business': '<rect x="3" y="7" width="18" height="13" rx="3"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12.5h18M11 12.5v2h2v-2"/>',
+ 'social': '<path d="M5 18.5 3.5 21l3-.8A9 9 0 1 0 5 18.5z"/><path d="M9.5 9h5M9 12h6M10 15h3"/>',
+ 'edu': '<path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3V11M21.5 9v5"/>',
+ 'pk': '<path d="M15.5 3.5a8.5 8.5 0 1 0 5 13.3A7 7 0 1 1 15.5 3.5z"/><path d="m17 8.2.7 1.6 1.7.2-1.3 1.1.4 1.7-1.5-.9-1.5.9.4-1.7-1.3-1.1 1.7-.2z"/>',
  'life': '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M10 2.5h4M18.5 5.5l1.5 1.5"/>',
 }
 def ic(cat, cls=''):
@@ -145,8 +155,8 @@ def tool_page(t):
 
 def home():
     root = './'
-    order = ['calc', 'finance', 'net', 'media', 'youtube', 'units', 'pdf', 'image', 'text', 'dev', 'date', 'health', 'gen', 'life']
-    big = {'calc', 'finance', 'net', 'media', 'youtube', 'units', 'pdf', 'image'}
+    order = ['pro', 'calc', 'finance', 'business', 'net', 'media', 'youtube', 'social', 'pdf', 'image', 'units', 'text', 'dev', 'edu', 'pk', 'date', 'health', 'gen', 'life']
+    big = {'pro', 'calc', 'finance', 'business', 'net', 'media', 'youtube', 'social', 'pdf', 'image'}
     cats = ''
     for i, k in enumerate(order):
         ts = sorted([t for t in TOOLS if t['cat'] == k], key=lambda t: -t.get('pop', 0))
@@ -177,7 +187,7 @@ def home():
 <div class="marq" aria-label="Trending tools"><div class="tr">{marq_items}{marq_items}</div></div>
 <div class="wrap">
 <section class="sec" id="mine" hidden><div class="sec-h"><div><h2>Your Tools</h2><p class="mute">Your favourites and recently used tools, saved on this device.</p></div></div><div class="chips" id="mine-list"></div></section>
-<section class="sec"><div class="sec-h rv"><div><h2>Pick A Toolbox</h2><p class="mute">Eleven organised categories, each one packed with tools people search for every day.</p></div></div><div class="cats">{cats}</div></section>
+<section class="sec"><div class="sec-h rv"><div><h2>Pick A Toolbox</h2><p class="mute">Nineteen organised categories, each one packed with tools people search for every day.</p></div></div><div class="cats">{cats}</div></section>
 {ad()}
 <section class="sec"><div class="sec-h rv"><div><h2>Most Popular Right Now</h2><p class="mute">The tools people open the most — one tap and you are in.</p></div><a class="more" href="#all">See All {len(TOOLS)} Tools</a></div><div class="grid">{"".join(card(t, root, i, i < 6) for i, t in enumerate(pop[:24]))}</div></section>
 <section class="sec"><div class="sec-h rv"><div><h2>Why People Love NEXORA Tools</h2></div></div><div class="feats">{feat_html}</div></section>
