@@ -154,16 +154,16 @@ async function fetchPage(req, url) {
   let t; try { t = safeURL(url.searchParams.get('url')); } catch (e) { return json(req, { error: e.message || 'Please enter a valid URL.' }, 400); }
   const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36 NEXORA-Tools', 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'en-US,en;q=0.9' };
   const t0 = Date.now(); let r;
-  try { r = await fetch(t.href, { headers: UA, redirect: 'follow' }); } catch { return json(req, { error: 'Could not reach that website.' }, 502); }
+  try { r = await fetch(t.href, { headers: UA, redirect: 'follow', signal: AbortSignal.timeout(12000) }); } catch { return json(req, { error: 'Could not reach that website (it did not answer in time).' }, 502); }
   const ms = Date.now() - t0; const buf = await r.arrayBuffer(); const html = new TextDecoder().decode(buf.slice(0, 1500000));
   const headers = {}; r.headers.forEach((v, k) => headers[k] = v);
   const out = { url: r.url, requested: t.href, status: r.status, ms, bytes: buf.byteLength, headers, html, redirected: r.url !== t.href };
   if (url.searchParams.has('extra')) {
     const o = new URL(r.url).origin;
     const [rb, sm, http] = await Promise.all([
-      fetch(o + '/robots.txt', { headers: UA }).then(async x => ({ status: x.status, text: x.ok ? (await x.text()).slice(0, 5000) : '' })).catch(() => ({ status: 0, text: '' })),
-      fetch(o + '/sitemap.xml', { headers: UA, method: 'GET' }).then(x => x.status).catch(() => 0),
-      fetch('http://' + new URL(r.url).host + '/', { headers: UA, redirect: 'manual' }).then(x => ({ status: x.status, location: x.headers.get('location') || '' })).catch(() => ({ status: 0 })),
+      fetch(o + '/robots.txt', { headers: UA, signal: AbortSignal.timeout(10000) }).then(async x => ({ status: x.status, text: x.ok ? (await x.text()).slice(0, 5000) : '' })).catch(() => ({ status: 0, text: '' })),
+      fetch(o + '/sitemap.xml', { headers: UA, method: 'GET', signal: AbortSignal.timeout(10000) }).then(x => x.status).catch(() => 0),
+      fetch('http://' + new URL(r.url).host + '/', { headers: UA, redirect: 'manual', signal: AbortSignal.timeout(10000) }).then(x => ({ status: x.status, location: x.headers.get('location') || '' })).catch(() => ({ status: 0 })),
     ]);
     Object.assign(out, { robots: rb, sitemapStatus: sm, httpRedirect: http });
   }
@@ -174,14 +174,14 @@ async function sslInfo(req, url) {
   try { safeURL(host); } catch (e) { return json(req, { error: e.message }, 400); }
   const UA = { 'User-Agent': 'NEXORA-Tools-SSL-Checker' };
   const t0 = Date.now();
-  const live = await fetch('https://' + host + '/', { headers: UA, redirect: 'manual' }).then(x => ({ ok: true, status: x.status, hsts: x.headers.get('strict-transport-security') || '', server: x.headers.get('server') || '', ms: Date.now() - t0 })).catch(e => ({ ok: false, error: String(e && e.message || e) }));
-  const http = await fetch('http://' + host + '/', { headers: UA, redirect: 'manual' }).then(x => ({ status: x.status, location: x.headers.get('location') || '' })).catch(() => ({ status: 0 }));
+  const live = await fetch('https://' + host + '/', { headers: UA, redirect: 'manual', signal: AbortSignal.timeout(10000) }).then(x => ({ ok: true, status: x.status, hsts: x.headers.get('strict-transport-security') || '', server: x.headers.get('server') || '', ms: Date.now() - t0 })).catch(e => ({ ok: false, error: String(e && e.message || e) }));
+  const http = await fetch('http://' + host + '/', { headers: UA, redirect: 'manual', signal: AbortSignal.timeout(10000) }).then(x => ({ status: x.status, location: x.headers.get('location') || '' })).catch(() => ({ status: 0 }));
   let certs = [];
   try {
     const base = host.split('.').slice(-2).join('.');
-    const r = await fetch('https://crt.sh/?q=' + encodeURIComponent(host) + '&output=json&exclude=expired', { headers: UA, cf: { cacheTtl: 3600 } });
+    const r = await fetch('https://crt.sh/?q=' + encodeURIComponent(host) + '&output=json&exclude=expired', { headers: UA, cf: { cacheTtl: 3600 }, signal: AbortSignal.timeout(15000) });
     if (r.ok) certs = await r.json();
-    if (!certs.length && base !== host) { const r2 = await fetch('https://crt.sh/?q=' + encodeURIComponent('*.' + base) + '&output=json&exclude=expired', { headers: UA }); if (r2.ok) certs = await r2.json(); }
+    if (!certs.length && base !== host) { const r2 = await fetch('https://crt.sh/?q=' + encodeURIComponent('*.' + base) + '&output=json&exclude=expired', { headers: UA, signal: AbortSignal.timeout(10000) }); if (r2.ok) certs = await r2.json(); }
   } catch {}
   const now = Date.now();
   const match = n => n.split('\n').some(x => x === host || (x.startsWith('*.') && host.endsWith(x.slice(1)) && host.split('.').length === x.split('.').length));
@@ -197,7 +197,7 @@ async function og(req, url) {
   if (!/^https?:\/\//i.test(u)) u = 'https://' + u;
   let t; try { t = new URL(u); } catch { return json(req, { error: 'Please enter a valid URL.' }, 400); }
   if (/^(localhost|127\.|10\.|192\.168\.|169\.254\.|0\.)/.test(t.hostname) || t.hostname.endsWith('.local')) return json(req, { error: 'Only public websites can be checked.' }, 400);
-  let r; try { r = await fetch(t.href, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; facebookexternalhit/1.1; NEXORA-Tools-OG-Checker)', 'Accept': 'text/html' }, redirect: 'follow', cf: { cacheTtl: 300 } }); } catch { return json(req, { error: 'Could not reach that website.' }, 502); }
+  let r; try { r = await fetch(t.href, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; facebookexternalhit/1.1; NEXORA-Tools-OG-Checker)', 'Accept': 'text/html' }, redirect: 'follow', cf: { cacheTtl: 300 }, signal: AbortSignal.timeout(12000) }); } catch { return json(req, { error: 'Could not reach that website (it did not answer in time).' }, 502); }
   const html = (await r.text()).slice(0, 400000);
   const dec = s => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
   const metas = {}; for (const m of html.matchAll(/<meta\s[^>]*>/gi)) { const tag = m[0]; const k = (tag.match(/(?:property|name|itemprop)\s*=\s*["']([^"']+)["']/i) || [])[1]; const v = (tag.match(/content\s*=\s*"([^"]*)"/i) || tag.match(/content\s*=\s*'([^']*)'/i) || [])[1]; if (k && v !== undefined && !(k.toLowerCase() in metas)) metas[k.toLowerCase()] = dec(v.trim()); }
