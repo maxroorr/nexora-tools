@@ -32,5 +32,5 @@ addEventListener('resize',sc);paintIt();render();
 ONE = '<div class="pane" style="grid-column:1/-1" id="box"></div>'
 
 
-def DOC(slug, name, cat, desc, spec_js, intro, steps, faq=(), pop=20, kw='', rel=()):
-    return X(slug, name, cat, desc, ONE, DOCJS + 'DOC(' + spec_js + ');', intro, steps, faq, pop, kw, rel=rel)
+def DOC(slug, name, cat, desc, spec_js, intro, steps, faq=(), pop=20, kw='', rel=(), libs=()):
+    return X(slug, name, cat, desc, ONE, DOCJS + 'DOC(' + spec_js + ');', intro, steps, faq, pop, kw, libs=libs, rel=rel)

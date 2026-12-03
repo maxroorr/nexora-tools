@@ -46,7 +46,7 @@ T('word-frequency-counter','Word Frequency Counter','text','See how often each w
   "(t,o)=>{const stop=new Set('the a an and or of to in is it that for on with as at by this be are was were from your you i we they he she his her'.split(' '));const w=(t.toLowerCase().match(/[\\p{L}\\p{N}']+/gu)||[]).filter(x=>!o.stop||!stop.has(x));const f={};w.forEach(x=>f[x]=(f[x]||0)+1);const r=Object.entries(f).sort((a,b)=>b[1]-a[1]);return{out:r.map(([k,v])=>`${k}\\t${v}\\t${(v/w.length*100).toFixed(2)}%`).join('\\n'),stats:[['Total Words',NT.fmt(w.length)],['Unique Words',NT.fmt(r.length)]]}}",
   'Find your most-used words and how often each appears — useful for SEO keyword density, essays and spotting repetition.',
   opts=[{'id':'stop','label':'Ignore Common Words','type':'check','value':True}], pop=10, kw='keyword density frequency', sample=SAMPLE, outLabel='Word, Count And Share'),
-T('line-counter','Add Line Numbers','text','Number every line of text, or remove existing line numbers.',
+T('line-counter','Line Counter & Line Number Remover','text','Count lines, number every line of text, or remove existing line numbers.',
   "(t,o)=>o.rm?t.split('\\n').map(l=>l.replace(/^\\s*\\d+[.):\\]-]?\\s*/,'')).join('\\n'):t.split('\\n').map((l,i)=>`${i+(o.start||1)}${o.sep||'. '}${l}`).join('\\n')",
   'Add numbers to the start of each line for lists, code or scripts — or strip numbers off a list you copied.',
   opts=[{'id':'start','label':'Start At','type':'number','value':1},{'id':'sep','label':'After Number','type':'text','value':'. '},{'id':'rm','label':'Remove Numbers Instead','type':'check','value':False}], pop=6, kw='number lines list', sample=LINES, mono=True),

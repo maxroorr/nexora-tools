@@ -1,10 +1,12 @@
 """NEXORA Tools static site generator. python3 gen/build.py [outdir]"""
 import json, html, importlib, pathlib, re, shutil, sys, datetime
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from seo_copy import CAT_SEO
 H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '3.0.2'
+VER = '3.1.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -30,6 +32,7 @@ CATS = {
   'ai':      ('AI Studio', 'AI Studio', 'Private AI that runs on your device: chat, chat with PDF, image generation, vocal remover, cartoon, colorizer and more.'),
   'office':  ('Office Suite', 'Office', 'Spreadsheets, slides, flowcharts, poster designer, document scanner, data analysis and PDF power tools.'),
   'games':   ('Games & Brain Training', 'Games', 'Chess against the computer, Sudoku, typing lessons and memory games.'),
+  'seo':     ('SEO & Marketing Tools', 'SEO', 'Page speed, broken links, redirects, keyword ideas, SERP preview and schema markup.'),
 }
 GROUPS = [
   ('ai', 'AI & Pro', 'AI Studio, Pro Studio and a full office suite — premium tools, free.', ['ai', 'pro', 'office']),
@@ -37,17 +40,20 @@ GROUPS = [
   ('visual', 'Image & Video', 'Photo, video and audio editing in your browser.', ['image', 'media']),
   ('creator', 'Creators', 'Grow on YouTube, Instagram, TikTok and LinkedIn.', ['youtube', 'social']),
   ('numbers', 'Calculators', 'Maths, money, health, dates and unit conversions.', ['calc', 'finance', 'health', 'date', 'units']),
-  ('work', 'Business & Dev', 'Business documents, developer utilities and live data.', ['business', 'dev', 'net']),
+  ('work', 'Business & Dev', 'Business documents, developer utilities, SEO and live data.', ['business', 'dev', 'seo', 'net']),
   ('more', 'Learn & Everyday', 'Education, Pakistan & Islamic tools, games and daily helpers.', ['edu', 'pk', 'games', 'gen', 'life']),
 ]
 GROUP_OF = {c: g for g in GROUPS for c in g[3]}
-MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶', 'pro': '★', 'business': 'B', 'social': '#', 'edu': 'E', 'pk': '☾', 'ai': 'AI', 'office': '▦', 'games': '♞'}
+MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶', 'pro': '★', 'business': 'B', 'social': '#', 'edu': 'E', 'pk': '☾', 'ai': 'AI', 'office': '▦', 'games': '♞', 'seo': '↗'}
 
 def load_tools():
     tools = []
     for f in sorted(p for p in (H / 'tools').glob('*.py') if not p.name.startswith('_')):
         m = importlib.import_module('tools.' + f.stem)
         tools += m.TOOLS
+    MOVE = {s: 'seo' for s in ['website-seo-analyzer', 'website-technology-detector', 'meta-tag-generator', 'robots-txt-generator', 'keyword-density-checker', 'utm-builder', 'htaccess-redirect-generator', 'open-graph-preview-checker', 'ssl-certificate-checker', 'xml-sitemap-generator']}
+    for t in tools:
+        if t['slug'] in MOVE: t['cat'] = MOVE[t['slug']]
     seen = set()
     for t in tools:
         assert t['slug'] not in seen, 'duplicate slug ' + t['slug']; seen.add(t['slug'])
@@ -64,6 +70,7 @@ STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=
 
 # Adsterra units (publisher account "nexoratools", site 6245158)
 API = 'https://tools-api.nexorallc.co'
+INDEXNOW = '6f3c1e9a8b2d4f7a9c0e5b1d3a7f2c84'
 ADS = {'base': 'https://bauval.org/22/',
        'b728': {'k': 'fbd3af7e41a6933a4688d9493ed41710', 'w': 728, 'h': 90},
        'b320': {'k': 'b19f8f986f3d6a299be2ea5d40ba4e74', 'w': 320, 'h': 50},
@@ -93,6 +100,7 @@ G = {  # white glyphs drawn on the clay icons (24x24, stroke)
  'life': '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M10 2.5h4M18.5 5.5l1.5 1.5"/>',
  'ai': '<rect x="5" y="5" width="14" height="14" rx="3.5"/><path d="M9.5 15 11.5 9h1l2 6M10.2 13h3.6M9 2.5V5M15 2.5V5M9 19v2.5M15 19v2.5M2.5 9H5M2.5 15H5M19 9h2.5M19 15h2.5"/>',
  'office': '<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11M13 13h5M13 16.5h3"/>',
+ 'seo': '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M7.5 12.5l2-2.5 2 1.5 2.5-3.5"/>',
  'games': '<path d="M7 8h10a4.5 4.5 0 0 1 4.3 5.8l-1 3.2a2.4 2.4 0 0 1-4 .9L14.5 16h-5l-1.8 1.9a2.4 2.4 0 0 1-4-.9l-1-3.2A4.5 4.5 0 0 1 7 8z"/><path d="M8 11v3M6.5 12.5h3M15.5 12h.01M17.5 13.5h.01"/>',
 }
 def ic(cat, cls=''):
@@ -100,15 +108,31 @@ def ic(cat, cls=''):
 
 LOGO = '<img src="{r}assets/nexora-logo.png" alt="NEXORA" width="30" height="32">'
 
-def head(title, desc, path, root, extra=''):
+SUFFIXES = [' Free online — no sign-up, no limits.', ' Works on phone and computer.', ' 100% private: runs in your browser.']
+def mdesc(d):
+    d = d.strip()
+    if not d.endswith(('.', '!', '?')): d += '.'
+    for s in SUFFIXES:
+        if len(d) + len(s) <= 158: d += s
+    return d
+def mtitle(t):
+    if len(t) <= 62: return t
+    for a, b in ((' – Free Online Calculator | NEXORA Tools', ' – Free Calculator | NEXORA Tools'), (' – Free Online Tool | NEXORA Tools', ' – Free Tool | NEXORA'), (' – Free & Instant | NEXORA Tools', ' | NEXORA Tools')):
+        if t.endswith(a): t = t[:-len(a)] + b
+        if len(t) <= 62: return t
+    if ' | NEXORA' in t and len(t) > 62: t = t.split(' – ')[0].split(' | ')[0] + ' | NEXORA Tools'
+    if len(t) > 65: t = t.split(' | ')[0].split(' (')[0] + ' | NEXORA Tools'
+    return t
+def head(title, desc, path, root, extra='', noindex=False):
     canon = SITE + '/' + path
+    title = mtitle(title); desc = mdesc(desc)
     return f'''<!DOCTYPE html><html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}"><meta name="robots" content="{"noindex, follow" if noindex else "index, follow, max-image-preview:large, max-snippet:-1"}"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{SITE}/assets/og.png"><meta property="og:locale" content="en_US">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="NEXORA Tools"><meta property="og:image" content="{SITE}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F6F7FB"><link rel="icon" href="{root}assets/nexora-logo.png"><link rel="manifest" href="{root}manifest.webmanifest"><link rel="apple-touch-icon" href="{root}assets/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
 <script>(function(){{try{{var q=new URLSearchParams(location.search).get('theme'),t=q||JSON.parse(localStorage.getItem('nt.theme')||'null')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}}catch(e){{}}}})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="{root}assets/nt.css?v={VER}"><script>window.NT_ADS={json.dumps(ADS)};window.NT_API='{API}'</script>{extra}</head>'''
 
 def _top(k, n=6):
@@ -239,8 +263,10 @@ def home():
 <section class="sec" id="all"><div class="sec-h rv"><div><h2>Every Tool, A To Z</h2><p class="mute">Filter by category or type a few letters to find any of the {len(TOOLS)} tools.</p></div></div>
 <div class="dir rv"><div class="dir-tabs" role="group" aria-label="Filter by category">{tabs}</div><input class="dir-filter" type="search" placeholder="Filter Tools" aria-label="Filter tools"><div class="dir-list">{dirl}</div></div></section>
 </div></main>''' + footer(root)
-    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "NEXORA Tools", "url": SITE + '/', "potentialAction": {"@type": "SearchAction", "target": SITE + "/?q={q}", "query-input": "required name=q"}}
-    return head(f'NEXORA Tools – {len(TOOLS)}+ Free Online Tools, No Sign-Up', f'{len(TOOLS)}+ free online tools: calculators, unit converters, text, image, PDF and developer tools. Fast, private and free — no sign-up.', '', root, f'<script type="application/ld+json">{json.dumps(ld)}</script>') + body(root, inner) + '</body></html>'
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "NEXORA Tools", "alternateName": "NEXORA Free Online Tools", "url": SITE + '/', "inLanguage": "en", "publisher": {"@id": SITE + "/#org"}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE + "/?q={q}"}, "query-input": "required name=q"}},
+          {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#org", "name": "NEXORA LLC", "url": "https://www.nexorallc.co", "logo": SITE + "/assets/icon-512.png", "sameAs": ["https://www.linkedin.com/company/nexorallc-official", "https://www.instagram.com/nexorallcofficial", "https://github.com/maxroorr"]},
+          {"@context": "https://schema.org", "@type": "ItemList", "name": "Most Popular Free Tools", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{t['slug']}/", "name": t['name']} for i, t in enumerate(sorted(TOOLS, key=lambda x: -x.get('pop', 0))[:20])]}]
+    return head(f'NEXORA Tools – {len(TOOLS)}+ Free Online Tools, No Sign-Up', f'{len(TOOLS)}+ free online tools in one place: AI tools, PDF converter, image editor, calculators, unit converters, video and SEO tools. Fast, private, no sign-up.', '', root, f'<script type="application/ld+json">{json.dumps(ld)}</script>') + body(root, inner) + '</body></html>'
 
 def side_nav(root, active):
     out = ''
@@ -251,14 +277,19 @@ def side_nav(root, active):
 def cat_page(k):
     root = '../'; v = CATS[k]; ts = sorted([t for t in TOOLS if t['cat'] == k], key=lambda t: -t.get('pop', 0))
     g = GROUP_OF[k]
+    paras, cfaq = CAT_SEO.get(k, ([v[2]], []))
+    cseo = f'<section class="guide cseo" data-c="{k}"><article><h2>About Our Free {e(v[0])}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in paras) + f'<h2>Most Popular {e(v[1])} Tools</h2><ul class="cpop">' + ''.join(f'<li><a href="{root}{t["slug"]}/">{e(t["name"])}</a> — {e(t["desc"])}</li>' for t in ts[:8]) + '</ul>' + (('<h2>Frequently Asked Questions</h2>' + ''.join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in cfaq)) if cfaq else '') + '</article></section>'
+    cld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": v[0], "url": f"{SITE}/{k}/", "description": v[2], "mainEntity": {"@type": "ItemList", "numberOfItems": len(ts), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{t['slug']}/", "name": t['name']} for i, t in enumerate(ts)]}},
+           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "NEXORA Tools", "item": SITE + '/'}, {"@type": "ListItem", "position": 2, "name": v[0], "item": f"{SITE}/{k}/"}]}]
+    if cfaq: cld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in cfaq]})
     sibs = ''.join(f'<a class="chip" href="{root}{c}/" data-c="{c}"{" aria-current=page" if c == k else ""}><i style="background:var(--g1-{c})"></i>{e(CATS[c][1])}</a>' for c in g[3])
     inner = header(root, k) + f'''<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}#g-{g[0]}">{e(g[1])}</a><span>/</span><span>{e(v[0])}</span></nav>
 <div class="cl">{side_nav(root, k)}<div class="cl-main">
 <div class="chero3" data-c="{k}">{ic(k, "xl")}<div><h1>{e(v[0])}</h1><p>{e(v[2])} All free, no sign-up, and everything runs in your browser.</p><div class="row" style="margin-top:12px"><span class="pill"><b>{len(ts)}</b>Free Tools</span></div></div></div>
 <div class="cbar"><div class="chips sibs">{sibs}</div><div class="cf"><input class="inp" type="search" id="cfil" placeholder="Filter {len(ts)} {e(v[1])} tools" aria-label="Filter tools"><select class="inp" id="csort" aria-label="Sort tools"><option value="pop">Most Popular</option><option value="az">A To Z</option></select></div></div>
-<div class="grid" id="cgrid">{"".join(card(t, root, i, i < 3) for i, t in enumerate(ts))}</div><p class="mute" id="cnone" hidden>No tools match that filter. Try another word, or <a href="#" data-x-request>request this tool</a>.</p>{ad()}</div></div></main>''' + footer(root)
+<div class="grid" id="cgrid">{"".join(card(t, root, i, i < 3) for i, t in enumerate(ts))}</div><p class="mute" id="cnone" hidden>No tools match that filter. Try another word, or <a href="#" data-x-request>request this tool</a>.</p>{ad()}{cseo}</div></div></main>''' + footer(root)
     js = "<script>(()=>{const g=document.getElementById('cgrid'),f=document.getElementById('cfil'),so=document.getElementById('csort'),orig=[...g.children];const run=()=>{const q=f.value.trim().toLowerCase();let L=orig.slice();if(so.value==='az')L.sort((a,b)=>a.querySelector('b').textContent.localeCompare(b.querySelector('b').textContent));let n=0;L.forEach(c=>{const ok=!q||c.textContent.toLowerCase().includes(q);c.hidden=!ok;n+=ok;g.append(c)});document.getElementById('cnone').hidden=!!n};f.oninput=run;so.onchange=run})()</script>"
-    return head(f'{v[0]} – {len(ts)} Free Online Tools | NEXORA Tools', f'{len(ts)} free {v[0].lower()}: {v[2]} No sign-up needed.', k + '/', root) + body(root, inner) + js + '</body></html>'
+    return head(f'{len(ts)} Free {v[0]} Online | NEXORA Tools', f'{len(ts)} free {v[0].lower()}: {v[2]}', k + '/', root, f'<script type="application/ld+json">{json.dumps(cld)}</script>') + body(root, inner) + js + '</body></html>'
 
 PAGES = {
  'about': ('About NEXORA Tools', 'What NEXORA Tools is and who makes it.', [('Free Tools For Everyday Life', 'NEXORA Tools is a free collection of calculators, converters and utilities for school, work, money, health and home. Every tool opens instantly, works on phones and computers, and needs no account.'), ('Private By Design', 'Our tools run inside your browser. Text you type, numbers you enter and files you choose — images, PDFs, documents — are processed on your own device and are never uploaded to our servers.'), ('Who Makes It', 'NEXORA Tools is built and maintained by NEXORA LLC, a small software studio from Pakistan that builds websites, apps and business software. We add new tools every week based on what people search for.'), ('Accuracy', 'We test every tool, but results are for general information. For medical, legal, tax or financial decisions, please confirm with a qualified professional.')]),
@@ -300,11 +331,32 @@ def build():
     for k in CATS: w(f'{k}/index.html', cat_page(k))
     for t in TOOLS: w(f'{t["slug"]}/index.html', tool_page(t))
     for s in PAGES: w(f'{s}/index.html', info_page(s))
-    w('404.html', head('Page Not Found | NEXORA Tools', 'This page does not exist.', '404', '/') .replace('href="/assets', 'href="/assets') + body('/', header('/') + '<main class="wrap"><div class="prose-page"><h1>We Could Not Find That Page</h1><p class="mute" style="margin-top:10px">Search above or go back to the <a href="/">home page</a> to see every tool.</p></div></main>' + footer('/')) + '</body></html>')
+    w('404.html', head('Page Not Found | NEXORA Tools', 'This page does not exist.', '404', '/', noindex=True) .replace('href="/assets', 'href="/assets') + body('/', header('/') + '<main class="wrap"><div class="prose-page"><h1>We Could Not Find That Page</h1><p class="mute" style="margin-top:10px">Search above or go back to the <a href="/">home page</a> to see every tool.</p></div></main>' + footer('/')) + '</body></html>')
     w('search.json', json.dumps([{'n': t['name'], 'u': t['slug'] + '/', 'c': t['cat'], 'cn': CATS[t['cat']][1], 'k': t.get('kw', '') + ' ' + t['desc'], 'p': t.get('pop', 0)} for t in TOOLS], separators=(',', ':')))
     today = datetime.date.today().isoformat()
     urls = [''] + [k + '/' for k in CATS] + [t['slug'] + '/' for t in TOOLS] + [s + '/' for s in PAGES]
-    w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>' for u in urls) + '</urlset>')
+    import hashlib
+    LMF = ROOTDIR / 'gen' / 'lastmod.json'
+    LM = json.loads(LMF.read_text()) if LMF.exists() else {}
+    sig = {'': ','.join(sorted(t['slug'] for t in TOOLS))}
+    for k in CATS: sig[k + '/'] = ','.join(t['slug'] for t in TOOLS if t['cat'] == k) + json.dumps(CAT_SEO.get(k, ''))
+    for t in TOOLS: sig[t['slug'] + '/'] = json.dumps({x: t.get(x) for x in ('name', 'desc', 'intro', 'faq', 'steps', 'js', 'cfg', 'html')}, sort_keys=True, default=str)
+    for p2 in PAGES: sig[p2 + '/'] = json.dumps(PAGES[p2])
+    for u in urls:
+        h = hashlib.sha1(sig.get(u, u).encode()).hexdigest()[:12]
+        if LM.get(u, [None])[0] != h: LM[u] = [h, today]
+    LMF.write_text(json.dumps(LM, indent=0, sort_keys=True))
+    pri = lambda u: '1.0' if u == '' else '0.8' if u.rstrip('/') in CATS else '0.4' if u.rstrip('/') in PAGES else '0.7'
+    w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}/{u}</loc><lastmod>{LM[u][1]}</lastmod><priority>{pri(u)}</priority></url>' for u in urls) + '</urlset>')
+    w(INDEXNOW + '.txt', INDEXNOW)
+    llms = [f'# NEXORA Tools', '', f'> {len(TOOLS)}+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.', '', 'Site: ' + SITE + '/', '']
+    for gid, label, gdesc, gc in GROUPS:
+        llms.append(f'## {label}'); llms.append(gdesc); llms.append('')
+        for k in gc:
+            llms.append(f'### [{CATS[k][0]}]({SITE}/{k}/)'); llms.append(CATS[k][2])
+            llms += [f'- [{t["name"]}]({SITE}/{t["slug"]}/): {t["desc"]}' for t in sorted([t for t in TOOLS if t['cat'] == k], key=lambda x: -x.get('pop', 0))]
+            llms.append('')
+    w('llms.txt', '\n'.join(llms))
     w('manifest.webmanifest', json.dumps({'name': 'NEXORA Tools — Free Online Tools', 'short_name': 'NEXORA Tools', 'description': f'{len(TOOLS)}+ free online tools. No sign-up.', 'start_url': '/?source=pwa', 'scope': '/', 'display': 'standalone', 'background_color': '#F6F7FB', 'theme_color': '#5B3DF5', 'icons': [{'src': '/assets/icon-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any maskable'}, {'src': '/assets/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}], 'shortcuts': [{'name': BY[s2]['name'], 'url': f'/{s2}/'} for s2 in ['merge-pdf', 'image-compressor', 'photo-editor-pro', 'bmi-calculator'] if s2 in BY]}))
     w('sw.js', SW.replace('__VER__', VER))
     w('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')

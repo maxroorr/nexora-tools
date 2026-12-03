@@ -563,3 +563,6 @@ details.faq p{padding:0 0 16px;color:var(--mute);animation:fadeup .4s var(--ease
 @media(max-width:600px){.chero3 .ic.xl{display:none}}
 @media(max-width:560px){.bento{grid-auto-rows:110px}.bento .bt-ai .bt-ic .ic{width:34px;height:34px;border-radius:11px}.bento .bt-ai b{font-size:20px!important}.hero3 .sbox input{font-size:15px}}
 .shelf-h{flex-wrap:wrap}
+.cseo{margin-top:30px}.cseo article{max-width:860px}.cpop{padding-left:20px;display:grid;gap:6px}.cpop a{font-weight:700}
+[data-c=seo]{--g1:var(--g1-seo);--g2:var(--g2-seo);--c:var(--c-seo);--k:var(--k-seo)}
+:root{--c-seo:#E6F7EF;--k-seo:#065F46;--g1-seo:#059669;--g2-seo:#34D399}

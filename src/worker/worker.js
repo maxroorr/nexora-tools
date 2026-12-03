@@ -191,6 +191,56 @@ async function sslInfo(req, url) {
   return json(req, { host, live, http, cert, found: valid.length });
 }
 
+// ---- SEO tools: redirect chain, bulk status, broken links, keyword suggestions ----
+async function redirects(req, url) {
+  let t; try { t = safeURL(url.searchParams.get('url')); } catch (e) { return json(req, { error: e.message }, 400); }
+  const hops = []; let cur = t.href;
+  for (let i = 0; i < 12; i++) {
+    const t0 = Date.now(); let r;
+    try { r = await fetch(cur, { redirect: 'manual', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; NEXORA-Tools-Redirect-Checker)' }, signal: AbortSignal.timeout(10000) }); } catch { hops.push({ url: cur, status: 0, error: 'No response' }); break; }
+    const loc = r.headers.get('location');
+    hops.push({ url: cur, status: r.status, ms: Date.now() - t0, location: loc || '', server: r.headers.get('server') || '' });
+    if (r.status >= 300 && r.status < 400 && loc) { try { cur = new URL(loc, cur).href; safeURL(cur); } catch { break; } } else break;
+  }
+  return json(req, { hops });
+}
+async function bulkStatus(req) {
+  const b = await req.json().catch(() => ({}));
+  const list = [...new Set((b.urls || []).map(String).map(s => s.trim()).filter(Boolean))].slice(0, 100);
+  const one = async (u) => { let t; try { t = safeURL(u); } catch (e) { return { url: u, status: 0, error: e.message }; } const t0 = Date.now(); try { let r = await fetch(t.href, { method: 'HEAD', redirect: 'manual', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; NEXORA-Tools-Status-Checker)' }, signal: AbortSignal.timeout(10000) }); if (r.status === 405 || r.status === 501) r = await fetch(t.href, { redirect: 'manual', signal: AbortSignal.timeout(10000) }); return { url: t.href, status: r.status, ms: Date.now() - t0, location: r.headers.get('location') || '' }; } catch { return { url: t.href, status: 0, error: 'No response' }; } };
+  const out = []; for (let i = 0; i < list.length; i += 10) out.push(...await Promise.all(list.slice(i, i + 10).map(one)));
+  return json(req, { results: out });
+}
+async function brokenLinks(req, url) {
+  let t; try { t = safeURL(url.searchParams.get('url')); } catch (e) { return json(req, { error: e.message }, 400); }
+  let r; try { r = await fetch(t.href, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; NEXORA-Tools-Link-Checker)' }, signal: AbortSignal.timeout(12000) }); } catch { return json(req, { error: 'Could not reach that page.' }, 502); }
+  const html = (await r.text()).slice(0, 1500000), base = r.url;
+  const found = new Map();
+  for (const m of html.matchAll(/<(a|img|link|script|iframe|source)\b[^>]*?\s(?:href|src)\s*=\s*["']([^"'#]+)[^"']*["'][^>]*>/gi)) {
+    const tag = m[1].toLowerCase(); let u; try { u = new URL(m[2].trim(), base); } catch { continue; }
+    if (!/^https?:$/.test(u.protocol)) continue; u.hash = '';
+    const text = tag === 'a' ? (html.slice(m.index + m[0].length, m.index + m[0].length + 200).split(/<\/a>/i)[0].replace(/<[^>]+>/g, '').trim().slice(0, 80)) : tag;
+    if (!found.has(u.href)) found.set(u.href, { url: u.href, tag, text, internal: u.host === new URL(base).host });
+  }
+  const links = [...found.values()].slice(0, 150);
+  const check = async (l) => { const t0 = Date.now(); try { let x = await fetch(l.url, { method: 'HEAD', redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; NEXORA-Tools-Link-Checker)' }, signal: AbortSignal.timeout(8000) }); if ([403, 405, 501].includes(x.status)) x = await fetch(l.url, { redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36' }, signal: AbortSignal.timeout(8000) }); return { ...l, status: x.status, ms: Date.now() - t0, final: x.url !== l.url ? x.url : '' }; } catch { return { ...l, status: 0, ms: Date.now() - t0 }; } };
+  const out = []; for (let i = 0; i < links.length; i += 6) out.push(...await Promise.all(links.slice(i, i + 6).map(check)));
+  return json(req, { page: base, total: found.size, checked: out.length, links: out });
+}
+async function suggest(req, url) {
+  const q = String(url.searchParams.get('q') || '').trim().slice(0, 120); if (!q) return json(req, { error: 'Type a keyword.' }, 400);
+  const src = url.searchParams.get('src') === 'yt' ? 'yt' : 'web', hl = (url.searchParams.get('hl') || 'en').slice(0, 5), gl = (url.searchParams.get('gl') || 'us').slice(0, 2);
+  const deep = url.searchParams.has('deep');
+  const one = async (term) => { try { const r = await fetch(`https://suggestqueries.google.com/complete/search?client=firefox&hl=${hl}&gl=${gl}&q=${encodeURIComponent(term)}${src === 'yt' ? '&ds=yt' : ''}`, { headers: { 'User-Agent': 'Mozilla/5.0' }, cf: { cacheTtl: 86400 }, signal: AbortSignal.timeout(6000) }); const j = JSON.parse(new TextDecoder('utf-8').decode(await r.arrayBuffer())); return j[1] || []; } catch { return []; } };
+  const groups = { '': await one(q) };
+  if (deep) {
+    const mods = [...'abcdefghijklmnopqrstuvwxyz'].map(c => q + ' ' + c).concat(['how ' + q, 'what ' + q, 'why ' + q, 'best ' + q, q + ' for', q + ' vs', q + ' near me', q + ' free', q + ' online']);
+    for (let i = 0; i < mods.length; i += 9) { const r = await Promise.all(mods.slice(i, i + 9).map(one)); r.forEach((x, k) => groups[mods[i + k]] = x); }
+  }
+  const all = [...new Set(Object.values(groups).flat())];
+  return new Response(JSON.stringify({ q, src, groups, all }), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=3600', ...cors(req) } });
+}
+
 // ---- Open Graph preview checker ----
 async function og(req, url) {
   let u = (url.searchParams.get('url') || '').trim();
@@ -261,6 +311,10 @@ export default {
       if (p === '/og') return og(req, url);
       if (p === '/fetch') return fetchPage(req, url);
       if (p === '/ssl') return sslInfo(req, url);
+      if (p === '/redirects') return redirects(req, url);
+      if (p === '/status' && req.method === 'POST') return bulkStatus(req);
+      if (p === '/links') return brokenLinks(req, url);
+      if (p === '/suggest') return suggest(req, url);
       if (p === '/stats') return json(req, await stats(env));
       if (p === '/subscribe' && req.method === 'POST') {
         const b = await req.json().catch(() => ({}));

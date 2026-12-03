@@ -1,0 +1,896 @@
+# NEXORA Tools
+
+> 801+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+
+Site: https://tools.nexorallc.co/
+
+## AI & Pro
+AI Studio, Pro Studio and a full office suite — premium tools, free.
+
+### [AI Studio](https://tools.nexorallc.co/ai/)
+Private AI that runs on your device: chat, chat with PDF, image generation, vocal remover, cartoon, colorizer and more.
+- [Offline AI Chat Assistant](https://tools.nexorallc.co/offline-ai-chat/): A private ChatGPT-style assistant that runs entirely in your browser — free, no account, no limits.
+- [AI Image Generator](https://tools.nexorallc.co/ai-image-generator/): Turn a text description into images — free, no sign-up, no watermark.
+- [Chat With PDF (AI)](https://tools.nexorallc.co/chat-with-pdf/): Ask questions about any PDF and get answers with the exact pages they came from — privately, in your browser.
+- [AI Writing Assistant (Rewrite, Paraphrase, Summarise)](https://tools.nexorallc.co/ai-writing-assistant/): Paraphrase, rewrite, shorten, expand, fix grammar or change the tone of any text with private on-device AI.
+- [Natural AI Voice Generator (English)](https://tools.nexorallc.co/natural-ai-voice-generator/): Create natural, human-like English voiceovers from text with the Kokoro AI voice — free, no limits.
+- [AI Photo To Cartoon / Anime](https://tools.nexorallc.co/photo-to-cartoon/): Turn portraits and photos into anime-style art with AI — or a classic cartoon look.
+- [AI Old Photo Colorizer](https://tools.nexorallc.co/ai-photo-colorizer/): Bring old black-and-white photos to life with realistic AI colour.
+- [AI Email & Message Writer](https://tools.nexorallc.co/ai-email-writer/): Write professional emails, WhatsApp messages, cover letters and replies in seconds with private AI.
+- [Vocal Remover & Karaoke Maker](https://tools.nexorallc.co/vocal-remover/): Remove vocals from songs to make karaoke tracks, or isolate the vocals — in your browser.
+- [AI 3D Photo (Depth Effect)](https://tools.nexorallc.co/ai-3d-photo/): Turn a still photo into a moving 3D parallax video using AI depth estimation.
+- [AI Image Caption & Alt Text Generator](https://tools.nexorallc.co/ai-image-caption-generator/): Let AI describe what is in any picture — perfect for alt text, SEO and captions.
+- [AI Object Detector](https://tools.nexorallc.co/ai-object-detector/): Find and label objects in a photo — people, cars, animals, food and 80+ more.
+- [AI Duplicate & Similar Photo Finder](https://tools.nexorallc.co/duplicate-photo-finder/): Find duplicate and look-alike photos in a big batch so you can free up space.
+- [AI Sentiment & Emotion Analyzer](https://tools.nexorallc.co/ai-sentiment-analyzer/): Find out if reviews, comments and messages are positive, negative or neutral — in bulk.
+
+### [Pro Studio](https://tools.nexorallc.co/pro/)
+Premium-grade editors and AI tools that others charge for: photo editor, upscaler, magic eraser, subtitles and more.
+- [Photo Editor Pro](https://tools.nexorallc.co/photo-editor-pro/): A full photo editor in your browser: crop, rotate, adjust, filters, text, stickers and drawing.
+- [AI Image Upscaler (2× / 4×)](https://tools.nexorallc.co/ai-image-upscaler/): Enlarge photos 2× or 4× with AI super-resolution — sharper than normal resizing.
+- [Online Video Editor](https://tools.nexorallc.co/online-video-editor/): Trim, arrange and join clips, add a title and music, and export MP4 — in your browser.
+- [Auto Subtitle Generator (AI)](https://tools.nexorallc.co/auto-subtitle-generator/): Generate subtitles (SRT/VTT) for any video or audio with AI speech recognition.
+- [Audio & Video To Text (AI Transcription)](https://tools.nexorallc.co/audio-video-to-text/): Transcribe recordings, voice notes, lectures and meetings to text with AI.
+- [PDF To Word (DOCX)](https://tools.nexorallc.co/pdf-to-word/): Convert PDF to an editable Word document — headings, paragraphs and bold text kept.
+- [Magic Eraser (Object Remover)](https://tools.nexorallc.co/magic-eraser/): Paint over people, text or objects to remove them from a photo.
+- [Screen + Webcam Recorder](https://tools.nexorallc.co/screen-webcam-recorder/): Record your screen with a webcam bubble, mic and system sound — no install, no watermark.
+- [Word To PDF](https://tools.nexorallc.co/word-to-pdf/): Convert Word documents (.docx) to PDF in your browser.
+- [Text Behind Image](https://tools.nexorallc.co/text-behind-image/): Place big text behind the person or object in your photo — the viral effect.
+- [Rich Text Editor (Word-Style)](https://tools.nexorallc.co/rich-text-editor/): Write and format documents online — export to Word (.docx), PDF or HTML.
+- [Excel To PDF](https://tools.nexorallc.co/excel-to-pdf/): Convert Excel (.xlsx, .xls) and CSV sheets to clean, printable PDF tables.
+- [Auto Face Blur (Photos)](https://tools.nexorallc.co/auto-face-blur/): Automatically find and blur every face in a photo — for privacy.
+- [Online Whiteboard](https://tools.nexorallc.co/online-whiteboard/): An infinite whiteboard for sketching, brainstorming and teaching — pens, shapes, sticky notes and text.
+- [Screenshot Beautifier](https://tools.nexorallc.co/screenshot-beautifier/): Turn plain screenshots into polished images with backgrounds, frames, shadows and padding.
+
+### [Office Suite](https://tools.nexorallc.co/office/)
+Spreadsheets, slides, flowcharts, poster designer, document scanner, data analysis and PDF power tools.
+- [Online Spreadsheet (Excel Alternative)](https://tools.nexorallc.co/online-spreadsheet/): A free Excel-style spreadsheet in your browser — formulas, formatting, multiple sheets and .xlsx import/export.
+- [Document Scanner (CamScanner Alternative)](https://tools.nexorallc.co/document-scanner/): Scan documents with your camera — auto edge detection, perspective fix, enhance and save as PDF.
+- [Poster & Social Post Designer](https://tools.nexorallc.co/poster-designer/): Design posters, Instagram posts, stories, flyers and thumbnails with templates — a free Canva-style editor.
+- [PDF Password Protect & Unlock](https://tools.nexorallc.co/pdf-password-protect-unlock/): Add a password to a PDF with strong AES-256 encryption, or remove a password you know.
+- [Presentation & Slide Maker](https://tools.nexorallc.co/presentation-maker/): Create beautiful slide decks with themes and layouts — export to PowerPoint (.pptx) or PDF.
+- [PDF To Excel](https://tools.nexorallc.co/pdf-to-excel/): Extract tables from PDF files into an editable Excel spreadsheet.
+- [Data Analyzer & Chart Builder](https://tools.nexorallc.co/data-analyzer/): Upload a CSV or Excel file to get instant statistics, pivot summaries and charts.
+- [Flowchart & Diagram Maker](https://tools.nexorallc.co/flowchart-maker/): Draw flowcharts, process maps and diagrams with drag-and-drop shapes and arrows — or type them as text.
+
+## PDF & Text
+Edit, convert and clean documents and text.
+
+### [PDF Tools](https://tools.nexorallc.co/pdf/)
+Merge, split, rotate and create PDFs without uploading them.
+- [Compress PDF](https://tools.nexorallc.co/compress-pdf/): Reduce PDF file size for email, WhatsApp and online forms.
+- [Merge PDF](https://tools.nexorallc.co/merge-pdf/): Combine multiple PDF files into one, in the order you choose.
+- [PDF To JPG Converter](https://tools.nexorallc.co/pdf-to-jpg/): Convert every page of a PDF into high-quality JPG or PNG images.
+- [JPG To PDF Converter](https://tools.nexorallc.co/jpg-to-pdf/): Turn JPG, PNG and other images into a single PDF.
+- [Sign PDF](https://tools.nexorallc.co/sign-pdf/): Draw your signature and place it on any page of a PDF.
+- [Split PDF](https://tools.nexorallc.co/split-pdf/): Extract pages from a PDF or split it into separate files.
+- [Add Text To PDF (PDF Editor)](https://tools.nexorallc.co/add-text-to-pdf/): Type text anywhere on a PDF — fill forms, add notes or dates.
+- [OCR PDF (Scanned PDF To Text)](https://tools.nexorallc.co/ocr-pdf/): Extract text from scanned PDFs and images of documents with OCR.
+- [PDF Annotator & Highlighter](https://tools.nexorallc.co/pdf-annotator/): Highlight, underline, draw and add notes to a PDF, then save it.
+- [PDF To PNG (High Resolution)](https://tools.nexorallc.co/pdf-to-png/): Convert every PDF page to a sharp PNG image — up to 600 DPI.
+- [PDF To Text Converter](https://tools.nexorallc.co/pdf-to-text/): Extract all the text from a PDF.
+- [Crop PDF](https://tools.nexorallc.co/crop-pdf/): Trim the margins of every page in a PDF — preview before you save.
+- [PDF Form Filler](https://tools.nexorallc.co/pdf-form-filler/): Fill in fillable PDF forms online — text boxes, checkboxes and dropdowns.
+- [Images To PDF](https://tools.nexorallc.co/png-to-pdf/): Combine PNG, JPG and WebP images into a single PDF.
+- [Resize PDF Pages (A4, Letter)](https://tools.nexorallc.co/resize-pdf/): Change PDF page size to A4, Letter, Legal or A5 — content scales to fit.
+- [Extract Images From PDF](https://tools.nexorallc.co/extract-images-from-pdf/): Pull out every photo and picture embedded in a PDF.
+- [Redact PDF (Black Out Text)](https://tools.nexorallc.co/redact-pdf/): Permanently black out private information in a PDF.
+- [Rotate PDF](https://tools.nexorallc.co/rotate-pdf/): Rotate all or some pages of a PDF.
+- [Grayscale PDF (Black & White)](https://tools.nexorallc.co/grayscale-pdf/): Convert a colour PDF to black and white for cheaper printing.
+- [Markdown To PDF](https://tools.nexorallc.co/markdown-to-pdf/): Write or paste Markdown and download a clean, styled PDF.
+- [Delete PDF Pages](https://tools.nexorallc.co/delete-pdf-pages/): Remove unwanted pages from a PDF.
+- [Compare PDFs (Find Differences)](https://tools.nexorallc.co/compare-pdf/): Compare the text of two PDF versions and highlight what changed.
+- [Add Header & Footer To PDF](https://tools.nexorallc.co/pdf-header-footer/): Add headers, footers, page numbers and dates to every page of a PDF.
+- [Add Page Numbers To PDF](https://tools.nexorallc.co/add-page-numbers-to-pdf/): Number the pages of a PDF.
+- [PDF Booklet & 2-Up Maker](https://tools.nexorallc.co/pdf-booklet-maker/): Print 2 or 4 pages per sheet, or make a fold-in-half booklet.
+- [Add Watermark To PDF](https://tools.nexorallc.co/watermark-pdf/): Stamp a text watermark on every page of a PDF.
+- [Text To PDF Converter](https://tools.nexorallc.co/text-to-pdf/): Turn plain text into a clean, downloadable PDF.
+- [Reorder PDF Pages](https://tools.nexorallc.co/organize-pdf-pages/): Change the order of pages in a PDF.
+- [PDF Page Counter](https://tools.nexorallc.co/pdf-page-counter/): Count the pages in one or many PDFs at once.
+- [Reverse PDF Pages](https://tools.nexorallc.co/reverse-pdf/): Flip the page order of a PDF, last page first.
+- [PDF Metadata Editor](https://tools.nexorallc.co/pdf-metadata-editor/): View and edit a PDF’s title, author, subject and keywords.
+
+### [Text Tools](https://tools.nexorallc.co/text/)
+Count, clean, convert and format any text in one click.
+- [Urdu Keyboard (Phonetic)](https://tools.nexorallc.co/urdu-keyboard/): Type Urdu online with your normal keyboard — phonetic, with an on-screen keyboard.
+- [Word Counter](https://tools.nexorallc.co/word-counter/): Count words, characters, sentences and paragraphs, plus reading time.
+- [Roman Urdu To Urdu Converter](https://tools.nexorallc.co/roman-urdu-to-urdu/): Convert Roman Urdu (English letters) into Urdu script instantly.
+- [Text To Handwriting Converter](https://tools.nexorallc.co/text-to-handwriting/): Turn typed text into realistic handwriting on lined paper — download as images or PDF.
+- [Amount In Words (Lakh / Crore)](https://tools.nexorallc.co/amount-in-words/): Write any amount in words for cheques — Pakistani/Indian (lakh, crore) and international style, English and Urdu.
+- [Urdu Poetry Card Maker](https://tools.nexorallc.co/urdu-poetry-card-maker/): Make beautiful Urdu shayari and poetry images in Nastaliq — ready for WhatsApp and Instagram.
+- [Case Converter](https://tools.nexorallc.co/case-converter/): Convert text to UPPERCASE, lowercase, Title Case, Sentence case and more.
+- [Arabic Keyboard](https://tools.nexorallc.co/arabic-keyboard/): Type Arabic online with the standard Arabic keyboard layout and harakat.
+- [Text Summarizer](https://tools.nexorallc.co/text-summarizer/): Summarize long articles and notes into the key sentences — instantly, privately.
+- [Urdu To Roman Urdu Converter](https://tools.nexorallc.co/urdu-to-roman-urdu/): Convert Urdu script into Roman Urdu (English letters).
+- [Citation Generator (APA, MLA, Harvard)](https://tools.nexorallc.co/citation-generator/): Create correctly formatted citations for websites, books and journal articles.
+- [Character Counter](https://tools.nexorallc.co/character-counter/): Count characters with and without spaces, with social media limits.
+- [Emoji Keyboard & Search](https://tools.nexorallc.co/emoji-keyboard/): Search and copy emojis by name — build a string of emojis in one click.
+- [Text To Speech](https://tools.nexorallc.co/text-to-speech/): Read any text aloud in natural voices — free, in your browser.
+- [Fancy Text Generator](https://tools.nexorallc.co/fancy-text-generator/): Turn text into stylish Unicode fonts for Instagram bios and posts.
+- [Speech To Text (Voice Typing)](https://tools.nexorallc.co/speech-to-text/): Type with your voice — dictate and copy the text.
+- [Sindhi Keyboard](https://tools.nexorallc.co/sindhi-keyboard/): Type Sindhi online with a phonetic keyboard, including all Sindhi letters.
+- [Bold Text Generator](https://tools.nexorallc.co/bold-text-generator/): Turn text into 𝗯𝗼𝗹𝗱 Unicode letters you can paste anywhere.
+- [Readability Score Checker](https://tools.nexorallc.co/readability-score-checker/): Check how easy your writing is to read — Flesch, grade level, Gunning Fog and more.
+- [Remove Duplicate Lines](https://tools.nexorallc.co/remove-duplicate-lines/): Delete repeated lines from a list and keep the unique ones.
+- [Text Encrypt & Decrypt (AES)](https://tools.nexorallc.co/text-encrypt-decrypt/): Lock any message with a password using strong AES-256 encryption.
+- [Lorem Ipsum Generator](https://tools.nexorallc.co/lorem-ipsum-generator/): Generate placeholder text by paragraphs, sentences or words.
+- [Bulk Find & Replace](https://tools.nexorallc.co/bulk-find-and-replace/): Apply many find-and-replace rules to your text at once, with regex support.
+- [Cursive Text Generator](https://tools.nexorallc.co/cursive-text-generator/): Write in 𝓬𝓾𝓻𝓼𝓲𝓿𝓮 script letters for bios and captions.
+- [Sort Lines Alphabetically](https://tools.nexorallc.co/sort-lines/): Sort a list A–Z, Z–A, by length, numerically or randomly.
+- [Remove Extra Spaces](https://tools.nexorallc.co/remove-extra-spaces/): Clean up double spaces, tabs and blank lines.
+- [Find And Replace Text](https://tools.nexorallc.co/find-and-replace/): Find words in text and replace them, with match case and regex options.
+- [Text Compare (Diff Checker)](https://tools.nexorallc.co/text-diff-checker/): Compare two texts and highlight what changed.
+- [CSV To JSON Converter](https://tools.nexorallc.co/csv-to-json/): Convert CSV data into JSON.
+- [Remove Empty Lines](https://tools.nexorallc.co/remove-empty-lines/): Delete blank lines from text in one click.
+- [Comma Separator](https://tools.nexorallc.co/comma-separator/): Turn a column of items into a comma-separated list, and back.
+- [Remove Line Breaks](https://tools.nexorallc.co/remove-line-breaks/): Remove line breaks and join text into paragraphs.
+- [JSON To CSV Converter](https://tools.nexorallc.co/json-to-csv/): Convert a JSON array into CSV for Excel or Google Sheets.
+- [Italic Text Generator](https://tools.nexorallc.co/italic-text-generator/): Write in 𝘪𝘵𝘢𝘭𝘪𝘤 Unicode letters for social media.
+- [Small Text Generator](https://tools.nexorallc.co/small-text-generator/): Convert text to ꜱᴍᴀʟʟ ᴄᴀᴘꜱ Unicode letters.
+- [Strikethrough Text Generator](https://tools.nexorallc.co/strikethrough-text-generator/): Add s̶t̶r̶i̶k̶e̶t̶h̶r̶o̶u̶g̶h̶ to any text.
+- [Shuffle Lines (List Randomizer)](https://tools.nexorallc.co/shuffle-lines/): Randomly shuffle the order of lines in a list.
+- [HTML To Text Converter](https://tools.nexorallc.co/html-to-text/): Strip HTML tags and get clean readable text.
+- [Slug Generator](https://tools.nexorallc.co/text-to-slug/): Turn titles into clean, SEO-friendly URL slugs.
+- [Word Frequency Counter](https://tools.nexorallc.co/word-frequency-counter/): See how often each word appears in your text.
+- [Text To Binary Converter](https://tools.nexorallc.co/text-to-binary/): Convert text to binary code and binary back to text.
+- [Morse Code Translator](https://tools.nexorallc.co/morse-code-translator/): Translate text to Morse code and Morse code to text.
+- [Email Extractor](https://tools.nexorallc.co/extract-emails/): Extract all email addresses from any text.
+- [Hashtag Generator](https://tools.nexorallc.co/text-to-hashtags/): Turn keywords or a caption into hashtags.
+- [Bubble Text Generator](https://tools.nexorallc.co/bubble-text-generator/): Turn letters into ⓑⓤⓑⓑⓛⓔ circles.
+- [Add Line Numbers](https://tools.nexorallc.co/add-line-numbers/): Number every line of your text.
+- [Remove Emojis](https://tools.nexorallc.co/remove-emojis/): Strip all emojis and symbols from text.
+- [Sort Words Alphabetically](https://tools.nexorallc.co/sort-words-alphabetically/): Put the words in your text in A–Z order.
+- [Text Repeater](https://tools.nexorallc.co/text-repeater/): Repeat a word or text many times.
+- [Blank Text Generator](https://tools.nexorallc.co/invisible-character/): Copy invisible blank characters for empty names and messages.
+- [Underline Text Generator](https://tools.nexorallc.co/underline-text-generator/): Add u̲n̲d̲e̲r̲l̲i̲n̲e̲s̲ to text you can paste anywhere.
+- [Vowel And Consonant Counter](https://tools.nexorallc.co/vowel-counter/): Count vowels, consonants and letters in text.
+- [NATO Phonetic Alphabet Translator](https://tools.nexorallc.co/nato-phonetic-alphabet/): Spell out text with Alfa, Bravo, Charlie…
+- [Glitch Text Generator](https://tools.nexorallc.co/glitch-text-generator/): Create creepy Z̴a̷l̸g̶o̵ glitch text.
+- [Reverse Text](https://tools.nexorallc.co/reverse-text/): Reverse letters, words or lines in your text.
+- [Line Counter & Line Number Remover](https://tools.nexorallc.co/line-counter/): Count lines, number every line of text, or remove existing line numbers.
+- [Upside Down Text Generator](https://tools.nexorallc.co/upside-down-text/): Flip your text upside down.
+- [Remove Punctuation](https://tools.nexorallc.co/remove-punctuation/): Strip punctuation marks from text.
+- [URL Extractor](https://tools.nexorallc.co/extract-urls/): Pull every link (URL) out of text or HTML.
+- [Extract Numbers From Text](https://tools.nexorallc.co/extract-numbers/): Pull every number out of text, with the total.
+- [Add Prefix And Suffix To Lines](https://tools.nexorallc.co/add-prefix-suffix/): Add text to the start or end of every line.
+- [Reverse Word Order](https://tools.nexorallc.co/reverse-words/): Reverse the order of words in a sentence.
+- [Remove Numbers From Text](https://tools.nexorallc.co/remove-numbers/): Delete all digits from text.
+- [Acronym Generator](https://tools.nexorallc.co/acronym-generator/): Make an acronym from the first letters of words.
+- [Word Scrambler](https://tools.nexorallc.co/word-scrambler/): Jumble the letters inside each word.
+- [Word Wrap Text](https://tools.nexorallc.co/word-wrap/): Wrap text at a set line length.
+- [ROT13 And Caesar Cipher](https://tools.nexorallc.co/rot13/): Encode or decode text with ROT13 or any Caesar shift.
+- [Palindrome Checker](https://tools.nexorallc.co/palindrome-checker/): Check if a word or sentence reads the same backwards.
+
+## Image & Video
+Photo, video and audio editing in your browser.
+
+### [Image Tools](https://tools.nexorallc.co/image/)
+Resize, compress, crop and convert images in your browser.
+- [Background Remover (AI)](https://tools.nexorallc.co/background-remover/): Remove the background from any photo with AI — free, HD, no watermark.
+- [Image To Text (OCR)](https://tools.nexorallc.co/image-to-text/): Extract text from photos, screenshots and scanned documents.
+- [Image Compressor](https://tools.nexorallc.co/image-compressor/): Shrink JPG, PNG and WebP file sizes while keeping good quality.
+- [Image Resizer](https://tools.nexorallc.co/image-resizer/): Resize images to exact pixels or a percentage, keeping the aspect ratio.
+- [Compress Image To Exact KB](https://tools.nexorallc.co/compress-image-to-kb/): Reduce a photo to an exact size like 20 KB, 50 KB or 100 KB for online forms.
+- [Open Graph Image Maker (Social Share Image)](https://tools.nexorallc.co/og-image-maker/): Design 1200×630 social share images for links on Facebook, LinkedIn, X and WhatsApp.
+- [QR Code Scanner](https://tools.nexorallc.co/qr-code-scanner/): Scan QR codes with your camera or from an image.
+- [AVIF Converter (JPG / PNG ↔ AVIF)](https://tools.nexorallc.co/avif-converter/): Convert images to the modern AVIF format for smaller files — or convert AVIF back to JPG/PNG.
+- [Social Media Image Resizer](https://tools.nexorallc.co/social-media-image-resizer/): Resize any photo for Instagram, Facebook, YouTube, TikTok, LinkedIn and WhatsApp.
+- [Background Changer (AI)](https://tools.nexorallc.co/background-changer/): Replace a photo’s background with a colour, gradient, blur or your own image.
+- [Image Converter](https://tools.nexorallc.co/image-converter/): Convert images between JPG, PNG and WebP.
+- [PNG To JPG Converter](https://tools.nexorallc.co/png-to-jpg/): Convert PNG images to JPG in your browser — free, fast and private.
+- [Crop Image](https://tools.nexorallc.co/crop-image/): Crop images to any aspect ratio — square, 16:9, 4:5 and more.
+- [HEIC To JPG Converter](https://tools.nexorallc.co/heic-to-jpg/): Convert iPhone HEIC photos to JPG or PNG.
+- [Photo To Sketch & Cartoon](https://tools.nexorallc.co/photo-to-sketch/): Turn a photo into a pencil sketch, colour sketch or cartoon.
+- [Profile Picture Maker](https://tools.nexorallc.co/profile-picture-maker/): Make a polished circular profile photo with a coloured background and ring — AI cut-out.
+- [JPG To PNG Converter](https://tools.nexorallc.co/jpg-to-png/): Convert JPG images to PNG in your browser — free, fast and private.
+- [Brightness & Contrast Editor](https://tools.nexorallc.co/photo-adjustments-editor/): Adjust brightness, contrast, saturation, warmth and more on any photo.
+- [Merge Images](https://tools.nexorallc.co/merge-images/): Join two or more images side by side or on top of each other.
+- [Image Annotator](https://tools.nexorallc.co/image-annotator/): Add arrows, boxes, text, highlights and blur to screenshots and photos.
+- [Passport Size Photo Maker](https://tools.nexorallc.co/passport-photo-maker/): Make passport and ID photos and print several on one sheet.
+- [Photo Collage Maker](https://tools.nexorallc.co/photo-collage-maker/): Combine 2–9 photos into a beautiful grid collage.
+- [GIF Maker](https://tools.nexorallc.co/gif-maker/): Make an animated GIF from photos — set speed, size and loop.
+- [Signature Cleaner (Transparent PNG)](https://tools.nexorallc.co/signature-cleaner/): Turn a photo of your signature into a clean, transparent PNG.
+- [Image To SVG (Vectorize)](https://tools.nexorallc.co/image-to-svg/): Convert PNG or JPG logos and drawings into scalable SVG vectors.
+- [Blur Background (Portrait Effect)](https://tools.nexorallc.co/blur-background/): Blur the background of a photo like a DSLR portrait — AI keeps the subject sharp.
+- [WebP To PNG Converter](https://tools.nexorallc.co/webp-to-png/): Convert WebP images to PNG in your browser — free, fast and private.
+- [WebP To JPG Converter](https://tools.nexorallc.co/webp-to-jpg/): Convert WebP images to JPG in your browser — free, fast and private.
+- [Flip Image (Mirror)](https://tools.nexorallc.co/flip-image/): Flip a photo horizontally or vertically — mirror selfies and text.
+- [Device Mockup Generator](https://tools.nexorallc.co/device-mockup-generator/): Put your screenshot inside a phone or laptop mockup for marketing.
+- [Blur & Sharpen Image](https://tools.nexorallc.co/blur-sharpen-image/): Blur or sharpen a photo — soften backgrounds or make details crisp.
+- [EXIF Viewer & Remover](https://tools.nexorallc.co/exif-viewer-remover/): See hidden photo data (camera, date, GPS location) and remove it before sharing.
+- [Rotate And Flip Image](https://tools.nexorallc.co/rotate-image/): Rotate images by 90° or any angle, and flip them.
+- [Photo Editor (Brightness, Contrast, Filters)](https://tools.nexorallc.co/photo-filter-editor/): Adjust brightness, contrast, saturation and add filters to photos.
+- [Replace Image Color](https://tools.nexorallc.co/replace-image-color/): Change one colour in an image to another — or make it transparent.
+- [Polaroid & Photo Frames](https://tools.nexorallc.co/photo-frames/): Add a Polaroid, film, white border or gradient frame to your photo.
+- [Image Splitter (Grid)](https://tools.nexorallc.co/image-splitter/): Cut an image into equal rows and columns and download every piece.
+- [Code To Image](https://tools.nexorallc.co/code-to-image/): Turn code snippets into beautiful images for social media and docs.
+- [Pixel Art Maker](https://tools.nexorallc.co/pixel-art-maker/): Draw pixel art on a grid or turn any photo into pixel art.
+- [Add Watermark To Image](https://tools.nexorallc.co/add-watermark-to-image/): Add a text watermark to protect your photos.
+- [Image Color Picker](https://tools.nexorallc.co/color-picker-from-image/): Pick any colour from an image and get its HEX and RGB code.
+- [Black And White Image Converter](https://tools.nexorallc.co/black-and-white-image/): Turn any photo black and white (grayscale) instantly.
+- [Add Text To Image](https://tools.nexorallc.co/add-text-to-image/): Write captions or titles on a photo and download it.
+- [PNG To WebP Converter](https://tools.nexorallc.co/png-to-webp/): Convert PNG images to WebP in your browser — free, fast and private.
+- [JPG To WebP Converter](https://tools.nexorallc.co/jpg-to-webp/): Convert JPG images to WebP in your browser — free, fast and private.
+- [Favicon Generator](https://tools.nexorallc.co/favicon-generator/): Create favicon and app icon PNGs in every size from one image.
+- [Circle Crop Image](https://tools.nexorallc.co/circle-crop-image/): Crop a photo into a circle for profile pictures.
+- [Meme Generator](https://tools.nexorallc.co/meme-generator/): Add top and bottom captions to any image to make a meme.
+- [GIF Frame Extractor](https://tools.nexorallc.co/gif-frame-extractor/): Split an animated GIF into individual frames (PNG).
+- [Image To Base64](https://tools.nexorallc.co/image-to-base64/): Convert an image to a Base64 data URI for HTML and CSS.
+- [Pixelate And Blur Image](https://tools.nexorallc.co/pixelate-image/): Pixelate or blur a photo — great for hiding faces and number plates.
+- [Add Border To Image](https://tools.nexorallc.co/add-border-to-image/): Add a coloured frame or padding around any image.
+- [SVG To PNG Converter](https://tools.nexorallc.co/svg-to-png/): Convert SVG vector graphics to PNG at any size.
+- [Image Size And Dimensions Checker](https://tools.nexorallc.co/image-dimensions-checker/): See the width, height, file size and type of any image.
+- [Round Image Corners](https://tools.nexorallc.co/round-corners-image/): Give any image rounded corners with a transparent background.
+- [Invert Image Colours](https://tools.nexorallc.co/invert-image-colors/): Create a negative of any image by inverting its colours.
+
+### [Audio & Video Tools](https://tools.nexorallc.co/media/)
+Convert, compress, trim and record video and audio right in your browser.
+- [WhatsApp Sticker Maker](https://tools.nexorallc.co/whatsapp-sticker-maker/): Turn photos into cut-out stickers with a white border and text — 512×512 WebP, ready for WhatsApp.
+- [Slideshow Video Maker](https://tools.nexorallc.co/slideshow-video-maker/): Turn photos and music into a smooth slideshow video with transitions and zoom effects.
+- [Video Compressor](https://tools.nexorallc.co/compress-video/): Make videos smaller for WhatsApp, email and uploads.
+- [Video Background Blur & Replace](https://tools.nexorallc.co/video-background-changer/): Blur or replace the background of your webcam or a video — no green screen needed.
+- [Multi-Track Audio Editor (Podcast Studio)](https://tools.nexorallc.co/multitrack-audio-editor/): Mix voice, music and effects on multiple tracks — trim, move, fade and export a WAV.
+- [Video To MP3 Converter](https://tools.nexorallc.co/video-to-mp3/): Extract the audio from any video as an MP3 file.
+- [BPM & Music Key Detector](https://tools.nexorallc.co/bpm-key-detector/): Find the tempo (BPM) and musical key of any song — or tap along to measure BPM.
+- [Screen Recorder](https://tools.nexorallc.co/screen-recorder/): Record your screen, a window or a tab — with mic audio — free, no watermark.
+- [Audio Cutter & Ringtone Maker](https://tools.nexorallc.co/audio-cutter/): Cut any part of a song or recording — with fade in/out — and save as MP3 or ringtone.
+- [Voice Changer](https://tools.nexorallc.co/voice-changer/): Change your voice with effects — chipmunk, deep, robot, echo, radio and more.
+- [WhatsApp Status Video Splitter](https://tools.nexorallc.co/whatsapp-status-splitter/): Cut a long video into 30-second parts for WhatsApp, Instagram and Facebook stories.
+- [Merge Videos](https://tools.nexorallc.co/merge-videos/): Join several video clips into one MP4 — in any order.
+- [Add Music To Video](https://tools.nexorallc.co/add-music-to-video/): Put background music on a video, keep or mute the original sound.
+- [Add Text & Watermark To Video](https://tools.nexorallc.co/add-text-watermark-to-video/): Put a title, caption or logo watermark on a video.
+- [Crop Video (9:16, 1:1, 16:9)](https://tools.nexorallc.co/crop-video/): Crop a video to vertical for Reels/Shorts, square or widescreen.
+- [Audio Noise Remover](https://tools.nexorallc.co/audio-noise-remover/): Reduce background hiss, hum and noise from voice recordings and videos.
+- [Video To GIF Converter](https://tools.nexorallc.co/video-to-gif/): Turn a video clip into an animated GIF.
+- [Volume Booster](https://tools.nexorallc.co/volume-booster/): Make quiet audio or video louder — or normalise it to a standard level.
+- [Video Converter](https://tools.nexorallc.co/video-converter/): Convert MOV, MKV, AVI and WebM videos to MP4 (or WebM).
+- [Voice Recorder](https://tools.nexorallc.co/voice-recorder/): Record audio from your microphone and download it.
+- [Video Trimmer (Cut Video)](https://tools.nexorallc.co/trim-video/): Cut a part out of a video without losing quality.
+- [Audio Converter](https://tools.nexorallc.co/audio-converter/): Convert audio between MP3, WAV, M4A, OGG and more.
+- [Merge Audio Files](https://tools.nexorallc.co/merge-audio/): Join MP3, WAV and other audio files into one track, with crossfade.
+- [Audio Speed & Pitch Changer](https://tools.nexorallc.co/audio-speed-pitch-changer/): Speed up or slow down audio without chipmunk voice — or change the pitch.
+- [Audiogram Maker (Waveform Video)](https://tools.nexorallc.co/audiogram-maker/): Turn audio into a shareable video with an animated waveform, title and image.
+- [Video Resolution Changer](https://tools.nexorallc.co/video-resolution-changer/): Change video resolution to 1080p, 720p, 480p or 4K.
+- [Remove Audio From Video (Mute Video)](https://tools.nexorallc.co/mute-video/): Remove the sound from any video without re-encoding.
+- [Video To Frames (Images)](https://tools.nexorallc.co/video-to-frames/): Extract frames from a video as JPG images — every second or every frame.
+- [Reverse Video](https://tools.nexorallc.co/reverse-video/): Play any short clip backwards — with reversed audio too.
+- [Video Speed Changer](https://tools.nexorallc.co/change-video-speed/): Speed up or slow down any video (with matching audio).
+- [Rotate And Flip Video](https://tools.nexorallc.co/rotate-video/): Rotate a sideways video or flip it horizontally.
+- [Loop Video](https://tools.nexorallc.co/loop-video/): Repeat a video several times to make a longer clip.
+- [Subtitle Converter And Shifter (SRT / VTT)](https://tools.nexorallc.co/subtitle-converter/): Convert SRT ↔ VTT and shift subtitle timing to fix sync.
+
+## Creators
+Grow on YouTube, Instagram, TikTok and LinkedIn.
+
+### [YouTube Creator Tools](https://tools.nexorallc.co/youtube/)
+Tag extractor, money calculator, video data, thumbnails, titles and more for creators.
+- [YouTube Tag Extractor](https://tools.nexorallc.co/youtube-tag-extractor/): See the hidden tags of any YouTube video and copy them in one click.
+- [YouTube Money Calculator](https://tools.nexorallc.co/youtube-money-calculator/): Estimate how much a YouTube channel earns from ads by views, niche and country.
+- [YouTube Thumbnail Maker](https://tools.nexorallc.co/youtube-thumbnail-maker/): Design a bold 1280×720 YouTube thumbnail with text, photo and colours.
+- [YouTube Thumbnail Downloader](https://tools.nexorallc.co/youtube-thumbnail-downloader/): Get the HD thumbnail image of any YouTube video or Short.
+- [YouTube Video Data Viewer](https://tools.nexorallc.co/youtube-video-data-viewer/): See any video’s full public data: upload date, views, duration, category and more.
+- [YouTube Tag Generator](https://tools.nexorallc.co/youtube-tag-generator/): Generate SEO tags for your video from a topic or title.
+- [YouTube Description Generator](https://tools.nexorallc.co/youtube-description-generator/): Write an SEO-friendly YouTube description with timestamps, links and hashtags.
+- [YouTube Video Ideas Generator](https://tools.nexorallc.co/youtube-video-ideas-generator/): Get 30 proven video ideas and titles for any niche.
+- [YouTube Banner Maker](https://tools.nexorallc.co/youtube-banner-maker/): Create a 2560×1440 YouTube channel banner with the safe area shown.
+- [YouTube Shorts Money Calculator](https://tools.nexorallc.co/youtube-shorts-money-calculator/): Estimate earnings from YouTube Shorts views.
+- [YouTube Title Analyzer](https://tools.nexorallc.co/youtube-title-analyzer/): Score your video title for length, power words, numbers and click appeal.
+- [Sponsorship Rate Calculator](https://tools.nexorallc.co/sponsorship-rate-calculator/): Work out what to charge brands for a sponsored video, Short or Reel.
+- [YouTube Monetization Progress Calculator](https://tools.nexorallc.co/youtube-monetization-checker/): Track progress to the YouTube Partner Program (1,000 subs + 4,000 hours or 10M Shorts views).
+- [YouTube Hook & Script Builder](https://tools.nexorallc.co/youtube-hook-script-builder/): Write a strong hook and a full video script outline in minutes.
+- [YouTube Channel ID Finder](https://tools.nexorallc.co/youtube-channel-id-finder/): Find the channel ID, subscribers and details of any YouTube channel.
+- [YouTube Hashtag Generator](https://tools.nexorallc.co/youtube-hashtag-generator/): Create hashtags for YouTube videos and Shorts.
+- [YouTube Thumbnail Preview](https://tools.nexorallc.co/youtube-thumbnail-preview/): See how your thumbnail and title look on YouTube home, search and mobile.
+- [YouTube Channel Logo Maker](https://tools.nexorallc.co/youtube-channel-logo-maker/): Make a round profile picture / channel logo (800×800) with text, photo or icon.
+- [Shorts & Reels Safe Zone Checker](https://tools.nexorallc.co/youtube-shorts-safe-zone-checker/): Check that text in your Shorts, Reels or TikToks isn’t hidden behind buttons.
+- [YouTube Subscribe Link Generator](https://tools.nexorallc.co/youtube-subscribe-link-generator/): Create a link that opens your channel with the Subscribe pop-up.
+- [YouTube Watch Time Calculator](https://tools.nexorallc.co/youtube-watch-time-calculator/): Turn views and average view duration into watch hours.
+- [YouTube Playlist Length Calculator](https://tools.nexorallc.co/youtube-playlist-length-calculator/): Add up video durations and see watch time at 1.25×, 1.5×, 1.75× and 2×.
+- [YouTube Timestamp Link Generator](https://tools.nexorallc.co/youtube-timestamp-link/): Make a YouTube link that starts at an exact time, and format chapters.
+- [YouTube Channel Name Generator](https://tools.nexorallc.co/youtube-channel-name-generator/): Get catchy YouTube channel name ideas for your niche.
+- [YouTube Embed Code Generator](https://tools.nexorallc.co/youtube-embed-code-generator/): Create responsive embed code with autoplay, mute, loop and start time.
+
+### [Social Media Tools](https://tools.nexorallc.co/social/)
+Instagram, TikTok, LinkedIn and X tools: captions, bios, grid splitters, engagement and more.
+- [Instagram Engagement Rate Calculator](https://tools.nexorallc.co/instagram-engagement-rate-calculator/): Calculate engagement rate for Instagram, TikTok or Facebook posts.
+- [Instagram Caption Generator](https://tools.nexorallc.co/instagram-caption-generator/): Get catchy captions for any post, in English or Roman Urdu.
+- [Instagram Bio Generator](https://tools.nexorallc.co/instagram-bio-generator/): Create a stylish Instagram bio with emojis, line breaks and a call to action.
+- [Giveaway Winner Picker](https://tools.nexorallc.co/giveaway-winner-picker/): Pick fair random winners from a list of comments or names — with a reveal animation.
+- [Instagram Line Break Formatter](https://tools.nexorallc.co/instagram-line-break-formatter/): Keep the blank lines and spacing in your Instagram captions.
+- [Instagram Grid Splitter](https://tools.nexorallc.co/instagram-grid-splitter/): Split one image into a 3×1, 3×2 or 3×3 grid for your Instagram profile.
+- [Quote Post Maker](https://tools.nexorallc.co/quote-post-maker/): Turn any quote into a beautiful Instagram post or WhatsApp status image.
+- [TikTok Money Calculator](https://tools.nexorallc.co/tiktok-money-calculator/): Estimate TikTok earnings from the Creator Rewards Program and brand deals.
+- [Reel Cover Maker](https://tools.nexorallc.co/reel-cover-maker/): Design 1080×1920 Reel, Shorts and TikTok covers that also look good in the profile grid.
+- [TikTok Hashtag & Caption Generator](https://tools.nexorallc.co/tiktok-hashtag-caption-generator/): Get trending-style hashtags and short captions for TikTok.
+- [LinkedIn Post Formatter](https://tools.nexorallc.co/linkedin-post-formatter/): Add bold, italic, bullets and spacing to LinkedIn posts — with a “see more” preview.
+- [Link In Bio Page Builder](https://tools.nexorallc.co/link-in-bio-builder/): Build a free link-in-bio page (like Linktree) and download it as a single HTML file.
+- [Content Calendar Planner](https://tools.nexorallc.co/content-calendar-planner/): Plan your posts for the month across platforms — saved on your device.
+- [Instagram Carousel Splitter (Panorama)](https://tools.nexorallc.co/instagram-carousel-splitter/): Cut a wide photo into seamless carousel slides for Instagram.
+- [LinkedIn Headline Generator](https://tools.nexorallc.co/linkedin-headline-generator/): Write a LinkedIn headline that gets you found by recruiters and clients.
+- [X (Twitter) Thread Splitter](https://tools.nexorallc.co/twitter-thread-splitter/): Split long text into numbered posts that fit X’s character limit.
+- [Hashtag Counter & Analyzer](https://tools.nexorallc.co/hashtag-counter-analyzer/): Count, clean and check the hashtags in any caption.
+
+## Calculators
+Maths, money, health, dates and unit conversions.
+
+### [Math Calculators](https://tools.nexorallc.co/calc/)
+Percentages, fractions, averages, equations and everyday maths.
+- [Percentage Calculator](https://tools.nexorallc.co/percentage-calculator/): Find X% of a number, what percent one number is of another, and percentage change.
+- [Discount Calculator](https://tools.nexorallc.co/discount-calculator/): See the sale price and how much you save after a percentage discount.
+- [Scientific Calculator](https://tools.nexorallc.co/scientific-calculator/): Type any expression with sin, cos, log, powers, roots and brackets.
+- [Marks Percentage Calculator](https://tools.nexorallc.co/marks-percentage-calculator/): Turn obtained marks into a percentage and grade.
+- [Average Calculator](https://tools.nexorallc.co/average-calculator/): Find the mean, median, mode, range and sum of a list of numbers.
+- [Mean Median Mode Calculator](https://tools.nexorallc.co/mean-median-mode-calculator/): Find the mean, median, mode and range of any list of numbers.
+- [Percentage Increase Calculator](https://tools.nexorallc.co/percentage-increase-calculator/): Work out the percentage increase or decrease between two values.
+- [GPA Calculator](https://tools.nexorallc.co/gpa-calculator/): Calculate your GPA on a 4.0 scale from grades and credit hours.
+- [Fraction Calculator](https://tools.nexorallc.co/fraction-calculator/): Add, subtract, multiply and divide fractions and see the simplified answer.
+- [Grade Calculator](https://tools.nexorallc.co/grade-calculator/): Turn marks into a percentage and letter grade.
+- [Number To Words Converter](https://tools.nexorallc.co/number-to-words/): Write any number in words — for cheques, invoices and forms.
+- [CGPA To Percentage Calculator](https://tools.nexorallc.co/cgpa-to-percentage-calculator/): Convert CGPA to percentage on 4.0, 5.0 or 10.0 scales.
+- [Random Number Generator](https://tools.nexorallc.co/random-number-generator/): Pick random numbers between any two values, with or without repeats.
+- [Square Root Calculator](https://tools.nexorallc.co/square-root-calculator/): Find the square root, cube root or any nth root of a number.
+- [Area Calculator](https://tools.nexorallc.co/area-calculator/): Find the area of a rectangle, circle, triangle, trapezoid or square.
+- [Triangle Calculator](https://tools.nexorallc.co/triangle-calculator/): Find the area, perimeter and angles of a triangle from its three sides.
+- [Multiplication Table Generator](https://tools.nexorallc.co/multiplication-table-generator/): Print the times table of any number, up to any limit.
+- [Sum Calculator](https://tools.nexorallc.co/sum-calculator/): Add up a list of numbers instantly — paste a column from Excel.
+- [Quadratic Equation Solver](https://tools.nexorallc.co/quadratic-equation-solver/): Solve ax² + bx + c = 0 with real or complex roots.
+- [Binary, Decimal And Hex Converter](https://tools.nexorallc.co/binary-converter/): Convert numbers between binary, decimal, hexadecimal and octal.
+- [Cube Root Calculator](https://tools.nexorallc.co/cube-root-calculator/): Find the cube root or any nth root of a number.
+- [Permutation And Combination Calculator](https://tools.nexorallc.co/permutation-combination-calculator/): Calculate nPr and nCr — arrangements and selections.
+- [Slope Calculator](https://tools.nexorallc.co/slope-calculator/): Find the slope, angle and equation of a line through two points.
+- [Circle Calculator](https://tools.nexorallc.co/circle-calculator/): Find a circle’s area, circumference and diameter from any one value.
+- [Fraction To Decimal Converter](https://tools.nexorallc.co/fraction-to-decimal/): Convert any fraction or mixed number to a decimal and percentage.
+- [Aspect Ratio Calculator](https://tools.nexorallc.co/aspect-ratio-calculator/): Find the aspect ratio of any size, or resize while keeping the ratio.
+- [Ratio Calculator](https://tools.nexorallc.co/ratio-calculator/): Solve A : B = C : ? and simplify ratios.
+- [LCM And GCD Calculator](https://tools.nexorallc.co/lcm-gcd-calculator/): Find the least common multiple and greatest common divisor of numbers.
+- [Standard Deviation Calculator](https://tools.nexorallc.co/standard-deviation-calculator/): Find standard deviation and variance for a sample or population.
+- [Roman Numeral Converter](https://tools.nexorallc.co/roman-numeral-converter/): Convert numbers to Roman numerals and back.
+- [Volume Calculator](https://tools.nexorallc.co/volume-calculator/): Find the volume of a cube, box, cylinder, sphere or cone.
+- [Scientific Notation Converter](https://tools.nexorallc.co/scientific-notation-converter/): Convert numbers to and from scientific and engineering notation.
+- [Exponent Calculator](https://tools.nexorallc.co/exponent-calculator/): Raise any number to any power, including negative and decimal exponents.
+- [Prime Number Checker](https://tools.nexorallc.co/prime-number-checker/): Check if a number is prime and see its prime factors.
+- [Decimal To Fraction Converter](https://tools.nexorallc.co/decimal-to-fraction/): Convert any decimal into a simplified fraction.
+- [Pythagorean Theorem Calculator](https://tools.nexorallc.co/pythagorean-theorem-calculator/): Find the missing side of a right triangle.
+- [Weighted Average Calculator](https://tools.nexorallc.co/weighted-average-calculator/): Calculate a weighted average from values and their weights.
+- [Percent Error Calculator](https://tools.nexorallc.co/percent-error-calculator/): Work out the percentage error between a measured and a true value.
+- [Modulo Calculator](https://tools.nexorallc.co/modulo-calculator/): Find the remainder (mod) when one number is divided by another.
+- [Arithmetic Sequence Calculator](https://tools.nexorallc.co/arithmetic-sequence-calculator/): Find the nth term and the sum of an arithmetic sequence.
+- [Z-Score Calculator](https://tools.nexorallc.co/z-score-calculator/): Find the z-score and percentile of a value.
+- [Percentage To Fraction Converter](https://tools.nexorallc.co/percentage-to-fraction/): Convert a percentage to a simplified fraction and decimal.
+- [Rounding Calculator](https://tools.nexorallc.co/rounding-calculator/): Round numbers to decimal places, significant figures or the nearest 10, 100 or 1000.
+- [Probability Calculator](https://tools.nexorallc.co/probability-calculator/): Find the probability of A and B, A or B, and not A for independent events.
+- [Factorial Calculator](https://tools.nexorallc.co/factorial-calculator/): Calculate n! exactly, plus permutations and combinations.
+- [Division Calculator With Remainder](https://tools.nexorallc.co/long-division-calculator/): Divide two numbers and get the quotient, remainder and decimal answer.
+- [Logarithm Calculator](https://tools.nexorallc.co/log-calculator/): Calculate logarithms in any base, including log10 and natural log.
+- [Geometric Sequence Calculator](https://tools.nexorallc.co/geometric-sequence-calculator/): Find the nth term and sum of a geometric sequence.
+- [Even Or Odd Checker](https://tools.nexorallc.co/even-odd-checker/): Check whether a number is even or odd, with its divisors.
+
+### [Finance Calculators](https://tools.nexorallc.co/finance/)
+Loans, interest, savings, salary, tax and business numbers.
+- [Pakistan Salary Tax Calculator](https://tools.nexorallc.co/pakistan-salary-tax-calculator/): Income tax on salary in Pakistan for tax year 2027 (July 2026 – June 2027).
+- [Loan EMI Calculator](https://tools.nexorallc.co/loan-emi-calculator/): Work out your monthly loan instalment, total interest and total payment.
+- [Expense Tracker](https://tools.nexorallc.co/expense-tracker/): Track daily spending by category with monthly totals and a chart — saved on your device.
+- [Compound Interest Calculator](https://tools.nexorallc.co/compound-interest-calculator/): See how savings grow with compound interest and monthly deposits.
+- [Loan Comparison Calculator](https://tools.nexorallc.co/loan-comparison-calculator/): Compare up to three loans side by side: monthly payment, total interest and total cost.
+- [Take-Home Salary Breakdown](https://tools.nexorallc.co/take-home-salary-calculator/): See your in-hand salary after tax, provident fund and other deductions (Pakistan slabs built in).
+- [Installment (Qist) Calculator](https://tools.nexorallc.co/installment-calculator/): Work out monthly instalments for phones, bikes, cars and appliances on easy installments.
+- [50/30/20 Budget Planner](https://tools.nexorallc.co/budget-planner-50-30-20/): Split your income into needs, wants and savings with the 50/30/20 rule.
+- [Mortgage Calculator](https://tools.nexorallc.co/mortgage-calculator/): Estimate monthly home loan payments with down payment, tax and insurance.
+- [Profit Margin Calculator](https://tools.nexorallc.co/profit-margin-calculator/): Find profit, margin and markup from cost and selling price.
+- [Zakat Calculator](https://tools.nexorallc.co/zakat-calculator/): Work out your zakat on cash, gold, silver and business goods.
+- [Gold Price Calculator](https://tools.nexorallc.co/gold-price-calculator/): Work out the price of gold by tola, gram and karat from today’s rate.
+- [Debt Snowball & Avalanche Planner](https://tools.nexorallc.co/debt-payoff-planner/): Plan how to clear all your debts fastest — snowball vs avalanche, month by month.
+- [Car Lease Calculator](https://tools.nexorallc.co/car-lease-calculator/): Estimate the monthly payment on a car lease or bank car financing.
+- [Car Loan Calculator](https://tools.nexorallc.co/car-loan-calculator/): Find the monthly payment on a car loan or bank auto financing.
+- [Sales Tax Calculator](https://tools.nexorallc.co/sales-tax-calculator/): Add or remove sales tax (GST) from a price.
+- [Gratuity & Provident Fund Calculator](https://tools.nexorallc.co/gratuity-provident-fund-calculator/): Estimate gratuity and provident fund at the end of your job.
+- [Rent Vs Buy Calculator](https://tools.nexorallc.co/rent-vs-buy-calculator/): Compare the true cost of renting versus buying a home over the years.
+- [Credit Card Interest Calculator](https://tools.nexorallc.co/credit-card-interest-calculator/): See how much interest your credit card charges and how long minimum payments take.
+- [SIP Calculator](https://tools.nexorallc.co/sip-calculator/): Estimate the future value of a monthly investment plan (SIP).
+- [Tip Calculator](https://tools.nexorallc.co/tip-calculator/): Work out the tip and split the bill between friends.
+- [Electricity Cost Calculator](https://tools.nexorallc.co/electricity-bill-calculator/): Estimate electricity cost from appliance wattage and hours of use.
+- [Fixed Deposit Calculator](https://tools.nexorallc.co/fixed-deposit-calculator/): See the maturity value and interest on a fixed deposit or term deposit.
+- [Committee (BC) Calculator](https://tools.nexorallc.co/committee-calculator/): Plan a rotating savings committee (BC / bisi): payout, months and your turn.
+- [Salary Increment Calculator](https://tools.nexorallc.co/salary-increment-calculator/): See your new salary after a raise, or the raise percentage.
+- [Lump Sum Investment Calculator](https://tools.nexorallc.co/lump-sum-investment-calculator/): See what a one-time investment grows to, with inflation and tax.
+- [52-Week Savings Challenge](https://tools.nexorallc.co/52-week-savings-challenge/): Save a little more each week for a year — tick off each week as you go.
+- [ROI Calculator](https://tools.nexorallc.co/roi-calculator/): Calculate return on investment and annualised return.
+- [Salary To Hourly Calculator](https://tools.nexorallc.co/salary-to-hourly-calculator/): Convert a monthly or yearly salary to an hourly, daily and weekly rate.
+- [Fuel Cost Calculator](https://tools.nexorallc.co/fuel-cost-calculator/): Calculate the fuel cost of a trip.
+- [Retirement Savings Calculator](https://tools.nexorallc.co/retirement-calculator/): See how much your savings could grow by the time you retire.
+- [Markup Calculator](https://tools.nexorallc.co/markup-calculator/): Find selling price and profit from cost and markup percentage.
+- [Stock Average Price Calculator](https://tools.nexorallc.co/stock-average-calculator/): Find your average buying price across several purchases.
+- [Double Discount Calculator](https://tools.nexorallc.co/discount-stack-calculator/): Calculate the final price after two or more stacked discounts.
+- [Forex Pip Calculator](https://tools.nexorallc.co/forex-pip-calculator/): Find the value of a pip and your profit or loss for any lot size.
+- [Position Size Calculator](https://tools.nexorallc.co/position-size-calculator/): Work out how big a trade can be for the risk you choose.
+- [Crypto DCA Calculator](https://tools.nexorallc.co/crypto-dca-calculator/): See your average buy price and profit when you invest a fixed amount regularly.
+- [Simple Interest Calculator](https://tools.nexorallc.co/simple-interest-calculator/): Calculate simple interest and the total amount on a principal.
+- [Savings Goal Calculator](https://tools.nexorallc.co/savings-goal-calculator/): Find how much to save each month to reach a goal.
+- [50/30/20 Budget Calculator](https://tools.nexorallc.co/budget-calculator/): Split your income into needs, wants and savings with the 50/30/20 rule.
+- [Cash Counter (Pakistani Rupees)](https://tools.nexorallc.co/cash-denomination-counter/): Count cash quickly by Pakistani note and coin denominations.
+- [Crypto Profit Calculator](https://tools.nexorallc.co/crypto-profit-calculator/): Calculate profit or loss on a crypto trade, including fees.
+- [Freelance Hourly Rate Calculator](https://tools.nexorallc.co/freelance-rate-calculator/): Work out the hourly rate you need to charge as a freelancer.
+- [Leverage & Liquidation Calculator](https://tools.nexorallc.co/leverage-liquidation-calculator/): Estimate your liquidation price and profit for leveraged long or short trades.
+- [CAGR Calculator](https://tools.nexorallc.co/cagr-calculator/): Find the compound annual growth rate between two values.
+- [Selling Price Calculator](https://tools.nexorallc.co/selling-price-calculator/): Find the price to charge for a target profit margin or markup.
+- [Break-Even Calculator](https://tools.nexorallc.co/break-even-calculator/): Find how many units you must sell to cover your costs.
+- [VAT Calculator](https://tools.nexorallc.co/vat-calculator/): Add or subtract VAT at any rate.
+- [Hourly To Salary Calculator](https://tools.nexorallc.co/hourly-to-salary-calculator/): Turn an hourly rate into weekly, monthly and yearly pay.
+- [Split Bill Calculator](https://tools.nexorallc.co/split-bill-calculator/): Split a shared bill fairly, including unequal shares.
+- [Inflation Calculator](https://tools.nexorallc.co/inflation-calculator/): See how inflation changes the value of money over time.
+- [Price Per Unit Calculator](https://tools.nexorallc.co/unit-price-calculator/): Compare two products to find which is better value.
+- [Net Worth Calculator](https://tools.nexorallc.co/net-worth-calculator/): Add up what you own and owe to find your net worth.
+- [Payback Period Calculator](https://tools.nexorallc.co/payback-period-calculator/): How long until an investment pays for itself?
+- [Loan Affordability Calculator](https://tools.nexorallc.co/loan-affordability-calculator/): Find the biggest loan you can afford from your monthly budget.
+- [Overtime Pay Calculator](https://tools.nexorallc.co/overtime-calculator/): Calculate overtime pay at time-and-a-half or double time.
+- [Credit Card Payoff Calculator](https://tools.nexorallc.co/credit-card-payoff-calculator/): See how long it takes to clear a credit card balance.
+- [Commission Calculator](https://tools.nexorallc.co/commission-calculator/): Calculate sales commission from a sale amount and rate.
+- [Stock Profit Calculator](https://tools.nexorallc.co/stock-profit-calculator/): Calculate profit or loss on a share trade after commission.
+- [Debt To Income Ratio Calculator](https://tools.nexorallc.co/debt-to-income-calculator/): Find your debt-to-income (DTI) ratio for loan applications.
+- [Dividend Yield Calculator](https://tools.nexorallc.co/dividend-yield-calculator/): Calculate dividend yield and yearly dividend income from a stock.
+- [Present Value Calculator](https://tools.nexorallc.co/present-value-calculator/): Find what a future amount is worth in today’s money.
+- [Future Value Calculator](https://tools.nexorallc.co/future-value-calculator/): See what a lump sum and regular deposits will grow to.
+- [Depreciation Calculator](https://tools.nexorallc.co/depreciation-calculator/): Calculate straight-line and reducing-balance depreciation.
+- [Rule Of 72 Calculator](https://tools.nexorallc.co/rule-of-72-calculator/): Estimate how long it takes money to double.
+- [Emergency Fund Calculator](https://tools.nexorallc.co/emergency-fund-calculator/): Find how big your emergency fund should be.
+
+### [Health & Fitness](https://tools.nexorallc.co/health/)
+BMI, calories, water, sleep, pregnancy and fitness numbers.
+- [BMI Calculator](https://tools.nexorallc.co/bmi-calculator/): Check your Body Mass Index and healthy weight range.
+- [Calorie Calculator](https://tools.nexorallc.co/calorie-calculator/): Find your daily calories to maintain, lose or gain weight.
+- [BMR Calculator](https://tools.nexorallc.co/bmr-calculator/): Find how many calories your body burns at rest.
+- [TDEE Calculator](https://tools.nexorallc.co/tdee-calculator/): Find your total daily energy expenditure — the calories you burn per day.
+- [Pregnancy Due Date Calculator](https://tools.nexorallc.co/pregnancy-due-date-calculator/): Estimate your due date and how many weeks pregnant you are.
+- [Period Calculator](https://tools.nexorallc.co/period-calculator/): Predict your next periods and fertile window.
+- [Pregnancy Week Calculator](https://tools.nexorallc.co/pregnancy-week-calculator/): How many weeks pregnant am I? Find your week, trimester and due date.
+- [Ideal Weight Calculator](https://tools.nexorallc.co/ideal-weight-calculator/): Estimate your ideal body weight with four common formulas.
+- [Water Intake Calculator](https://tools.nexorallc.co/water-intake-calculator/): Find how much water to drink each day.
+- [Sleep Calculator](https://tools.nexorallc.co/sleep-calculator/): Find the best time to wake up or go to bed based on sleep cycles.
+- [Macro Calculator](https://tools.nexorallc.co/macro-calculator/): Split your daily calories into protein, carbs and fat.
+- [Steps To Km Calculator](https://tools.nexorallc.co/steps-to-km-calculator/): Convert your daily steps into kilometres, miles and calories.
+- [Body Fat Calculator](https://tools.nexorallc.co/body-fat-calculator/): Estimate body fat percentage with the US Navy method.
+- [Calories Burned Calculator](https://tools.nexorallc.co/calories-burned-calculator/): Estimate calories burned walking, running, cycling and more.
+- [Blood Pressure Category Checker](https://tools.nexorallc.co/blood-pressure-checker/): See which category a blood pressure reading falls into.
+- [Ovulation Calculator](https://tools.nexorallc.co/ovulation-calculator/): Estimate your fertile window and next period dates.
+- [Protein Intake Calculator](https://tools.nexorallc.co/protein-intake-calculator/): Find how much protein you need each day.
+- [One Rep Max Calculator](https://tools.nexorallc.co/one-rep-max-calculator/): Estimate your one-rep max (1RM) from the weight and reps you lifted.
+- [Heart Rate Zone Calculator](https://tools.nexorallc.co/heart-rate-zone-calculator/): Find your training heart rate zones from your age.
+- [Running Pace Calculator](https://tools.nexorallc.co/pace-calculator/): Calculate running pace, speed and finish time.
+- [Race Time Predictor](https://tools.nexorallc.co/race-time-predictor/): Predict your 5K, 10K, half marathon and marathon times.
+- [Caffeine Intake Calculator](https://tools.nexorallc.co/caffeine-calculator/): Add up your daily caffeine from tea, coffee and energy drinks.
+- [Waist To Hip Ratio Calculator](https://tools.nexorallc.co/waist-to-hip-ratio-calculator/): Check your waist-to-hip ratio and health risk.
+- [Smoking Cost Calculator](https://tools.nexorallc.co/smoking-cost-calculator/): See how much smoking costs you per month, year and decade.
+- [Pregnancy Weight Gain Calculator](https://tools.nexorallc.co/pregnancy-weight-gain-calculator/): See the recommended weight gain during pregnancy for your BMI.
+- [Dog Age Calculator](https://tools.nexorallc.co/dog-age-calculator/): Convert your dog’s age into human years.
+- [Lean Body Mass Calculator](https://tools.nexorallc.co/lean-body-mass-calculator/): Estimate your lean body mass with the Boer formula.
+- [Body Surface Area Calculator](https://tools.nexorallc.co/bsa-calculator/): Calculate body surface area with the Mosteller formula.
+
+### [Date & Time](https://tools.nexorallc.co/date/)
+Age, date differences, time zones, countdowns and calendars.
+- [Age Calculator](https://tools.nexorallc.co/age-calculator/): Find your exact age in years, months and days — and your next birthday.
+- [Meeting Planner (Best Time Across Time Zones)](https://tools.nexorallc.co/meeting-planner/): Find the best meeting time for people in different cities and time zones.
+- [Date Difference Calculator](https://tools.nexorallc.co/date-difference-calculator/): Count the days, weeks, months and years between two dates.
+- [Time Zone Converter](https://tools.nexorallc.co/time-zone-converter/): Convert a time between cities and time zones.
+- [Add Or Subtract Days From A Date](https://tools.nexorallc.co/add-days-to-date/): Find the date that is a number of days, weeks or months from another date.
+- [Islamic (Hijri) Date Converter](https://tools.nexorallc.co/islamic-date-converter/): Convert Gregorian dates to the Islamic Hijri calendar.
+- [Age On A Specific Date](https://tools.nexorallc.co/age-on-date-calculator/): Find exactly how old someone was or will be on any date.
+- [Time Duration Calculator](https://tools.nexorallc.co/time-duration-calculator/): Find the time between two clock times, including overnight shifts.
+- [Countdown To A Date](https://tools.nexorallc.co/countdown-timer-to-date/): Count down the days, hours and minutes to any date.
+- [Unix Timestamp Converter](https://tools.nexorallc.co/unix-timestamp-converter/): Convert Unix timestamps to dates and dates to timestamps.
+- [Time Calculator](https://tools.nexorallc.co/time-calculator/): Add or subtract hours, minutes and seconds.
+- [Day Of The Week Calculator](https://tools.nexorallc.co/day-of-week-calculator/): Find which day of the week any date falls on.
+- [Working Days Calculator](https://tools.nexorallc.co/working-days-calculator/): Count working days between two dates, excluding weekends and holidays.
+- [Hours To Decimal Converter](https://tools.nexorallc.co/hours-to-decimal-converter/): Convert hours and minutes to decimal hours for timesheets and payroll.
+- [Zodiac Sign Calculator](https://tools.nexorallc.co/zodiac-sign-calculator/): Find your zodiac (star) sign from your birthday.
+- [Hours And Minutes Calculator](https://tools.nexorallc.co/hours-calculator/): Add or subtract hours and minutes.
+- [Birthday Countdown](https://tools.nexorallc.co/birthday-countdown/): See how many days until your next birthday and how old you will be.
+- [Days Until Calculator](https://tools.nexorallc.co/days-until-calculator/): Count how many days are left until a date.
+- [Week Number Calculator](https://tools.nexorallc.co/week-number-calculator/): Find the ISO week number of any date.
+- [12 Hour To 24 Hour Time Converter](https://tools.nexorallc.co/military-time-converter/): Convert between 12-hour (AM/PM) and 24-hour time.
+- [Weekly Timesheet Calculator](https://tools.nexorallc.co/time-card-calculator/): Add up hours worked across the week and calculate pay.
+- [Decimal To Hours Converter](https://tools.nexorallc.co/decimal-to-hours-converter/): Convert decimal hours back to hours, minutes and seconds.
+- [Seconds To Time Converter](https://tools.nexorallc.co/seconds-to-time-converter/): Convert seconds into days, hours, minutes and seconds.
+- [Day Of Year Calculator](https://tools.nexorallc.co/day-of-year-calculator/): Find the day number of any date, and days left in the year.
+- [Days In Month Calculator](https://tools.nexorallc.co/days-in-month-calculator/): How many days, weekdays and weekends are in a month?
+- [Leap Year Checker](https://tools.nexorallc.co/leap-year-checker/): Check if a year is a leap year and list the next leap years.
+- [Half Birthday Calculator](https://tools.nexorallc.co/half-birthday-calculator/): Find your half birthday — six months from your birthday.
+
+### [Unit Converters](https://tools.nexorallc.co/units/)
+Length, weight, temperature, area, volume, speed, data and more.
+- [Kg To Lbs Converter](https://tools.nexorallc.co/kg-to-lbs/): Convert kilograms to pounds instantly. 1 Kilogram = 2.204623 pounds.
+- [Lbs To Kg Converter](https://tools.nexorallc.co/lbs-to-kg/): Convert pounds to kilograms instantly. 1 Pound = 0.453592 kilograms.
+- [Cm To Inches Converter](https://tools.nexorallc.co/cm-to-inches/): Convert centimeters to inches instantly. 1 Centimeter = 0.393701 inches.
+- [Inches To Cm Converter](https://tools.nexorallc.co/inches-to-cm/): Convert inches to centimeters instantly. 1 Inche = 2.54 centimeters.
+- [Celsius To Fahrenheit Converter](https://tools.nexorallc.co/celsius-to-fahrenheit/): Convert Celsius to Fahrenheit instantly, with the formula and a ready table.
+- [Fahrenheit To Celsius Converter](https://tools.nexorallc.co/fahrenheit-to-celsius/): Convert Fahrenheit to Celsius instantly, with the formula and a ready table.
+- [Weight Converter](https://tools.nexorallc.co/weight-converter/): Convert kilograms, grams, pounds, ounces, stones and the South Asian tola and maund.
+- [Length Converter](https://tools.nexorallc.co/length-converter/): Convert between metric and imperial lengths — millimeters, centimeters, meters, kilometers, inches, feet, yards and miles.
+- [Feet To Meters Converter](https://tools.nexorallc.co/feet-to-meters/): Convert feet to meters instantly. 1 Feet = 0.3048 meters.
+- [Meters To Feet Converter](https://tools.nexorallc.co/meters-to-feet/): Convert meters to feet instantly. 1 Meter = 3.28084 feet.
+- [Km To Miles Converter](https://tools.nexorallc.co/km-to-miles/): Convert kilometers to miles instantly. 1 Kilometer = 0.621371 miles.
+- [Miles To Km Converter](https://tools.nexorallc.co/miles-to-km/): Convert miles to kilometers instantly. 1 Mile = 1.609344 kilometers.
+- [Temperature Converter](https://tools.nexorallc.co/temperature-converter/): Convert between Celsius, Fahrenheit and Kelvin instantly, in both directions.
+- [Cm To Feet Converter](https://tools.nexorallc.co/cm-to-feet/): Convert centimeters to feet instantly. 1 Centimeter = 0.032808 feet.
+- [Area Converter](https://tools.nexorallc.co/area-converter/): Convert square feet, square meters, acres, hectares and Pakistani land units marla and kanal.
+- [Mm To Inches Converter](https://tools.nexorallc.co/mm-to-inches/): Convert millimeters to inches instantly. 1 Millimeter = 0.03937 inches.
+- [Inches To Mm Converter](https://tools.nexorallc.co/inches-to-mm/): Convert inches to millimeters instantly. 1 Inche = 25.4 millimeters.
+- [Feet To Cm Converter](https://tools.nexorallc.co/feet-to-cm/): Convert feet to centimeters instantly. 1 Feet = 30.48 centimeters.
+- [Grams To Ounces Converter](https://tools.nexorallc.co/grams-to-ounces/): Convert grams to ounces instantly. 1 Gram = 0.035274 ounces.
+- [Ounces To Grams Converter](https://tools.nexorallc.co/ounces-to-grams/): Convert ounces to grams instantly. 1 Ounce = 28.349523 grams.
+- [Marla To Sq Ft Converter](https://tools.nexorallc.co/marla-to-sq-ft/): Convert marla (272.25 sq ft) to square feet instantly. 1 Marla (272.25 sq ft) = 272.25 square feet.
+- [Volume Converter](https://tools.nexorallc.co/volume-converter/): Convert liters, milliliters, gallons, cups, tablespoons, fluid ounces and cubic units.
+- [Tola To Grams Converter](https://tools.nexorallc.co/tola-to-grams/): Convert tola to grams instantly. 1 Tola = 11.663813 grams.
+- [Km/h To Mph Converter](https://tools.nexorallc.co/kmh-to-mph/): Convert kilometers per hour to miles per hour instantly. 1 Kilometers Per Hour = 0.621371 miles per hour.
+- [Mph To Km/h Converter](https://tools.nexorallc.co/mph-to-kmh/): Convert miles per hour to kilometers per hour instantly. 1 Miles Per Hour = 1.609344 kilometers per hour.
+- [Sq Ft To Sq M Converter](https://tools.nexorallc.co/sq-ft-to-sq-m/): Convert square feet to square meters instantly. 1 Square Feet = 0.092903 square meters.
+- [Sq M To Sq Ft Converter](https://tools.nexorallc.co/sq-m-to-sq-ft/): Convert square meters to square feet instantly. 1 Square Meter = 10.76391 square feet.
+- [Data Storage Converter](https://tools.nexorallc.co/data-storage-converter/): Convert bytes, KB, MB, GB and TB in both decimal (1000) and binary (1024) units.
+- [Grams To Tola Converter](https://tools.nexorallc.co/grams-to-tola/): Convert grams to tola instantly. 1 Gram = 0.085735 tola.
+- [Liters To Gallons Converter](https://tools.nexorallc.co/liters-to-gallons/): Convert liters to gallons (us) instantly. 1 Liter = 0.264172 gallons (us).
+- [Gallons To Liters Converter](https://tools.nexorallc.co/gallons-to-liters/): Convert gallons (us) to liters instantly. 1 Gallons (US) = 3.785412 liters.
+- [Ml To Oz Converter](https://tools.nexorallc.co/ml-to-oz/): Convert milliliters to fluid ounces (us) instantly. 1 Milliliter = 0.033814 fluid ounces (us).
+- [Oz To Ml Converter](https://tools.nexorallc.co/oz-to-ml/): Convert fluid ounces (us) to milliliters instantly. 1 Fluid Ounces (US) = 29.57353 milliliters.
+- [Kanal To Marla Converter](https://tools.nexorallc.co/kanal-to-marla/): Convert kanal (20 marla) to marla (272.25 sq ft) instantly. 1 Kanal (20 Marla) = 20 marla (272.25 sq ft).
+- [Sq Ft To Marla Converter](https://tools.nexorallc.co/sq-ft-to-marla/): Convert square feet to marla (272.25 sq ft) instantly. 1 Square Feet = 0.003673 marla (272.25 sq ft).
+- [Speed Converter](https://tools.nexorallc.co/speed-converter/): Convert km/h, mph, meters per second, knots and feet per second.
+- [Time Converter](https://tools.nexorallc.co/time-converter/): Convert seconds, minutes, hours, days, weeks, months and years.
+- [Feet To Inches Converter](https://tools.nexorallc.co/feet-to-inches/): Convert feet to inches instantly. 1 Feet = 12 inches.
+- [Inches To Feet Converter](https://tools.nexorallc.co/inches-to-feet/): Convert inches to feet instantly. 1 Inche = 0.083333 feet.
+- [Cups To Ml Converter](https://tools.nexorallc.co/cups-to-ml/): Convert cups (us) to milliliters instantly. 1 Cups (US) = 236.588236 milliliters.
+- [Acre To Kanal Converter](https://tools.nexorallc.co/acre-to-kanal/): Convert acres to kanal (20 marla) instantly. 1 Acre = 8 kanal (20 marla).
+- [MB To GB Converter](https://tools.nexorallc.co/mb-to-gb/): Convert megabytes (1000) to gigabytes (1000) instantly. 1 Megabytes (1000) = 0.001 gigabytes (1000).
+- [GB To MB Converter](https://tools.nexorallc.co/gb-to-mb/): Convert gigabytes (1000) to megabytes (1000) instantly. 1 Gigabytes (1000) = 1,000 megabytes (1000).
+- [Yards To Meters Converter](https://tools.nexorallc.co/yards-to-meters/): Convert yards to meters instantly. 1 Yard = 0.9144 meters.
+- [Mm To Cm Converter](https://tools.nexorallc.co/mm-to-cm/): Convert millimeters to centimeters instantly. 1 Millimeter = 0.1 centimeters.
+- [Stones To Kg Converter](https://tools.nexorallc.co/stones-to-kg/): Convert stones to kilograms instantly. 1 Stone = 6.350293 kilograms.
+- [Kg To Stones Converter](https://tools.nexorallc.co/kg-to-stones/): Convert kilograms to stones instantly. 1 Kilogram = 0.157473 stones.
+- [Ml To Cups Converter](https://tools.nexorallc.co/ml-to-cups/): Convert milliliters to cups (us) instantly. 1 Milliliter = 0.004227 cups (us).
+- [Acres To Hectares Converter](https://tools.nexorallc.co/acres-to-hectares/): Convert acres to hectares instantly. 1 Acre = 0.404686 hectares.
+- [Hectares To Acres Converter](https://tools.nexorallc.co/hectares-to-acres/): Convert hectares to acres instantly. 1 Hectare = 2.471054 acres.
+- [KB To MB Converter](https://tools.nexorallc.co/kb-to-mb/): Convert kilobytes (1000) to megabytes (1000) instantly. 1 Kilobytes (1000) = 0.001 megabytes (1000).
+- [Psi To Bar Converter](https://tools.nexorallc.co/psi-to-bar/): Convert psi to bar instantly. 1 PSI = 0.068948 bar.
+- [Bar To Psi Converter](https://tools.nexorallc.co/bar-to-psi/): Convert bar to psi instantly. 1 Bar = 14.503774 psi.
+- [Hp To Kw Converter](https://tools.nexorallc.co/hp-to-kw/): Convert horsepower (mechanical) to kilowatts instantly. 1 Horsepower (Mechanical) = 0.7457 kilowatts.
+- [Kw To Hp Converter](https://tools.nexorallc.co/kw-to-hp/): Convert kilowatts to horsepower (mechanical) instantly. 1 Kilowatt = 1.341022 horsepower (mechanical).
+- [Hours To Minutes Converter](https://tools.nexorallc.co/hours-to-minutes/): Convert hours to minutes instantly. 1 Hour = 60 minutes.
+- [Minutes To Hours Converter](https://tools.nexorallc.co/minutes-to-hours/): Convert minutes to hours instantly. 1 Minute = 0.016667 hours.
+- [Kanal To Sq Ft Converter](https://tools.nexorallc.co/kanal-to-sq-ft/): Convert kanal (20 marla) to square feet instantly. 1 Kanal (20 Marla) = 5,445 square feet.
+- [Kelvin To Celsius Converter](https://tools.nexorallc.co/kelvin-to-celsius/): Convert Kelvin to Celsius instantly, with the formula and a ready table.
+- [Celsius To Kelvin Converter](https://tools.nexorallc.co/celsius-to-kelvin/): Convert Celsius to Kelvin instantly, with the formula and a ready table.
+- [Meters To Yards Converter](https://tools.nexorallc.co/meters-to-yards/): Convert meters to yards instantly. 1 Meter = 1.093613 yards.
+- [Cm To Mm Converter](https://tools.nexorallc.co/cm-to-mm/): Convert centimeters to millimeters instantly. 1 Centimeter = 10 millimeters.
+- [Meters To Cm Converter](https://tools.nexorallc.co/meters-to-cm/): Convert meters to centimeters instantly. 1 Meter = 100 centimeters.
+- [Maund To Kg Converter](https://tools.nexorallc.co/maund-to-kg/): Convert maund to kilograms instantly. 1 Maund = 37.3242 kilograms.
+- [Mg To Grams Converter](https://tools.nexorallc.co/mg-to-grams/): Convert milligrams to grams instantly. 1 Milligram = 0.001 grams.
+- [Grams To Kg Converter](https://tools.nexorallc.co/grams-to-kg/): Convert grams to kilograms instantly. 1 Gram = 0.001 kilograms.
+- [Lbs To Ounces Converter](https://tools.nexorallc.co/lbs-to-ounces/): Convert pounds to ounces instantly. 1 Pound = 16 ounces.
+- [Ounces To Lbs Converter](https://tools.nexorallc.co/ounces-to-lbs/): Convert ounces to pounds instantly. 1 Ounce = 0.0625 pounds.
+- [Tablespoons To Ml Converter](https://tools.nexorallc.co/tablespoons-to-ml/): Convert tablespoons (us) to milliliters instantly. 1 Tablespoons (US) = 14.786765 milliliters.
+- [Teaspoons To Ml Converter](https://tools.nexorallc.co/teaspoons-to-ml/): Convert teaspoons (us) to milliliters instantly. 1 Teaspoons (US) = 4.928922 milliliters.
+- [Acres To Sq Ft Converter](https://tools.nexorallc.co/acres-to-sq-ft/): Convert acres to square feet instantly. 1 Acre = 43,560 square feet.
+- [TB To GB Converter](https://tools.nexorallc.co/tb-to-gb/): Convert terabytes (1000) to gigabytes (1000) instantly. 1 Terabytes (1000) = 1,000 gigabytes (1000).
+- [Kcal To Kj Converter](https://tools.nexorallc.co/kcal-to-kj/): Convert kilocalories to kilojoules instantly. 1 Kilocalorie = 4.184 kilojoules.
+- [Kj To Kcal Converter](https://tools.nexorallc.co/kj-to-kcal/): Convert kilojoules to kilocalories instantly. 1 Kilojoule = 0.239006 kilocalories.
+- [Radians To Degrees Converter](https://tools.nexorallc.co/radians-to-degrees/): Convert radians to degrees instantly. 1 Radian = 57.29578 degrees.
+- [Degrees To Radians Converter](https://tools.nexorallc.co/degrees-to-radians/): Convert degrees to radians instantly. 1 Degree = 0.017453 radians.
+- [Meters To Inches Converter](https://tools.nexorallc.co/meters-to-inches/): Convert meters to inches instantly. 1 Meter = 39.370079 inches.
+- [Kg To Grams Converter](https://tools.nexorallc.co/kg-to-grams/): Convert kilograms to grams instantly. 1 Kilogram = 1,000 grams.
+- [Sq M To Marla Converter](https://tools.nexorallc.co/sq-m-to-marla/): Convert square meters to marla (272.25 sq ft) instantly. 1 Square Meter = 0.039537 marla (272.25 sq ft).
+- [Pressure Converter](https://tools.nexorallc.co/pressure-converter/): Convert PSI, bar, pascals, kilopascals, atmospheres and mmHg — handy for tyres and weather.
+- [Energy Converter](https://tools.nexorallc.co/energy-converter/): Convert joules, calories, kilocalories, watt-hours, kWh and BTU.
+- [Power Converter](https://tools.nexorallc.co/power-converter/): Convert watts, kilowatts, horsepower and BTU per hour.
+- [Fuel Economy Converter](https://tools.nexorallc.co/fuel-economy-converter/): Convert km per liter, liters per 100 km and miles per gallon (US and UK).
+- [Angle Converter](https://tools.nexorallc.co/angle-converter/): Convert degrees, radians, gradians, arcminutes and turns.
+- [Frequency Converter](https://tools.nexorallc.co/frequency-converter/): Convert hertz, kHz, MHz, GHz and RPM.
+- [Km To Meters Converter](https://tools.nexorallc.co/km-to-meters/): Convert kilometers to meters instantly. 1 Kilometer = 1,000 meters.
+- [Cubic Feet To Cubic Meters Converter](https://tools.nexorallc.co/cubic-feet-to-cubic-meters/): Convert cubic feet to cubic meters instantly. 1 Cubic Feet = 0.028317 cubic meters.
+- [Liters To Ml Converter](https://tools.nexorallc.co/liters-to-ml/): Convert liters to milliliters instantly. 1 Liter = 1,000 milliliters.
+- [Knots To Km/h Converter](https://tools.nexorallc.co/knots-to-kmh/): Convert knots to kilometers per hour instantly. 1 Knot = 1.852 kilometers per hour.
+- [M/s To Km/h Converter](https://tools.nexorallc.co/ms-to-kmh/): Convert meters per second to kilometers per hour instantly. 1 Meters Per Second = 3.6 kilometers per hour.
+- [Kpa To Psi Converter](https://tools.nexorallc.co/kpa-to-psi/): Convert kilopascals to psi instantly. 1 Kilopascal = 0.145038 psi.
+- [Mpg To L/100km Converter](https://tools.nexorallc.co/mpg-to-l100km/): Convert Miles Per Gallon (US) to Liters Per 100 km instantly, with the formula and a ready table.
+- [Days To Hours Converter](https://tools.nexorallc.co/days-to-hours/): Convert days to hours instantly. 1 Day = 24 hours.
+- [Seconds To Minutes Converter](https://tools.nexorallc.co/seconds-to-minutes/): Convert seconds to minutes instantly. 1 Second = 0.016667 minutes.
+- [Inches To Meters Converter](https://tools.nexorallc.co/inches-to-meters/): Convert inches to meters instantly. 1 Inche = 0.0254 meters.
+- [Miles To Feet Converter](https://tools.nexorallc.co/miles-to-feet/): Convert miles to feet instantly. 1 Mile = 5,280 feet.
+- [Yards To Feet Converter](https://tools.nexorallc.co/yards-to-feet/): Convert yards to feet instantly. 1 Yard = 3 feet.
+- [Tons To Kg Converter](https://tools.nexorallc.co/tons-to-kg/): Convert metric tons to kilograms instantly. 1 Metric Ton = 1,000 kilograms.
+- [Kg To Tola Converter](https://tools.nexorallc.co/kg-to-tola/): Convert kilograms to tola instantly. 1 Kilogram = 85.73526 tola.
+- [Kg To Maund Converter](https://tools.nexorallc.co/kg-to-maund/): Convert kilograms to maund instantly. 1 Kilogram = 0.026792 maund.
+- [Ml To Liters Converter](https://tools.nexorallc.co/ml-to-liters/): Convert milliliters to liters instantly. 1 Milliliter = 0.001 liters.
+- [Liters To Oz Converter](https://tools.nexorallc.co/liters-to-oz/): Convert liters to fluid ounces (us) instantly. 1 Liter = 33.814023 fluid ounces (us).
+- [Cups To Tablespoons Converter](https://tools.nexorallc.co/cups-to-tablespoons/): Convert cups (us) to tablespoons (us) instantly. 1 Cups (US) = 16 tablespoons (us).
+- [Tablespoons To Teaspoons Converter](https://tools.nexorallc.co/tablespoons-to-teaspoons/): Convert tablespoons (us) to teaspoons (us) instantly. 1 Tablespoons (US) = 3 teaspoons (us).
+- [Marla To Sq M Converter](https://tools.nexorallc.co/marla-to-sq-m/): Convert marla (272.25 sq ft) to square meters instantly. 1 Marla (272.25 sq ft) = 25.292853 square meters.
+- [Sq Yards To Sq Ft Converter](https://tools.nexorallc.co/sq-yards-to-sq-ft/): Convert square yards to square feet instantly. 1 Square Yard = 9 square feet.
+- [GB To TB Converter](https://tools.nexorallc.co/gb-to-tb/): Convert gigabytes (1000) to terabytes (1000) instantly. 1 Gigabytes (1000) = 0.001 terabytes (1000).
+- [Nautical Miles To Km Converter](https://tools.nexorallc.co/nautical-miles-to-km/): Convert nautical miles to kilometers instantly. 1 Nautical Mile = 1.852 kilometers.
+- [Carats To Grams Converter](https://tools.nexorallc.co/carats-to-grams/): Convert carats to grams instantly. 1 Carat = 0.2 grams.
+- [Pints To Liters Converter](https://tools.nexorallc.co/pints-to-liters/): Convert pints (us) to liters instantly. 1 Pints (US) = 0.473176 liters.
+- [Quarts To Liters Converter](https://tools.nexorallc.co/quarts-to-liters/): Convert quarts (us) to liters instantly. 1 Quarts (US) = 0.946353 liters.
+- [GiB To GB Converter](https://tools.nexorallc.co/gib-to-gb/): Convert gibibytes (1024) to gigabytes (1000) instantly. 1 Gibibytes (1024) = 1.073742 gigabytes (1000).
+- [Watts To BTU/h Converter](https://tools.nexorallc.co/watts-to-btu/): Convert watts to btu per hour instantly. 1 Watt = 3.412142 btu per hour.
+- [L/100km To Mpg Converter](https://tools.nexorallc.co/l100km-to-mpg/): Convert Liters Per 100 km to Miles Per Gallon (US) instantly, with the formula and a ready table.
+- [Km/L To L/100km Converter](https://tools.nexorallc.co/km-per-liter-to-l100km/): Convert Kilometers Per Liter to Liters Per 100 km instantly, with the formula and a ready table.
+- [Weeks To Days Converter](https://tools.nexorallc.co/weeks-to-days/): Convert weeks to days instantly. 1 Week = 7 days.
+- [Years To Days Converter](https://tools.nexorallc.co/years-to-days/): Convert years (average) to days instantly. 1 Years (Average) = 365.2425 days.
+- [Km To Feet Converter](https://tools.nexorallc.co/km-to-feet/): Convert kilometers to feet instantly. 1 Kilometer = 3,280.839895 feet.
+- [Mm To Meters Converter](https://tools.nexorallc.co/mm-to-meters/): Convert millimeters to meters instantly. 1 Millimeter = 0.001 meters.
+- [Feet To Yards Converter](https://tools.nexorallc.co/feet-to-yards/): Convert feet to yards instantly. 1 Feet = 0.333333 yards.
+- [Kg To Ounces Converter](https://tools.nexorallc.co/kg-to-ounces/): Convert kilograms to ounces instantly. 1 Kilogram = 35.273962 ounces.
+- [Tola To Kg Converter](https://tools.nexorallc.co/tola-to-kg/): Convert tola to kilograms instantly. 1 Tola = 0.011664 kilograms.
+- [Grams To Mg Converter](https://tools.nexorallc.co/grams-to-mg/): Convert grams to milligrams instantly. 1 Gram = 1,000 milligrams.
+- [Cubic Meters To Liters Converter](https://tools.nexorallc.co/cubic-meters-to-liters/): Convert cubic meters to liters instantly. 1 Cubic Meter = 1,000 liters.
+- [Oz To Liters Converter](https://tools.nexorallc.co/oz-to-liters/): Convert fluid ounces (us) to liters instantly. 1 Fluid Ounces (US) = 0.029574 liters.
+- [Ml To Teaspoons Converter](https://tools.nexorallc.co/ml-to-teaspoons/): Convert milliliters to teaspoons (us) instantly. 1 Milliliter = 0.202884 teaspoons (us).
+- [Km/h To M/s Converter](https://tools.nexorallc.co/kmh-to-ms/): Convert kilometers per hour to meters per second instantly. 1 Kilometers Per Hour = 0.277778 meters per second.
+- [Acres To Sq M Converter](https://tools.nexorallc.co/acres-to-sq-m/): Convert acres to square meters instantly. 1 Acre = 4,046.856422 square meters.
+- [MB To KB Converter](https://tools.nexorallc.co/mb-to-kb/): Convert megabytes (1000) to kilobytes (1000) instantly. 1 Megabytes (1000) = 1,000 kilobytes (1000).
+- [Psi To Kpa Converter](https://tools.nexorallc.co/psi-to-kpa/): Convert psi to kilopascals instantly. 1 PSI = 6.894757 kilopascals.
+- [Calories To Joules Converter](https://tools.nexorallc.co/calories-to-joules/): Convert calories to joules instantly. 1 Calorie = 4.184 joules.
+- [Watts To Hp Converter](https://tools.nexorallc.co/watts-to-hp/): Convert watts to horsepower (mechanical) instantly. 1 Watt = 0.001341 horsepower (mechanical).
+- [Kw To Watts Converter](https://tools.nexorallc.co/kw-to-watts/): Convert kilowatts to watts instantly. 1 Kilowatt = 1,000 watts.
+- [Days To Weeks Converter](https://tools.nexorallc.co/days-to-weeks/): Convert days to weeks instantly. 1 Day = 0.142857 weeks.
+- [Minutes To Seconds Converter](https://tools.nexorallc.co/minutes-to-seconds/): Convert minutes to seconds instantly. 1 Minute = 60 seconds.
+- [Kwh To Joules Converter](https://tools.nexorallc.co/kwh-to-joules/): Convert kilowatt hours to joules instantly. 1 Kilowatt Hour = 3,600,000 joules.
+- [Microns To Mm Converter](https://tools.nexorallc.co/microns-to-mm/): Convert micrometers to millimeters instantly. 1 Micrometer = 0.001 millimeters.
+- [Grams To Carats Converter](https://tools.nexorallc.co/grams-to-carats/): Convert grams to carats instantly. 1 Gram = 5 carats.
+- [Gallons To Oz Converter](https://tools.nexorallc.co/gallons-to-oz/): Convert gallons (us) to fluid ounces (us) instantly. 1 Gallons (US) = 128 fluid ounces (us).
+- [M/s To Mph Converter](https://tools.nexorallc.co/ms-to-mph/): Convert meters per second to miles per hour instantly. 1 Meters Per Second = 2.236936 miles per hour.
+- [Km/h To Knots Converter](https://tools.nexorallc.co/kmh-to-knots/): Convert kilometers per hour to knots instantly. 1 Kilometers Per Hour = 0.539957 knots.
+- [Hectares To Sq M Converter](https://tools.nexorallc.co/hectares-to-sq-m/): Convert hectares to square meters instantly. 1 Hectare = 10,000 square meters.
+- [Sq Km To Sq Miles Converter](https://tools.nexorallc.co/sq-km-to-sq-miles/): Convert square kilometers to square miles instantly. 1 Square Kilometer = 0.386102 square miles.
+- [Bits To Bytes Converter](https://tools.nexorallc.co/bits-to-bytes/): Convert bits to bytes instantly. 1 Bit = 0.125 bytes.
+- [GB To GiB Converter](https://tools.nexorallc.co/gb-to-gib/): Convert gigabytes (1000) to gibibytes (1024) instantly. 1 Gigabytes (1000) = 0.931323 gibibytes (1024).
+- [Atm To Pascal Converter](https://tools.nexorallc.co/atm-to-pascal/): Convert atmospheres to pascals instantly. 1 Atmosphere = 101,325 pascals.
+- [MmHg To Kpa Converter](https://tools.nexorallc.co/mmhg-to-kpa/): Convert mmhg to kilopascals instantly. 1 mmHg = 0.133322 kilopascals.
+- [Joules To Calories Converter](https://tools.nexorallc.co/joules-to-calories/): Convert joules to calories instantly. 1 Joule = 0.239006 calories.
+- [Kwh To BTU Converter](https://tools.nexorallc.co/kwh-to-btu/): Convert kilowatt hours to btu instantly. 1 Kilowatt Hour = 3,412.141633 btu.
+- [Months To Weeks Converter](https://tools.nexorallc.co/months-to-weeks/): Convert months (average) to weeks instantly. 1 Months (Average) = 4.348125 weeks.
+- [MHz To GHz Converter](https://tools.nexorallc.co/mhz-to-ghz/): Convert megahertz to gigahertz instantly. 1 Megahertz = 0.001 gigahertz.
+- [RPM To Hz Converter](https://tools.nexorallc.co/rpm-to-hz/): Convert revolutions per minute to hertz instantly. 1 Revolutions Per Minute = 0.016667 hertz.
+- [Degrees To Gradians Converter](https://tools.nexorallc.co/degrees-to-gradians/): Convert degrees to gradians instantly. 1 Degree = 1.111111 gradians.
+
+## Business & Dev
+Business documents, developer utilities, SEO and live data.
+
+### [Business Tools](https://tools.nexorallc.co/business/)
+Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce profit tools.
+- [ID Card Maker](https://tools.nexorallc.co/id-card-maker/): Design employee, student and membership ID cards with photo, QR code and logo — print-ready PDF.
+- [Restaurant Menu Card Maker](https://tools.nexorallc.co/menu-card-maker/): Create a beautiful printable menu for your restaurant, café or food stall — PDF or image.
+- [Logo Maker](https://tools.nexorallc.co/logo-maker/): Create a simple, clean logo with icon, name and tagline — download PNG and SVG.
+- [E-commerce Profit Calculator](https://tools.nexorallc.co/ecommerce-profit-calculator/): Find your real profit per order on Daraz, Shopify, Amazon or your own store.
+- [Business Card Maker](https://tools.nexorallc.co/business-card-maker/): Design a two-sided business card and download print-ready images and PDF.
+- [Salary Slip Generator](https://tools.nexorallc.co/salary-slip-generator/): Create monthly salary (pay) slips with earnings, deductions and net pay.
+- [ROAS & CAC Calculator](https://tools.nexorallc.co/roas-cac-calculator/): Measure return on ad spend, cost per customer and ad profit.
+- [Quotation Generator](https://tools.nexorallc.co/quotation-generator/): Create a professional price quotation (estimate) and download it as PDF.
+- [Receipt Maker](https://tools.nexorallc.co/receipt-maker/): Make a payment receipt for your own sales and services — PDF or image.
+- [Purchase Order Generator](https://tools.nexorallc.co/purchase-order-generator/): Create a purchase order to send to your suppliers.
+- [Letterhead Maker](https://tools.nexorallc.co/letterhead-maker/): Design a company letterhead and write letters on it — download PDF.
+- [Profit & Loss Statement Maker](https://tools.nexorallc.co/profit-and-loss-statement/): Make a clean profit and loss (income) statement with automatic totals.
+- [Startup Cost Calculator](https://tools.nexorallc.co/startup-cost-calculator/): List everything you need to start a business and see the total budget.
+- [Customer Lifetime Value Calculator](https://tools.nexorallc.co/customer-lifetime-value-calculator/): Calculate customer lifetime value (CLV / LTV) and the most you can spend to win a customer.
+- [Price Tag & Label Maker](https://tools.nexorallc.co/price-tag-label-maker/): Print sheets of price tags, product labels or shelf labels on A4.
+- [SWOT Analysis Maker](https://tools.nexorallc.co/swot-analysis-maker/): Build a colourful SWOT analysis chart and download it.
+- [Gantt Chart Maker](https://tools.nexorallc.co/gantt-chart-maker/): Plan a project timeline with tasks, dates and progress — download as image or PDF.
+- [Mind Map Maker](https://tools.nexorallc.co/mind-map-maker/): Create a mind map by typing an indented list — instant colourful diagram.
+- [Cash Flow Forecast](https://tools.nexorallc.co/cash-flow-forecast/): Forecast your cash for the next 12 months with a live chart.
+- [Inventory Reorder Point Calculator](https://tools.nexorallc.co/inventory-reorder-point-calculator/): Know exactly when to reorder stock and how much safety stock to keep.
+- [Lean Canvas Maker](https://tools.nexorallc.co/lean-canvas-maker/): Fill in a one-page Lean Canvas business plan and download it.
+- [Meeting Cost Calculator](https://tools.nexorallc.co/meeting-cost-calculator/): See what a meeting really costs — with a live running cost ticker.
+
+### [Developer Tools](https://tools.nexorallc.co/dev/)
+Format, encode, decode, hash and test code and data.
+- [Python Online (Run Python In Browser)](https://tools.nexorallc.co/python-online-runner/): Write and run real Python 3 in your browser — with NumPy, Pandas and Matplotlib.
+- [HTML, CSS & JavaScript Playground](https://tools.nexorallc.co/code-playground/): Write HTML, CSS and JavaScript with a live preview and console — like CodePen, free and private.
+- [SQL Playground (Query CSV & Excel)](https://tools.nexorallc.co/sql-playground/): Run SQL queries on CSV or Excel files in your browser using a real SQLite database.
+- [JSON Formatter And Validator](https://tools.nexorallc.co/json-formatter/): Format, beautify, validate and minify JSON.
+- [Base64 Encode And Decode](https://tools.nexorallc.co/base64-encode-decode/): Encode text to Base64 or decode Base64 back to text.
+- [Hash Generator (MD5, SHA-256)](https://tools.nexorallc.co/hash-generator/): Generate MD5, SHA-1, SHA-256, SHA-384 and SHA-512 hashes.
+- [Code Beautifier (HTML, CSS, JS)](https://tools.nexorallc.co/code-beautifier/): Format messy or minified HTML, CSS and JavaScript into clean, readable code.
+- [URL Encode And Decode](https://tools.nexorallc.co/url-encode-decode/): Percent-encode text for URLs or decode encoded URLs.
+- [JSON To YAML Converter](https://tools.nexorallc.co/json-to-yaml/): Convert JSON to clean YAML instantly.
+- [Cron Expression Builder](https://tools.nexorallc.co/cron-expression-builder/): Build and explain cron schedules in plain English — with the next run times.
+- [API Tester (REST Client)](https://tools.nexorallc.co/api-tester/): Send GET, POST, PUT and DELETE requests and inspect the response — like Postman, in your browser.
+- [Markdown Editor (Live Preview)](https://tools.nexorallc.co/markdown-editor/): Write Markdown with a live preview, toolbar and export to HTML.
+- [Color Converter (HEX, RGB, HSL)](https://tools.nexorallc.co/color-converter/): Convert colours between HEX, RGB, HSL and CMYK.
+- [Regex Tester](https://tools.nexorallc.co/regex-tester/): Test regular expressions and see every match and group.
+- [YAML To JSON Converter](https://tools.nexorallc.co/yaml-to-json/): Convert YAML to formatted JSON instantly.
+- [JavaScript Minifier](https://tools.nexorallc.co/javascript-minifier/): Minify and compress JavaScript with Terser — see the size saved.
+- [Color Contrast Checker (WCAG)](https://tools.nexorallc.co/color-contrast-checker/): Check text and background colour contrast for accessibility (AA / AAA).
+- [JSON To Python, Go, Java & C# Classes](https://tools.nexorallc.co/json-to-code-classes/): Generate typed classes/structs from a JSON sample.
+- [Regex Library (Common Patterns)](https://tools.nexorallc.co/regex-library/): Ready-to-use regular expressions for email, phone, CNIC, URL, dates and more — test them live.
+- [JWT Decoder](https://tools.nexorallc.co/jwt-decoder/): Decode a JSON Web Token to read its header and payload.
+- [UUID Generator](https://tools.nexorallc.co/uuid-generator/): Generate random version 4 UUIDs.
+- [Flexbox & Grid Playground](https://tools.nexorallc.co/flexbox-grid-playground/): Learn and build CSS Flexbox and Grid layouts visually — copy the CSS.
+- [Glassmorphism Generator](https://tools.nexorallc.co/glassmorphism-generator/): Design frosted-glass CSS cards with blur, transparency and borders.
+- [SVG Wave & Blob Generator](https://tools.nexorallc.co/svg-wave-blob-generator/): Generate random SVG waves and blobs for website backgrounds.
+- [Tailwind Color Shades Generator](https://tools.nexorallc.co/tailwind-color-shades/): Generate a 50–950 colour scale from one colour — Tailwind, CSS variables or SCSS.
+- [.gitignore Generator](https://tools.nexorallc.co/gitignore-generator/): Create a .gitignore file for Node, Python, Flutter, Android, Laravel and more.
+- [Sitemap XML Generator](https://tools.nexorallc.co/sitemap-xml-generator/): Create an XML sitemap for Google from a list of your page URLs.
+- [HMAC & Bcrypt Generator](https://tools.nexorallc.co/hmac-bcrypt-generator/): Generate HMAC-SHA signatures and bcrypt password hashes — and verify them.
+- [Fake JSON Data Generator](https://tools.nexorallc.co/fake-json-data-generator/): Generate realistic mock JSON data for testing APIs and apps.
+- [CSS Animation Generator](https://tools.nexorallc.co/css-animation-generator/): Pick ready-made CSS animations — bounce, fade, pulse, shake and more — and copy the code.
+- [CSS Clip-Path Generator](https://tools.nexorallc.co/css-clip-path-generator/): Create CSS clip-path shapes visually — drag the points.
+- [JWT Encoder (HS256)](https://tools.nexorallc.co/jwt-encoder/): Create and sign JSON Web Tokens with HS256, HS384 or HS512.
+- [HTML Entity Encoder And Decoder](https://tools.nexorallc.co/html-entity-encoder/): Escape HTML special characters or decode HTML entities.
+- [CSS Minifier](https://tools.nexorallc.co/css-minifier/): Minify CSS to make your stylesheet smaller and faster.
+- [SQL Formatter](https://tools.nexorallc.co/sql-formatter/): Beautify SQL queries with clean line breaks and indentation.
+- [Markdown To HTML Converter](https://tools.nexorallc.co/markdown-to-html/): Convert Markdown into clean HTML with a live preview.
+- [URL Parser](https://tools.nexorallc.co/url-parser/): Break a URL into protocol, host, path, query parameters and hash.
+- [Random String Generator](https://tools.nexorallc.co/random-string-generator/): Generate random strings, tokens and IDs.
+- [HTML Live Editor](https://tools.nexorallc.co/html-live-editor/): Write HTML, CSS and JavaScript and see the result live.
+- [Base64 To Image Converter](https://tools.nexorallc.co/base64-to-image/): Decode a Base64 string or data URL back into an image.
+- [Neumorphism Generator](https://tools.nexorallc.co/neumorphism-generator/): Generate soft UI (neumorphic) CSS shadows for buttons and cards.
+- [IP Subnet Calculator](https://tools.nexorallc.co/subnet-calculator/): Calculate network, broadcast, host range and mask from an IPv4 CIDR.
+- [Chmod Calculator](https://tools.nexorallc.co/chmod-calculator/): Work out Linux file permissions in numeric and symbolic form.
+- [HTTP Status Code Lookup](https://tools.nexorallc.co/http-status-codes/): Look up what any HTTP status code means.
+- [JSON To TypeScript Interface](https://tools.nexorallc.co/json-to-typescript/): Generate TypeScript interfaces from a JSON sample.
+- [Markdown Table Generator](https://tools.nexorallc.co/markdown-table-generator/): Convert comma or tab separated data into a Markdown table.
+- [JSON To XML Converter](https://tools.nexorallc.co/json-to-xml-converter/): Convert JSON data to XML.
+- [XML To JSON Converter](https://tools.nexorallc.co/xml-to-json-converter/): Convert XML documents to JSON.
+- [HTML Minifier](https://tools.nexorallc.co/html-minifier/): Minify HTML by removing comments and extra whitespace.
+- [XML Formatter](https://tools.nexorallc.co/xml-formatter/): Pretty-print and validate XML.
+- [JSON String Escape And Unescape](https://tools.nexorallc.co/string-escape/): Escape text for use inside JSON or JavaScript strings.
+- [Text To ASCII Codes](https://tools.nexorallc.co/text-to-ascii/): Convert text to ASCII / Unicode code points and back.
+- [Border Radius Generator](https://tools.nexorallc.co/css-border-radius-generator/): Design CSS border-radius shapes and copy the code.
+- [HTML Table Generator](https://tools.nexorallc.co/html-table-generator/): Turn CSV or spreadsheet data into a clean HTML table.
+- [Text To Unicode Converter](https://tools.nexorallc.co/text-to-unicode/): See the Unicode code points of any text, and convert back.
+- [Keycode Finder](https://tools.nexorallc.co/keycode-finder/): Press any key to see its JavaScript key, code and keyCode.
+
+### [SEO & Marketing Tools](https://tools.nexorallc.co/seo/)
+Page speed, broken links, redirects, keyword ideas, SERP preview and schema markup.
+- [Keyword Research Tool (Google & YouTube Suggestions)](https://tools.nexorallc.co/keyword-research-tool/): Find hundreds of long-tail keyword ideas people actually search for — from Google and YouTube autocomplete.
+- [Website SEO Analyzer](https://tools.nexorallc.co/website-seo-analyzer/): Check any web page for SEO problems — title, meta, headings, images, speed, mobile and more — with a score.
+- [Website Speed Test (Core Web Vitals)](https://tools.nexorallc.co/website-speed-test/): Test any page’s loading speed and Core Web Vitals on mobile and desktop, with clear fixes.
+- [Broken Link Checker](https://tools.nexorallc.co/broken-link-checker/): Scan a web page for broken links (404s), redirects and slow links — internal and external.
+- [Schema Markup Generator (JSON-LD)](https://tools.nexorallc.co/schema-markup-generator/): Generate JSON-LD structured data for FAQs, articles, products, local businesses, organisations and more.
+- [Website Technology Detector](https://tools.nexorallc.co/website-technology-detector/): Find out what a website is built with — CMS, e-commerce platform, framework, analytics, hosting and more.
+- [Redirect Checker (301 / 302 Chain)](https://tools.nexorallc.co/redirect-checker/): Follow a URL’s full redirect chain and see every hop’s status code — 301, 302, 307, 308.
+- [Google SERP Snippet Preview](https://tools.nexorallc.co/serp-snippet-preview/): Preview how your page title and meta description look in Google results on mobile and desktop.
+- [SSL Certificate Checker](https://tools.nexorallc.co/ssl-certificate-checker/): Check a website’s SSL certificate — issuer, expiry date, days left, covered domains and HTTPS setup.
+- [Bulk HTTP Status Code Checker](https://tools.nexorallc.co/bulk-http-status-checker/): Check the HTTP status of up to 100 URLs at once — find 404s, 500s and redirects fast.
+- [XML Sitemap Checker](https://tools.nexorallc.co/xml-sitemap-checker/): Read any XML sitemap, count its URLs, check for errors and test a sample of pages.
+- [Keyword Density Checker](https://tools.nexorallc.co/keyword-density-checker/): Find the most used words and phrases and their density for SEO.
+- [Link Preview (Open Graph) Checker](https://tools.nexorallc.co/open-graph-preview-checker/): See how a link will look when shared on WhatsApp, Facebook, LinkedIn and X.
+- [Meta Tag Generator](https://tools.nexorallc.co/meta-tag-generator/): Generate SEO and social sharing meta tags for a web page.
+- [UTM Link Builder](https://tools.nexorallc.co/utm-builder/): Add UTM tracking parameters to a link for Google Analytics.
+- [Robots.txt Generator](https://tools.nexorallc.co/robots-txt-generator/): Create a robots.txt file for your website.
+- [Htaccess Redirect Generator](https://tools.nexorallc.co/htaccess-redirect-generator/): Create .htaccess 301 redirect rules.
+
+### [Live & Network Tools](https://tools.nexorallc.co/net/)
+Internet speed test, IP lookup, live currency, crypto, weather and prayer times.
+- [Live Voice Translator](https://tools.nexorallc.co/live-voice-translator/): Speak in any language — it’s transcribed and translated live, with voice playback.
+- [Internet Speed Test](https://tools.nexorallc.co/internet-speed-test/): Test your internet download speed, upload speed and ping — free, no app.
+- [What Is My IP Address](https://tools.nexorallc.co/what-is-my-ip/): See your public IP address, location, internet provider and more.
+- [Currency Converter (Live Rates)](https://tools.nexorallc.co/currency-converter/): Convert PKR, USD, AED, SAR, GBP, EUR and 150+ currencies at today’s rates.
+- [Prayer Times (Namaz Timings)](https://tools.nexorallc.co/prayer-times/): Today’s Fajr, Zuhr, Asr, Maghrib and Isha times for any city.
+- [Grammar Checker](https://tools.nexorallc.co/grammar-checker/): Find and fix grammar, spelling and punctuation mistakes — free.
+- [Weather Forecast](https://tools.nexorallc.co/weather-forecast/): Live weather and 7-day forecast for any city.
+- [Live Crypto Prices](https://tools.nexorallc.co/crypto-prices/): Live prices of Bitcoin, Ethereum, USDT and top coins in USD and PKR.
+- [Language Translator](https://tools.nexorallc.co/translator/): Translate between English, Urdu, Arabic, Hindi and 30+ languages.
+- [English Dictionary](https://tools.nexorallc.co/dictionary/): Meanings, pronunciation, synonyms and examples for any English word.
+- [IP Address Lookup](https://tools.nexorallc.co/ip-address-lookup/): Find the location, ISP and details of any IP address or domain.
+- [DNS Lookup](https://tools.nexorallc.co/dns-lookup/): Check A, AAAA, MX, TXT, CNAME and NS records of any domain.
+- [Domain WHOIS Lookup](https://tools.nexorallc.co/domain-whois-lookup/): Check who a domain is registered with and when it expires.
+
+## Learn & Everyday
+Education, Pakistan & Islamic tools, games and daily helpers.
+
+### [Education & Science](https://tools.nexorallc.co/edu/)
+Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and quizzes.
+- [Certificate Maker](https://tools.nexorallc.co/certificate-maker/): Create certificates of achievement, participation, completion and appreciation — print-ready PDF.
+- [Graphing Calculator](https://tools.nexorallc.co/graphing-calculator/): Plot functions like y = x² or sin(x), zoom, pan and trace values.
+- [Periodic Table (Interactive)](https://tools.nexorallc.co/periodic-table/): An interactive, colour-coded periodic table with atomic mass and element details.
+- [System Of Equations Solver](https://tools.nexorallc.co/system-of-equations-solver/): Solve 2, 3 or more linear equations at once, with step-by-step substitution check.
+- [Derivative Calculator](https://tools.nexorallc.co/derivative-calculator/): Differentiate any function and evaluate the derivative at a point.
+- [Molar Mass Calculator](https://tools.nexorallc.co/molar-mass-calculator/): Find the molar mass of any chemical formula, with each element’s share.
+- [Math Worksheet Generator](https://tools.nexorallc.co/math-worksheet-generator/): Make printable maths worksheets with an answer key — addition to division and more.
+- [Flashcard Maker](https://tools.nexorallc.co/flashcard-maker/): Make flashcards, study them with flip and shuffle, and share a deck by link.
+- [Quiz Maker](https://tools.nexorallc.co/quiz-maker/): Create a multiple-choice quiz, share it by link and see the score instantly.
+- [Matrix Calculator](https://tools.nexorallc.co/matrix-calculator/): Add, multiply, invert and find the determinant, transpose and rank of matrices.
+- [Integral Calculator (Definite)](https://tools.nexorallc.co/integral-calculator/): Calculate definite integrals (area under a curve) with a shaded graph.
+- [Ohm's Law Calculator](https://tools.nexorallc.co/ohms-law-calculator/): Find voltage, current, resistance and power — enter any two values.
+- [Resistor Color Code Calculator](https://tools.nexorallc.co/resistor-color-code/): Decode 4, 5 and 6-band resistor colour codes with a visual resistor.
+- [Linear Regression Calculator](https://tools.nexorallc.co/linear-regression-calculator/): Find the line of best fit, correlation and R² from your data — with a scatter chart.
+- [Normal & Binomial Distribution Calculator](https://tools.nexorallc.co/probability-distribution-calculator/): Calculate normal and binomial probabilities with a shaded chart.
+- [Big Number Calculator](https://tools.nexorallc.co/big-number-calculator/): Exact arithmetic on huge numbers — hundreds of digits, factorials and powers.
+- [Sample Size Calculator](https://tools.nexorallc.co/sample-size-calculator/): Find how many survey responses you need for a given confidence and margin of error.
+
+### [Pakistan & Islamic Tools](https://tools.nexorallc.co/pk/)
+PTA tax, MDCAT aggregate, pay scales, Qibla, Sehri & Iftar, inheritance and more.
+- [PTA Mobile Tax Calculator](https://tools.nexorallc.co/pta-tax-calculator/): Estimate PTA registration tax on an imported phone on CNIC or passport.
+- [MDCAT / ECAT Aggregate Calculator](https://tools.nexorallc.co/mdcat-ecat-aggregate-calculator/): Calculate your merit aggregate for medical and engineering admissions.
+- [Sehri & Iftar Timetable](https://tools.nexorallc.co/sehri-iftar-timetable/): Ramadan Sehri and Iftar times for any city, with a live countdown.
+- [Qibla Direction Finder](https://tools.nexorallc.co/qibla-direction-finder/): Find the Qibla direction from your location with a live compass.
+- [BPS Pay Scale Salary Calculator](https://tools.nexorallc.co/bps-salary-calculator/): Calculate a federal government salary under Basic Pay Scales 2026.
+- [Property Transfer Tax Calculator](https://tools.nexorallc.co/property-transfer-tax-calculator/): Estimate buyer and seller taxes on property in Pakistan (236C, 236K, stamp duty).
+- [Digital Tasbeeh Counter](https://tools.nexorallc.co/digital-tasbeeh-counter/): An online tasbeeh with targets, vibration and saved counts.
+- [Islamic Inheritance (Mirath) Calculator](https://tools.nexorallc.co/islamic-inheritance-calculator/): Divide an estate among common heirs according to Islamic inheritance shares.
+- [Islamic Calendar (Month View)](https://tools.nexorallc.co/islamic-calendar/): See any month in Hijri and Gregorian dates side by side, with Islamic events.
+- [Bank Profit Tax Calculator](https://tools.nexorallc.co/bank-profit-tax-calculator/): See the withholding tax on profit from savings accounts, term deposits and certificates.
+
+### [Games & Brain Training](https://tools.nexorallc.co/games/)
+Chess against the computer, Sudoku, typing lessons and memory games.
+- [Chess Vs Computer](https://tools.nexorallc.co/chess-vs-computer/): Play chess against the Stockfish engine — 8 levels from beginner to grandmaster, with hints and undo.
+- [Sudoku Game & Solver](https://tools.nexorallc.co/sudoku/): Play unlimited Sudoku puzzles at four difficulty levels — or type in any puzzle and solve it instantly.
+- [Typing Tutor (Typing Lessons)](https://tools.nexorallc.co/typing-tutor/): Learn touch typing step by step with guided lessons, a live keyboard and progress tracking.
+- [2048 Game](https://tools.nexorallc.co/game-2048/): Play the classic 2048 puzzle — slide tiles, merge numbers and reach 2048.
+- [Memory & Brain Training Games](https://tools.nexorallc.co/brain-training-games/): Four quick brain games — memory match, number memory, Simon sequence and Schulte table — with best scores.
+- [Snake Game](https://tools.nexorallc.co/snake-game/): Play classic Snake in your browser — eat food, grow longer and don’t hit yourself.
+- [Tic Tac Toe (Vs Computer Or Friend)](https://tools.nexorallc.co/tic-tac-toe/): Play Tic Tac Toe against an unbeatable AI, an easy computer, or a friend on the same device.
+- [Minesweeper](https://tools.nexorallc.co/minesweeper/): Play classic Minesweeper — Beginner, Intermediate and Expert boards, with flags and a timer.
+- [Word Search Puzzle Maker](https://tools.nexorallc.co/word-search-generator/): Create printable word search puzzles from your own words — play online or download a PDF.
+
+### [Generators](https://tools.nexorallc.co/gen/)
+Passwords, QR codes, barcodes, names, colours and random picks.
+- [QR Code Generator](https://tools.nexorallc.co/qr-code-generator/): Make QR codes for links, text, WiFi, phone numbers and more.
+- [Password Generator](https://tools.nexorallc.co/password-generator/): Create strong, random passwords you can trust.
+- [Resume (CV) Builder](https://tools.nexorallc.co/resume-builder/): Build a modern, ATS-friendly CV and save it as PDF — free.
+- [Invoice Generator](https://tools.nexorallc.co/invoice-generator/): Create a professional invoice and download it as PDF — free, no watermark.
+- [Font Pairing Tool (Google Fonts)](https://tools.nexorallc.co/font-pairing-tool/): Find beautiful heading and body font combinations from Google Fonts and copy the CSS.
+- [Random Name Picker Wheel](https://tools.nexorallc.co/random-name-picker/): Spin a wheel to pick a random name, winner or choice.
+- [QR Code With Logo](https://tools.nexorallc.co/qr-code-with-logo/): Create branded QR codes with your logo in the centre and custom colours.
+- [WhatsApp Link Generator](https://tools.nexorallc.co/whatsapp-link-generator/): Create a wa.me click-to-chat link with a ready message.
+- [Email Signature Generator](https://tools.nexorallc.co/email-signature-generator/): Create a professional HTML email signature for Gmail and Outlook.
+- [Color Palette Generator](https://tools.nexorallc.co/color-palette-generator/): Generate beautiful colour palettes and copy their HEX codes.
+- [Signature Generator](https://tools.nexorallc.co/signature-generator/): Draw or type your signature and download it as a transparent PNG.
+- [Barcode Generator](https://tools.nexorallc.co/barcode-generator/): Create barcodes (Code 128, EAN-13, UPC, Code 39) and download them.
+- [Password Strength Checker](https://tools.nexorallc.co/password-strength-checker/): Check how strong a password is and how long it would take to crack.
+- [Business Name Generator](https://tools.nexorallc.co/business-name-generator/): Get brandable business name ideas from a keyword.
+- [Random Team Generator](https://tools.nexorallc.co/random-team-generator/): Split a list of people into random, fair teams.
+- [CSS Gradient Generator](https://tools.nexorallc.co/css-gradient-generator/): Create linear and radial CSS gradients and copy the code.
+- [Coin Flip](https://tools.nexorallc.co/coin-flip/): Flip a virtual coin — heads or tails.
+- [Username Generator](https://tools.nexorallc.co/username-generator/): Get creative username ideas for social media and games.
+- [Dice Roller](https://tools.nexorallc.co/dice-roller/): Roll one or more dice online — D6, D20 and more.
+- [Lottery Number Generator](https://tools.nexorallc.co/lottery-number-generator/): Generate random lottery and lucky draw numbers.
+- [CSS Box Shadow Generator](https://tools.nexorallc.co/box-shadow-generator/): Design soft CSS box shadows visually and copy the code.
+- [Random Color Generator](https://tools.nexorallc.co/random-color-generator/): Generate random colours with HEX, RGB and HSL codes.
+- [Yes Or No Generator](https://tools.nexorallc.co/yes-or-no-picker/): Can’t decide? Get a random yes or no answer.
+- [Initials Avatar Generator](https://tools.nexorallc.co/initials-avatar-generator/): Make a profile picture from your initials.
+- [Random Letter Generator](https://tools.nexorallc.co/random-letter-generator/): Pick random letters of the alphabet.
+- [Secret Santa Generator](https://tools.nexorallc.co/secret-santa-generator/): Draw names for a gift exchange so nobody gets themselves.
+- [Test Data Generator](https://tools.nexorallc.co/fake-address-generator/): Generate realistic fake names, emails and phone numbers for testing.
+- [Random Date Generator](https://tools.nexorallc.co/random-date-generator/): Pick random dates between two dates.
+- [Placeholder Image Generator](https://tools.nexorallc.co/placeholder-image-generator/): Create placeholder images of any size for mockups.
+
+### [Everyday Utilities](https://tools.nexorallc.co/life/)
+Timers, stopwatch, typing test, dice, coin flip and more.
+- [Spin The Wheel](https://tools.nexorallc.co/spin-the-wheel/): A colourful random picker wheel — add names or options and spin.
+- [Eid & Birthday Card Maker](https://tools.nexorallc.co/greeting-card-maker/): Design Eid, birthday, wedding and congratulations cards to share on WhatsApp.
+- [Online Alarm Clock](https://tools.nexorallc.co/online-alarm-clock/): Set alarms in your browser with a loud sound, labels and snooze — no app needed.
+- [Online Teleprompter](https://tools.nexorallc.co/teleprompter/): A smooth scrolling teleprompter for videos, reels and speeches — with mirror mode.
+- [Wedding Invitation Maker](https://tools.nexorallc.co/wedding-invitation-maker/): Create an elegant wedding or event invitation card — PDF and image.
+- [Guitar Tuner](https://tools.nexorallc.co/guitar-tuner/): Tune your guitar, ukulele or bass with your microphone — accurate and free.
+- [Online Stopwatch](https://tools.nexorallc.co/stopwatch/): A simple, accurate stopwatch with laps.
+- [Countdown Timer](https://tools.nexorallc.co/countdown-timer/): Set a countdown timer with an alarm sound.
+- [Online Mirror (Front Camera)](https://tools.nexorallc.co/online-mirror/): Use your camera as a mirror — with zoom, brightness and snapshot.
+- [Typing Speed Test](https://tools.nexorallc.co/typing-speed-test/): Test your typing speed in words per minute and accuracy.
+- [Sound Level Meter (dB)](https://tools.nexorallc.co/sound-level-meter/): Measure how loud it is around you with your microphone — live decibel meter.
+- [Online Piano](https://tools.nexorallc.co/online-piano/): Play a two-octave piano with your mouse, touch or computer keyboard.
+- [Habit Tracker](https://tools.nexorallc.co/habit-tracker/): Track daily habits with streaks and a month grid — saved on your device.
+- [Phone Wallpaper Maker](https://tools.nexorallc.co/phone-wallpaper-maker/): Create gradient, mesh and quote wallpapers sized for your phone.
+- [Pomodoro Timer](https://tools.nexorallc.co/pomodoro-timer/): Focus timer with 25-minute work sessions and short breaks.
+- [What Is My Screen Resolution](https://tools.nexorallc.co/screen-resolution-checker/): See your screen resolution, browser window size and pixel ratio.
+- [On-Screen Ruler](https://tools.nexorallc.co/on-screen-ruler/): A real-size ruler on your screen in centimetres and inches — calibrated with a card.
+- [Online Notepad](https://tools.nexorallc.co/online-notepad/): A simple notepad that saves automatically in your browser.
+- [Drum Machine](https://tools.nexorallc.co/drum-machine/): Make beats with a 16-step drum sequencer — kick, snare, hi-hat and more.
+- [What Is My Browser](https://tools.nexorallc.co/my-browser-info/): See your browser, version, operating system and user agent.
+- [Tally Counter](https://tools.nexorallc.co/tally-counter/): Count anything with a tap — people, laps, tasbeeh or stock.
+- [Interval Timer (HIIT)](https://tools.nexorallc.co/interval-timer/): A workout timer for work and rest intervals with sound cues.
+- [Click Speed Test (CPS)](https://tools.nexorallc.co/click-speed-test/): How many clicks per second can you do? Test your CPS.
+- [Webcam Test](https://tools.nexorallc.co/webcam-test/): Check that your camera works and take a snapshot.
+- [To-Do List](https://tools.nexorallc.co/to-do-list/): A simple checklist that saves automatically in your browser.
+- [White Noise Generator](https://tools.nexorallc.co/white-noise-generator/): Play white, pink or brown noise to focus or fall asleep.
+- [World Clock](https://tools.nexorallc.co/world-clock/): See the current time in cities around the world.
+- [Breathing Exercise](https://tools.nexorallc.co/breathing-exercise/): A calming guided breathing animation — box breathing and 4-7-8.
+- [Reaction Time Test](https://tools.nexorallc.co/reaction-time-test/): Test how fast you react — click when the screen turns green.
+- [Microphone Test](https://tools.nexorallc.co/microphone-test/): Check that your microphone works with a live level meter.
+- [Keyboard Tester](https://tools.nexorallc.co/keyboard-tester/): Test every key on your keyboard — keys light up as you press them.
+- [Online Drawing Pad](https://tools.nexorallc.co/online-drawing-pad/): A simple sketch pad to draw, doodle and save as PNG.
+- [Online Metronome](https://tools.nexorallc.co/metronome/): A simple metronome with adjustable tempo and beats.
+- [Age Difference Calculator](https://tools.nexorallc.co/age-difference-calculator/): Find the age gap between two people.
+- [Dead Pixel Test](https://tools.nexorallc.co/dead-pixel-test/): Check your screen for dead or stuck pixels with full-screen colours.
+- [Tone Generator](https://tools.nexorallc.co/tone-generator/): Play a pure tone at any frequency — test speakers and hearing.
+- [BPM Tapper](https://tools.nexorallc.co/bpm-tapper/): Tap along to any song to find its tempo in beats per minute.
+- [Screen Flashlight](https://tools.nexorallc.co/flashlight/): Turn your screen into a bright light — white or any colour.
