@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '3.1.0'
+VER = '3.1.1'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
