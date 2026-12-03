@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '3.1.3'
+VER = '3.1.4'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -127,7 +127,7 @@ def head(title, desc, path, root, extra='', noindex=False):
     canon = SITE + '/' + path
     title = mtitle(title); desc = mdesc(desc)
     return f'''<!DOCTYPE html><html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}"><meta name="robots" content="{"noindex, follow" if noindex else "index, follow, max-image-preview:large, max-snippet:-1"}"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{SITE}/assets/og.png"><meta property="og:locale" content="en_US">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}"><meta name="robots" content="{"noindex, follow" if noindex else "index, follow, max-image-preview:large, max-snippet:-1"}"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{SITE}/assets/og.png"><meta property="og:locale" content="en_US"><meta name="msvalidate.01" content="55722AFA9D18D21622BFC264E5945072">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="NEXORA Tools"><meta property="og:image" content="{SITE}/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F6F7FB"><link rel="icon" href="{root}assets/nexora-logo.png"><link rel="manifest" href="{root}manifest.webmanifest"><link rel="apple-touch-icon" href="{root}assets/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
 <script>(function(){{try{{var q=new URLSearchParams(location.search).get('theme'),t=q||JSON.parse(localStorage.getItem('nt.theme')||'null')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}}catch(e){{}}}})()</script>
