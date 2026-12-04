@@ -105,7 +105,7 @@ def _newest():
     out = []
     for k in sorted(batches, key=lambda k: -datetime.datetime.fromisoformat(k).timestamp()):
         by = {}
-        for t in sorted(batches[k], key=lambda t: (-t.get('pop', 0), -_ord[t['slug']])): by.setdefault(t['cat'], []).append(t)
+        for t in sorted(batches[k], key=lambda t: (-t.get('pop', 0), _ord[t['slug']])): by.setdefault(t['cat'], []).append(t)
         qs = sorted(by.values(), key=lambda q: (q[0]['cat'] == 'units', -q[0].get('pop', 0)))
         while any(qs):
             for q in qs:
