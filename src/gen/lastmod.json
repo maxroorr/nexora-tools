@@ -1,6 +1,6 @@
 {
 "": [
-"502218460ba6",
+"386d102487c0",
 "2026-12-04"
 ],
 "52-week-savings-challenge/": [
@@ -455,6 +455,10 @@
 "3aad32c24898",
 "2026-12-04"
 ],
+"bijli-meter-diary/": [
+"83e97168a401",
+"2026-12-04"
+],
 "binary-converter/": [
 "a2819e2a1c20",
 "2026-12-04"
@@ -684,7 +688,7 @@
 "2026-12-04"
 ],
 "business/": [
-"31180da63f3b",
+"70ecaed206e2",
 "2026-12-04"
 ],
 "bytes-to-bits/": [
@@ -1335,6 +1339,10 @@
 "a5d311da77c0",
 "2026-12-04"
 ],
+"dawat-deg-planner/": [
+"947dcd785c84",
+"2026-12-04"
+],
 "day-of-week-calculator/": [
 "a136bbf78696",
 "2026-12-04"
@@ -1475,6 +1483,10 @@
 "6d7469d485a3",
 "2026-12-04"
 ],
+"dihari-hazri-register/": [
+"da69694bbcb2",
+"2026-12-04"
+],
 "dilution-calculator/": [
 "426b1bc5fdc0",
 "2026-12-04"
@@ -1527,6 +1539,10 @@
 "9e9a51da6f8b",
 "2026-12-04"
 ],
+"doodh-bill-register/": [
+"fadf7026b238",
+"2026-12-04"
+],
 "down-payment-calculator/": [
 "f5df0454016c",
 "2026-12-04"
@@ -1568,7 +1584,7 @@
 "2026-12-04"
 ],
 "edu/": [
-"75342bc0880e",
+"bfc3f7da4263",
 "2026-12-04"
 ],
 "effective-annual-rate-calculator/": [
@@ -2623,6 +2639,10 @@
 "9afe038339c4",
 "2026-12-04"
 ],
+"invigilation-duty-roster-generator/": [
+"19325c4d03f1",
+"2026-12-04"
+],
 "invisible-character/": [
 "ff154ecca646",
 "2026-12-04"
@@ -3459,6 +3479,10 @@
 "534f9b555705",
 "2026-12-04"
 ],
+"mcq-paper-shuffler/": [
+"3bc9ddc68128",
+"2026-12-04"
+],
 "mdcat-ecat-aggregate-calculator/": [
 "d18a197aaeec",
 "2026-12-04"
@@ -3968,7 +3992,7 @@
 "2026-12-04"
 ],
 "new/": [
-"5772d66fe3f7",
+"cc0c93467b72",
 "2026-12-04"
 ],
 "noc-letter-generator/": [
@@ -4141,6 +4165,10 @@
 ],
 "pakistan-salary-tax-calculator/": [
 "6421fdb3780d",
+"2026-12-04"
+],
+"pakistani-name-spelling-variants/": [
+"3bb58636aeae",
 "2026-12-04"
 ],
 "palindrome-checker/": [
@@ -4376,7 +4404,7 @@
 "2026-12-04"
 ],
 "pk/": [
-"fb74b3d3df68",
+"7b5ee491b038",
 "2026-12-04"
 ],
 "pkr-to-aed/": [
@@ -5069,6 +5097,10 @@
 ],
 "rule-of-72-calculator/": [
 "4ef3e2a3c98a",
+"2026-12-04"
+],
+"salami-register/": [
+"6335a7efd40c",
 "2026-12-04"
 ],
 "salary-certificate-generator/": [
@@ -5931,6 +5963,10 @@
 "00b89f2a061d",
 "2026-12-04"
 ],
+"tuition-fee-register/": [
+"fb89729a4118",
+"2026-12-04"
+],
 "turns-to-degrees/": [
 "14713ba6da7c",
 "2026-12-04"
@@ -6001,6 +6037,10 @@
 ],
 "upside-down-text/": [
 "1d7aeb2eaac4",
+"2026-12-04"
+],
+"urdu-keyboard-layout-fixer/": [
+"4ee4e519e9c9",
 "2026-12-04"
 ],
 "urdu-keyboard/": [

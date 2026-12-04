@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 1627+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 1637+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -1306,6 +1306,7 @@ Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce
 - [Receipt Maker](https://tools.nexorallc.co/receipt-maker/): Make a payment receipt for your own sales and services — PDF or image.
 - [Purchase Order Generator](https://tools.nexorallc.co/purchase-order-generator/): Create a purchase order to send to your suppliers.
 - [Letterhead Maker](https://tools.nexorallc.co/letterhead-maker/): Design a company letterhead and write letters on it — download PDF.
+- [Dihari Hazri And Wage Register](https://tools.nexorallc.co/dihari-hazri-register/): Mark daily attendance for labourers and staff on daily wages, deduct advances, and get each person’s weekly payment.
 - [Profit & Loss Statement Maker](https://tools.nexorallc.co/profit-and-loss-statement/): Make a clean profit and loss (income) statement with automatic totals.
 - [Startup Cost Calculator](https://tools.nexorallc.co/startup-cost-calculator/): List everything you need to start a business and see the total budget.
 - [Privacy Policy Generator](https://tools.nexorallc.co/privacy-policy-generator/): Generate a plain-English privacy policy for your website, blog, store or app.
@@ -1539,7 +1540,10 @@ Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and qui
 - [Quiz Maker](https://tools.nexorallc.co/quiz-maker/): Create a multiple-choice quiz, share it by link and see the score instantly.
 - [Lesson Plan Maker](https://tools.nexorallc.co/lesson-plan-maker/): Write a structured one-page lesson plan with objectives, activities, timings and assessment.
 - [Leave Application Generator](https://tools.nexorallc.co/leave-application-generator/): Write a formal leave application for school, college or office in seconds — ready to print or send.
+- [MCQ Paper Shuffler (Versions A, B, C With Keys)](https://tools.nexorallc.co/mcq-paper-shuffler/): Turn one MCQ test into several shuffled versions with separate answer keys, to stop copying in the exam hall.
+- [Invigilation Duty Roster Generator](https://tools.nexorallc.co/invigilation-duty-roster-generator/): Assign exam invigilation duties fairly across teachers, with no one in two rooms at once.
 - [Matrix Calculator](https://tools.nexorallc.co/matrix-calculator/): Add, multiply, invert and find the determinant, transpose and rank of matrices.
+- [Tuition Fee Register](https://tools.nexorallc.co/tuition-fee-register/): Track monthly fees for your tuition centre or home students: who has paid, who is pending and how much is due.
 - [Integral Calculator (Definite)](https://tools.nexorallc.co/integral-calculator/): Calculate definite integrals (area under a curve) with a shaded graph.
 - [Ohm's Law Calculator](https://tools.nexorallc.co/ohms-law-calculator/): Find voltage, current, resistance and power — enter any two values.
 - [Attendance Sheet Maker](https://tools.nexorallc.co/attendance-sheet-maker/): Create a printable monthly attendance register for a class, team or staff — just paste the names.
@@ -1596,6 +1600,12 @@ PTA tax, MDCAT aggregate, pay scales, Qibla, Sehri & Iftar, inheritance and more
 - [Islamic Inheritance (Mirath) Calculator](https://tools.nexorallc.co/islamic-inheritance-calculator/): Divide an estate among common heirs according to Islamic inheritance shares.
 - [Islamic Calendar (Month View)](https://tools.nexorallc.co/islamic-calendar/): See any month in Hijri and Gregorian dates side by side, with Islamic events.
 - [Bank Profit Tax Calculator](https://tools.nexorallc.co/bank-profit-tax-calculator/): See the withholding tax on profit from savings accounts, term deposits and certificates.
+- [Salami Register (Wedding Gift Money Tracker)](https://tools.nexorallc.co/salami-register/): Record salami and gifts given and received at weddings and functions, and see what you owe each family in return.
+- [Bijli Meter Diary (Units Tracker And Alert)](https://tools.nexorallc.co/bijli-meter-diary/): Log your electricity meter readings and see your daily usage, projected monthly units and when you will cross your unit limit.
+- [Dawat Deg Planner (Food Quantity For Guests)](https://tools.nexorallc.co/dawat-deg-planner/): Work out how many degs of biryani and qorma, how much rice and meat, and how many naan you need for your guests.
+- [Urdu Keyboard Layout Fixer](https://tools.nexorallc.co/urdu-keyboard-layout-fixer/): Typed with the wrong keyboard language on? Convert English gibberish back to Urdu, or Urdu letters back to English.
+- [Doodh Bill Register (Monthly Milk Diary)](https://tools.nexorallc.co/doodh-bill-register/): Keep a daily record of milk delivered and get the exact monthly bill for your doodh wala.
+- [Name Spelling Variants Generator](https://tools.nexorallc.co/pakistani-name-spelling-variants/): Generate every common English spelling of a Pakistani or Muslim name — Muhammad, Mohammad, Mohammed and more.
 
 ### [Games & Brain Training](https://tools.nexorallc.co/games/)
 Chess against the computer, Sudoku, typing lessons and memory games.
