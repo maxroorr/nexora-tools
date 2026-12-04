@@ -93,7 +93,8 @@ ADDF = H / 'added.json'
 ADDED = json.loads(ADDF.read_text()) if ADDF.exists() else {}
 _now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat()
 for _t in TOOLS: ADDED.setdefault(_t['slug'], _now)
-ADDF.write_text(json.dumps({k: ADDED[k] for k in sorted(ADDED)}, indent=0))
+import os
+if os.environ.get('NT_DEPLOY'): ADDF.write_text(json.dumps({k: ADDED[k] for k in sorted(ADDED)}, indent=0))  # test builds must not stamp go-live times
 PKT = datetime.timezone(datetime.timedelta(hours=5))
 def added_dt(t): return datetime.datetime.fromisoformat(ADDED[t['slug']]).astimezone(PKT)
 _ord = {t['slug']: i for i, t in enumerate(TOOLS)}
