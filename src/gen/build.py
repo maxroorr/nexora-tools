@@ -301,7 +301,7 @@ def home():
         tot = sum(1 for t in TOOLS if t['cat'] in gc)
         icons = ''.join(ic(k) for k in gc[:4])
         bento += f'<a class="bt bt-{gid}" href="#g-{gid}" style="--i:{i}" data-c="{gc[0]}"><span class="bt-ic">{icons}</span><b>{e(label)}</b><small>{tot} tools</small></a>'
-    nf = NEWEST[0]; wk = sum(1 for t in TOOLS if added_dt(t).date() == added_dt(nf).date())
+    nf = NEWEST[0]; wk = sum(1 for t in TOOLS if ADDED[t['slug']] == ADDED[nf['slug']])
     newsec = f'''<section class="sec newsec" id="new"><div class="sec-h rv"><div><span class="npill"><i></i>{wk} Added In The Latest Update</span><h2>Newly Added</h2><p class="mute">Fresh tools that just went live. This list updates itself every time we ship something new.</p></div><a class="more" href="new/">See All New Tools</a></div>
 <div class="ngrid"><a class="nfeat rv" data-c="{nf["cat"]}" href="{nf["slug"]}/"><span class="nf-top"><span class="nf-tag">Just Launched</span>{when(nf)}</span>{ic(nf["cat"], "l")}<b>{e(nf["name"])}</b><p>{e(nf["desc"])}</p><span class="nf-go">Open Tool</span></a>{"".join(new_card(t, root, i) for i, t in enumerate(NEWEST[1:9]))}</div></section>'''
     inner = header(root) + f'''<main><section class="hero3"><div class="h3-bg" aria-hidden="true"><i></i><i></i></div><div class="wrap h3-g">
