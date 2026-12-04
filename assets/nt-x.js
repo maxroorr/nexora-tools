@@ -141,7 +141,7 @@ if (tr && API) {
 const UR = {
   'Math Calculators': 'میتھ کیلکولیٹرز', 'Finance Calculators': 'فنانس کیلکولیٹرز', 'Health & Fitness': 'صحت اور فٹنس', 'Date & Time': 'تاریخ اور وقت', 'Unit Converters': 'یونٹ کنورٹرز', 'Text Tools': 'ٹیکسٹ ٹولز', 'Developer Tools': 'ڈیولپر ٹولز', 'Image Tools': 'تصویر ٹولز', 'PDF Tools': 'پی ڈی ایف ٹولز', 'Generators': 'جنریٹرز', 'Live & Network Tools': 'لائیو اور نیٹ ورک ٹولز', 'Audio & Video Tools': 'آڈیو اور ویڈیو ٹولز', 'YouTube Creator Tools': 'یوٹیوب کریئیٹر ٹولز', 'Pro Studio': 'پرو اسٹوڈیو', 'Business Tools': 'بزنس ٹولز', 'Social Media Tools': 'سوشل میڈیا ٹولز', 'Education & Science': 'تعلیم اور سائنس', 'Pakistan & Islamic Tools': 'پاکستان اور اسلامی ٹولز', 'Everyday Utilities': 'روزمرہ ٹولز',
   'Math': 'میتھ', 'Finance': 'فنانس', 'Health': 'صحت', 'Converters': 'کنورٹرز', 'Text': 'ٹیکسٹ', 'Developer': 'ڈیولپر', 'Image': 'تصویر', 'PDF': 'پی ڈی ایف', 'Live & Network': 'لائیو اور نیٹ ورک', 'Audio & Video': 'آڈیو اور ویڈیو', 'YouTube': 'یوٹیوب', 'Business': 'بزنس', 'Social Media': 'سوشل میڈیا', 'Education': 'تعلیم', 'Pakistan & Islamic': 'پاکستان اور اسلامی', 'Everyday': 'روزمرہ',
-  'AI & Pro': 'اے آئی اور پرو', 'SEO & Marketing Tools': 'ایس ای او اور مارکیٹنگ ٹولز', 'SEO': 'ایس ای او', 'Construction & Home Calculators': 'تعمیرات اور گھر کے کیلکولیٹرز', 'Construction': 'تعمیرات', 'PDF & Text': 'پی ڈی ایف اور ٹیکسٹ', 'Image & Video': 'تصویر اور ویڈیو', 'Creators': 'کریئیٹرز', 'Calculators': 'کیلکولیٹرز', 'Business & Dev': 'بزنس اور ڈیولپر', 'Learn & Everyday': 'تعلیم اور روزمرہ', 'AI Studio': 'اے آئی اسٹوڈیو', 'Office Suite': 'آفس سویٹ', 'Office': 'آفس', 'Games & Brain Training': 'گیمز اور دماغی تربیت', 'Games': 'گیمز', 'See All': 'سب دیکھیں', 'Most Popular': 'سب سے مقبول', 'A To Z': 'الف سے ی',
+  'AI & Pro': 'اے آئی اور پرو', 'SEO & Marketing Tools': 'ایس ای او اور مارکیٹنگ ٹولز', 'SEO': 'ایس ای او', 'Construction & Home Calculators': 'تعمیرات اور گھر کے کیلکولیٹرز', 'Construction': 'تعمیرات', 'PDF & Text': 'پی ڈی ایف اور ٹیکسٹ', 'Image & Video': 'تصویر اور ویڈیو', 'Creators': 'کریئیٹرز', 'Calculators': 'کیلکولیٹرز', 'Business & Dev': 'بزنس اور ڈیولپر', 'Learn & Everyday': 'تعلیم اور روزمرہ', 'AI Studio': 'اے آئی اسٹوڈیو', 'Office Suite': 'آفس سویٹ', 'Office': 'آفس', 'Games & Brain Training': 'گیمز اور دماغی تربیت', 'Games': 'گیمز', 'See All': 'سب دیکھیں', 'Newly Added': 'نئے شامل کردہ', 'Newly Added Tools': 'نئے شامل کردہ ٹولز', 'See All New Tools': 'تمام نئے ٹولز دیکھیں', 'New': 'نیا', 'Just Launched': 'ابھی لانچ ہوا', 'Open Tool': 'ٹول کھولیں', 'Most Popular': 'سب سے مقبول', 'A To Z': 'الف سے ی',
   'Your Tools': 'آپ کے ٹولز', 'Pick A Toolbox': 'ٹول باکس منتخب کریں', 'Most Popular Right Now': 'اس وقت سب سے مقبول', 'Trending This Week': 'اس ہفتے ٹرینڈنگ', 'Why People Love NEXORA Tools': 'لوگ نیکسورا ٹولز کیوں پسند کرتے ہیں', 'Get New Tools First': 'نئے ٹولز سب سے پہلے حاصل کریں', 'Every Tool, A To Z': 'تمام ٹولز، الف سے ی تک', 'Request A Tool': 'ٹول کی درخواست کریں', 'Need A Tool We Do Not Have?': 'کوئی ٹول چاہیے جو یہاں نہیں ہے؟',
   'About This Tool': 'اس ٹول کے بارے میں', 'Frequently Asked Questions': 'عام سوالات', 'Related Tools': 'متعلقہ ٹولز', 'Formula': 'فارمولا', 'Home': 'ہوم', 'Favourites': 'پسندیدہ', 'Recently Used': 'حال ہی میں استعمال شدہ',
   'Subscribe Free': 'مفت سبسکرائب کریں', 'Copy': 'کاپی', 'Convert': 'تبدیل کریں', 'Download': 'ڈاؤن لوڈ', 'Reset': 'ری سیٹ', 'Clear': 'صاف کریں', 'Print': 'پرنٹ', 'Upload': 'اپ لوڈ', 'Remove': 'ہٹائیں', 'Start': 'شروع', 'Stop': 'روکیں', 'Generate': 'بنائیں', 'Calculate': 'حساب لگائیں', 'Copy Result': 'نتیجہ کاپی کریں', 'Download PDF': 'پی ڈی ایف ڈاؤن لوڈ', 'Download PNG': 'پی این جی ڈاؤن لوڈ', 'Download Image': 'تصویر ڈاؤن لوڈ', 'Choose A File': 'فائل منتخب کریں', 'Choose Files': 'فائلیں منتخب کریں', 'Choose Another': 'دوسری منتخب کریں', 'Undo': 'واپس', 'Pause': 'وقفہ', 'Play': 'چلائیں', 'Send Request': 'درخواست بھیجیں', 'Send': 'بھیجیں',
@@ -178,4 +178,15 @@ const setLang = l => {
 };
 document.addEventListener('click', e => { if (e.target.closest('.x-lang')) setLang(lang === 'ur' ? 'en' : 'ur'); });
 if (lang === 'ur') setLang('ur');
+})();
+
+/* relative "added" labels: stay correct between deploys */
+(function () {
+  const now = new Date(), day = d => Math.floor((d.getTime() + 5 * 36e5) / 864e5);
+  document.querySelectorAll('.when[data-t]').forEach(el => {
+    const d = new Date(el.dataset.t); if (isNaN(d)) return;
+    const n = day(now) - day(d);
+    if (n <= 0) el.textContent = 'Added Today'; else if (n === 1) el.textContent = 'Added Yesterday'; else if (n < 30) el.textContent = 'Added ' + n + ' Days Ago';
+    if (n > 14) { const b = el.closest('.card'); b && b.querySelector('.new') && b.querySelector('.new').remove(); }
+  });
 })();

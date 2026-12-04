@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '3.2.0'
+VER = '3.3.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -68,6 +68,43 @@ def load_tools():
 sys.path.insert(0, str(H))
 TOOLS = load_tools()
 BY = {t['slug']: t for t in TOOLS}
+
+# first-seen timestamps: a tool keeps the moment it first went live, new slugs get "now"
+ADDF = H / 'added.json'
+ADDED = json.loads(ADDF.read_text()) if ADDF.exists() else {}
+_now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat()
+for _t in TOOLS: ADDED.setdefault(_t['slug'], _now)
+ADDF.write_text(json.dumps({k: ADDED[k] for k in sorted(ADDED)}, indent=0))
+PKT = datetime.timezone(datetime.timedelta(hours=5))
+def added_dt(t): return datetime.datetime.fromisoformat(ADDED[t['slug']]).astimezone(PKT)
+_ord = {t['slug']: i for i, t in enumerate(TOOLS)}
+def _newest():
+    # newest batch first; inside a batch rotate through categories so the list shows variety
+    batches = {}
+    for t in TOOLS: batches.setdefault(ADDED[t['slug']], []).append(t)
+    out = []
+    for k in sorted(batches, key=lambda k: -datetime.datetime.fromisoformat(k).timestamp()):
+        by = {}
+        for t in sorted(batches[k], key=lambda t: (-t.get('pop', 0), -_ord[t['slug']])): by.setdefault(t['cat'], []).append(t)
+        qs = sorted(by.values(), key=lambda q: (q[0]['cat'] == 'units', -q[0].get('pop', 0)))
+        while any(qs):
+            for q in qs:
+                if q: out.append(q.pop(0))
+    return out
+NEWEST = _newest()
+def when(t):
+    d = added_dt(t)
+    return f'<span class="when" data-t="{d.isoformat()}">Added {d.day} {d:%b}</span>'
+def new_card(t, root, i=0):
+    return f'<a class="card ncard rv" style="--i:{i % 8}" href="{root}{t["slug"]}/">{ic(t["cat"])}<span><b>{e(t["name"])}</b><span class="d">{e(t["desc"])}</span><span class="nmeta"><i>{e(CATS[t["cat"]][1])}</i>{when(t)}</span></span><span class="new">New</span></a>'
+def new_page():
+    root = '../'; ts = NEWEST[:240]; groups = {}
+    for t in ts: groups.setdefault(added_dt(t).date(), []).append(t)
+    secs = ''.join(f'<section class="sec nday"><div class="sec-h"><div><h2>Added On {d.day} {d:%B %Y}</h2></div><span class="shelf-n">{len(g)} tools</span></div><div class="grid">' + ''.join(new_card(t, root, i) for i, t in enumerate(g)) + '</div></section>' for d, g in groups.items())
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Newly Added Tools", "url": f"{SITE}/new/", "mainEntity": {"@type": "ItemList", "numberOfItems": len(ts), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{t['slug']}/", "name": t['name']} for i, t in enumerate(ts[:100])]}},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "NEXORA Tools", "item": SITE + '/'}, {"@type": "ListItem", "position": 2, "name": "Newly Added Tools", "item": f"{SITE}/new/"}]}]
+    inner = header(root) + f'<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a> / <span>Newly Added</span></nav><section class="nhero"><span class="npill"><i></i>Updated Every Time We Ship</span><h1>Newly Added Tools</h1><p class="lead">The latest free tools to go live on NEXORA Tools, newest first. {len(TOOLS)} tools and counting — no sign-up, and everything runs in your browser.</p></section>{secs}<p class="mute" style="margin:26px 0 40px">Looking for something older? <a href="{root}#all">Browse All {len(TOOLS)} Tools</a>.</p></main>' + footer(root)
+    return head('New Tools – Latest Free Online Tools Added | NEXORA Tools', f'See the newest free online tools added to NEXORA Tools: calculators, converters, PDF, image and AI tools, listed by the date they went live.', 'new/', root, ''.join(f'<script type="application/ld+json">{json.dumps(x, separators=(",", ":"))}</script>' for x in ld)) + body(root, inner) + '</body></html>'
 
 ICON_SEARCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
 STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg>'
@@ -155,7 +192,7 @@ def mega(root, active=None):
 def header(root, active=None):
     return f'''<header class="hd"><div class="wrap hd-top"><a class="brand" href="{root}" aria-label="NEXORA Tools home">{LOGO.format(r=root)}<span>NEXORA <em>Tools</em></span></a>
 <div class="sbox" role="search">{ICON_SEARCH}<input type="search" placeholder="Search {len(TOOLS)}+ free tools" aria-label="Search tools" autocomplete="off"><kbd>/</kbd><div class="sres" role="listbox"></div></div><button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button></div>
-<nav class="mnav" aria-label="Tool categories"><div class="wrap mnav-in">{mega(root, active)}<a class="mg-all" href="{root}#all">All {len(TOOLS)} Tools</a></div></nav></header>'''
+<nav class="mnav" aria-label="Tool categories"><div class="wrap mnav-in">{mega(root, active)}<a class="mg-new" href="{root}new/"><i></i>New</a><a class="mg-all" href="{root}#all">All {len(TOOLS)} Tools</a></div></nav></header>'''
 
 def footer(root):
     cols = ''.join(f'<div><h3>{e(label)}</h3><ul>' + ''.join(f'<li><a href="{root}{k}/">{e(CATS[k][0])}</a></li>' for k in gc) + '</ul></div>' for gid, label, gdesc, gc in GROUPS)
@@ -245,8 +282,11 @@ def home():
         tot = sum(1 for t in TOOLS if t['cat'] in gc)
         icons = ''.join(ic(k) for k in gc[:4])
         bento += f'<a class="bt bt-{gid}" href="#g-{gid}" style="--i:{i}" data-c="{gc[0]}"><span class="bt-ic">{icons}</span><b>{e(label)}</b><small>{tot} tools</small></a>'
+    nf = NEWEST[0]; wk = sum(1 for t in TOOLS if added_dt(t).date() == added_dt(nf).date())
+    newsec = f'''<section class="sec newsec" id="new"><div class="sec-h rv"><div><span class="npill"><i></i>{wk} Added In The Latest Update</span><h2>Newly Added</h2><p class="mute">Fresh tools that just went live. This list updates itself every time we ship something new.</p></div><a class="more" href="new/">See All New Tools</a></div>
+<div class="ngrid"><a class="nfeat rv" data-c="{nf["cat"]}" href="{nf["slug"]}/"><span class="nf-top"><span class="nf-tag">Just Launched</span>{when(nf)}</span>{ic(nf["cat"], "l")}<b>{e(nf["name"])}</b><p>{e(nf["desc"])}</p><span class="nf-go">Open Tool</span></a>{"".join(new_card(t, root, i) for i, t in enumerate(NEWEST[1:9]))}</div></section>'''
     inner = header(root) + f'''<main><section class="hero3"><div class="h3-bg" aria-hidden="true"><i></i><i></i></div><div class="wrap h3-g">
-<div class="h3-l"><span class="pill"><b>Free</b>{len(TOOLS)}+ tools · No sign-up · Files stay on your device</span>
+<div class="h3-l"><span class="pill"><b>Free</b>{len(TOOLS)}+ tools · No sign-up · Files stay on your device</span><a class="npill nlink" href="#new"><i></i>{wk} Just Added</a>
 <h1>Every Tool You Need.<br><span class="grad">One Clean Place.</span></h1>
 <p class="lead">AI studio, office suite, PDF, image, video, calculators and creator tools — organised in seven simple sections and free forever.</p>
 <div class="sbox" role="search">{ICON_SEARCH}<input type="search" placeholder="What do you want to do? Try Merge PDF, BMI or Remove Background" aria-label="Search tools" autocomplete="off"><kbd>/</kbd><div class="sres" role="listbox"></div></div>
@@ -257,6 +297,7 @@ def home():
 <div class="wrap">
 <section class="sec" id="mine" hidden><div class="sec-h"><div><h2>Your Tools</h2><p class="mute">Your favourites and recently used tools, saved on this device.</p></div></div><div class="chips" id="mine-list"></div></section>
 <section class="sec" id="trend" hidden><div class="sec-h"><div><h2>Trending This Week</h2><p class="mute">The tools people opened most in the last 7 days.</p></div></div><div id="trend-list"></div></section>
+{newsec}
 {shelves}
 {ad()}
 <section class="sec"><div class="sec-h rv"><div><h2>Most Popular Right Now</h2><p class="mute">The tools people open the most — one tap and you are in.</p></div><a class="more" href="#all">See All {len(TOOLS)} Tools</a></div><div class="grid">{"".join(card(t, root, i, i < 6) for i, t in enumerate(pop[:24]))}</div></section>
@@ -336,10 +377,11 @@ def build():
     for k in CATS: w(f'{k}/index.html', cat_page(k))
     for t in TOOLS: w(f'{t["slug"]}/index.html', tool_page(t))
     for s in PAGES: w(f'{s}/index.html', info_page(s))
+    w('new/index.html', new_page())
     w('404.html', head('Page Not Found | NEXORA Tools', 'This page does not exist.', '404', '/', noindex=True) .replace('href="/assets', 'href="/assets') + body('/', header('/') + '<main class="wrap"><div class="prose-page"><h1>We Could Not Find That Page</h1><p class="mute" style="margin-top:10px">Search above or go back to the <a href="/">home page</a> to see every tool.</p></div></main>' + footer('/')) + '</body></html>')
     w('search.json', json.dumps([{'n': t['name'], 'u': t['slug'] + '/', 'c': t['cat'], 'cn': CATS[t['cat']][1], 'k': t.get('kw', '') + ' ' + t['desc'], 'p': t.get('pop', 0)} for t in TOOLS], separators=(',', ':')))
     today = datetime.date.today().isoformat()
-    urls = [''] + [k + '/' for k in CATS] + [t['slug'] + '/' for t in TOOLS] + [s + '/' for s in PAGES]
+    urls = ['', 'new/'] + [k + '/' for k in CATS] + [t['slug'] + '/' for t in TOOLS] + [s + '/' for s in PAGES]
     import hashlib
     LMF = ROOTDIR / 'gen' / 'lastmod.json'
     LM = json.loads(LMF.read_text()) if LMF.exists() else {}
@@ -347,11 +389,12 @@ def build():
     for k in CATS: sig[k + '/'] = ','.join(t['slug'] for t in TOOLS if t['cat'] == k) + json.dumps(CAT_SEO.get(k, ''))
     for t in TOOLS: sig[t['slug'] + '/'] = json.dumps({x: t.get(x) for x in ('name', 'desc', 'intro', 'faq', 'steps', 'js', 'cfg', 'html')}, sort_keys=True, default=str)
     for p2 in PAGES: sig[p2 + '/'] = json.dumps(PAGES[p2])
+    sig['new/'] = ','.join(t['slug'] for t in NEWEST[:240])
     for u in urls:
         h = hashlib.sha1(sig.get(u, u).encode()).hexdigest()[:12]
         if LM.get(u, [None])[0] != h: LM[u] = [h, today]
     LMF.write_text(json.dumps(LM, indent=0, sort_keys=True))
-    pri = lambda u: '1.0' if u == '' else '0.8' if u.rstrip('/') in CATS else '0.4' if u.rstrip('/') in PAGES else '0.7'
+    pri = lambda u: '1.0' if u == '' else '0.8' if u.rstrip('/') in CATS or u == 'new/' else '0.4' if u.rstrip('/') in PAGES else '0.7'
     w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}/{u}</loc><lastmod>{LM[u][1]}</lastmod><priority>{pri(u)}</priority></url>' for u in urls) + '</urlset>')
     w(INDEXNOW + '.txt', INDEXNOW)
     llms = [f'# NEXORA Tools', '', f'> {len(TOOLS)}+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.', '', 'Site: ' + SITE + '/', '']
