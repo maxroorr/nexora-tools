@@ -1,14 +1,26 @@
 {
 "": [
-"f307d9ef8da0",
+"83c0fd488ae8",
 "2026-12-04"
 ],
 "52-week-savings-challenge/": [
 "c9af4b848a2a",
 "2026-12-04"
 ],
+"a1c-calculator/": [
+"34c9fd6945c3",
+"2026-12-04"
+],
 "about/": [
 "6b0125c0e1dc",
+"2026-12-04"
+],
+"ac-tonnage-calculator/": [
+"a1d30c76f39c",
+"2026-12-04"
+],
+"acceleration-calculator/": [
+"5baade6976ee",
 "2026-12-04"
 ],
 "acre-to-kanal/": [
@@ -123,6 +135,10 @@
 "7dc206c76172",
 "2026-12-04"
 ],
+"alcohol-units-calculator/": [
+"f5afae1782e6",
+"2026-12-04"
+],
 "amount-in-words/": [
 "ee74a42e3ba1",
 "2026-12-04"
@@ -131,12 +147,28 @@
 "1850045d4c98",
 "2026-12-04"
 ],
+"anniversary-calculator/": [
+"0fda8667ca20",
+"2026-12-04"
+],
 "api-tester/": [
 "e376d7e6051f",
 "2026-12-04"
 ],
+"appliance-energy-cost-calculator/": [
+"74073e8eb651",
+"2026-12-04"
+],
+"aquarium-volume-calculator/": [
+"cc6f79349789",
+"2026-12-04"
+],
 "arabic-keyboard/": [
 "8beeaf7545c5",
+"2026-12-04"
+],
+"arcminutes-to-degrees/": [
+"20e04fa8a631",
 "2026-12-04"
 ],
 "area-calculator/": [
@@ -155,8 +187,16 @@
 "4728e4a03491",
 "2026-12-04"
 ],
+"atm-to-bar/": [
+"6e2bf212a89b",
+"2026-12-04"
+],
 "atm-to-pascal/": [
 "e30443db7846",
+"2026-12-04"
+],
+"attendance-percentage-calculator/": [
+"d6691a3c60f8",
 "2026-12-04"
 ],
 "audio-converter/": [
@@ -211,6 +251,10 @@
 "a64bca79de6c",
 "2026-12-04"
 ],
+"bar-to-atm/": [
+"0287dacdb295",
+"2026-12-04"
+],
 "bar-to-psi/": [
 "192c7f4dc5e0",
 "2026-12-04"
@@ -227,6 +271,10 @@
 "293d8379ab81",
 "2026-12-04"
 ],
+"battery-life-calculator/": [
+"8d2e460d6ec1",
+"2026-12-04"
+],
 "big-number-calculator/": [
 "3aad32c24898",
 "2026-12-04"
@@ -239,8 +287,16 @@
 "a23622853acf",
 "2026-12-04"
 ],
+"birthstone-finder/": [
+"086a52e1b352",
+"2026-12-04"
+],
 "bits-to-bytes/": [
 "0603c9cb6bf6",
+"2026-12-04"
+],
+"bitwise-calculator/": [
+"39571a131121",
 "2026-12-04"
 ],
 "black-and-white-image/": [
@@ -249,6 +305,10 @@
 ],
 "blood-pressure-checker/": [
 "d6c45dc96996",
+"2026-12-04"
+],
+"blood-sugar-converter/": [
+"992c4ff43742",
 "2026-12-04"
 ],
 "blur-background/": [
@@ -267,12 +327,24 @@
 "65ab79ef1f8d",
 "2026-12-04"
 ],
+"board-foot-calculator/": [
+"1fba311d30a7",
+"2026-12-04"
+],
+"body-adiposity-index-calculator/": [
+"3fff05462009",
+"2026-12-04"
+],
 "body-fat-calculator/": [
 "fa0c08acb6e3",
 "2026-12-04"
 ],
 "bold-text-generator/": [
 "eb45320e9fd1",
+"2026-12-04"
+],
+"bond-yield-calculator/": [
+"a0246f917ca6",
 "2026-12-04"
 ],
 "box-shadow-generator/": [
@@ -303,12 +375,24 @@
 "59c4f8dd94bc",
 "2026-12-04"
 ],
+"brick-calculator/": [
+"934c181b9283",
+"2026-12-04"
+],
 "broken-link-checker/": [
 "d0ec14940268",
 "2026-12-04"
 ],
 "bsa-calculator/": [
 "de082c3c6dda",
+"2026-12-04"
+],
+"btu-to-kwh/": [
+"dd2359d2109c",
+"2026-12-04"
+],
+"btu-to-watts/": [
+"b9518c9ce14b",
 "2026-12-04"
 ],
 "bubble-text-generator/": [
@@ -323,12 +407,20 @@
 "95e672cc5680",
 "2026-12-04"
 ],
+"build/": [
+"e8d0e5c59b9c",
+"2026-12-04"
+],
 "bulk-find-and-replace/": [
 "d6d8a16e5459",
 "2026-12-04"
 ],
 "bulk-http-status-checker/": [
 "19f03d33b57c",
+"2026-12-04"
+],
+"burn-rate-runway-calculator/": [
+"8f8db25000e2",
 "2026-12-04"
 ],
 "business-card-maker/": [
@@ -340,7 +432,11 @@
 "2026-12-04"
 ],
 "business/": [
-"44807b8def62",
+"318876d5fbd7",
+"2026-12-04"
+],
+"bytes-to-kb/": [
+"21f98dff82f2",
 "2026-12-04"
 ],
 "caffeine-calculator/": [
@@ -352,7 +448,7 @@
 "2026-12-04"
 ],
 "calc/": [
-"44f33fe448bd",
+"534b06d49ec8",
 "2026-12-04"
 ],
 "calorie-calculator/": [
@@ -367,6 +463,10 @@
 "aeade841e07b",
 "2026-12-04"
 ],
+"cap-rate-calculator/": [
+"6f9ab20509ea",
+"2026-12-04"
+],
 "car-lease-calculator/": [
 "558f79d9cc1d",
 "2026-12-04"
@@ -377,6 +477,10 @@
 ],
 "carats-to-grams/": [
 "882a7bd8df87",
+"2026-12-04"
+],
+"carpet-calculator/": [
+"0f83e61c2fbf",
 "2026-12-04"
 ],
 "case-converter/": [
@@ -391,12 +495,24 @@
 "d06dbd9f9b66",
 "2026-12-04"
 ],
+"cat-age-calculator/": [
+"058f70210f17",
+"2026-12-04"
+],
 "celsius-to-fahrenheit/": [
 "03c7f3851013",
 "2026-12-04"
 ],
 "celsius-to-kelvin/": [
 "cf2146045e3f",
+"2026-12-04"
+],
+"cement-sand-calculator/": [
+"5ba1beff14ef",
+"2026-12-04"
+],
+"centripetal-force-calculator/": [
+"e987ad6ce30b",
 "2026-12-04"
 ],
 "certificate-maker/": [
@@ -423,8 +539,28 @@
 "9c7ff38b699f",
 "2026-12-04"
 ],
+"child-blood-type-calculator/": [
+"40659b9bf118",
+"2026-12-04"
+],
+"child-height-predictor/": [
+"5fa014f40afd",
+"2026-12-04"
+],
+"chinese-zodiac-calculator/": [
+"c0b7c5f9177e",
+"2026-12-04"
+],
 "chmod-calculator/": [
 "6c77c6586fb7",
+"2026-12-04"
+],
+"cholesterol-ratio-calculator/": [
+"b58f0a8e6587",
+"2026-12-04"
+],
+"churn-rate-calculator/": [
+"75d5e29d0ad1",
 "2026-12-04"
 ],
 "circle-calculator/": [
@@ -451,6 +587,10 @@
 "d40a2b9b261d",
 "2026-12-04"
 ],
+"cm-to-meters/": [
+"fe99222a85b0",
+"2026-12-04"
+],
 "cm-to-mm/": [
 "2f64c0458c78",
 "2026-12-04"
@@ -465,6 +605,10 @@
 ],
 "code-to-image/": [
 "5b6a2fb4602f",
+"2026-12-04"
+],
+"coefficient-of-variation-calculator/": [
+"4f71c775c65d",
 "2026-12-04"
 ],
 "coin-flip/": [
@@ -503,6 +647,10 @@
 "3590f77aca3b",
 "2026-12-04"
 ],
+"complex-number-calculator/": [
+"d7ff9586366f",
+"2026-12-04"
+],
 "compound-interest-calculator/": [
 "d722c5721a1c",
 "2026-12-04"
@@ -519,6 +667,22 @@
 "7ec71c0f2f71",
 "2026-12-04"
 ],
+"conception-date-calculator/": [
+"53d8f2477d9d",
+"2026-12-04"
+],
+"concrete-calculator/": [
+"ce5fae3faf4f",
+"2026-12-04"
+],
+"cone-calculator/": [
+"0b4aacbfbd87",
+"2026-12-04"
+],
+"confidence-interval-calculator/": [
+"51a8d8686df2",
+"2026-12-04"
+],
 "contact/": [
 "d8624999508c",
 "2026-12-04"
@@ -527,12 +691,32 @@
 "21463833f428",
 "2026-12-04"
 ],
+"conversion-rate-calculator/": [
+"bba121af753f",
+"2026-12-04"
+],
+"cooking-measurement-converter/": [
+"16e9ed7a0bd6",
+"2026-12-04"
+],
+"correlation-coefficient-calculator/": [
+"086f3c032105",
+"2026-12-04"
+],
 "countdown-timer-to-date/": [
 "7c2412ea7e39",
 "2026-12-04"
 ],
 "countdown-timer/": [
 "3286b28473d7",
+"2026-12-04"
+],
+"cpc-calculator/": [
+"b9ad248a07ff",
+"2026-12-04"
+],
+"cpm-calculator/": [
+"870a542ee2e3",
 "2026-12-04"
 ],
 "credit-card-interest-calculator/": [
@@ -557,6 +741,10 @@
 ],
 "crop-video/": [
 "88f8d8c1c269",
+"2026-12-04"
+],
+"cross-multiplication-calculator/": [
+"d7276697ba5c",
 "2026-12-04"
 ],
 "crypto-dca-calculator/": [
@@ -595,6 +783,14 @@
 "b1d6846ce541",
 "2026-12-04"
 ],
+"ctr-calculator/": [
+"9a788f69d364",
+"2026-12-04"
+],
+"cube-calculator/": [
+"85035b9f61e8",
+"2026-12-04"
+],
 "cube-root-calculator/": [
 "e81aa559e40d",
 "2026-12-04"
@@ -603,12 +799,24 @@
 "06a04c9c00c2",
 "2026-12-04"
 ],
+"cubic-meters-to-cubic-feet/": [
+"482a3be1e4ab",
+"2026-12-04"
+],
 "cubic-meters-to-liters/": [
 "03054cff3743",
 "2026-12-04"
 ],
+"cups-to-liters/": [
+"5571321cba51",
+"2026-12-04"
+],
 "cups-to-ml/": [
 "7ee04f95c19d",
+"2026-12-04"
+],
+"cups-to-ounces/": [
+"148ceaa8b62c",
 "2026-12-04"
 ],
 "cups-to-tablespoons/": [
@@ -627,6 +835,10 @@
 "25bcdd72e730",
 "2026-12-04"
 ],
+"cylinder-calculator/": [
+"88343259a2ae",
+"2026-12-04"
+],
 "data-analyzer/": [
 "8d794edfc617",
 "2026-12-04"
@@ -635,12 +847,16 @@
 "ee5ad3a672e8",
 "2026-12-04"
 ],
+"date-add-subtract-calculator/": [
+"ab7ca14a5f15",
+"2026-12-04"
+],
 "date-difference-calculator/": [
 "490adf8b6e2f",
 "2026-12-04"
 ],
 "date/": [
-"30f0c9529775",
+"54af471e836a",
 "2026-12-04"
 ],
 "day-of-week-calculator/": [
@@ -657,6 +873,10 @@
 ],
 "days-to-hours/": [
 "13dbd315f49f",
+"2026-12-04"
+],
+"days-to-minutes/": [
+"2e371b68e6e8",
 "2026-12-04"
 ],
 "days-to-weeks/": [
@@ -679,6 +899,14 @@
 "8c27669167ff",
 "2026-12-04"
 ],
+"debt-to-income-ratio-calculator/": [
+"c8b4211dbb0c",
+"2026-12-04"
+],
+"decimal-to-fraction-calculator/": [
+"bb50bd862e0a",
+"2026-12-04"
+],
 "decimal-to-fraction/": [
 "274bc7ea33ca",
 "2026-12-04"
@@ -699,6 +927,10 @@
 "6131f8dedd6c",
 "2026-12-04"
 ],
+"density-calculator/": [
+"f6f4168d6d44",
+"2026-12-04"
+],
 "depreciation-calculator/": [
 "6ba98c07aece",
 "2026-12-04"
@@ -708,11 +940,15 @@
 "2026-12-04"
 ],
 "dev/": [
-"56f0062cb3ad",
+"867b20fe15a3",
 "2026-12-04"
 ],
 "device-mockup-generator/": [
 "d85d3d2b911e",
+"2026-12-04"
+],
+"dew-point-calculator/": [
+"6c1c309891cf",
 "2026-12-04"
 ],
 "dice-roller/": [
@@ -727,12 +963,24 @@
 "6d7469d485a3",
 "2026-12-04"
 ],
+"dilution-calculator/": [
+"426b1bc5fdc0",
+"2026-12-04"
+],
 "discount-calculator/": [
 "0d1fc5c3d5ff",
 "2026-12-04"
 ],
 "discount-stack-calculator/": [
 "b0da2b9c2aaf",
+"2026-12-04"
+],
+"distance-formula-calculator/": [
+"54b5df2c5a8c",
+"2026-12-04"
+],
+"dividend-calculator/": [
+"f9dd92850150",
 "2026-12-04"
 ],
 "dividend-yield-calculator/": [
@@ -755,6 +1003,14 @@
 "9e9a51da6f8b",
 "2026-12-04"
 ],
+"down-payment-calculator/": [
+"f5df0454016c",
+"2026-12-04"
+],
+"download-time-calculator/": [
+"9607ec480387",
+"2026-12-04"
+],
 "drum-machine/": [
 "dc7e5eb6d9e9",
 "2026-12-04"
@@ -763,16 +1019,40 @@
 "0954acb5cdb2",
 "2026-12-04"
 ],
+"earnings-per-share-calculator/": [
+"3b0fb6f4948a",
+"2026-12-04"
+],
+"ebitda-calculator/": [
+"de79dbc99d50",
+"2026-12-04"
+],
 "ecommerce-profit-calculator/": [
 "c28b5d3a94b1",
 "2026-12-04"
 ],
+"economic-order-quantity-calculator/": [
+"198dfa543fe6",
+"2026-12-04"
+],
 "edu/": [
-"9855ee8da45c",
+"2c1f7de45dfd",
+"2026-12-04"
+],
+"effective-annual-rate-calculator/": [
+"520550747db4",
+"2026-12-04"
+],
+"electrical-power-calculator/": [
+"8d25bfabf068",
 "2026-12-04"
 ],
 "electricity-bill-calculator/": [
 "91f81fbd5cf3",
+"2026-12-04"
+],
+"ellipse-calculator/": [
+"5b01f1fc6e68",
 "2026-12-04"
 ],
 "email-signature-generator/": [
@@ -793,6 +1073,10 @@
 ],
 "even-odd-checker/": [
 "a62304ee258f",
+"2026-12-04"
+],
+"excavation-volume-calculator/": [
+"15739a4129f7",
 "2026-12-04"
 ],
 "excel-to-pdf/": [
@@ -831,6 +1115,10 @@
 "16fac71363a3",
 "2026-12-04"
 ],
+"factors-calculator/": [
+"bc4e89abe726",
+"2026-12-04"
+],
 "fahrenheit-to-celsius/": [
 "d97848e28066",
 "2026-12-04"
@@ -863,16 +1151,44 @@
 "32e99846f5cd",
 "2026-12-04"
 ],
+"feet-to-miles/": [
+"80eee4403c37",
+"2026-12-04"
+],
+"feet-to-mm/": [
+"1678cb1b0223",
+"2026-12-04"
+],
 "feet-to-yards/": [
 "1e40a55c3e55",
 "2026-12-04"
 ],
+"fence-calculator/": [
+"52b3b7ff2510",
+"2026-12-04"
+],
+"ffmi-calculator/": [
+"97e51798e2f8",
+"2026-12-04"
+],
+"fibonacci-calculator/": [
+"9acacc3ddf5d",
+"2026-12-04"
+],
+"final-grade-calculator/": [
+"4fe8f18910c5",
+"2026-12-04"
+],
 "finance/": [
-"3eb107e19015",
+"38d0067268e5",
 "2026-12-04"
 ],
 "find-and-replace/": [
 "483c10fdc187",
+"2026-12-04"
+],
+"fire-calculator/": [
+"82211ff47e82",
 "2026-12-04"
 ],
 "fixed-deposit-calculator/": [
@@ -895,12 +1211,20 @@
 "0b007784efef",
 "2026-12-04"
 ],
+"flooring-calculator/": [
+"da8525340174",
+"2026-12-04"
+],
 "flowchart-maker/": [
 "4066819f2359",
 "2026-12-04"
 ],
 "font-pairing-tool/": [
 "00fd711a94cb",
+"2026-12-04"
+],
+"force-calculator/": [
+"2795d37842e5",
 "2026-12-04"
 ],
 "forex-pip-calculator/": [
@@ -911,8 +1235,16 @@
 "e3f34252c9db",
 "2026-12-04"
 ],
+"fraction-to-decimal-calculator/": [
+"ecb857a1f953",
+"2026-12-04"
+],
 "fraction-to-decimal/": [
 "b2e7adc7f540",
+"2026-12-04"
+],
+"free-fall-calculator/": [
+"105abecbbcbe",
 "2026-12-04"
 ],
 "freelance-rate-calculator/": [
@@ -937,6 +1269,10 @@
 ],
 "gallons-to-liters/": [
 "47f7d1d48631",
+"2026-12-04"
+],
+"gallons-to-ounces/": [
+"f55d85c7bddf",
 "2026-12-04"
 ],
 "gallons-to-oz/": [
@@ -967,12 +1303,32 @@
 "eb2aba3dad43",
 "2026-12-04"
 ],
+"gear-ratio-calculator/": [
+"a3977cc57bd1",
+"2026-12-04"
+],
 "gen/": [
-"76e9a1da436e",
+"8203cddf6b69",
+"2026-12-04"
+],
+"generation-calculator/": [
+"a9f74707302e",
+"2026-12-04"
+],
+"generator-size-calculator/": [
+"1db6b9e01946",
+"2026-12-04"
+],
+"geometric-mean-calculator/": [
+"7697864754f4",
 "2026-12-04"
 ],
 "geometric-sequence-calculator/": [
 "2a6ea106b4a4",
+"2026-12-04"
+],
+"ghz-to-mhz/": [
+"a2698956f932",
 "2026-12-04"
 ],
 "gib-to-gb/": [
@@ -1007,6 +1363,10 @@
 "ee19bfd2c4c7",
 "2026-12-04"
 ],
+"golden-ratio-calculator/": [
+"2f420658e275",
+"2026-12-04"
+],
 "gpa-calculator/": [
 "a603061cd00c",
 "2026-12-04"
@@ -1027,8 +1387,16 @@
 "b6224725e0a3",
 "2026-12-04"
 ],
+"grams-to-lbs/": [
+"f5133e34ad70",
+"2026-12-04"
+],
 "grams-to-mg/": [
 "019983b4830b",
+"2026-12-04"
+],
+"grams-to-moles-calculator/": [
+"e665e1bc65b4",
 "2026-12-04"
 ],
 "grams-to-ounces/": [
@@ -1047,12 +1415,20 @@
 "2d478429cacf",
 "2026-12-04"
 ],
+"gravel-calculator/": [
+"35e6e41997a4",
+"2026-12-04"
+],
 "grayscale-pdf/": [
 "412620f10588",
 "2026-12-04"
 ],
 "greeting-card-maker/": [
 "3c419418427c",
+"2026-12-04"
+],
+"gst-calculator/": [
+"bdc322930583",
 "2026-12-04"
 ],
 "guitar-tuner/": [
@@ -1067,6 +1443,10 @@
 "0a01f8b4aa1e",
 "2026-12-04"
 ],
+"half-life-calculator/": [
+"7c3d7a11e9e8",
+"2026-12-04"
+],
 "hash-generator/": [
 "c131c83814bf",
 "2026-12-04"
@@ -1076,11 +1456,19 @@
 "2026-12-04"
 ],
 "health/": [
-"b459c61811db",
+"eaa42fe87c0f",
 "2026-12-04"
 ],
 "heart-rate-zone-calculator/": [
 "9110113453dd",
+"2026-12-04"
+],
+"heat-index-calculator/": [
+"82135be4dac3",
+"2026-12-04"
+],
+"hectare-to-kanal/": [
+"f4e0791885a1",
 "2026-12-04"
 ],
 "hectares-to-acres/": [
@@ -1107,6 +1495,10 @@
 "47c32d8a3d68",
 "2026-12-04"
 ],
+"hours-from-now-calculator/": [
+"d69f7d94c727",
+"2026-12-04"
+],
 "hours-to-decimal-converter/": [
 "f36ab88fc0a8",
 "2026-12-04"
@@ -1115,8 +1507,20 @@
 "6a81b697d922",
 "2026-12-04"
 ],
+"hours-to-seconds/": [
+"8f4c9baa0384",
+"2026-12-04"
+],
+"how-many-days-old-calculator/": [
+"9cc30c80d9ea",
+"2026-12-04"
+],
 "hp-to-kw/": [
 "26a0d8b3d4c6",
+"2026-12-04"
+],
+"hp-to-watts/": [
+"f135e4a7b007",
 "2026-12-04"
 ],
 "htaccess-redirect-generator/": [
@@ -1147,12 +1551,24 @@
 "bb53dd0094b9",
 "2026-12-04"
 ],
+"hz-to-rpm/": [
+"e9ca3ddea38d",
+"2026-12-04"
+],
 "id-card-maker/": [
 "a87773bafd52",
 "2026-12-04"
 ],
+"ideal-gas-law-calculator/": [
+"00e2580473af",
+"2026-12-04"
+],
 "ideal-weight-calculator/": [
 "c217d1fc2a32",
+"2026-12-04"
+],
+"ielts-band-score-calculator/": [
+"81782e2c5953",
 "2026-12-04"
 ],
 "image-annotator/": [
@@ -1211,6 +1627,10 @@
 "67d31fb6d045",
 "2026-12-04"
 ],
+"inches-to-yards/": [
+"b8da62f81032",
+"2026-12-04"
+],
 "inflation-calculator/": [
 "0b04f9ee9da9",
 "2026-12-04"
@@ -1251,6 +1671,10 @@
 "0ae3015d668a",
 "2026-12-04"
 ],
+"interest-rate-calculator/": [
+"fffb31c9287e",
+"2026-12-04"
+],
 "internet-speed-test/": [
 "e54bdb73e729",
 "2026-12-04"
@@ -1261,6 +1685,10 @@
 ],
 "inventory-reorder-point-calculator/": [
 "b54172579bdc",
+"2026-12-04"
+],
+"inventory-turnover-calculator/": [
+"9434b5b2b28b",
 "2026-12-04"
 ],
 "invert-image-colors/": [
@@ -1277,6 +1705,10 @@
 ],
 "ip-address-lookup/": [
 "88eacd154c33",
+"2026-12-04"
+],
+"irr-calculator/": [
+"e7a160866356",
 "2026-12-04"
 ],
 "islamic-calendar/": [
@@ -1339,12 +1771,20 @@
 "82819260c67b",
 "2026-12-04"
 ],
+"julian-date-converter/": [
+"c666741b5559",
+"2026-12-04"
+],
 "jwt-decoder/": [
 "927e5ae48327",
 "2026-12-04"
 ],
 "jwt-encoder/": [
 "d9bd245c7136",
+"2026-12-04"
+],
+"kanal-to-acre/": [
+"186fbf42b3ec",
 "2026-12-04"
 ],
 "kanal-to-marla/": [
@@ -1407,6 +1847,18 @@
 "5529b99e8c60",
 "2026-12-04"
 ],
+"kg-to-tons/": [
+"c1de1efe5da1",
+"2026-12-04"
+],
+"kilometers-to-miles/": [
+"725e03026ac2",
+"2026-12-04"
+],
+"kinetic-energy-calculator/": [
+"aad463de872f",
+"2026-12-04"
+],
 "kj-to-kcal/": [
 "0d730867c799",
 "2026-12-04"
@@ -1425,6 +1877,10 @@
 ],
 "km-to-miles/": [
 "39640540a568",
+"2026-12-04"
+],
+"km-to-nautical-miles/": [
+"9babf5e85208",
 "2026-12-04"
 ],
 "kmh-to-knots/": [
@@ -1447,6 +1903,10 @@
 "062af28f338c",
 "2026-12-04"
 ],
+"kva-to-amps-calculator/": [
+"afb4f2931d21",
+"2026-12-04"
+],
 "kw-to-hp/": [
 "ae4250507aba",
 "2026-12-04"
@@ -1463,8 +1923,16 @@
 "687a1f0fd19c",
 "2026-12-04"
 ],
+"kwh-to-kj/": [
+"6fbfd0abeaf1",
+"2026-12-04"
+],
 "l100km-to-mpg/": [
 "bead74c9c88a",
+"2026-12-04"
+],
+"lbs-to-grams/": [
+"2bbb6b6f73a2",
 "2026-12-04"
 ],
 "lbs-to-kg/": [
@@ -1473,6 +1941,10 @@
 ],
 "lbs-to-ounces/": [
 "3c68e2f7ec89",
+"2026-12-04"
+],
+"lbs-to-stones/": [
+"672d3b08b2a2",
 "2026-12-04"
 ],
 "lcm-gcd-calculator/": [
@@ -1491,6 +1963,10 @@
 "f47e86c7ef70",
 "2026-12-04"
 ],
+"led-resistor-calculator/": [
+"d592e0257911",
+"2026-12-04"
+],
 "length-converter/": [
 "d68fd9ab61d4",
 "2026-12-04"
@@ -1503,8 +1979,12 @@
 "a9d168f09589",
 "2026-12-04"
 ],
+"life-path-number-calculator/": [
+"f8869230932b",
+"2026-12-04"
+],
 "life/": [
-"6bd3149444b3",
+"aeba8ac6150f",
 "2026-12-04"
 ],
 "line-counter/": [
@@ -1527,6 +2007,14 @@
 "0df0e8acfc8c",
 "2026-12-04"
 ],
+"liters-to-cubic-meters/": [
+"9254bcf46560",
+"2026-12-04"
+],
+"liters-to-cups/": [
+"ed22fcce7af7",
+"2026-12-04"
+],
 "liters-to-gallons/": [
 "35fe86fceb38",
 "2026-12-04"
@@ -1537,6 +2025,10 @@
 ],
 "liters-to-oz/": [
 "cc215466b161",
+"2026-12-04"
+],
+"liters-to-uk-gallons/": [
+"78cff4848cc3",
 "2026-12-04"
 ],
 "live-voice-translator/": [
@@ -1553,6 +2045,10 @@
 ],
 "loan-emi-calculator/": [
 "b63334fa59d0",
+"2026-12-04"
+],
+"loan-prepayment-calculator/": [
+"0d42b919a923",
 "2026-12-04"
 ],
 "log-calculator/": [
@@ -1579,8 +2075,16 @@
 "ee32e2a35ab3",
 "2026-12-04"
 ],
+"love-calculator/": [
+"551635842f14",
+"2026-12-04"
+],
 "lump-sum-investment-calculator/": [
 "823c1b845243",
+"2026-12-04"
+],
+"mach-to-kmh/": [
+"0010cfc7167a",
 "2026-12-04"
 ],
 "macro-calculator/": [
@@ -1589,6 +2093,10 @@
 ],
 "magic-eraser/": [
 "33980ed270c1",
+"2026-12-04"
+],
+"margin-of-error-calculator/": [
+"e013e559c3b0",
 "2026-12-04"
 ],
 "markdown-editor/": [
@@ -1615,12 +2123,20 @@
 "3859ff002851",
 "2026-12-04"
 ],
+"marla-to-kanal/": [
+"e1b69c1d4fa7",
+"2026-12-04"
+],
 "marla-to-sq-ft/": [
 "e7e896e195b2",
 "2026-12-04"
 ],
 "marla-to-sq-m/": [
 "43696d4d6c67",
+"2026-12-04"
+],
+"marla-to-sq-yards/": [
+"73df0538f1f0",
 "2026-12-04"
 ],
 "math-worksheet-generator/": [
@@ -1703,6 +2219,14 @@
 "406cc121caeb",
 "2026-12-04"
 ],
+"meters-to-km/": [
+"9f6650e3525c",
+"2026-12-04"
+],
+"meters-to-miles/": [
+"7b865ac87439",
+"2026-12-04"
+],
 "meters-to-yards/": [
 "733ab36cea49",
 "2026-12-04"
@@ -1719,12 +2243,24 @@
 "ab4aa6db60a8",
 "2026-12-04"
 ],
+"mib-to-mb/": [
+"8da1719afea2",
+"2026-12-04"
+],
+"micrometers-to-mm/": [
+"58f3c082ed1e",
+"2026-12-04"
+],
 "microns-to-mm/": [
 "9093be444cd3",
 "2026-12-04"
 ],
 "microphone-test/": [
 "0e8999515290",
+"2026-12-04"
+],
+"midpoint-calculator/": [
+"45b0c4b88253",
 "2026-12-04"
 ],
 "miles-to-feet/": [
@@ -1735,8 +2271,16 @@
 "34ca862ae68d",
 "2026-12-04"
 ],
+"miles-to-meters/": [
+"fa1ec29b7e9a",
+"2026-12-04"
+],
 "military-time-converter/": [
 "fe6cb4d02031",
+"2026-12-04"
+],
+"milliseconds-to-seconds/": [
+"e82bfe772ee1",
 "2026-12-04"
 ],
 "mind-map-maker/": [
@@ -1767,12 +2311,20 @@
 "600c44d14254",
 "2026-12-04"
 ],
+"ml-to-tablespoons/": [
+"bf2f015c89bf",
+"2026-12-04"
+],
 "ml-to-teaspoons/": [
 "ae6cf24ac928",
 "2026-12-04"
 ],
 "mm-to-cm/": [
 "9527777a77e8",
+"2026-12-04"
+],
+"mm-to-feet/": [
+"facd9a21c4a1",
 "2026-12-04"
 ],
 "mm-to-inches/": [
@@ -1795,8 +2347,24 @@
 "2a8bd0937bff",
 "2026-12-04"
 ],
+"molarity-calculator/": [
+"b82e282d8a79",
+"2026-12-04"
+],
+"momentum-calculator/": [
+"ae4bf172b50c",
+"2026-12-04"
+],
+"months-to-days/": [
+"8d429eea0d5c",
+"2026-12-04"
+],
 "months-to-weeks/": [
 "98abf66b577e",
+"2026-12-04"
+],
+"moon-phase-calculator/": [
+"b5d5f63fbebd",
 "2026-12-04"
 ],
 "morse-code-translator/": [
@@ -1815,12 +2383,24 @@
 "c09f455085af",
 "2026-12-04"
 ],
+"mph-to-knots/": [
+"4c24a799e008",
+"2026-12-04"
+],
+"mrr-arr-calculator/": [
+"8f4e763afeed",
+"2026-12-04"
+],
 "ms-to-kmh/": [
 "9fd1d530c6c4",
 "2026-12-04"
 ],
 "ms-to-mph/": [
 "06cd7ec47e45",
+"2026-12-04"
+],
+"mulch-soil-calculator/": [
+"6106faa4294b",
 "2026-12-04"
 ],
 "multiplication-table-generator/": [
@@ -1851,6 +2431,10 @@
 "59024d98b876",
 "2026-12-04"
 ],
+"net-present-value-calculator/": [
+"9d3ba42bdd69",
+"2026-12-04"
+],
 "net-worth-calculator/": [
 "ea03618f3337",
 "2026-12-04"
@@ -1861,6 +2445,10 @@
 ],
 "neumorphism-generator/": [
 "5c09d76fdc1a",
+"2026-12-04"
+],
+"nth-root-calculator/": [
+"0c39616f9ee4",
 "2026-12-04"
 ],
 "number-to-words/": [
@@ -1935,12 +2523,24 @@
 "d047e7b10aea",
 "2026-12-04"
 ],
+"ounces-to-cups/": [
+"982c3fdaef00",
+"2026-12-04"
+],
 "ounces-to-grams/": [
 "223b1859eb02",
 "2026-12-04"
 ],
+"ounces-to-kg/": [
+"4978cf56183e",
+"2026-12-04"
+],
 "ounces-to-lbs/": [
 "5b956e6d22d4",
+"2026-12-04"
+],
+"oven-temperature-converter/": [
+"057cd10b17c9",
 "2026-12-04"
 ],
 "overtime-calculator/": [
@@ -1959,8 +2559,16 @@
 "0caadba151a6",
 "2026-12-04"
 ],
+"p-value-calculator/": [
+"5b923f2159b5",
+"2026-12-04"
+],
 "pace-calculator/": [
 "59cf63d8a175",
+"2026-12-04"
+],
+"paint-calculator/": [
+"b0e7b95b1522",
 "2026-12-04"
 ],
 "pakistan-salary-tax-calculator/": [
@@ -1969,6 +2577,10 @@
 ],
 "palindrome-checker/": [
 "cc71ab9118e3",
+"2026-12-04"
+],
+"pascal-to-psi/": [
+"b57f7e673a92",
 "2026-12-04"
 ],
 "passport-photo-maker/": [
@@ -2039,12 +2651,28 @@
 "ac7f97e4f153",
 "2026-12-04"
 ],
+"pe-ratio-calculator/": [
+"34ae158845bf",
+"2026-12-04"
+],
+"pendulum-period-calculator/": [
+"3ac3e4c68bae",
+"2026-12-04"
+],
 "percent-error-calculator/": [
 "684572dae543",
 "2026-12-04"
 ],
+"percent-yield-calculator/": [
+"953be8aa1269",
+"2026-12-04"
+],
 "percentage-calculator/": [
 "20ecbda77b13",
+"2026-12-04"
+],
+"percentage-difference-calculator/": [
+"5bfcf0b91445",
 "2026-12-04"
 ],
 "percentage-increase-calculator/": [
@@ -2053,6 +2681,10 @@
 ],
 "percentage-to-fraction/": [
 "9576ec8b4cd1",
+"2026-12-04"
+],
+"percentile-calculator/": [
+"dfcb98ef3b2f",
 "2026-12-04"
 ],
 "period-calculator/": [
@@ -2065,6 +2697,10 @@
 ],
 "permutation-combination-calculator/": [
 "d32293d2a706",
+"2026-12-04"
+],
+"ph-calculator/": [
+"59e507155a26",
 "2026-12-04"
 ],
 "phone-wallpaper-maker/": [
@@ -2099,6 +2735,10 @@
 "ff324783c856",
 "2026-12-04"
 ],
+"pin-generator/": [
+"548af027dd9a",
+"2026-12-04"
+],
 "pints-to-liters/": [
 "0fdce39efbad",
 "2026-12-04"
@@ -2111,12 +2751,20 @@
 "ddd51bedbca2",
 "2026-12-04"
 ],
+"pizza-calculator/": [
+"324c737e6df7",
+"2026-12-04"
+],
 "pk/": [
 "fb74b3d3df68",
 "2026-12-04"
 ],
 "placeholder-image-generator/": [
 "5bb86da95b08",
+"2026-12-04"
+],
+"plot-area-calculator/": [
+"619dc926521e",
 "2026-12-04"
 ],
 "png-to-jpg/": [
@@ -2143,8 +2791,20 @@
 "68db5777c654",
 "2026-12-04"
 ],
+"potential-energy-calculator/": [
+"9c2e793aa3c6",
+"2026-12-04"
+],
 "power-converter/": [
 "64d72152dc21",
+"2026-12-04"
+],
+"ppi-calculator/": [
+"2111e46fdc4c",
+"2026-12-04"
+],
+"ppm-calculator/": [
+"1ce307d84062",
 "2026-12-04"
 ],
 "prayer-times/": [
@@ -2175,8 +2835,16 @@
 "4b28159927cd",
 "2026-12-04"
 ],
+"price-per-square-foot-calculator/": [
+"2b4a5647a25a",
+"2026-12-04"
+],
 "price-tag-label-maker/": [
 "8b0c46db4d3f",
+"2026-12-04"
+],
+"prime-factorization-calculator/": [
+"7a8b9851efe3",
 "2026-12-04"
 ],
 "prime-number-checker/": [
@@ -2211,6 +2879,10 @@
 "c96159392e27",
 "2026-12-04"
 ],
+"projectile-motion-calculator/": [
+"f0cc9a621d01",
+"2026-12-04"
+],
 "property-transfer-tax-calculator/": [
 "3b456dbedd3d",
 "2026-12-04"
@@ -2233,6 +2905,14 @@
 ],
 "purchase-order-generator/": [
 "8e6f3b667674",
+"2026-12-04"
+],
+"px-to-rem-converter/": [
+"1493078765ac",
+"2026-12-04"
+],
+"pyramid-calculator/": [
+"1eee042c5589",
 "2026-12-04"
 ],
 "pythagorean-theorem-calculator/": [
@@ -2261,6 +2941,10 @@
 ],
 "quadratic-equation-solver/": [
 "0ef59836964d",
+"2026-12-04"
+],
+"quartile-iqr-calculator/": [
+"03675751f88a",
 "2026-12-04"
 ],
 "quarts-to-liters/": [
@@ -2327,8 +3011,24 @@
 "cc79c087fb82",
 "2026-12-04"
 ],
+"reading-time-calculator/": [
+"bf43db3170d4",
+"2026-12-04"
+],
+"real-rate-of-return-calculator/": [
+"79d93fd6e8eb",
+"2026-12-04"
+],
 "receipt-maker/": [
 "e0864c33afe6",
+"2026-12-04"
+],
+"rectangle-calculator/": [
+"4a3f0946191b",
+"2026-12-04"
+],
+"recurring-deposit-calculator/": [
+"8c2407b5b5d3",
 "2026-12-04"
 ],
 "redact-pdf/": [
@@ -2349,6 +3049,10 @@
 ],
 "regex-tester/": [
 "7e7e5cc21d1a",
+"2026-12-04"
+],
+"regular-polygon-calculator/": [
+"da33ea62d912",
 "2026-12-04"
 ],
 "remove-duplicate-lines/": [
@@ -2383,12 +3087,20 @@
 "2f5a84458e73",
 "2026-12-04"
 ],
+"rental-yield-calculator/": [
+"ec3ba0d1af98",
+"2026-12-04"
+],
 "replace-image-color/": [
 "e10468157c83",
 "2026-12-04"
 ],
 "resistor-color-code/": [
 "27e5794b406b",
+"2026-12-04"
+],
+"resistors-series-parallel-calculator/": [
+"8437bd0e2e23",
 "2026-12-04"
 ],
 "resize-pdf/": [
@@ -2443,6 +3155,18 @@
 "a1d8d59b2355",
 "2026-12-04"
 ],
+"roof-pitch-calculator/": [
+"f61759e3aa4a",
+"2026-12-04"
+],
+"roofing-shingle-calculator/": [
+"f92f97c690d8",
+"2026-12-04"
+],
+"room-area-calculator/": [
+"70daff94356d",
+"2026-12-04"
+],
 "rot13/": [
 "19a1be4cd1de",
 "2026-12-04"
@@ -2495,6 +3219,10 @@
 "126dafabe326",
 "2026-12-04"
 ],
+"savings-calculator/": [
+"b3cad5aea54e",
+"2026-12-04"
+],
 "savings-goal-calculator/": [
 "3095d742e5fc",
 "2026-12-04"
@@ -2539,6 +3267,10 @@
 "964de1697bb7",
 "2026-12-04"
 ],
+"sector-area-calculator/": [
+"52aeebddeba0",
+"2026-12-04"
+],
 "sehri-iftar-timetable/": [
 "9d262f17a676",
 "2026-12-04"
@@ -2548,11 +3280,15 @@
 "2026-12-04"
 ],
 "seo/": [
-"889f238c2e98",
+"6fe4e76a68f6",
 "2026-12-04"
 ],
 "serp-snippet-preview/": [
 "aa6dbc2ad116",
+"2026-12-04"
+],
+"shoe-size-converter/": [
+"b1762cf404f9",
 "2026-12-04"
 ],
 "shuffle-lines/": [
@@ -2571,8 +3307,16 @@
 "747468442bee",
 "2026-12-04"
 ],
+"significant-figures-calculator/": [
+"c4647b8ea4d4",
+"2026-12-04"
+],
 "simple-interest-calculator/": [
 "972083d4c6f1",
+"2026-12-04"
+],
+"simplify-fractions-calculator/": [
+"5a76a7fa26ef",
 "2026-12-04"
 ],
 "sindhi-keyboard/": [
@@ -2589,6 +3333,10 @@
 ],
 "sleep-calculator/": [
 "974a9c4a9ed6",
+"2026-12-04"
+],
+"sleep-debt-calculator/": [
+"fcfec59a7557",
 "2026-12-04"
 ],
 "slideshow-video-maker/": [
@@ -2619,6 +3367,10 @@
 "214b8a5a38be",
 "2026-12-04"
 ],
+"solar-system-size-calculator/": [
+"f60abf158bab",
+"2026-12-04"
+],
 "sort-lines/": [
 "65190799bc72",
 "2026-12-04"
@@ -2631,12 +3383,24 @@
 "fb3e73a346af",
 "2026-12-04"
 ],
+"specific-heat-calculator/": [
+"fb2484b1cb37",
+"2026-12-04"
+],
 "speech-to-text/": [
 "76cd07c52934",
 "2026-12-04"
 ],
 "speed-converter/": [
 "3752434900b4",
+"2026-12-04"
+],
+"speed-distance-time-calculator/": [
+"2173f80ac18a",
+"2026-12-04"
+],
+"sphere-calculator/": [
+"a22144ce4c04",
 "2026-12-04"
 ],
 "spin-the-wheel/": [
@@ -2655,12 +3419,20 @@
 "0fee2bc7869b",
 "2026-12-04"
 ],
+"sq-cm-to-sq-inches/": [
+"825dd7ef3262",
+"2026-12-04"
+],
 "sq-ft-to-marla/": [
 "19b7f873389c",
 "2026-12-04"
 ],
 "sq-ft-to-sq-m/": [
 "900cbd3a79d0",
+"2026-12-04"
+],
+"sq-ft-to-sq-yards/": [
+"ec8b2e498f9a",
 "2026-12-04"
 ],
 "sq-km-to-sq-miles/": [
@@ -2673,6 +3445,10 @@
 ],
 "sq-m-to-sq-ft/": [
 "188cdf21771b",
+"2026-12-04"
+],
+"sq-miles-to-sq-km/": [
+"94d0a39913c4",
 "2026-12-04"
 ],
 "sq-yards-to-sq-ft/": [
@@ -2695,12 +3471,24 @@
 "8f9d9bac83d6",
 "2026-12-04"
 ],
+"stair-calculator/": [
+"e6d6137f6b3d",
+"2026-12-04"
+],
 "standard-deviation-calculator/": [
 "a9414d8366dd",
 "2026-12-04"
 ],
 "startup-cost-calculator/": [
 "3231416d894f",
+"2026-12-04"
+],
+"steel-bar-weight-calculator/": [
+"cc4a9e095684",
+"2026-12-04"
+],
+"steps-to-distance-calculator/": [
+"20256f99c3ac",
 "2026-12-04"
 ],
 "steps-to-km-calculator/": [
@@ -2717,6 +3505,10 @@
 ],
 "stones-to-kg/": [
 "fc63d6fc13a0",
+"2026-12-04"
+],
+"stones-to-lbs/": [
+"71741c6e00aa",
 "2026-12-04"
 ],
 "stopwatch/": [
@@ -2745,6 +3537,10 @@
 ],
 "sum-calculator/": [
 "42e5361fc607",
+"2026-12-04"
+],
+"sunrise-sunset-calculator/": [
+"0f0733ba5b8e",
 "2026-12-04"
 ],
 "svg-to-png/": [
@@ -2793,6 +3589,10 @@
 ],
 "teaspoons-to-ml/": [
 "0b1872cbf1b2",
+"2026-12-04"
+],
+"teaspoons-to-tablespoons/": [
+"0b38efa776eb",
 "2026-12-04"
 ],
 "teleprompter/": [
@@ -2875,6 +3675,10 @@
 "a0655cf34932",
 "2026-12-04"
 ],
+"tile-calculator/": [
+"b04c285a1caa",
+"2026-12-04"
+],
 "time-calculator/": [
 "cf6c1d0c1a38",
 "2026-12-04"
@@ -2889,6 +3693,10 @@
 ],
 "time-duration-calculator/": [
 "bcf2bd9e643b",
+"2026-12-04"
+],
+"time-to-decimal-calculator/": [
+"e24387bb8a0f",
 "2026-12-04"
 ],
 "time-zone-converter/": [
@@ -2919,16 +3727,40 @@
 "96ab70450da4",
 "2026-12-04"
 ],
+"tons-to-lbs/": [
+"63fcb1742590",
+"2026-12-04"
+],
+"torque-calculator/": [
+"d78aa988c9bc",
+"2026-12-04"
+],
 "translator/": [
 "2c9ea3f27571",
+"2026-12-04"
+],
+"trapezoid-calculator/": [
+"fb981ba55782",
 "2026-12-04"
 ],
 "triangle-calculator/": [
 "9f240a430b0e",
 "2026-12-04"
 ],
+"trigonometry-calculator/": [
+"cefe340c8c2d",
+"2026-12-04"
+],
 "trim-video/": [
 "d300da3fd92c",
+"2026-12-04"
+],
+"turns-to-degrees/": [
+"14713ba6da7c",
+"2026-12-04"
+],
+"tv-viewing-distance-calculator/": [
+"e0e5813f5176",
 "2026-12-04"
 ],
 "twitter-thread-splitter/": [
@@ -2943,6 +3775,10 @@
 "aa382166e0ad",
 "2026-12-04"
 ],
+"uk-gallons-to-liters/": [
+"6c92f190d55b",
+"2026-12-04"
+],
 "underline-text-generator/": [
 "57fdb10f1f88",
 "2026-12-04"
@@ -2952,11 +3788,15 @@
 "2026-12-04"
 ],
 "units/": [
-"158883a27a4e",
+"d64e817d7ca1",
 "2026-12-04"
 ],
 "unix-timestamp-converter/": [
 "5e9b6b495930",
+"2026-12-04"
+],
+"ups-battery-backup-calculator/": [
+"c9734fddd70e",
 "2026-12-04"
 ],
 "upside-down-text/": [
@@ -2999,12 +3839,20 @@
 "2db7fe1eeeec",
 "2026-12-04"
 ],
+"vector-calculator/": [
+"5e46fe7c3ffe",
+"2026-12-04"
+],
 "video-background-changer/": [
 "19ed7b3e5221",
 "2026-12-04"
 ],
 "video-converter/": [
 "23d293a5f8c5",
+"2026-12-04"
+],
+"video-file-size-calculator/": [
+"596500384794",
 "2026-12-04"
 ],
 "video-resolution-changer/": [
@@ -3023,6 +3871,10 @@
 "83e4933b8a43",
 "2026-12-04"
 ],
+"vo2-max-calculator/": [
+"5e2f5c3ec90f",
+"2026-12-04"
+],
 "vocal-remover/": [
 "071dda8b51c6",
 "2026-12-04"
@@ -3033,6 +3885,10 @@
 ],
 "voice-recorder/": [
 "9203b5364c24",
+"2026-12-04"
+],
+"voltage-divider-calculator/": [
+"0901d806907d",
 "2026-12-04"
 ],
 "volume-booster/": [
@@ -3051,16 +3907,32 @@
 "a22b90c0b2c0",
 "2026-12-04"
 ],
+"waist-to-height-ratio-calculator/": [
+"f7d3f0a304ff",
+"2026-12-04"
+],
 "waist-to-hip-ratio-calculator/": [
 "c4272583540f",
+"2026-12-04"
+],
+"wallpaper-calculator/": [
+"62354791b37c",
 "2026-12-04"
 ],
 "water-intake-calculator/": [
 "12c1b4a2eb07",
 "2026-12-04"
 ],
+"water-tank-capacity-calculator/": [
+"8d9790e76871",
+"2026-12-04"
+],
 "watermark-pdf/": [
 "9e5363de81c7",
+"2026-12-04"
+],
+"watts-to-amps-calculator/": [
+"4e474d8543d9",
 "2026-12-04"
 ],
 "watts-to-btu/": [
@@ -3069,6 +3941,10 @@
 ],
 "watts-to-hp/": [
 "cc5dbcdc29ed",
+"2026-12-04"
+],
+"wavelength-frequency-calculator/": [
+"e4e8305e31d5",
 "2026-12-04"
 ],
 "weather-forecast/": [
@@ -3111,6 +3987,10 @@
 "8a1e63d72d62",
 "2026-12-04"
 ],
+"weeks-to-hours/": [
+"5f934c307e0e",
+"2026-12-04"
+],
 "weight-converter/": [
 "bd51b5f19133",
 "2026-12-04"
@@ -3139,6 +4019,14 @@
 "033e4c450b6c",
 "2026-12-04"
 ],
+"wind-chill-calculator/": [
+"7e1a1ae028f1",
+"2026-12-04"
+],
+"wire-size-calculator/": [
+"35573288f622",
+"2026-12-04"
+],
 "word-counter/": [
 "7b9fa60de926",
 "2026-12-04"
@@ -3161,6 +4049,14 @@
 ],
 "word-wrap/": [
 "7ae0066d2e39",
+"2026-12-04"
+],
+"work-power-calculator/": [
+"593cf2fda53c",
+"2026-12-04"
+],
+"working-capital-calculator/": [
+"f90f60c65580",
 "2026-12-04"
 ],
 "working-days-calculator/": [

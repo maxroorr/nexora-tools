@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 801+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 1024+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -311,7 +311,7 @@ Instagram, TikTok, LinkedIn and X tools: captions, bios, grid splitters, engagem
 - [Hashtag Counter & Analyzer](https://tools.nexorallc.co/hashtag-counter-analyzer/): Count, clean and check the hashtags in any caption.
 
 ## Calculators
-Maths, money, health, dates and unit conversions.
+Maths, money, health, dates, units and construction.
 
 ### [Math Calculators](https://tools.nexorallc.co/calc/)
 Percentages, fractions, averages, equations and everyday maths.
@@ -333,6 +333,41 @@ Percentages, fractions, averages, equations and everyday maths.
 - [Triangle Calculator](https://tools.nexorallc.co/triangle-calculator/): Find the area, perimeter and angles of a triangle from its three sides.
 - [Multiplication Table Generator](https://tools.nexorallc.co/multiplication-table-generator/): Print the times table of any number, up to any limit.
 - [Sum Calculator](https://tools.nexorallc.co/sum-calculator/): Add up a list of numbers instantly — paste a column from Excel.
+- [Percentage Difference Calculator](https://tools.nexorallc.co/percentage-difference-calculator/): Find the percentage difference between two numbers, plus the percentage change in each direction.
+- [Decimal To Fraction Calculator](https://tools.nexorallc.co/decimal-to-fraction-calculator/): Convert any decimal number into a simplified fraction and a mixed number.
+- [Fraction To Decimal Calculator](https://tools.nexorallc.co/fraction-to-decimal-calculator/): Convert a fraction or mixed number into a decimal and a percentage.
+- [Simplify Fractions Calculator](https://tools.nexorallc.co/simplify-fractions-calculator/): Reduce any fraction to its lowest terms and see the greatest common divisor used.
+- [Prime Factorization Calculator](https://tools.nexorallc.co/prime-factorization-calculator/): Break any whole number into its prime factors, shown in exponent form.
+- [Factors Calculator](https://tools.nexorallc.co/factors-calculator/): List all the factors (divisors) of a number, its factor pairs and their sum.
+- [Fibonacci Calculator](https://tools.nexorallc.co/fibonacci-calculator/): Find the nth Fibonacci number and list the sequence up to that term.
+- [Midpoint Calculator](https://tools.nexorallc.co/midpoint-calculator/): Find the midpoint between two points, plus the distance and slope of the line joining them.
+- [Distance Formula Calculator](https://tools.nexorallc.co/distance-formula-calculator/): Calculate the straight-line distance between two points in 2D or 3D.
+- [Sphere Calculator](https://tools.nexorallc.co/sphere-calculator/): Calculate the volume, surface area and circumference of a sphere from its radius or diameter.
+- [Cylinder Calculator](https://tools.nexorallc.co/cylinder-calculator/): Calculate the volume, curved surface area and total surface area of a cylinder.
+- [Cone Calculator](https://tools.nexorallc.co/cone-calculator/): Calculate the volume, slant height and surface area of a cone.
+- [Cube And Cuboid Calculator](https://tools.nexorallc.co/cube-calculator/): Calculate the volume, surface area and space diagonal of a cube or rectangular box.
+- [Pyramid Calculator](https://tools.nexorallc.co/pyramid-calculator/): Calculate the volume, slant height and surface area of a rectangular or square pyramid.
+- [Rectangle Calculator](https://tools.nexorallc.co/rectangle-calculator/): Calculate the area, perimeter and diagonal of a rectangle or square.
+- [Trapezoid Calculator](https://tools.nexorallc.co/trapezoid-calculator/): Calculate the area and median of a trapezoid (trapezium) from its parallel sides and height.
+- [Ellipse Calculator](https://tools.nexorallc.co/ellipse-calculator/): Calculate the area, perimeter and eccentricity of an ellipse or oval.
+- [Sector Area Calculator](https://tools.nexorallc.co/sector-area-calculator/): Calculate the area, arc length and chord length of a circle sector from its radius and angle.
+- [Regular Polygon Calculator](https://tools.nexorallc.co/regular-polygon-calculator/): Calculate the area, perimeter, angles and radii of any regular polygon — pentagon, hexagon, octagon and more.
+- [Trigonometry Calculator](https://tools.nexorallc.co/trigonometry-calculator/): Get sin, cos, tan, cot, sec and cosec of any angle in degrees or radians.
+- [Quartile And IQR Calculator](https://tools.nexorallc.co/quartile-iqr-calculator/): Find Q1, median, Q3, the interquartile range and outliers for a list of numbers.
+- [Correlation Coefficient Calculator](https://tools.nexorallc.co/correlation-coefficient-calculator/): Calculate Pearson’s correlation coefficient r and r² between two sets of numbers.
+- [Confidence Interval Calculator](https://tools.nexorallc.co/confidence-interval-calculator/): Calculate the confidence interval for a sample mean from its mean, standard deviation and sample size.
+- [Margin Of Error Calculator](https://tools.nexorallc.co/margin-of-error-calculator/): Calculate the margin of error of a survey result from the sample size and confidence level.
+- [P-Value Calculator](https://tools.nexorallc.co/p-value-calculator/): Convert a z-score into a one-tailed and two-tailed p-value and check statistical significance.
+- [Geometric And Harmonic Mean Calculator](https://tools.nexorallc.co/geometric-mean-calculator/): Calculate the geometric mean, harmonic mean and arithmetic mean of a list of positive numbers.
+- [Percentile Calculator](https://tools.nexorallc.co/percentile-calculator/): Find the value at any percentile of a data set, and the percentile rank of a given value.
+- [Coefficient Of Variation Calculator](https://tools.nexorallc.co/coefficient-of-variation-calculator/): Calculate the coefficient of variation (relative standard deviation) of a data set.
+- [Significant Figures Calculator](https://tools.nexorallc.co/significant-figures-calculator/): Count the significant figures in a number and round it to any number of sig figs.
+- [Cross Multiplication Calculator](https://tools.nexorallc.co/cross-multiplication-calculator/): Solve a proportion a/b = c/x for the missing value — the rule of three.
+- [Golden Ratio Calculator](https://tools.nexorallc.co/golden-ratio-calculator/): Split any length into golden-ratio parts, or find the matching longer and shorter sides.
+- [Nth Root Calculator](https://tools.nexorallc.co/nth-root-calculator/): Calculate any root of a number — fourth root, fifth root or any nth root.
+- [Vector Calculator](https://tools.nexorallc.co/vector-calculator/): Add two 3D vectors and find their dot product, cross product, magnitudes and the angle between them.
+- [Complex Number Calculator](https://tools.nexorallc.co/complex-number-calculator/): Add, subtract, multiply and divide two complex numbers and get modulus and argument.
+- [Time To Decimal Calculator](https://tools.nexorallc.co/time-to-decimal-calculator/): Convert hours, minutes and seconds into decimal hours and minutes for timesheets and payroll.
 - [Quadratic Equation Solver](https://tools.nexorallc.co/quadratic-equation-solver/): Solve ax² + bx + c = 0 with real or complex roots.
 - [Binary, Decimal And Hex Converter](https://tools.nexorallc.co/binary-converter/): Convert numbers between binary, decimal, hexadecimal and octal.
 - [Cube Root Calculator](https://tools.nexorallc.co/cube-root-calculator/): Find the cube root or any nth root of a number.
@@ -404,6 +439,25 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Forex Pip Calculator](https://tools.nexorallc.co/forex-pip-calculator/): Find the value of a pip and your profit or loss for any lot size.
 - [Position Size Calculator](https://tools.nexorallc.co/position-size-calculator/): Work out how big a trade can be for the risk you choose.
 - [Crypto DCA Calculator](https://tools.nexorallc.co/crypto-dca-calculator/): See your average buy price and profit when you invest a fixed amount regularly.
+- [Effective Annual Rate Calculator](https://tools.nexorallc.co/effective-annual-rate-calculator/): Convert a nominal interest rate into the effective annual rate (EAR / APY) for any compounding frequency.
+- [NPV Calculator](https://tools.nexorallc.co/net-present-value-calculator/): Calculate the net present value and profitability index of a project from its yearly cash flows.
+- [IRR Calculator](https://tools.nexorallc.co/irr-calculator/): Find the internal rate of return of an investment from its initial cost and yearly cash flows.
+- [GST Calculator](https://tools.nexorallc.co/gst-calculator/): Add GST to a price or remove GST from a GST-inclusive price, with the tax amount shown.
+- [Savings Calculator](https://tools.nexorallc.co/savings-calculator/): See how your savings grow with a starting balance, regular monthly deposits and compound interest.
+- [Recurring Deposit Calculator](https://tools.nexorallc.co/recurring-deposit-calculator/): Calculate the maturity amount and interest earned on a recurring deposit (RD) with monthly instalments.
+- [Loan Prepayment Calculator](https://tools.nexorallc.co/loan-prepayment-calculator/): See how much interest and time you save by paying extra on your loan every month.
+- [Interest Rate Calculator](https://tools.nexorallc.co/interest-rate-calculator/): Find the real annual interest rate of a loan from the amount borrowed, monthly payment and number of months.
+- [Down Payment Calculator](https://tools.nexorallc.co/down-payment-calculator/): Work out the down payment and loan amount for a house or car, and how long it takes to save it.
+- [Debt-To-Income Ratio Calculator](https://tools.nexorallc.co/debt-to-income-ratio-calculator/): Calculate your DTI ratio — the share of monthly income that goes to debt payments — the way lenders do.
+- [Price Per Square Foot Calculator](https://tools.nexorallc.co/price-per-square-foot-calculator/): Compare properties by price per square foot, square metre, square yard and marla.
+- [Rental Yield Calculator](https://tools.nexorallc.co/rental-yield-calculator/): Calculate the gross and net rental yield of a property and how many years the rent takes to pay it back.
+- [Cap Rate Calculator](https://tools.nexorallc.co/cap-rate-calculator/): Calculate the capitalization rate and net operating income of an investment property.
+- [FIRE Calculator](https://tools.nexorallc.co/fire-calculator/): Find your financial independence number and how many years until you can retire early.
+- [Real Rate Of Return Calculator](https://tools.nexorallc.co/real-rate-of-return-calculator/): Adjust an investment return for inflation to see how much your buying power really grows.
+- [Dividend Calculator](https://tools.nexorallc.co/dividend-calculator/): Calculate dividend income per payment and per year, and the dividend yield on your shares.
+- [Bond Yield Calculator](https://tools.nexorallc.co/bond-yield-calculator/): Calculate a bond’s current yield and approximate yield to maturity from its price and coupon.
+- [P/E Ratio Calculator](https://tools.nexorallc.co/pe-ratio-calculator/): Calculate the price-to-earnings ratio and earnings yield of a stock.
+- [Earnings Per Share Calculator](https://tools.nexorallc.co/earnings-per-share-calculator/): Calculate basic EPS from net income, preferred dividends and shares outstanding.
 - [Simple Interest Calculator](https://tools.nexorallc.co/simple-interest-calculator/): Calculate simple interest and the total amount on a principal.
 - [Savings Goal Calculator](https://tools.nexorallc.co/savings-goal-calculator/): Find how much to save each month to reach a goal.
 - [50/30/20 Budget Calculator](https://tools.nexorallc.co/budget-calculator/): Split your income into needs, wants and savings with the 50/30/20 rule.
@@ -448,6 +502,19 @@ BMI, calories, water, sleep, pregnancy and fitness numbers.
 - [Sleep Calculator](https://tools.nexorallc.co/sleep-calculator/): Find the best time to wake up or go to bed based on sleep cycles.
 - [Macro Calculator](https://tools.nexorallc.co/macro-calculator/): Split your daily calories into protein, carbs and fat.
 - [Steps To Km Calculator](https://tools.nexorallc.co/steps-to-km-calculator/): Convert your daily steps into kilometres, miles and calories.
+- [Waist-To-Height Ratio Calculator](https://tools.nexorallc.co/waist-to-height-ratio-calculator/): Check your waist-to-height ratio — a simple measure of central fat that works for all body types.
+- [FFMI Calculator](https://tools.nexorallc.co/ffmi-calculator/): Calculate your fat-free mass index from weight, height and body fat to gauge muscular development.
+- [Body Adiposity Index Calculator](https://tools.nexorallc.co/body-adiposity-index-calculator/): Estimate body fat percentage from hip circumference and height — no scales needed.
+- [VO2 Max Calculator](https://tools.nexorallc.co/vo2-max-calculator/): Estimate your VO2 max from a 12-minute Cooper run test or from your resting heart rate.
+- [Steps To Distance Calculator](https://tools.nexorallc.co/steps-to-distance-calculator/): Convert your daily steps into kilometres, miles, walking time and calories burned.
+- [Child Height Predictor](https://tools.nexorallc.co/child-height-predictor/): Predict a child’s likely adult height from the heights of both parents (mid-parental method).
+- [Conception Date Calculator](https://tools.nexorallc.co/conception-date-calculator/): Estimate the likely conception date and fertile window from a due date or last period.
+- [Child Blood Type Calculator](https://tools.nexorallc.co/child-blood-type-calculator/): See which blood types a child can inherit from the mother’s and father’s ABO and Rh blood groups.
+- [Sleep Debt Calculator](https://tools.nexorallc.co/sleep-debt-calculator/): Add up how much sleep you have lost this week compared with what your body needs.
+- [Blood Sugar Converter](https://tools.nexorallc.co/blood-sugar-converter/): Convert blood glucose between mg/dL and mmol/L and see which range the reading falls in.
+- [A1C Calculator](https://tools.nexorallc.co/a1c-calculator/): Convert an HbA1c percentage into estimated average glucose, or average glucose back into A1C.
+- [Cholesterol Ratio Calculator](https://tools.nexorallc.co/cholesterol-ratio-calculator/): Calculate your total-to-HDL cholesterol ratio, LDL (Friedewald) and non-HDL cholesterol.
+- [Alcohol Units Calculator](https://tools.nexorallc.co/alcohol-units-calculator/): Work out the alcohol units, grams of pure alcohol and calories in any drink.
 - [Body Fat Calculator](https://tools.nexorallc.co/body-fat-calculator/): Estimate body fat percentage with the US Navy method.
 - [Calories Burned Calculator](https://tools.nexorallc.co/calories-burned-calculator/): Estimate calories burned walking, running, cycling and more.
 - [Blood Pressure Category Checker](https://tools.nexorallc.co/blood-pressure-checker/): See which category a blood pressure reading falls into.
@@ -478,6 +545,18 @@ Age, date differences, time zones, countdowns and calendars.
 - [Countdown To A Date](https://tools.nexorallc.co/countdown-timer-to-date/): Count down the days, hours and minutes to any date.
 - [Unix Timestamp Converter](https://tools.nexorallc.co/unix-timestamp-converter/): Convert Unix timestamps to dates and dates to timestamps.
 - [Time Calculator](https://tools.nexorallc.co/time-calculator/): Add or subtract hours, minutes and seconds.
+- [Add Or Subtract Days Calculator](https://tools.nexorallc.co/date-add-subtract-calculator/): Add or subtract days, weeks, months and years from any date to find the resulting date.
+- [How Many Days Old Am I](https://tools.nexorallc.co/how-many-days-old-calculator/): Find out exactly how many days, weeks, hours and minutes you have been alive.
+- [Chinese Zodiac Calculator](https://tools.nexorallc.co/chinese-zodiac-calculator/): Find your Chinese zodiac animal and element from your year of birth.
+- [Life Path Number Calculator](https://tools.nexorallc.co/life-path-number-calculator/): Calculate your numerology life path number from your date of birth, with master numbers 11, 22 and 33.
+- [Love Calculator](https://tools.nexorallc.co/love-calculator/): Enter two names for a just-for-fun love compatibility percentage.
+- [Hours From Now Calculator](https://tools.nexorallc.co/hours-from-now-calculator/): Find out what time and date it will be a given number of hours and minutes from now — or ago.
+- [Sunrise Sunset Calculator](https://tools.nexorallc.co/sunrise-sunset-calculator/): Calculate sunrise, sunset, solar noon and day length for any location and date.
+- [Moon Phase Calculator](https://tools.nexorallc.co/moon-phase-calculator/): See the moon phase, illumination and moon age for any date, plus the next full and new moon.
+- [Anniversary Calculator](https://tools.nexorallc.co/anniversary-calculator/): Count the years, months and days since your wedding or any special date, and days to the next anniversary.
+- [Generation Calculator](https://tools.nexorallc.co/generation-calculator/): Find out which generation you belong to — Gen Alpha, Gen Z, Millennial, Gen X, Boomer — from your birth year.
+- [Birthstone And Birth Flower Finder](https://tools.nexorallc.co/birthstone-finder/): Look up the birthstone, birth flower and zodiac signs for any month of the year.
+- [Julian Date Converter](https://tools.nexorallc.co/julian-date-converter/): Convert a calendar date into the Julian Day Number, modified Julian date and ordinal (day-of-year) date.
 - [Day Of The Week Calculator](https://tools.nexorallc.co/day-of-week-calculator/): Find which day of the week any date falls on.
 - [Working Days Calculator](https://tools.nexorallc.co/working-days-calculator/): Count working days between two dates, excluding weekends and holidays.
 - [Hours To Decimal Converter](https://tools.nexorallc.co/hours-to-decimal-converter/): Convert hours and minutes to decimal hours for timesheets and payroll.
@@ -576,6 +655,7 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Meters To Inches Converter](https://tools.nexorallc.co/meters-to-inches/): Convert meters to inches instantly. 1 Meter = 39.370079 inches.
 - [Kg To Grams Converter](https://tools.nexorallc.co/kg-to-grams/): Convert kilograms to grams instantly. 1 Kilogram = 1,000 grams.
 - [Sq M To Marla Converter](https://tools.nexorallc.co/sq-m-to-marla/): Convert square meters to marla (272.25 sq ft) instantly. 1 Square Meter = 0.039537 marla (272.25 sq ft).
+- [Cm To Meters Converter](https://tools.nexorallc.co/cm-to-meters/): Convert centimeters to meters instantly. 1 Centimeter = 0.01 meters.
 - [Pressure Converter](https://tools.nexorallc.co/pressure-converter/): Convert PSI, bar, pascals, kilopascals, atmospheres and mmHg — handy for tyres and weather.
 - [Energy Converter](https://tools.nexorallc.co/energy-converter/): Convert joules, calories, kilocalories, watt-hours, kWh and BTU.
 - [Power Converter](https://tools.nexorallc.co/power-converter/): Convert watts, kilowatts, horsepower and BTU per hour.
@@ -604,6 +684,16 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Marla To Sq M Converter](https://tools.nexorallc.co/marla-to-sq-m/): Convert marla (272.25 sq ft) to square meters instantly. 1 Marla (272.25 sq ft) = 25.292853 square meters.
 - [Sq Yards To Sq Ft Converter](https://tools.nexorallc.co/sq-yards-to-sq-ft/): Convert square yards to square feet instantly. 1 Square Yard = 9 square feet.
 - [GB To TB Converter](https://tools.nexorallc.co/gb-to-tb/): Convert gigabytes (1000) to terabytes (1000) instantly. 1 Gigabytes (1000) = 0.001 terabytes (1000).
+- [Kilometers To Miles Converter](https://tools.nexorallc.co/kilometers-to-miles/): Convert kilometers to miles instantly. 1 Kilometer = 0.621371 miles.
+- [Meters To Km Converter](https://tools.nexorallc.co/meters-to-km/): Convert meters to kilometers instantly. 1 Meter = 0.001 kilometers.
+- [Lbs To Grams Converter](https://tools.nexorallc.co/lbs-to-grams/): Convert pounds to grams instantly. 1 Pound = 453.59237 grams.
+- [Grams To Lbs Converter](https://tools.nexorallc.co/grams-to-lbs/): Convert grams to pounds instantly. 1 Gram = 0.002205 pounds.
+- [Stones To Lbs Converter](https://tools.nexorallc.co/stones-to-lbs/): Convert stones to pounds instantly. 1 Stone = 14 pounds.
+- [Kanal To Acre Converter](https://tools.nexorallc.co/kanal-to-acre/): Convert kanal (20 marla) to acres instantly. 1 Kanal (20 Marla) = 0.125 acres.
+- [Marla To Kanal Converter](https://tools.nexorallc.co/marla-to-kanal/): Convert marla (272.25 sq ft) to kanal (20 marla) instantly. 1 Marla (272.25 sq ft) = 0.05 kanal (20 marla).
+- [Sq Ft To Sq Yards Converter](https://tools.nexorallc.co/sq-ft-to-sq-yards/): Convert square feet to square yards instantly. 1 Square Feet = 0.111111 square yards.
+- [Cups To Ounces Converter](https://tools.nexorallc.co/cups-to-ounces/): Convert cups (us) to fluid ounces (us) instantly. 1 Cups (US) = 8 fluid ounces (us).
+- [Ounces To Cups Converter](https://tools.nexorallc.co/ounces-to-cups/): Convert fluid ounces (us) to cups (us) instantly. 1 Fluid Ounces (US) = 0.125 cups (us).
 - [Nautical Miles To Km Converter](https://tools.nexorallc.co/nautical-miles-to-km/): Convert nautical miles to kilometers instantly. 1 Nautical Mile = 1.852 kilometers.
 - [Carats To Grams Converter](https://tools.nexorallc.co/carats-to-grams/): Convert carats to grams instantly. 1 Carat = 0.2 grams.
 - [Pints To Liters Converter](https://tools.nexorallc.co/pints-to-liters/): Convert pints (us) to liters instantly. 1 Pints (US) = 0.473176 liters.
@@ -632,6 +722,29 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Kw To Watts Converter](https://tools.nexorallc.co/kw-to-watts/): Convert kilowatts to watts instantly. 1 Kilowatt = 1,000 watts.
 - [Days To Weeks Converter](https://tools.nexorallc.co/days-to-weeks/): Convert days to weeks instantly. 1 Day = 0.142857 weeks.
 - [Minutes To Seconds Converter](https://tools.nexorallc.co/minutes-to-seconds/): Convert minutes to seconds instantly. 1 Minute = 60 seconds.
+- [Feet To Miles Converter](https://tools.nexorallc.co/feet-to-miles/): Convert feet to miles instantly. 1 Feet = 0.000189 miles.
+- [Miles To Meters Converter](https://tools.nexorallc.co/miles-to-meters/): Convert miles to meters instantly. 1 Mile = 1,609.344 meters.
+- [Meters To Miles Converter](https://tools.nexorallc.co/meters-to-miles/): Convert meters to miles instantly. 1 Meter = 0.000621 miles.
+- [Feet To Mm Converter](https://tools.nexorallc.co/feet-to-mm/): Convert feet to millimeters instantly. 1 Feet = 304.8 millimeters.
+- [Mm To Feet Converter](https://tools.nexorallc.co/mm-to-feet/): Convert millimeters to feet instantly. 1 Millimeter = 0.003281 feet.
+- [Kg To Tons Converter](https://tools.nexorallc.co/kg-to-tons/): Convert kilograms to metric tons instantly. 1 Kilogram = 0.001 metric tons.
+- [Ounces To Kg Converter](https://tools.nexorallc.co/ounces-to-kg/): Convert ounces to kilograms instantly. 1 Ounce = 0.02835 kilograms.
+- [Lbs To Stones Converter](https://tools.nexorallc.co/lbs-to-stones/): Convert pounds to stones instantly. 1 Pound = 0.071429 stones.
+- [Sq Miles To Sq Km Converter](https://tools.nexorallc.co/sq-miles-to-sq-km/): Convert square miles to square kilometers instantly. 1 Square Mile = 2.589988 square kilometers.
+- [Hectare To Kanal Converter](https://tools.nexorallc.co/hectare-to-kanal/): Convert hectares to kanal (20 marla) instantly. 1 Hectare = 19.768431 kanal (20 marla).
+- [Marla To Sq Yards Converter](https://tools.nexorallc.co/marla-to-sq-yards/): Convert marla (272.25 sq ft) to square yards instantly. 1 Marla (272.25 sq ft) = 30.25 square yards.
+- [UK Gallons To Liters Converter](https://tools.nexorallc.co/uk-gallons-to-liters/): Convert gallons (uk) to liters instantly. 1 Gallons (UK) = 4.54609 liters.
+- [Teaspoons To Tablespoons Converter](https://tools.nexorallc.co/teaspoons-to-tablespoons/): Convert teaspoons (us) to tablespoons (us) instantly. 1 Teaspoons (US) = 0.333333 tablespoons (us).
+- [Liters To Cups Converter](https://tools.nexorallc.co/liters-to-cups/): Convert liters to cups (us) instantly. 1 Liter = 4.226753 cups (us).
+- [Cups To Liters Converter](https://tools.nexorallc.co/cups-to-liters/): Convert cups (us) to liters instantly. 1 Cups (US) = 0.236588 liters.
+- [Ml To Tablespoons Converter](https://tools.nexorallc.co/ml-to-tablespoons/): Convert milliliters to tablespoons (us) instantly. 1 Milliliter = 0.067628 tablespoons (us).
+- [Cubic Meters To Cubic Feet Converter](https://tools.nexorallc.co/cubic-meters-to-cubic-feet/): Convert cubic meters to cubic feet instantly. 1 Cubic Meter = 35.314667 cubic feet.
+- [Bytes To KB Converter](https://tools.nexorallc.co/bytes-to-kb/): Convert bytes to kilobytes (1000) instantly. 1 Byte = 0.001 kilobytes (1000).
+- [Hp To Watts Converter](https://tools.nexorallc.co/hp-to-watts/): Convert horsepower (mechanical) to watts instantly. 1 Horsepower (Mechanical) = 745.699872 watts.
+- [BTU/h To Watts Converter](https://tools.nexorallc.co/btu-to-watts/): Convert btu per hour to watts instantly. 1 BTU Per Hour = 0.293071 watts.
+- [Months To Days Converter](https://tools.nexorallc.co/months-to-days/): Convert months (average) to days instantly. 1 Months (Average) = 30.436875 days.
+- [Hours To Seconds Converter](https://tools.nexorallc.co/hours-to-seconds/): Convert hours to seconds instantly. 1 Hour = 3,600 seconds.
+- [Milliseconds To Seconds Converter](https://tools.nexorallc.co/milliseconds-to-seconds/): Convert milliseconds to seconds instantly. 1 Millisecond = 0.001 seconds.
 - [Kwh To Joules Converter](https://tools.nexorallc.co/kwh-to-joules/): Convert kilowatt hours to joules instantly. 1 Kilowatt Hour = 3,600,000 joules.
 - [Microns To Mm Converter](https://tools.nexorallc.co/microns-to-mm/): Convert micrometers to millimeters instantly. 1 Micrometer = 0.001 millimeters.
 - [Grams To Carats Converter](https://tools.nexorallc.co/grams-to-carats/): Convert grams to carats instantly. 1 Gram = 5 carats.
@@ -649,7 +762,58 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Months To Weeks Converter](https://tools.nexorallc.co/months-to-weeks/): Convert months (average) to weeks instantly. 1 Months (Average) = 4.348125 weeks.
 - [MHz To GHz Converter](https://tools.nexorallc.co/mhz-to-ghz/): Convert megahertz to gigahertz instantly. 1 Megahertz = 0.001 gigahertz.
 - [RPM To Hz Converter](https://tools.nexorallc.co/rpm-to-hz/): Convert revolutions per minute to hertz instantly. 1 Revolutions Per Minute = 0.016667 hertz.
+- [Micrometers To Mm Converter](https://tools.nexorallc.co/micrometers-to-mm/): Convert micrometers to millimeters instantly. 1 Micrometer = 0.001 millimeters.
+- [Inches To Yards Converter](https://tools.nexorallc.co/inches-to-yards/): Convert inches to yards instantly. 1 Inche = 0.027778 yards.
+- [Km To Nautical Miles Converter](https://tools.nexorallc.co/km-to-nautical-miles/): Convert kilometers to nautical miles instantly. 1 Kilometer = 0.539957 nautical miles.
+- [Tons To Lbs Converter](https://tools.nexorallc.co/tons-to-lbs/): Convert metric tons to pounds instantly. 1 Metric Ton = 2,204.622622 pounds.
+- [Sq Cm To Sq Inches Converter](https://tools.nexorallc.co/sq-cm-to-sq-inches/): Convert square centimeters to square inches instantly. 1 Square Centimeter = 0.155 square inches.
+- [Liters To Cubic Meters Converter](https://tools.nexorallc.co/liters-to-cubic-meters/): Convert liters to cubic meters instantly. 1 Liter = 0.001 cubic meters.
+- [Liters To UK Gallons Converter](https://tools.nexorallc.co/liters-to-uk-gallons/): Convert liters to gallons (uk) instantly. 1 Liter = 0.219969 gallons (uk).
+- [Gallons To Ounces Converter](https://tools.nexorallc.co/gallons-to-ounces/): Convert gallons (us) to fluid ounces (us) instantly. 1 Gallons (US) = 128 fluid ounces (us).
+- [Mph To Knots Converter](https://tools.nexorallc.co/mph-to-knots/): Convert miles per hour to knots instantly. 1 Miles Per Hour = 0.868976 knots.
+- [Mach To Km/h Converter](https://tools.nexorallc.co/mach-to-kmh/): Convert mach (sea level) to kilometers per hour instantly. 1 Mach (Sea Level) = 1,225.044 kilometers per hour.
+- [MiB To MB Converter](https://tools.nexorallc.co/mib-to-mb/): Convert mebibytes (1024) to megabytes (1000) instantly. 1 Mebibytes (1024) = 1.048576 megabytes (1000).
+- [Atm To Bar Converter](https://tools.nexorallc.co/atm-to-bar/): Convert atmospheres to bar instantly. 1 Atmosphere = 1.01325 bar.
+- [Bar To Atm Converter](https://tools.nexorallc.co/bar-to-atm/): Convert bar to atmospheres instantly. 1 Bar = 0.986923 atmospheres.
+- [Pascal To Psi Converter](https://tools.nexorallc.co/pascal-to-psi/): Convert pascals to psi instantly. 1 Pascal = 0.000145 psi.
+- [Kwh To Kj Converter](https://tools.nexorallc.co/kwh-to-kj/): Convert kilowatt hours to kilojoules instantly. 1 Kilowatt Hour = 3,600 kilojoules.
+- [BTU To Kwh Converter](https://tools.nexorallc.co/btu-to-kwh/): Convert btu to kilowatt hours instantly. 1 BTU = 0.000293 kilowatt hours.
+- [Hz To Rpm Converter](https://tools.nexorallc.co/hz-to-rpm/): Convert hertz to revolutions per minute instantly. 1 Hertz = 60 revolutions per minute.
+- [GHz To MHz Converter](https://tools.nexorallc.co/ghz-to-mhz/): Convert gigahertz to megahertz instantly. 1 Gigahertz = 1,000 megahertz.
+- [Days To Minutes Converter](https://tools.nexorallc.co/days-to-minutes/): Convert days to minutes instantly. 1 Day = 1,440 minutes.
+- [Weeks To Hours Converter](https://tools.nexorallc.co/weeks-to-hours/): Convert weeks to hours instantly. 1 Week = 168 hours.
 - [Degrees To Gradians Converter](https://tools.nexorallc.co/degrees-to-gradians/): Convert degrees to gradians instantly. 1 Degree = 1.111111 gradians.
+- [Turns To Degrees Converter](https://tools.nexorallc.co/turns-to-degrees/): Convert turns to degrees instantly. 1 Turn = 360 degrees.
+- [Arcminutes To Degrees Converter](https://tools.nexorallc.co/arcminutes-to-degrees/): Convert arcminutes to degrees instantly. 1 Arcminute = 0.016667 degrees.
+
+### [Construction & Home Calculators](https://tools.nexorallc.co/build/)
+Paint, tiles, concrete, bricks, steel, solar, UPS, AC tonnage and home energy calculators.
+- [Paint Calculator](https://tools.nexorallc.co/paint-calculator/): Work out how many litres (or gallons) of paint you need for a room’s walls and ceiling.
+- [Tile Calculator](https://tools.nexorallc.co/tile-calculator/): Calculate how many floor or wall tiles and boxes you need, including wastage.
+- [Flooring Calculator](https://tools.nexorallc.co/flooring-calculator/): Estimate wooden, vinyl, laminate or marble flooring area, packs and cost for any room.
+- [Concrete Calculator](https://tools.nexorallc.co/concrete-calculator/): Calculate concrete volume for slabs, footings and columns, plus cement bags, sand and crush.
+- [Brick Calculator](https://tools.nexorallc.co/brick-calculator/): Calculate the number of bricks, cement and sand needed for a wall.
+- [Plaster Calculator (Cement & Sand)](https://tools.nexorallc.co/cement-sand-calculator/): Find the cement bags and sand needed to plaster walls or ceilings.
+- [Steel Bar (Sarya) Weight Calculator](https://tools.nexorallc.co/steel-bar-weight-calculator/): Calculate the weight of steel rebar (sarya) by diameter and length.
+- [Roof Pitch Calculator](https://tools.nexorallc.co/roof-pitch-calculator/): Find roof pitch, angle, rafter length and roof area from rise and run.
+- [Stair Calculator](https://tools.nexorallc.co/stair-calculator/): Plan comfortable stairs: number of steps, riser height, tread depth and stair length.
+- [Plot Area Calculator (Marla & Kanal)](https://tools.nexorallc.co/plot-area-calculator/): Calculate a plot’s area from its length and width in square feet, marla, kanal and square yards.
+- [AC Tonnage Calculator](https://tools.nexorallc.co/ac-tonnage-calculator/): Find the right air-conditioner size (ton) for your room in hot climates like Pakistan.
+- [UPS / Inverter Battery Backup Calculator](https://tools.nexorallc.co/ups-battery-backup-calculator/): Find how long your UPS battery will last, or which battery you need for load-shedding.
+- [Solar System Size Calculator](https://tools.nexorallc.co/solar-system-size-calculator/): Estimate how many kW of solar panels, panels and batteries you need for your home.
+- [Generator Size Calculator](https://tools.nexorallc.co/generator-size-calculator/): Find the right generator size (kVA) for your home or shop appliances.
+- [Water Tank Capacity Calculator](https://tools.nexorallc.co/water-tank-capacity-calculator/): Calculate the capacity of rectangular or round water tanks in litres and gallons.
+- [Electrical Wire Size Calculator](https://tools.nexorallc.co/wire-size-calculator/): Find the right copper cable size (mm²) for a load, with voltage-drop check.
+- [Appliance Electricity Cost Calculator](https://tools.nexorallc.co/appliance-energy-cost-calculator/): See how many units (kWh) an appliance uses and what it costs per day, month and year.
+- [Carpet & Rug Area Calculator](https://tools.nexorallc.co/carpet-calculator/): Calculate carpet area and cost for rooms, stairs and corridors.
+- [Wallpaper Roll Calculator](https://tools.nexorallc.co/wallpaper-calculator/): Work out how many rolls of wallpaper you need, including pattern repeat.
+- [Gravel, Sand & Soil Calculator](https://tools.nexorallc.co/gravel-calculator/): Calculate how much gravel, sand, mulch or soil you need in cubic feet, m³ and tons.
+- [Fence Calculator](https://tools.nexorallc.co/fence-calculator/): Estimate fence posts, panels or rails and their cost for any boundary length.
+- [Room Square Footage Calculator](https://tools.nexorallc.co/room-area-calculator/): Add up the square footage of several rooms for a house, flat or office.
+- [Mulch And Soil Calculator](https://tools.nexorallc.co/mulch-soil-calculator/): Calculate how much mulch, topsoil or compost you need for a garden bed, in cubic metres, cubic yards and bags.
+- [Excavation Volume Calculator](https://tools.nexorallc.co/excavation-volume-calculator/): Calculate the volume of earth to dig for a foundation, trench or basement, plus truck loads.
+- [Board Foot Calculator](https://tools.nexorallc.co/board-foot-calculator/): Calculate board feet, cubic feet and cost of lumber from thickness, width and length.
+- [Roofing Calculator](https://tools.nexorallc.co/roofing-shingle-calculator/): Estimate roof area, roofing squares and bundles of shingles or sheets from the building footprint and pitch.
 
 ## Business & Dev
 Business documents, developer utilities, SEO and live data.
@@ -675,6 +839,13 @@ Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce
 - [Gantt Chart Maker](https://tools.nexorallc.co/gantt-chart-maker/): Plan a project timeline with tasks, dates and progress — download as image or PDF.
 - [Mind Map Maker](https://tools.nexorallc.co/mind-map-maker/): Create a mind map by typing an indented list — instant colourful diagram.
 - [Cash Flow Forecast](https://tools.nexorallc.co/cash-flow-forecast/): Forecast your cash for the next 12 months with a live chart.
+- [EBITDA Calculator](https://tools.nexorallc.co/ebitda-calculator/): Calculate EBITDA and EBITDA margin from net income, interest, tax, depreciation and amortization.
+- [Working Capital Calculator](https://tools.nexorallc.co/working-capital-calculator/): Calculate working capital, current ratio and quick ratio to check a business’s short-term health.
+- [Churn Rate Calculator](https://tools.nexorallc.co/churn-rate-calculator/): Calculate customer churn rate, retention rate and average customer lifetime for a subscription business.
+- [MRR And ARR Calculator](https://tools.nexorallc.co/mrr-arr-calculator/): Calculate monthly and annual recurring revenue, plus net new MRR after upgrades and churn.
+- [Burn Rate And Runway Calculator](https://tools.nexorallc.co/burn-rate-runway-calculator/): Work out your startup’s net burn rate and how many months of cash runway you have left.
+- [Inventory Turnover Calculator](https://tools.nexorallc.co/inventory-turnover-calculator/): Calculate inventory turnover ratio and the average number of days stock sits before it sells.
+- [EOQ Calculator](https://tools.nexorallc.co/economic-order-quantity-calculator/): Find the economic order quantity that minimises ordering and holding costs for your stock.
 - [Inventory Reorder Point Calculator](https://tools.nexorallc.co/inventory-reorder-point-calculator/): Know exactly when to reorder stock and how much safety stock to keep.
 - [Lean Canvas Maker](https://tools.nexorallc.co/lean-canvas-maker/): Fill in a one-page Lean Canvas business plan and download it.
 - [Meeting Cost Calculator](https://tools.nexorallc.co/meeting-cost-calculator/): See what a meeting really costs — with a live running cost ticker.
@@ -711,6 +882,8 @@ Format, encode, decode, hash and test code and data.
 - [HMAC & Bcrypt Generator](https://tools.nexorallc.co/hmac-bcrypt-generator/): Generate HMAC-SHA signatures and bcrypt password hashes — and verify them.
 - [Fake JSON Data Generator](https://tools.nexorallc.co/fake-json-data-generator/): Generate realistic mock JSON data for testing APIs and apps.
 - [CSS Animation Generator](https://tools.nexorallc.co/css-animation-generator/): Pick ready-made CSS animations — bounce, fade, pulse, shake and more — and copy the code.
+- [Bitwise Calculator](https://tools.nexorallc.co/bitwise-calculator/): Run AND, OR, XOR, NOT and bit-shift operations on two integers, with binary and hex output.
+- [PX To REM Converter](https://tools.nexorallc.co/px-to-rem-converter/): Convert pixels to rem, em, points and percent for any base font size.
 - [CSS Clip-Path Generator](https://tools.nexorallc.co/css-clip-path-generator/): Create CSS clip-path shapes visually — drag the points.
 - [JWT Encoder (HS256)](https://tools.nexorallc.co/jwt-encoder/): Create and sign JSON Web Tokens with HS256, HS384 or HS512.
 - [HTML Entity Encoder And Decoder](https://tools.nexorallc.co/html-entity-encoder/): Escape HTML special characters or decode HTML entities.
@@ -753,6 +926,10 @@ Page speed, broken links, redirects, keyword ideas, SERP preview and schema mark
 - [XML Sitemap Checker](https://tools.nexorallc.co/xml-sitemap-checker/): Read any XML sitemap, count its URLs, check for errors and test a sample of pages.
 - [Keyword Density Checker](https://tools.nexorallc.co/keyword-density-checker/): Find the most used words and phrases and their density for SEO.
 - [Link Preview (Open Graph) Checker](https://tools.nexorallc.co/open-graph-preview-checker/): See how a link will look when shared on WhatsApp, Facebook, LinkedIn and X.
+- [CPM Calculator](https://tools.nexorallc.co/cpm-calculator/): Calculate cost per thousand impressions (CPM) for an ad campaign, or the cost of a campaign at a given CPM.
+- [CPC Calculator](https://tools.nexorallc.co/cpc-calculator/): Calculate cost per click for your ads and how many clicks a budget will buy.
+- [CTR Calculator](https://tools.nexorallc.co/ctr-calculator/): Calculate click-through rate for ads, emails, search results or YouTube thumbnails.
+- [Conversion Rate Calculator](https://tools.nexorallc.co/conversion-rate-calculator/): Calculate conversion rate, cost per acquisition and revenue per visitor for a website or campaign.
 - [Meta Tag Generator](https://tools.nexorallc.co/meta-tag-generator/): Generate SEO and social sharing meta tags for a web page.
 - [UTM Link Builder](https://tools.nexorallc.co/utm-builder/): Add UTM tracking parameters to a link for Google Analytics.
 - [Robots.txt Generator](https://tools.nexorallc.co/robots-txt-generator/): Create a robots.txt file for your website.
@@ -796,6 +973,40 @@ Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and qui
 - [Normal & Binomial Distribution Calculator](https://tools.nexorallc.co/probability-distribution-calculator/): Calculate normal and binomial probabilities with a shaded chart.
 - [Big Number Calculator](https://tools.nexorallc.co/big-number-calculator/): Exact arithmetic on huge numbers — hundreds of digits, factorials and powers.
 - [Sample Size Calculator](https://tools.nexorallc.co/sample-size-calculator/): Find how many survey responses you need for a given confidence and margin of error.
+- [Speed, Distance & Time Calculator](https://tools.nexorallc.co/speed-distance-time-calculator/): Find speed, distance or time when you know the other two.
+- [Acceleration Calculator](https://tools.nexorallc.co/acceleration-calculator/): Calculate acceleration from initial speed, final speed and time.
+- [Force Calculator (F = ma)](https://tools.nexorallc.co/force-calculator/): Calculate force, mass or acceleration using Newton’s second law.
+- [Kinetic Energy Calculator](https://tools.nexorallc.co/kinetic-energy-calculator/): Calculate the kinetic energy of a moving object.
+- [Potential Energy Calculator](https://tools.nexorallc.co/potential-energy-calculator/): Calculate gravitational potential energy from mass and height.
+- [Work & Power Calculator](https://tools.nexorallc.co/work-power-calculator/): Calculate work done and power from force, distance and time.
+- [Density Calculator](https://tools.nexorallc.co/density-calculator/): Find density, mass or volume of any material.
+- [Momentum Calculator](https://tools.nexorallc.co/momentum-calculator/): Calculate linear momentum and impulse.
+- [Projectile Motion Calculator](https://tools.nexorallc.co/projectile-motion-calculator/): Calculate range, maximum height and flight time of a projectile.
+- [Free Fall Calculator](https://tools.nexorallc.co/free-fall-calculator/): Find fall time and impact speed of an object dropped from a height (no air resistance).
+- [Wavelength & Frequency Calculator](https://tools.nexorallc.co/wavelength-frequency-calculator/): Convert between wavelength, frequency and photon energy for light and sound.
+- [Half-Life Calculator](https://tools.nexorallc.co/half-life-calculator/): Calculate the remaining amount of a radioactive substance or drug after time.
+- [pH Calculator](https://tools.nexorallc.co/ph-calculator/): Calculate pH, pOH, [H⁺] and [OH⁻] for acids and bases.
+- [Molarity Calculator](https://tools.nexorallc.co/molarity-calculator/): Calculate molarity, moles or the mass of solute needed for a solution.
+- [Dilution Calculator (C1V1 = C2V2)](https://tools.nexorallc.co/dilution-calculator/): Find the volume or concentration for diluting a stock solution.
+- [Ideal Gas Law Calculator (PV = nRT)](https://tools.nexorallc.co/ideal-gas-law-calculator/): Solve for pressure, volume, moles or temperature of an ideal gas.
+- [Percent Yield Calculator](https://tools.nexorallc.co/percent-yield-calculator/): Calculate the percent yield of a chemical reaction.
+- [Electrical Power Calculator (P = VI)](https://tools.nexorallc.co/electrical-power-calculator/): Calculate power, voltage, current or resistance from any two values.
+- [Resistors In Series & Parallel Calculator](https://tools.nexorallc.co/resistors-series-parallel-calculator/): Find the total resistance of resistors in series or parallel.
+- [Attendance Percentage Calculator](https://tools.nexorallc.co/attendance-percentage-calculator/): Check your attendance percentage and how many classes you can miss or must attend to reach 75%.
+- [Final Exam Grade Calculator](https://tools.nexorallc.co/final-grade-calculator/): Find the score you need on your final exam to reach your target grade.
+- [IELTS Band Score Calculator](https://tools.nexorallc.co/ielts-band-score-calculator/): Calculate your overall IELTS band from Listening, Reading, Writing and Speaking scores.
+- [LED Resistor Calculator](https://tools.nexorallc.co/led-resistor-calculator/): Find the right current-limiting resistor for one or more LEDs in series.
+- [Battery Life Calculator](https://tools.nexorallc.co/battery-life-calculator/): Estimate how long a battery or power bank lasts for a given load.
+- [Voltage Divider Calculator](https://tools.nexorallc.co/voltage-divider-calculator/): Calculate the output voltage of a two-resistor voltage divider, with current and power.
+- [Watts To Amps Calculator](https://tools.nexorallc.co/watts-to-amps-calculator/): Convert watts to amps for DC, single-phase and three-phase AC circuits.
+- [kVA To Amps Calculator](https://tools.nexorallc.co/kva-to-amps-calculator/): Convert kVA to amps and kW for single-phase and three-phase generators and transformers.
+- [Torque Calculator](https://tools.nexorallc.co/torque-calculator/): Calculate torque from force and lever arm, or from engine power and RPM.
+- [Gear Ratio Calculator](https://tools.nexorallc.co/gear-ratio-calculator/): Calculate gear ratio, output speed and output torque for a pair of gears or sprockets.
+- [Specific Heat Calculator](https://tools.nexorallc.co/specific-heat-calculator/): Calculate the heat energy needed to warm or cool a substance using Q = mcΔT.
+- [Centripetal Force Calculator](https://tools.nexorallc.co/centripetal-force-calculator/): Calculate centripetal force and acceleration for an object moving in a circle.
+- [Pendulum Period Calculator](https://tools.nexorallc.co/pendulum-period-calculator/): Calculate the period and frequency of a simple pendulum from its length.
+- [Grams To Moles Calculator](https://tools.nexorallc.co/grams-to-moles-calculator/): Convert grams to moles and number of particles (or moles back to grams) using molar mass.
+- [PPM Calculator](https://tools.nexorallc.co/ppm-calculator/): Convert between ppm, percent, mg/L and ppb, or work out ppm from the mass of solute and solution.
 
 ### [Pakistan & Islamic Tools](https://tools.nexorallc.co/pk/)
 PTA tax, MDCAT aggregate, pay scales, Qibla, Sehri & Iftar, inheritance and more.
@@ -838,6 +1049,7 @@ Passwords, QR codes, barcodes, names, colours and random picks.
 - [Barcode Generator](https://tools.nexorallc.co/barcode-generator/): Create barcodes (Code 128, EAN-13, UPC, Code 39) and download them.
 - [Password Strength Checker](https://tools.nexorallc.co/password-strength-checker/): Check how strong a password is and how long it would take to crack.
 - [Business Name Generator](https://tools.nexorallc.co/business-name-generator/): Get brandable business name ideas from a keyword.
+- [Random PIN Generator](https://tools.nexorallc.co/pin-generator/): Generate secure random PIN codes of any length, avoiding easy-to-guess patterns.
 - [Random Team Generator](https://tools.nexorallc.co/random-team-generator/): Split a list of people into random, fair teams.
 - [CSS Gradient Generator](https://tools.nexorallc.co/css-gradient-generator/): Create linear and radial CSS gradients and copy the code.
 - [Coin Flip](https://tools.nexorallc.co/coin-flip/): Flip a virtual coin — heads or tails.
@@ -882,6 +1094,20 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Webcam Test](https://tools.nexorallc.co/webcam-test/): Check that your camera works and take a snapshot.
 - [To-Do List](https://tools.nexorallc.co/to-do-list/): A simple checklist that saves automatically in your browser.
 - [White Noise Generator](https://tools.nexorallc.co/white-noise-generator/): Play white, pink or brown noise to focus or fall asleep.
+- [Cat Age Calculator](https://tools.nexorallc.co/cat-age-calculator/): Convert your cat’s age into human years and see which life stage it is in.
+- [Cooking Measurement Converter](https://tools.nexorallc.co/cooking-measurement-converter/): Convert cups to grams, tablespoons and millilitres for flour, sugar, butter, rice and other ingredients.
+- [Oven Temperature Converter](https://tools.nexorallc.co/oven-temperature-converter/): Convert oven temperatures between Celsius, Fahrenheit, fan oven and gas mark.
+- [Pizza Size Value Calculator](https://tools.nexorallc.co/pizza-calculator/): Compare two pizza sizes by area and price per square inch to see which is the better deal.
+- [TV Viewing Distance Calculator](https://tools.nexorallc.co/tv-viewing-distance-calculator/): Find the ideal viewing distance for your TV size, or the right TV size for your room.
+- [PPI Calculator](https://tools.nexorallc.co/ppi-calculator/): Calculate the pixel density (PPI), dot pitch and physical size of any screen.
+- [Shoe Size Converter](https://tools.nexorallc.co/shoe-size-converter/): Convert shoe sizes between US, UK, EU and foot length in centimetres for men and women.
+- [Download Time Calculator](https://tools.nexorallc.co/download-time-calculator/): Estimate how long a file takes to download or upload at your internet speed.
+- [Video File Size Calculator](https://tools.nexorallc.co/video-file-size-calculator/): Estimate video file size from bitrate and duration, or the bitrate needed to hit a target size.
+- [Reading Time Calculator](https://tools.nexorallc.co/reading-time-calculator/): Estimate how long it takes to read or speak a given number of words or pages.
+- [Wind Chill Calculator](https://tools.nexorallc.co/wind-chill-calculator/): Calculate how cold it really feels from air temperature and wind speed.
+- [Heat Index Calculator](https://tools.nexorallc.co/heat-index-calculator/): Calculate the feels-like temperature from air temperature and humidity, with a heat-safety warning level.
+- [Dew Point Calculator](https://tools.nexorallc.co/dew-point-calculator/): Calculate the dew point from temperature and relative humidity and see how humid the air feels.
+- [Aquarium Volume Calculator](https://tools.nexorallc.co/aquarium-volume-calculator/): Calculate fish tank volume in litres and gallons, water weight and a safe stocking guide.
 - [World Clock](https://tools.nexorallc.co/world-clock/): See the current time in cities around the world.
 - [Breathing Exercise](https://tools.nexorallc.co/breathing-exercise/): A calming guided breathing animation — box breathing and 4-7-8.
 - [Reaction Time Test](https://tools.nexorallc.co/reaction-time-test/): Test how fast you react — click when the screen turns green.

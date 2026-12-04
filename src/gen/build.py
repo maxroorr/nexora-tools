@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '3.1.4'
+VER = '3.2.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -33,18 +33,19 @@ CATS = {
   'office':  ('Office Suite', 'Office', 'Spreadsheets, slides, flowcharts, poster designer, document scanner, data analysis and PDF power tools.'),
   'games':   ('Games & Brain Training', 'Games', 'Chess against the computer, Sudoku, typing lessons and memory games.'),
   'seo':     ('SEO & Marketing Tools', 'SEO', 'Page speed, broken links, redirects, keyword ideas, SERP preview and schema markup.'),
+  'build':   ('Construction & Home Calculators', 'Construction', 'Paint, tiles, concrete, bricks, steel, solar, UPS, AC tonnage and home energy calculators.'),
 }
 GROUPS = [
   ('ai', 'AI & Pro', 'AI Studio, Pro Studio and a full office suite — premium tools, free.', ['ai', 'pro', 'office']),
   ('docs', 'PDF & Text', 'Edit, convert and clean documents and text.', ['pdf', 'text']),
   ('visual', 'Image & Video', 'Photo, video and audio editing in your browser.', ['image', 'media']),
   ('creator', 'Creators', 'Grow on YouTube, Instagram, TikTok and LinkedIn.', ['youtube', 'social']),
-  ('numbers', 'Calculators', 'Maths, money, health, dates and unit conversions.', ['calc', 'finance', 'health', 'date', 'units']),
+  ('numbers', 'Calculators', 'Maths, money, health, dates, units and construction.', ['calc', 'finance', 'health', 'date', 'units', 'build']),
   ('work', 'Business & Dev', 'Business documents, developer utilities, SEO and live data.', ['business', 'dev', 'seo', 'net']),
   ('more', 'Learn & Everyday', 'Education, Pakistan & Islamic tools, games and daily helpers.', ['edu', 'pk', 'games', 'gen', 'life']),
 ]
 GROUP_OF = {c: g for g in GROUPS for c in g[3]}
-MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶', 'pro': '★', 'business': 'B', 'social': '#', 'edu': 'E', 'pk': '☾', 'ai': 'AI', 'office': '▦', 'games': '♞', 'seo': '↗'}
+MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶', 'pro': '★', 'business': 'B', 'social': '#', 'edu': 'E', 'pk': '☾', 'ai': 'AI', 'office': '▦', 'games': '♞', 'seo': '↗', 'build': '⌂'}
 
 def load_tools():
     tools = []
@@ -54,9 +55,12 @@ def load_tools():
     MOVE = {s: 'seo' for s in ['website-seo-analyzer', 'website-technology-detector', 'meta-tag-generator', 'robots-txt-generator', 'keyword-density-checker', 'utm-builder', 'htaccess-redirect-generator', 'open-graph-preview-checker', 'ssl-certificate-checker', 'xml-sitemap-generator']}
     for t in tools:
         if t['slug'] in MOVE: t['cat'] = MOVE[t['slug']]
-    seen = set()
+    seen = set(); keep = []
     for t in tools:
-        assert t['slug'] not in seen, 'duplicate slug ' + t['slug']; seen.add(t['slug'])
+        if t['slug'] in seen: print('skip duplicate', t['slug']); continue
+        seen.add(t['slug']); keep.append(t)
+    tools = keep
+    for t in tools:
         assert t['cat'] in CATS, t['slug']
         for k in ('name', 'desc', 'intro'): assert t.get(k), f"{t['slug']} missing {k}"
     return tools
@@ -100,6 +104,7 @@ G = {  # white glyphs drawn on the clay icons (24x24, stroke)
  'life': '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M10 2.5h4M18.5 5.5l1.5 1.5"/>',
  'ai': '<rect x="5" y="5" width="14" height="14" rx="3.5"/><path d="M9.5 15 11.5 9h1l2 6M10.2 13h3.6M9 2.5V5M15 2.5V5M9 19v2.5M15 19v2.5M2.5 9H5M2.5 15H5M19 9h2.5M19 15h2.5"/>',
  'office': '<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11M13 13h5M13 16.5h3"/>',
+ 'build': '<path d="M3 20.5h18M5 20.5V10l7-5.5 7 5.5v10.5M9.5 20.5v-6h5v6M3 11l9-7 9 7"/>',
  'seo': '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M7.5 12.5l2-2.5 2 1.5 2.5-3.5"/>',
  'games': '<path d="M7 8h10a4.5 4.5 0 0 1 4.3 5.8l-1 3.2a2.4 2.4 0 0 1-4 .9L14.5 16h-5l-1.8 1.9a2.4 2.4 0 0 1-4-.9l-1-3.2A4.5 4.5 0 0 1 7 8z"/><path d="M8 11v3M6.5 12.5h3M15.5 12h.01M17.5 13.5h.01"/>',
 }

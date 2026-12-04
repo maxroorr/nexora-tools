@@ -566,3 +566,6 @@ details.faq p{padding:0 0 16px;color:var(--mute);animation:fadeup .4s var(--ease
 .cseo{margin-top:30px}.cseo article{max-width:860px}.cpop{padding-left:20px;display:grid;gap:6px}.cpop a{font-weight:700}
 [data-c=seo]{--g1:var(--g1-seo);--g2:var(--g2-seo);--c:var(--c-seo);--k:var(--k-seo)}
 :root{--c-seo:#E6F7EF;--k-seo:#065F46;--g1-seo:#059669;--g2-seo:#34D399}
+
+[data-c=build]{--g1:var(--g1-build);--g2:var(--g2-build);--c:var(--c-build);--k:var(--k-build)}
+:root{--c-build:#FFF1E0;--k-build:#8A4B08;--g1-build:#D97706;--g2-build:#FBBF24}
