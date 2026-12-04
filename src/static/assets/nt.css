@@ -596,3 +596,6 @@ details.faq p{padding:0 0 16px;color:var(--mute);animation:fadeup .4s var(--ease
 @media(max-width:980px){.ngrid{grid-template-columns:1fr 1fr}.nfeat{grid-row:auto;grid-column:1/-1;min-height:260px}.mg-new{display:inline-flex;margin:14px 0 0;align-self:flex-start}.mg-new+.mg-all{margin-left:0}}
 @media(max-width:600px){.ngrid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.npill i,.mg-new i{animation:none}}
+
+[data-c=career]{--g1:var(--g1-career);--g2:var(--g2-career);--c:var(--c-career);--k:var(--k-career)}
+:root{--c-career:#E0F2FE;--k-career:#075985;--g1-career:#0284C7;--g2-career:#38BDF8}

@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 1600+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 1627+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -347,7 +347,6 @@ Instagram, TikTok, LinkedIn and X tools: captions, bios, grid splitters, engagem
 - [Link In Bio Page Builder](https://tools.nexorallc.co/link-in-bio-builder/): Build a free link-in-bio page (like Linktree) and download it as a single HTML file.
 - [Content Calendar Planner](https://tools.nexorallc.co/content-calendar-planner/): Plan your posts for the month across platforms — saved on your device.
 - [Instagram Carousel Splitter (Panorama)](https://tools.nexorallc.co/instagram-carousel-splitter/): Cut a wide photo into seamless carousel slides for Instagram.
-- [LinkedIn Headline Generator](https://tools.nexorallc.co/linkedin-headline-generator/): Write a LinkedIn headline that gets you found by recruiters and clients.
 - [X (Twitter) Thread Splitter](https://tools.nexorallc.co/twitter-thread-splitter/): Split long text into numbered posts that fit X’s character limit.
 - [Hashtag Counter & Analyzer](https://tools.nexorallc.co/hashtag-counter-analyzer/): Count, clean and check the hashtags in any caption.
 - [Clap Text Generator](https://tools.nexorallc.co/clap-text-generator/): Put 👏 (or any emoji) between every word to make your point loud and clear.
@@ -447,7 +446,6 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Expense Tracker](https://tools.nexorallc.co/expense-tracker/): Track daily spending by category with monthly totals and a chart — saved on your device.
 - [Compound Interest Calculator](https://tools.nexorallc.co/compound-interest-calculator/): See how savings grow with compound interest and monthly deposits.
 - [Loan Comparison Calculator](https://tools.nexorallc.co/loan-comparison-calculator/): Compare up to three loans side by side: monthly payment, total interest and total cost.
-- [Take-Home Salary Breakdown](https://tools.nexorallc.co/take-home-salary-calculator/): See your in-hand salary after tax, provident fund and other deductions (Pakistan slabs built in).
 - [Installment (Qist) Calculator](https://tools.nexorallc.co/installment-calculator/): Work out monthly instalments for phones, bikes, cars and appliances on easy installments.
 - [USD To PKR Converter](https://tools.nexorallc.co/usd-to-pkr/): Convert US Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
 - [PKR To USD Converter](https://tools.nexorallc.co/pkr-to-usd/): Convert Pakistani Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
@@ -479,7 +477,6 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Car Lease Calculator](https://tools.nexorallc.co/car-lease-calculator/): Estimate the monthly payment on a car lease or bank car financing.
 - [Car Loan Calculator](https://tools.nexorallc.co/car-loan-calculator/): Find the monthly payment on a car loan or bank auto financing.
 - [Sales Tax Calculator](https://tools.nexorallc.co/sales-tax-calculator/): Add or remove sales tax (GST) from a price.
-- [Gratuity & Provident Fund Calculator](https://tools.nexorallc.co/gratuity-provident-fund-calculator/): Estimate gratuity and provident fund at the end of your job.
 - [Rent Vs Buy Calculator](https://tools.nexorallc.co/rent-vs-buy-calculator/): Compare the true cost of renting versus buying a home over the years.
 - [Credit Card Interest Calculator](https://tools.nexorallc.co/credit-card-interest-calculator/): See how much interest your credit card charges and how long minimum payments take.
 - [SIP Calculator](https://tools.nexorallc.co/sip-calculator/): Estimate the future value of a monthly investment plan (SIP).
@@ -487,11 +484,9 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Electricity Cost Calculator](https://tools.nexorallc.co/electricity-bill-calculator/): Estimate electricity cost from appliance wattage and hours of use.
 - [Fixed Deposit Calculator](https://tools.nexorallc.co/fixed-deposit-calculator/): See the maturity value and interest on a fixed deposit or term deposit.
 - [Committee (BC) Calculator](https://tools.nexorallc.co/committee-calculator/): Plan a rotating savings committee (BC / bisi): payout, months and your turn.
-- [Salary Increment Calculator](https://tools.nexorallc.co/salary-increment-calculator/): See your new salary after a raise, or the raise percentage.
 - [Lump Sum Investment Calculator](https://tools.nexorallc.co/lump-sum-investment-calculator/): See what a one-time investment grows to, with inflation and tax.
 - [52-Week Savings Challenge](https://tools.nexorallc.co/52-week-savings-challenge/): Save a little more each week for a year — tick off each week as you go.
 - [ROI Calculator](https://tools.nexorallc.co/roi-calculator/): Calculate return on investment and annualised return.
-- [Salary To Hourly Calculator](https://tools.nexorallc.co/salary-to-hourly-calculator/): Convert a monthly or yearly salary to an hourly, daily and weekly rate.
 - [Fuel Cost Calculator](https://tools.nexorallc.co/fuel-cost-calculator/): Calculate the fuel cost of a trip.
 - [Retirement Savings Calculator](https://tools.nexorallc.co/retirement-calculator/): See how much your savings could grow by the time you retire.
 - [Markup Calculator](https://tools.nexorallc.co/markup-calculator/): Find selling price and profit from cost and markup percentage.
@@ -523,7 +518,6 @@ Loans, interest, savings, salary, tax and business numbers.
 - [50/30/20 Budget Calculator](https://tools.nexorallc.co/budget-calculator/): Split your income into needs, wants and savings with the 50/30/20 rule.
 - [Cash Counter (Pakistani Rupees)](https://tools.nexorallc.co/cash-denomination-counter/): Count cash quickly by Pakistani note and coin denominations.
 - [Crypto Profit Calculator](https://tools.nexorallc.co/crypto-profit-calculator/): Calculate profit or loss on a crypto trade, including fees.
-- [Freelance Hourly Rate Calculator](https://tools.nexorallc.co/freelance-rate-calculator/): Work out the hourly rate you need to charge as a freelancer.
 - [Leverage & Liquidation Calculator](https://tools.nexorallc.co/leverage-liquidation-calculator/): Estimate your liquidation price and profit for leveraged long or short trades.
 - [USD To INR Converter](https://tools.nexorallc.co/usd-to-inr/): Convert US Dollars to Indian Rupees at today’s live exchange rate, with a ready conversion table.
 - [USD To EUR Converter](https://tools.nexorallc.co/usd-to-eur/): Convert US Dollars to Euros at today’s live exchange rate, with a ready conversion table.
@@ -573,14 +567,12 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Selling Price Calculator](https://tools.nexorallc.co/selling-price-calculator/): Find the price to charge for a target profit margin or markup.
 - [Break-Even Calculator](https://tools.nexorallc.co/break-even-calculator/): Find how many units you must sell to cover your costs.
 - [VAT Calculator](https://tools.nexorallc.co/vat-calculator/): Add or subtract VAT at any rate.
-- [Hourly To Salary Calculator](https://tools.nexorallc.co/hourly-to-salary-calculator/): Turn an hourly rate into weekly, monthly and yearly pay.
 - [Split Bill Calculator](https://tools.nexorallc.co/split-bill-calculator/): Split a shared bill fairly, including unequal shares.
 - [Inflation Calculator](https://tools.nexorallc.co/inflation-calculator/): See how inflation changes the value of money over time.
 - [Price Per Unit Calculator](https://tools.nexorallc.co/unit-price-calculator/): Compare two products to find which is better value.
 - [Net Worth Calculator](https://tools.nexorallc.co/net-worth-calculator/): Add up what you own and owe to find your net worth.
 - [Payback Period Calculator](https://tools.nexorallc.co/payback-period-calculator/): How long until an investment pays for itself?
 - [Loan Affordability Calculator](https://tools.nexorallc.co/loan-affordability-calculator/): Find the biggest loan you can afford from your monthly budget.
-- [Overtime Pay Calculator](https://tools.nexorallc.co/overtime-calculator/): Calculate overtime pay at time-and-a-half or double time.
 - [Credit Card Payoff Calculator](https://tools.nexorallc.co/credit-card-payoff-calculator/): See how long it takes to clear a credit card balance.
 - [Commission Calculator](https://tools.nexorallc.co/commission-calculator/): Calculate sales commission from a sale amount and rate.
 - [Stock Profit Calculator](https://tools.nexorallc.co/stock-profit-calculator/): Calculate profit or loss on a share trade after commission.
@@ -1299,7 +1291,7 @@ Paint, tiles, concrete, bricks, steel, solar, UPS, AC tonnage and home energy ca
 - [Roofing Calculator](https://tools.nexorallc.co/roofing-shingle-calculator/): Estimate roof area, roofing squares and bundles of shingles or sheets from the building footprint and pitch.
 
 ## Business & Dev
-Business documents, developer utilities, SEO and live data.
+Business documents, career tools, developer utilities, SEO and live data.
 
 ### [Business Tools](https://tools.nexorallc.co/business/)
 Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce profit tools.
@@ -1313,13 +1305,9 @@ Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce
 - [Quotation Generator](https://tools.nexorallc.co/quotation-generator/): Create a professional price quotation (estimate) and download it as PDF.
 - [Receipt Maker](https://tools.nexorallc.co/receipt-maker/): Make a payment receipt for your own sales and services — PDF or image.
 - [Purchase Order Generator](https://tools.nexorallc.co/purchase-order-generator/): Create a purchase order to send to your suppliers.
-- [Resignation Letter Generator](https://tools.nexorallc.co/resignation-letter-generator/): Create a polite, professional resignation letter with your notice period and last working day.
-- [Cover Letter Generator](https://tools.nexorallc.co/cover-letter-generator/): Write a job application cover letter tailored to the role, company and your skills.
 - [Letterhead Maker](https://tools.nexorallc.co/letterhead-maker/): Design a company letterhead and write letters on it — download PDF.
 - [Profit & Loss Statement Maker](https://tools.nexorallc.co/profit-and-loss-statement/): Make a clean profit and loss (income) statement with automatic totals.
 - [Startup Cost Calculator](https://tools.nexorallc.co/startup-cost-calculator/): List everything you need to start a business and see the total budget.
-- [Experience Letter Generator](https://tools.nexorallc.co/experience-letter-generator/): Generate an employee experience certificate on a company letterhead, ready to sign and stamp.
-- [NOC Letter Generator](https://tools.nexorallc.co/noc-letter-generator/): Create a No Objection Certificate (NOC) for visa, studies, a new job, travel or a bank account.
 - [Privacy Policy Generator](https://tools.nexorallc.co/privacy-policy-generator/): Generate a plain-English privacy policy for your website, blog, store or app.
 - [Terms And Conditions Generator](https://tools.nexorallc.co/terms-and-conditions-generator/): Generate website terms and conditions (terms of use) in clear, simple English.
 - [Disclaimer Generator](https://tools.nexorallc.co/disclaimer-generator/): Generate a website disclaimer — general, affiliate, advertising, medical, financial or professional advice.
@@ -1344,6 +1332,39 @@ Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce
 - [Inventory Reorder Point Calculator](https://tools.nexorallc.co/inventory-reorder-point-calculator/): Know exactly when to reorder stock and how much safety stock to keep.
 - [Lean Canvas Maker](https://tools.nexorallc.co/lean-canvas-maker/): Fill in a one-page Lean Canvas business plan and download it.
 - [Meeting Cost Calculator](https://tools.nexorallc.co/meeting-cost-calculator/): See what a meeting really costs — with a live running cost ticker.
+
+### [Career & Employment Tools](https://tools.nexorallc.co/career/)
+ATS resume checker, mock interviews, aptitude and personality tests, job tracker and HR letters.
+- [Typing Tutor (Typing Lessons)](https://tools.nexorallc.co/typing-tutor/): Learn touch typing step by step with guided lessons, a live keyboard and progress tracking.
+- [Resume (CV) Builder](https://tools.nexorallc.co/resume-builder/): Build a modern, ATS-friendly CV and save it as PDF — free.
+- [ATS Resume Checker](https://tools.nexorallc.co/ats-resume-checker/): Score your resume against a job description: keyword match, missing keywords and ATS formatting checks.
+- [Mock Interview Practice](https://tools.nexorallc.co/mock-interview-practice/): Practise real interview questions by role with a timer, and record your answers on camera or microphone to review.
+- [Aptitude Test Practice](https://tools.nexorallc.co/aptitude-test-practice/): Timed aptitude test with numerical, logical and verbal questions — new questions every time, with answers explained.
+- [Big Five Personality Test](https://tools.nexorallc.co/big-five-personality-test/): Take a free 30-question Big Five (OCEAN) personality test and see your five trait scores instantly.
+- [Career Interest Test (RIASEC)](https://tools.nexorallc.co/career-interest-test/): Find careers that fit your interests with a free 30-question Holland Code (RIASEC) test.
+- [Take-Home Salary Breakdown](https://tools.nexorallc.co/take-home-salary-calculator/): See your in-hand salary after tax, provident fund and other deductions (Pakistan slabs built in).
+- [Job Application Tracker](https://tools.nexorallc.co/job-application-tracker/): Track every job you apply for — company, role, status, dates, links and notes — with stats and CSV export.
+- [Job Offer Letter Generator](https://tools.nexorallc.co/job-offer-letter-generator/): Create a professional job offer letter with position, salary, joining date and terms.
+- [Resignation Letter Generator](https://tools.nexorallc.co/resignation-letter-generator/): Create a polite, professional resignation letter with your notice period and last working day.
+- [Cover Letter Generator](https://tools.nexorallc.co/cover-letter-generator/): Write a job application cover letter tailored to the role, company and your skills.
+- [Salary Certificate Generator](https://tools.nexorallc.co/salary-certificate-generator/): Create a salary certificate for bank loans, visas and rental applications.
+- [Recommendation Letter Generator](https://tools.nexorallc.co/recommendation-letter-generator/): Write a letter of recommendation for a student or employee applying for a job, university or scholarship.
+- [Typing Speed Test](https://tools.nexorallc.co/typing-speed-test/): Test your typing speed in words per minute and accuracy.
+- [Job Description Generator](https://tools.nexorallc.co/job-description-generator/): Build a complete, well-structured job description from a job title and a few key duties.
+- [Resume Bullet Point Improver](https://tools.nexorallc.co/resume-bullet-improver/): Turn weak resume lines into strong, action-led bullet points and see which ones still need numbers.
+- [Salary Negotiation Email Generator](https://tools.nexorallc.co/salary-negotiation-email-generator/): Write a polite, confident email to negotiate a job offer or ask for a raise.
+- [Gratuity & Provident Fund Calculator](https://tools.nexorallc.co/gratuity-provident-fund-calculator/): Estimate gratuity and provident fund at the end of your job.
+- [Experience Letter Generator](https://tools.nexorallc.co/experience-letter-generator/): Generate an employee experience certificate on a company letterhead, ready to sign and stamp.
+- [NOC Letter Generator](https://tools.nexorallc.co/noc-letter-generator/): Create a No Objection Certificate (NOC) for visa, studies, a new job, travel or a bank account.
+- [Appointment Letter Generator](https://tools.nexorallc.co/appointment-letter-generator/): Generate an employee appointment letter with designation, salary, probation and notice terms.
+- [Relieving Letter Generator](https://tools.nexorallc.co/relieving-letter-generator/): Generate a relieving letter confirming an employee’s resignation and last working day.
+- [Employee Warning Letter Generator](https://tools.nexorallc.co/warning-letter-generator/): Write a fair, clearly worded warning letter for lateness, absence, performance or misconduct.
+- [Salary Increment Calculator](https://tools.nexorallc.co/salary-increment-calculator/): See your new salary after a raise, or the raise percentage.
+- [LinkedIn Headline Generator](https://tools.nexorallc.co/linkedin-headline-generator/): Write a LinkedIn headline that gets you found by recruiters and clients.
+- [Salary To Hourly Calculator](https://tools.nexorallc.co/salary-to-hourly-calculator/): Convert a monthly or yearly salary to an hourly, daily and weekly rate.
+- [Freelance Hourly Rate Calculator](https://tools.nexorallc.co/freelance-rate-calculator/): Work out the hourly rate you need to charge as a freelancer.
+- [Hourly To Salary Calculator](https://tools.nexorallc.co/hourly-to-salary-calculator/): Turn an hourly rate into weekly, monthly and yearly pay.
+- [Overtime Pay Calculator](https://tools.nexorallc.co/overtime-calculator/): Calculate overtime pay at time-and-a-half or double time.
 
 ### [Developer Tools](https://tools.nexorallc.co/dev/)
 Format, encode, decode, hash and test code and data.
@@ -1499,12 +1520,24 @@ Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and qui
 - [Certificate Maker](https://tools.nexorallc.co/certificate-maker/): Create certificates of achievement, participation, completion and appreciation — print-ready PDF.
 - [Graphing Calculator](https://tools.nexorallc.co/graphing-calculator/): Plot functions like y = x² or sin(x), zoom, pan and trace values.
 - [Periodic Table (Interactive)](https://tools.nexorallc.co/periodic-table/): An interactive, colour-coded periodic table with atomic mass and element details.
+- [Question Paper Generator](https://tools.nexorallc.co/question-paper-generator/): Create a printable exam paper with school header, sections, MCQs, marks and instructions.
+- [Assignment Cover Page Maker](https://tools.nexorallc.co/assignment-cover-page-maker/): Design a clean front page for university and college assignments, lab reports and projects.
+- [School Timetable Generator](https://tools.nexorallc.co/school-timetable-generator/): Automatically build a clash-free weekly timetable for every class and teacher from your subject list.
+- [Plagiarism Comparison Checker](https://tools.nexorallc.co/plagiarism-comparison-checker/): Compare two texts for copied content: similarity percentage and every matching passage highlighted.
+- [Report Card Maker](https://tools.nexorallc.co/report-card-maker/): Make a student report card (result card) with marks, percentages, grades, position and remarks.
+- [Exam Study Plan Generator](https://tools.nexorallc.co/study-plan-generator/): Build a day-by-day revision timetable from your exam dates, subject difficulty and daily study hours.
+- [OMR Answer Sheet Generator](https://tools.nexorallc.co/omr-sheet-generator/): Generate a printable OMR bubble answer sheet for any number of questions, with a roll number grid.
+- [Handwriting Worksheet Maker](https://tools.nexorallc.co/handwriting-worksheet-maker/): Create printable handwriting practice sheets with dotted tracing letters and ruled guide lines.
+- [Exam Seating Plan Generator](https://tools.nexorallc.co/exam-seating-plan-generator/): Generate a room-by-room exam seating arrangement that keeps students of the same class apart.
+- [Spelling Test Maker](https://tools.nexorallc.co/spelling-test-maker/): Type your word list and take a spoken spelling test — the tool reads each word aloud and marks your answers.
+- [Reading Speed Test](https://tools.nexorallc.co/reading-speed-test/): Measure your reading speed in words per minute and check your comprehension with a short quiz.
 - [System Of Equations Solver](https://tools.nexorallc.co/system-of-equations-solver/): Solve 2, 3 or more linear equations at once, with step-by-step substitution check.
 - [Derivative Calculator](https://tools.nexorallc.co/derivative-calculator/): Differentiate any function and evaluate the derivative at a point.
 - [Molar Mass Calculator](https://tools.nexorallc.co/molar-mass-calculator/): Find the molar mass of any chemical formula, with each element’s share.
 - [Math Worksheet Generator](https://tools.nexorallc.co/math-worksheet-generator/): Make printable maths worksheets with an answer key — addition to division and more.
 - [Flashcard Maker](https://tools.nexorallc.co/flashcard-maker/): Make flashcards, study them with flip and shuffle, and share a deck by link.
 - [Quiz Maker](https://tools.nexorallc.co/quiz-maker/): Create a multiple-choice quiz, share it by link and see the score instantly.
+- [Lesson Plan Maker](https://tools.nexorallc.co/lesson-plan-maker/): Write a structured one-page lesson plan with objectives, activities, timings and assessment.
 - [Leave Application Generator](https://tools.nexorallc.co/leave-application-generator/): Write a formal leave application for school, college or office in seconds — ready to print or send.
 - [Matrix Calculator](https://tools.nexorallc.co/matrix-calculator/): Add, multiply, invert and find the determinant, transpose and rank of matrices.
 - [Integral Calculator (Definite)](https://tools.nexorallc.co/integral-calculator/): Calculate definite integrals (area under a curve) with a shaded graph.
@@ -1568,7 +1601,6 @@ PTA tax, MDCAT aggregate, pay scales, Qibla, Sehri & Iftar, inheritance and more
 Chess against the computer, Sudoku, typing lessons and memory games.
 - [Chess Vs Computer](https://tools.nexorallc.co/chess-vs-computer/): Play chess against the Stockfish engine — 8 levels from beginner to grandmaster, with hints and undo.
 - [Sudoku Game & Solver](https://tools.nexorallc.co/sudoku/): Play unlimited Sudoku puzzles at four difficulty levels — or type in any puzzle and solve it instantly.
-- [Typing Tutor (Typing Lessons)](https://tools.nexorallc.co/typing-tutor/): Learn touch typing step by step with guided lessons, a live keyboard and progress tracking.
 - [2048 Game](https://tools.nexorallc.co/game-2048/): Play the classic 2048 puzzle — slide tiles, merge numbers and reach 2048.
 - [Memory & Brain Training Games](https://tools.nexorallc.co/brain-training-games/): Four quick brain games — memory match, number memory, Simon sequence and Schulte table — with best scores.
 - [Snake Game](https://tools.nexorallc.co/snake-game/): Play classic Snake in your browser — eat food, grow longer and don’t hit yourself.
@@ -1592,7 +1624,6 @@ Chess against the computer, Sudoku, typing lessons and memory games.
 Passwords, QR codes, barcodes, names, colours and random picks.
 - [QR Code Generator](https://tools.nexorallc.co/qr-code-generator/): Make QR codes for links, text, WiFi, phone numbers and more.
 - [Password Generator](https://tools.nexorallc.co/password-generator/): Create strong, random passwords you can trust.
-- [Resume (CV) Builder](https://tools.nexorallc.co/resume-builder/): Build a modern, ATS-friendly CV and save it as PDF — free.
 - [Invoice Generator](https://tools.nexorallc.co/invoice-generator/): Create a professional invoice and download it as PDF — free, no watermark.
 - [Font Pairing Tool (Google Fonts)](https://tools.nexorallc.co/font-pairing-tool/): Find beautiful heading and body font combinations from Google Fonts and copy the CSS.
 - [Random Name Picker Wheel](https://tools.nexorallc.co/random-name-picker/): Spin a wheel to pick a random name, winner or choice.
@@ -1650,7 +1681,6 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Online Stopwatch](https://tools.nexorallc.co/stopwatch/): A simple, accurate stopwatch with laps.
 - [Countdown Timer](https://tools.nexorallc.co/countdown-timer/): Set a countdown timer with an alarm sound.
 - [Online Mirror (Front Camera)](https://tools.nexorallc.co/online-mirror/): Use your camera as a mirror — with zoom, brightness and snapshot.
-- [Typing Speed Test](https://tools.nexorallc.co/typing-speed-test/): Test your typing speed in words per minute and accuracy.
 - [Sound Level Meter (dB)](https://tools.nexorallc.co/sound-level-meter/): Measure how loud it is around you with your microphone — live decibel meter.
 - [Online Piano](https://tools.nexorallc.co/online-piano/): Play a two-octave piano with your mouse, touch or computer keyboard.
 - [Habit Tracker](https://tools.nexorallc.co/habit-tracker/): Track daily habits with streaks and a month grid — saved on your device.

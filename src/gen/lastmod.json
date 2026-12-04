@@ -1,6 +1,6 @@
 {
 "": [
-"c5992ad70069",
+"502218460ba6",
 "2026-12-04"
 ],
 "52-week-savings-challenge/": [
@@ -219,6 +219,14 @@
 "74073e8eb651",
 "2026-12-04"
 ],
+"appointment-letter-generator/": [
+"da3956e25f50",
+"2026-12-04"
+],
+"aptitude-test-practice/": [
+"b0da86e88f44",
+"2026-12-04"
+],
 "aquarium-volume-calculator/": [
 "cc6f79349789",
 "2026-12-04"
@@ -267,6 +275,10 @@
 "4728e4a03491",
 "2026-12-04"
 ],
+"assignment-cover-page-maker/": [
+"d07c7c705e72",
+"2026-12-04"
+],
 "ast-to-pkt/": [
 "484aaf327584",
 "2026-12-04"
@@ -293,6 +305,10 @@
 ],
 "atm-to-psi/": [
 "fbdc7800fc0d",
+"2026-12-04"
+],
+"ats-resume-checker/": [
+"3c0cf63aa2c4",
 "2026-12-04"
 ],
 "attendance-percentage-calculator/": [
@@ -429,6 +445,10 @@
 ],
 "bhd-to-pkr/": [
 "9110550500f1",
+"2026-12-04"
+],
+"big-five-personality-test/": [
+"a5623fbbf31b",
 "2026-12-04"
 ],
 "big-number-calculator/": [
@@ -664,7 +684,7 @@
 "2026-12-04"
 ],
 "business/": [
-"ee937b10a409",
+"31180da63f3b",
 "2026-12-04"
 ],
 "bytes-to-bits/": [
@@ -753,6 +773,14 @@
 ],
 "carats-to-ounces/": [
 "b3e4a02873fb",
+"2026-12-04"
+],
+"career-interest-test/": [
+"b4da819b9adb",
+"2026-12-04"
+],
+"career/": [
+"4b71c689ae5f",
 "2026-12-04"
 ],
 "carpet-calculator/": [
@@ -1540,7 +1568,7 @@
 "2026-12-04"
 ],
 "edu/": [
-"27b23920dc09",
+"75342bc0880e",
 "2026-12-04"
 ],
 "effective-annual-rate-calculator/": [
@@ -1641,6 +1669,10 @@
 ],
 "even-odd-checker/": [
 "a62304ee258f",
+"2026-12-04"
+],
+"exam-seating-plan-generator/": [
+"2ff6b31444b5",
 "2026-12-04"
 ],
 "excavation-volume-calculator/": [
@@ -1788,7 +1820,7 @@
 "2026-12-04"
 ],
 "finance/": [
-"762b85da26ef",
+"f8bee52d9061",
 "2026-12-04"
 ],
 "find-and-replace/": [
@@ -1948,7 +1980,7 @@
 "2026-12-04"
 ],
 "games/": [
-"914a064c5885",
+"125ce0d829d4",
 "2026-12-04"
 ],
 "gantt-chart-maker/": [
@@ -2008,7 +2040,7 @@
 "2026-12-04"
 ],
 "gen/": [
-"e916738842fa",
+"aebc05236392",
 "2026-12-04"
 ],
 "generation-calculator/": [
@@ -2225,6 +2257,10 @@
 ],
 "half-life-calculator/": [
 "7c3d7a11e9e8",
+"2026-12-04"
+],
+"handwriting-worksheet-maker/": [
+"47fee4443acf",
 "2026-12-04"
 ],
 "hangman-game/": [
@@ -2677,6 +2713,18 @@
 ],
 "jfif-to-png/": [
 "9bc3754b8215",
+"2026-12-04"
+],
+"job-application-tracker/": [
+"d29a2a4fdeca",
+"2026-12-04"
+],
+"job-description-generator/": [
+"ee0a2d127a31",
+"2026-12-04"
+],
+"job-offer-letter-generator/": [
+"63308a401eab",
 "2026-12-04"
 ],
 "joules-to-btu/": [
@@ -3147,6 +3195,10 @@
 "d68fd9ab61d4",
 "2026-12-04"
 ],
+"lesson-plan-maker/": [
+"554d5b3d4626",
+"2026-12-04"
+],
 "letter-spacing-text-generator/": [
 "75245da569be",
 "2026-12-04"
@@ -3164,7 +3216,7 @@
 "2026-12-04"
 ],
 "life/": [
-"dee919e6f239",
+"be053b592a34",
 "2026-12-04"
 ],
 "lights-out-game/": [
@@ -3735,6 +3787,10 @@
 "72acece03b6b",
 "2026-12-04"
 ],
+"mock-interview-practice/": [
+"9462646a42de",
+"2026-12-04"
+],
 "modulo-calculator/": [
 "5ca2eeece2f2",
 "2026-12-04"
@@ -3912,7 +3968,7 @@
 "2026-12-04"
 ],
 "new/": [
-"32f7e691a05d",
+"5772d66fe3f7",
 "2026-12-04"
 ],
 "noc-letter-generator/": [
@@ -3961,6 +4017,10 @@
 ],
 "ohms-law-calculator/": [
 "584a84e20fda",
+"2026-12-04"
+],
+"omr-sheet-generator/": [
+"92332b2f505f",
 "2026-12-04"
 ],
 "omr-to-pkr/": [
@@ -4387,6 +4447,10 @@
 "5bb86da95b08",
 "2026-12-04"
 ],
+"plagiarism-comparison-checker/": [
+"cf31d055b286",
+"2026-12-04"
+],
 "plot-area-calculator/": [
 "619dc926521e",
 "2026-12-04"
@@ -4643,6 +4707,10 @@
 "470f0c4c1879",
 "2026-12-04"
 ],
+"question-paper-generator/": [
+"110801447f66",
+"2026-12-04"
+],
 "quiz-maker/": [
 "2eaad27cf41f",
 "2026-12-04"
@@ -4755,6 +4823,10 @@
 "cc79c087fb82",
 "2026-12-04"
 ],
+"reading-speed-test/": [
+"f9f8eec21ac8",
+"2026-12-04"
+],
 "reading-time-calculator/": [
 "bf43db3170d4",
 "2026-12-04"
@@ -4765,6 +4837,10 @@
 ],
 "receipt-maker/": [
 "e0864c33afe6",
+"2026-12-04"
+],
+"recommendation-letter-generator/": [
+"dd8fefe4daf0",
 "2026-12-04"
 ],
 "rectangle-calculator/": [
@@ -4801,6 +4877,10 @@
 ],
 "regular-polygon-calculator/": [
 "da33ea62d912",
+"2026-12-04"
+],
+"relieving-letter-generator/": [
+"b3ad927912b8",
 "2026-12-04"
 ],
 "remove-accents/": [
@@ -4851,6 +4931,10 @@
 "e10468157c83",
 "2026-12-04"
 ],
+"report-card-maker/": [
+"e8bf47b7ddbc",
+"2026-12-04"
+],
 "resignation-letter-generator/": [
 "d79762b18846",
 "2026-12-04"
@@ -4869,6 +4953,10 @@
 ],
 "resume-builder/": [
 "1f33931b523b",
+"2026-12-04"
+],
+"resume-bullet-improver/": [
+"86968bd118d4",
 "2026-12-04"
 ],
 "retirement-calculator/": [
@@ -4983,8 +5071,16 @@
 "4ef3e2a3c98a",
 "2026-12-04"
 ],
+"salary-certificate-generator/": [
+"3cbc63c83d2a",
+"2026-12-04"
+],
 "salary-increment-calculator/": [
 "11cc9669dfca",
+"2026-12-04"
+],
+"salary-negotiation-email-generator/": [
+"cb788b96f6a7",
 "2026-12-04"
 ],
 "salary-slip-generator/": [
@@ -5029,6 +5125,10 @@
 ],
 "schema-markup-generator/": [
 "a94c2bd509b7",
+"2026-12-04"
+],
+"school-timetable-generator/": [
+"fac8b6430eeb",
 "2026-12-04"
 ],
 "scientific-calculator/": [
@@ -5204,7 +5304,7 @@
 "2026-12-04"
 ],
 "social/": [
-"57ef23097ea9",
+"5ee47a867f90",
 "2026-12-04"
 ],
 "solar-system-size-calculator/": [
@@ -5241,6 +5341,10 @@
 ],
 "speed-distance-time-calculator/": [
 "2173f80ac18a",
+"2026-12-04"
+],
+"spelling-test-maker/": [
+"aa00d1e425cf",
 "2026-12-04"
 ],
 "sphere-calculator/": [
@@ -5473,6 +5577,10 @@
 ],
 "string-escape/": [
 "76564e063340",
+"2026-12-04"
+],
+"study-plan-generator/": [
+"c9c08987619d",
 "2026-12-04"
 ],
 "subnet-calculator/": [
@@ -6157,6 +6265,10 @@
 ],
 "wallpaper-calculator/": [
 "62354791b37c",
+"2026-12-04"
+],
+"warning-letter-generator/": [
+"4b58b3c61b97",
 "2026-12-04"
 ],
 "water-intake-calculator/": [
