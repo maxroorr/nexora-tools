@@ -13,7 +13,7 @@ Q = {
    'Convert between Celsius, Fahrenheit and Kelvin instantly, in both directions.'),
  'area': ('Area Converter', 'area-converter', 'm2', [
    ('mm2','Square Millimeters',1e-6),('cm2','Square Centimeters',1e-4),('m2','Square Meters',1),('km2','Square Kilometers',1e6),('in2','Square Inches',.00064516),('ft2','Square Feet',.09290304),('yd2','Square Yards',.83612736),('ac','Acres',4046.8564224),('ha','Hectares',1e4),('mi2','Square Miles',2589988.110336),('marla','Marla (272.25 sq ft)',25.29285264),('kanal','Kanal (20 Marla)',505.8570528)],
-   'Convert square feet, square meters, acres, hectares and Pakistani land units marla and kanal.'),
+   'Convert square feet, square meters, acres, hectares and regional land units such as marla and kanal.'),
  'volume': ('Volume Converter', 'volume-converter', 'L', [
    ('ml','Milliliters',.001),('L','Liters',1),('m3','Cubic Meters',1000),('tsp','Teaspoons (US)',.00492892159375),('tbsp','Tablespoons (US)',.01478676478125),('floz','Fluid Ounces (US)',.0295735295625),('cup','Cups (US)',.2365882365),('pt','Pints (US)',.473176473),('qt','Quarts (US)',.946352946),('gal','Gallons (US)',3.785411784),('galuk','Gallons (UK)',4.54609),('in3','Cubic Inches',.016387064),('ft3','Cubic Feet',28.316846592)],
    'Convert liters, milliliters, gallons, cups, tablespoons, fluid ounces and cubic units.'),
@@ -186,7 +186,7 @@ for key, a, b, slug, name, pop in PAIRS:
       'extra': f'<h2>{la} To {lb_} Table</h2><div class="tbl"><table><thead><tr><th class="n">{la}</th><th class="n">{lb_}</th></tr></thead><tbody>{rows}</tbody></table></div>',
       'faq': ([(f'How many {lb_.lower()} are in one {la.lower().rstrip("s")}?', f'One {la.lower().rstrip("s")} equals {nice(one)} {lb_.lower()}.'), (f'How do I convert {la.lower()} to {lb_.lower()}?', f'Use the formula {formula}. Or just type the value above and the tool does it for you.')] if linear else [(f'How do I convert {la} to {lb_}?', f'Use the formula {formula}.')]) +
              ([('How big is a marla?', 'This converter uses the standard marla of 272.25 square feet (30.25 square yards). Some areas use 225 square feet — check what your local land record uses.')] if 'marla' in (a, b) or 'kanal' in (a, b) else []) +
-             ([('How much is one tola?', 'One tola is 11.6638 grams, the standard used for gold in Pakistan and India.')] if 'tola' in (a, b) else [])})
+             ([('How much is one tola?', 'One tola is 11.6638 grams, the standard used for gold across South Asia.')] if 'tola' in (a, b) else [])})
 
 _DESC = {
  'gallons-to-oz': 'Gallons to oz converter: turn US gallons into fluid ounces for recipes, water intake and bottle sizes. 1 gallon = 128 fl oz.',

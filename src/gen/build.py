@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '3.7.0'
+VER = '3.8.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -27,7 +27,7 @@ CATS = {
   'business':('Business Tools', 'Business', 'Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce profit tools.'),
   'social':  ('Social Media Tools', 'Social Media', 'Instagram, TikTok, LinkedIn and X tools: captions, bios, grid splitters, engagement and more.'),
   'edu':     ('Education & Science', 'Education', 'Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and quizzes.'),
-  'pk':      ('Pakistan & Islamic Tools', 'Pakistan & Islamic', 'PTA tax, MDCAT aggregate, pay scales, Qibla, Sehri & Iftar, inheritance and more.'),
+  'pk':      ('Islamic & Regional Tools', 'Islamic & Regional', 'Qibla direction, fasting timetable, Islamic calendar, inheritance shares and country-specific calculators.'),
   'life':    ('Everyday Utilities', 'Everyday', 'Timers, stopwatch, typing test, dice, coin flip and more.'),
   'ai':      ('AI Studio', 'AI Studio', 'Private AI that runs on your device: chat, chat with PDF, image generation, vocal remover, cartoon, colorizer and more.'),
   'office':  ('Office Suite', 'Office', 'Spreadsheets, slides, flowcharts, poster designer, document scanner, data analysis and PDF power tools.'),
@@ -43,10 +43,12 @@ GROUPS = [
   ('creator', 'Creators', 'Grow on YouTube, Instagram, TikTok and LinkedIn.', ['youtube', 'social']),
   ('numbers', 'Calculators', 'Maths, money, health, dates, units and construction.', ['calc', 'finance', 'health', 'date', 'units', 'build']),
   ('work', 'Business & Dev', 'Business documents, career tools, developer utilities, SEO and live data.', ['business', 'career', 'dev', 'seo', 'net']),
-  ('more', 'Learn & Everyday', 'Education, Pakistan & Islamic tools, games and daily helpers.', ['edu', 'pk', 'games', 'gen', 'life']),
+  ('more', 'Learn & Everyday', 'Education, Islamic and regional tools, games and daily helpers.', ['edu', 'pk', 'games', 'gen', 'life']),
 ]
 GROUP_OF = {c: g for g in GROUPS for c in g[3]}
-MONO = {'calc': '%', 'finance': 'Rs', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶', 'pro': '★', 'business': 'B', 'social': '#', 'edu': 'E', 'pk': '☾', 'ai': 'AI', 'office': '▦', 'games': '♞', 'seo': '↗', 'build': '⌂', 'career': '✔'}
+MONO = {'calc': '%', 'finance': '$', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶', 'pro': '★', 'business': 'B', 'social': '#', 'edu': 'E', 'pk': '☾', 'ai': 'AI', 'office': '▦', 'games': '♞', 'seo': '↗', 'build': '⌂', 'career': '✔'}
+
+REGIONAL = re.compile(r'urdu|sindhi|pakistan|^pta-|pkr|marla|kanal|tola|maund|(^|-)pkt(-|$)|(^|-)ist(-|$)|^bps-|mdcat|cash-denomination|bank-profit-tax|property-transfer-tax|-inr|inr-|zakat|qibla|sehri|tasbeeh|islamic')
 
 def load_tools():
     tools = []
@@ -54,9 +56,11 @@ def load_tools():
         m = importlib.import_module('tools.' + f.stem)
         tools += m.TOOLS
     MOVE = {s: 'seo' for s in ['website-seo-analyzer', 'website-technology-detector', 'meta-tag-generator', 'robots-txt-generator', 'keyword-density-checker', 'utm-builder', 'htaccess-redirect-generator', 'open-graph-preview-checker', 'ssl-certificate-checker', 'xml-sitemap-generator']}
+    MOVE.update({x: 'pk' for x in ['pakistan-salary-tax-calculator', 'cash-denomination-counter', 'zakat-calculator', 'islamic-date-converter']})
     MOVE.update({x: 'career' for x in ['resume-builder', 'cover-letter-generator', 'resignation-letter-generator', 'experience-letter-generator', 'noc-letter-generator', 'linkedin-headline-generator', 'freelance-rate-calculator', 'take-home-salary-calculator', 'salary-increment-calculator', 'salary-to-hourly-calculator', 'hourly-to-salary-calculator', 'overtime-calculator', 'gratuity-provident-fund-calculator', 'typing-speed-test', 'typing-tutor']})
     for t in tools:
         if t['slug'] in MOVE: t['cat'] = MOVE[t['slug']]
+        if REGIONAL.search(t['slug']): t['pop'] = min(t.get('pop', 0) or 0, 4)
     # ---- duplicate guard: same slug, same normalised name, or same unit pair is built only once ----
     REMOVED = {'decimal-to-fraction-calculator', 'fraction-to-decimal-calculator', 'debt-to-income-ratio-calculator', 'kilometers-to-miles', 'microns-to-mm', 'gallons-to-oz',
                'date-add-subtract-calculator', 'steps-to-distance-calculator', 'time-to-decimal-calculator', 'budget-planner-50-30-20'}
@@ -361,7 +365,7 @@ def cat_page(k):
     return head(f'{len(ts)} Free {v[0]} Online | NEXORA Tools', f'{len(ts)} free {v[0].lower()}: {v[2]}', k + '/', root, f'<script type="application/ld+json">{json.dumps(cld)}</script>') + body(root, inner) + js + '</body></html>'
 
 PAGES = {
- 'about': ('About NEXORA Tools', 'What NEXORA Tools is and who makes it.', [('Free Tools For Everyday Life', 'NEXORA Tools is a free collection of calculators, converters and utilities for school, work, money, health and home. Every tool opens instantly, works on phones and computers, and needs no account.'), ('Private By Design', 'Our tools run inside your browser. Text you type, numbers you enter and files you choose — images, PDFs, documents — are processed on your own device and are never uploaded to our servers.'), ('Who Makes It', 'NEXORA Tools is built and maintained by NEXORA LLC, a small software studio from Pakistan that builds websites, apps and business software. We add new tools every week based on what people search for.'), ('Accuracy', 'We test every tool, but results are for general information. For medical, legal, tax or financial decisions, please confirm with a qualified professional.')]),
+ 'about': ('About NEXORA Tools', 'What NEXORA Tools is and who makes it.', [('Free Tools For Everyday Life', 'NEXORA Tools is a free collection of calculators, converters and utilities for school, work, money, health and home. Every tool opens instantly, works on phones and computers, and needs no account.'), ('Private By Design', 'Our tools run inside your browser. Text you type, numbers you enter and files you choose — images, PDFs, documents — are processed on your own device and are never uploaded to our servers.'), ('Who Makes It', 'NEXORA Tools is built and maintained by NEXORA LLC, a small software studio that builds websites, apps and business software. We add new tools every week based on what people search for.'), ('Accuracy', 'We test every tool, but results are for general information. For medical, legal, tax or financial decisions, please confirm with a qualified professional.')]),
  'privacy': ('Privacy Policy', 'How NEXORA Tools handles your data.', [('Summary', 'We do not ask you to sign up and we do not collect what you type into our tools. Files you open in our image, PDF and text tools are processed in your browser and never leave your device.'), ('Information Stored On Your Device', 'To make the site easier to use, your browser stores your favourite tools, recently used tools and the last values you typed into a tool (local storage). You can clear this at any time by clearing your browser data. It is never sent to us.'), ('Advertising', 'We show ads from our advertising partner Adsterra to keep the tools free. Adsterra and its advertisers may use cookies or similar technologies to show and measure ads. You can block or delete cookies in your browser settings at any time. The Adsterra privacy policy is at https://adsterra.com/privacy-policy/.'), ('Analytics And Logs', 'Our hosting provider may keep standard server logs (such as IP address, browser type and pages visited) for security and to keep the site running. We do not sell personal data.'), ('Children', 'Our tools are general-audience utilities and are not directed at children under 13.'), ('Contact', 'Questions about this policy: support@nexorallc.co.')]),
  'terms': ('Terms Of Use', 'The rules for using NEXORA Tools.', [('Use Of The Tools', 'You may use NEXORA Tools for free for personal and commercial work. Please do not attempt to disrupt the site or use it for anything unlawful.'), ('No Warranty', 'The tools are provided as they are. We work hard to keep them accurate, but we do not guarantee that every result is correct for your situation. Check important results independently, especially for health, legal, tax and financial matters.'), ('Your Files', 'Files you process stay on your device. You are responsible for having the right to use any file you open with our tools.'), ('Changes', 'We may update these terms and the tools at any time. Continued use means you accept the current version.'), ('Contact', 'support@nexorallc.co')]),
  'contact': ('Contact Us', 'Get in touch with the NEXORA Tools team.', [('Email', 'For feedback, bug reports or a tool you would like us to build, email support@nexorallc.co. We usually reply within two working days.'), ('Business', 'Need a custom calculator, website or app for your business? NEXORA LLC builds them. Visit https://www.nexorallc.co.')]),

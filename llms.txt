@@ -92,25 +92,21 @@ Merge, split, rotate and create PDFs without uploading them.
 
 ### [Text Tools](https://tools.nexorallc.co/text/)
 Count, clean, convert and format any text in one click.
-- [Urdu Keyboard (Phonetic)](https://tools.nexorallc.co/urdu-keyboard/): Type Urdu online with your normal keyboard — phonetic, with an on-screen keyboard.
 - [Word Counter](https://tools.nexorallc.co/word-counter/): Count words, characters, sentences and paragraphs, plus reading time.
-- [Roman Urdu To Urdu Converter](https://tools.nexorallc.co/roman-urdu-to-urdu/): Convert Roman Urdu (English letters) into Urdu script instantly.
 - [Text To Handwriting Converter](https://tools.nexorallc.co/text-to-handwriting/): Turn typed text into realistic handwriting on lined paper — download as images or PDF.
-- [Amount In Words (Lakh / Crore)](https://tools.nexorallc.co/amount-in-words/): Write any amount in words for cheques — Pakistani/Indian (lakh, crore) and international style, English and Urdu.
-- [Urdu Poetry Card Maker](https://tools.nexorallc.co/urdu-poetry-card-maker/): Make beautiful Urdu shayari and poetry images in Nastaliq — ready for WhatsApp and Instagram.
+- [Amount In Words (Lakh / Crore)](https://tools.nexorallc.co/amount-in-words/): Write any amount in words for cheques — international (million, billion) and South Asian (lakh, crore) styles.
 - [Case Converter](https://tools.nexorallc.co/case-converter/): Convert text to UPPERCASE, lowercase, Title Case, Sentence case and more.
 - [Arabic Keyboard](https://tools.nexorallc.co/arabic-keyboard/): Type Arabic online with the standard Arabic keyboard layout and harakat.
 - [Text Summarizer](https://tools.nexorallc.co/text-summarizer/): Summarize long articles and notes into the key sentences — instantly, privately.
-- [Urdu To Roman Urdu Converter](https://tools.nexorallc.co/urdu-to-roman-urdu/): Convert Urdu script into Roman Urdu (English letters).
 - [Citation Generator (APA, MLA, Harvard)](https://tools.nexorallc.co/citation-generator/): Create correctly formatted citations for websites, books and journal articles.
 - [Character Counter](https://tools.nexorallc.co/character-counter/): Count characters with and without spaces, with social media limits.
 - [Emoji Keyboard & Search](https://tools.nexorallc.co/emoji-keyboard/): Search and copy emojis by name — build a string of emojis in one click.
 - [Text To Speech](https://tools.nexorallc.co/text-to-speech/): Read any text aloud in natural voices — free, in your browser.
 - [Fancy Text Generator](https://tools.nexorallc.co/fancy-text-generator/): Turn text into stylish Unicode fonts for Instagram bios and posts.
 - [Speech To Text (Voice Typing)](https://tools.nexorallc.co/speech-to-text/): Type with your voice — dictate and copy the text.
-- [Sindhi Keyboard](https://tools.nexorallc.co/sindhi-keyboard/): Type Sindhi online with a phonetic keyboard, including all Sindhi letters.
 - [Bold Text Generator](https://tools.nexorallc.co/bold-text-generator/): Turn text into 𝗯𝗼𝗹𝗱 Unicode letters you can paste anywhere.
 - [Readability Score Checker](https://tools.nexorallc.co/readability-score-checker/): Check how easy your writing is to read — Flesch, grade level, Gunning Fog and more.
+- [Name Spelling Variants Generator](https://tools.nexorallc.co/name-spelling-variants-generator/): Generate the common English spellings of a transliterated name — Muhammad, Mohammad, Mohammed and more.
 - [Remove Duplicate Lines](https://tools.nexorallc.co/remove-duplicate-lines/): Delete repeated lines from a list and keep the unique ones.
 - [Text Encrypt & Decrypt (AES)](https://tools.nexorallc.co/text-encrypt-decrypt/): Lock any message with a password using strong AES-256 encryption.
 - [Copy And Paste Symbols](https://tools.nexorallc.co/copy-paste-symbols/): Hundreds of special characters and symbols — stars, arrows, hearts, maths, currency — ready to copy.
@@ -184,6 +180,11 @@ Count, clean, convert and format any text in one click.
 - [Remove Numbers From Text](https://tools.nexorallc.co/remove-numbers/): Delete all digits from text.
 - [Acronym Generator](https://tools.nexorallc.co/acronym-generator/): Make an acronym from the first letters of words.
 - [Word Scrambler](https://tools.nexorallc.co/word-scrambler/): Jumble the letters inside each word.
+- [Urdu Keyboard (Phonetic)](https://tools.nexorallc.co/urdu-keyboard/): Type Urdu online with your normal keyboard — phonetic, with an on-screen keyboard.
+- [Roman Urdu To Urdu Converter](https://tools.nexorallc.co/roman-urdu-to-urdu/): Convert Roman Urdu (English letters) into Urdu script instantly.
+- [Urdu To Roman Urdu Converter](https://tools.nexorallc.co/urdu-to-roman-urdu/): Convert Urdu script into Roman Urdu (English letters).
+- [Sindhi Keyboard](https://tools.nexorallc.co/sindhi-keyboard/): Type Sindhi online with a phonetic keyboard, including all Sindhi letters.
+- [Urdu Poetry Card Maker](https://tools.nexorallc.co/urdu-poetry-card-maker/): Make beautiful Urdu shayari and poetry images in Nastaliq — ready for WhatsApp and Instagram.
 - [Word Wrap Text](https://tools.nexorallc.co/word-wrap/): Wrap text at a set line length.
 - [ROT13 And Caesar Cipher](https://tools.nexorallc.co/rot13/): Encode or decode text with ROT13 or any Caesar shift.
 - [Palindrome Checker](https://tools.nexorallc.co/palindrome-checker/): Check if a word or sentence reads the same backwards.
@@ -441,37 +442,13 @@ Percentages, fractions, averages, equations and everyday maths.
 
 ### [Finance Calculators](https://tools.nexorallc.co/finance/)
 Loans, interest, savings, salary, tax and business numbers.
-- [Pakistan Salary Tax Calculator](https://tools.nexorallc.co/pakistan-salary-tax-calculator/): Income tax on salary in Pakistan for tax year 2027 (July 2026 – June 2027).
 - [Loan EMI Calculator](https://tools.nexorallc.co/loan-emi-calculator/): Work out your monthly loan instalment, total interest and total payment.
 - [Expense Tracker](https://tools.nexorallc.co/expense-tracker/): Track daily spending by category with monthly totals and a chart — saved on your device.
 - [Compound Interest Calculator](https://tools.nexorallc.co/compound-interest-calculator/): See how savings grow with compound interest and monthly deposits.
 - [Loan Comparison Calculator](https://tools.nexorallc.co/loan-comparison-calculator/): Compare up to three loans side by side: monthly payment, total interest and total cost.
 - [Installment (Qist) Calculator](https://tools.nexorallc.co/installment-calculator/): Work out monthly instalments for phones, bikes, cars and appliances on easy installments.
-- [USD To PKR Converter](https://tools.nexorallc.co/usd-to-pkr/): Convert US Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [PKR To USD Converter](https://tools.nexorallc.co/pkr-to-usd/): Convert Pakistani Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
-- [AED To PKR Converter](https://tools.nexorallc.co/aed-to-pkr/): Convert UAE Dirhams to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [SAR To PKR Converter](https://tools.nexorallc.co/sar-to-pkr/): Convert Saudi Riyals to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [GBP To PKR Converter](https://tools.nexorallc.co/gbp-to-pkr/): Convert British Pounds to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [EUR To PKR Converter](https://tools.nexorallc.co/eur-to-pkr/): Convert Euros to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [CAD To PKR Converter](https://tools.nexorallc.co/cad-to-pkr/): Convert Canadian Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [AUD To PKR Converter](https://tools.nexorallc.co/aud-to-pkr/): Convert Australian Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [QAR To PKR Converter](https://tools.nexorallc.co/qar-to-pkr/): Convert Qatari Riyals to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [KWD To PKR Converter](https://tools.nexorallc.co/kwd-to-pkr/): Convert Kuwaiti Dinars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [OMR To PKR Converter](https://tools.nexorallc.co/omr-to-pkr/): Convert Omani Rials to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [BHD To PKR Converter](https://tools.nexorallc.co/bhd-to-pkr/): Convert Bahraini Dinars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [MYR To PKR Converter](https://tools.nexorallc.co/myr-to-pkr/): Convert Malaysian Ringgits to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [CNY To PKR Converter](https://tools.nexorallc.co/cny-to-pkr/): Convert Chinese Yuans to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [TRY To PKR Converter](https://tools.nexorallc.co/try-to-pkr/): Convert Turkish Liras to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [INR To PKR Converter](https://tools.nexorallc.co/inr-to-pkr/): Convert Indian Rupees to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
-- [PKR To INR Converter](https://tools.nexorallc.co/pkr-to-inr/): Convert Pakistani Rupees to Indian Rupees at today’s live exchange rate, with a ready conversion table.
-- [PKR To AED Converter](https://tools.nexorallc.co/pkr-to-aed/): Convert Pakistani Rupees to UAE Dirhams at today’s live exchange rate, with a ready conversion table.
-- [PKR To SAR Converter](https://tools.nexorallc.co/pkr-to-sar/): Convert Pakistani Rupees to Saudi Riyals at today’s live exchange rate, with a ready conversion table.
-- [PKR To GBP Converter](https://tools.nexorallc.co/pkr-to-gbp/): Convert Pakistani Rupees to British Pounds at today’s live exchange rate, with a ready conversion table.
-- [PKR To EUR Converter](https://tools.nexorallc.co/pkr-to-eur/): Convert Pakistani Rupees to Euros at today’s live exchange rate, with a ready conversion table.
-- [PKR To AFN Converter](https://tools.nexorallc.co/pkr-to-afn/): Convert Pakistani Rupees to Afghan Afghanis at today’s live exchange rate, with a ready conversion table.
 - [Mortgage Calculator](https://tools.nexorallc.co/mortgage-calculator/): Estimate monthly home loan payments with down payment, tax and insurance.
 - [Profit Margin Calculator](https://tools.nexorallc.co/profit-margin-calculator/): Find profit, margin and markup from cost and selling price.
-- [Zakat Calculator](https://tools.nexorallc.co/zakat-calculator/): Work out your zakat on cash, gold, silver and business goods.
 - [Gold Price Calculator](https://tools.nexorallc.co/gold-price-calculator/): Work out the price of gold by tola, gram and karat from today’s rate.
 - [Debt Snowball & Avalanche Planner](https://tools.nexorallc.co/debt-payoff-planner/): Plan how to clear all your debts fastest — snowball vs avalanche, month by month.
 - [Car Lease Calculator](https://tools.nexorallc.co/car-lease-calculator/): Estimate the monthly payment on a car lease or bank car financing.
@@ -483,7 +460,7 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Tip Calculator](https://tools.nexorallc.co/tip-calculator/): Work out the tip and split the bill between friends.
 - [Electricity Cost Calculator](https://tools.nexorallc.co/electricity-bill-calculator/): Estimate electricity cost from appliance wattage and hours of use.
 - [Fixed Deposit Calculator](https://tools.nexorallc.co/fixed-deposit-calculator/): See the maturity value and interest on a fixed deposit or term deposit.
-- [Committee (BC) Calculator](https://tools.nexorallc.co/committee-calculator/): Plan a rotating savings committee (BC / bisi): payout, months and your turn.
+- [Savings Circle (ROSCA) Calculator](https://tools.nexorallc.co/committee-calculator/): Plan a rotating savings circle (ROSCA, committee, susu, tanda): payout, months and your turn.
 - [Lump Sum Investment Calculator](https://tools.nexorallc.co/lump-sum-investment-calculator/): See what a one-time investment grows to, with inflation and tax.
 - [52-Week Savings Challenge](https://tools.nexorallc.co/52-week-savings-challenge/): Save a little more each week for a year — tick off each week as you go.
 - [ROI Calculator](https://tools.nexorallc.co/roi-calculator/): Calculate return on investment and annualised return.
@@ -516,10 +493,8 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Simple Interest Calculator](https://tools.nexorallc.co/simple-interest-calculator/): Calculate simple interest and the total amount on a principal.
 - [Savings Goal Calculator](https://tools.nexorallc.co/savings-goal-calculator/): Find how much to save each month to reach a goal.
 - [50/30/20 Budget Calculator](https://tools.nexorallc.co/budget-calculator/): Split your income into needs, wants and savings with the 50/30/20 rule.
-- [Cash Counter (Pakistani Rupees)](https://tools.nexorallc.co/cash-denomination-counter/): Count cash quickly by Pakistani note and coin denominations.
 - [Crypto Profit Calculator](https://tools.nexorallc.co/crypto-profit-calculator/): Calculate profit or loss on a crypto trade, including fees.
 - [Leverage & Liquidation Calculator](https://tools.nexorallc.co/leverage-liquidation-calculator/): Estimate your liquidation price and profit for leveraged long or short trades.
-- [USD To INR Converter](https://tools.nexorallc.co/usd-to-inr/): Convert US Dollars to Indian Rupees at today’s live exchange rate, with a ready conversion table.
 - [USD To EUR Converter](https://tools.nexorallc.co/usd-to-eur/): Convert US Dollars to Euros at today’s live exchange rate, with a ready conversion table.
 - [USD To GBP Converter](https://tools.nexorallc.co/usd-to-gbp/): Convert US Dollars to British Pounds at today’s live exchange rate, with a ready conversion table.
 - [USD To CAD Converter](https://tools.nexorallc.co/usd-to-cad/): Convert US Dollars to Canadian Dollars at today’s live exchange rate, with a ready conversion table.
@@ -546,16 +521,11 @@ Loans, interest, savings, salary, tax and business numbers.
 - [USD To THB Converter](https://tools.nexorallc.co/usd-to-thb/): Convert US Dollars to Thai Bahts at today’s live exchange rate, with a ready conversion table.
 - [EUR To USD Converter](https://tools.nexorallc.co/eur-to-usd/): Convert Euros to US Dollars at today’s live exchange rate, with a ready conversion table.
 - [GBP To USD Converter](https://tools.nexorallc.co/gbp-to-usd/): Convert British Pounds to US Dollars at today’s live exchange rate, with a ready conversion table.
-- [INR To USD Converter](https://tools.nexorallc.co/inr-to-usd/): Convert Indian Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
 - [CAD To USD Converter](https://tools.nexorallc.co/cad-to-usd/): Convert Canadian Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
 - [AUD To USD Converter](https://tools.nexorallc.co/aud-to-usd/): Convert Australian Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
 - [JPY To USD Converter](https://tools.nexorallc.co/jpy-to-usd/): Convert Japanese Yens to US Dollars at today’s live exchange rate, with a ready conversion table.
 - [GBP To EUR Converter](https://tools.nexorallc.co/gbp-to-eur/): Convert British Pounds to Euros at today’s live exchange rate, with a ready conversion table.
 - [EUR To GBP Converter](https://tools.nexorallc.co/eur-to-gbp/): Convert Euros to British Pounds at today’s live exchange rate, with a ready conversion table.
-- [GBP To INR Converter](https://tools.nexorallc.co/gbp-to-inr/): Convert British Pounds to Indian Rupees at today’s live exchange rate, with a ready conversion table.
-- [EUR To INR Converter](https://tools.nexorallc.co/eur-to-inr/): Convert Euros to Indian Rupees at today’s live exchange rate, with a ready conversion table.
-- [AED To INR Converter](https://tools.nexorallc.co/aed-to-inr/): Convert UAE Dirhams to Indian Rupees at today’s live exchange rate, with a ready conversion table.
-- [SAR To INR Converter](https://tools.nexorallc.co/sar-to-inr/): Convert Saudi Riyals to Indian Rupees at today’s live exchange rate, with a ready conversion table.
 - [AED To USD Converter](https://tools.nexorallc.co/aed-to-usd/): Convert UAE Dirhams to US Dollars at today’s live exchange rate, with a ready conversion table.
 - [AED To BDT Converter](https://tools.nexorallc.co/aed-to-bdt/): Convert UAE Dirhams to Bangladeshi Takas at today’s live exchange rate, with a ready conversion table.
 - [SAR To BDT Converter](https://tools.nexorallc.co/sar-to-bdt/): Convert Saudi Riyals to Bangladeshi Takas at today’s live exchange rate, with a ready conversion table.
@@ -583,6 +553,34 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Depreciation Calculator](https://tools.nexorallc.co/depreciation-calculator/): Calculate straight-line and reducing-balance depreciation.
 - [Rule Of 72 Calculator](https://tools.nexorallc.co/rule-of-72-calculator/): Estimate how long it takes money to double.
 - [Emergency Fund Calculator](https://tools.nexorallc.co/emergency-fund-calculator/): Find how big your emergency fund should be.
+- [USD To PKR Converter](https://tools.nexorallc.co/usd-to-pkr/): Convert US Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [PKR To USD Converter](https://tools.nexorallc.co/pkr-to-usd/): Convert Pakistani Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [AED To PKR Converter](https://tools.nexorallc.co/aed-to-pkr/): Convert UAE Dirhams to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [SAR To PKR Converter](https://tools.nexorallc.co/sar-to-pkr/): Convert Saudi Riyals to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [GBP To PKR Converter](https://tools.nexorallc.co/gbp-to-pkr/): Convert British Pounds to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [EUR To PKR Converter](https://tools.nexorallc.co/eur-to-pkr/): Convert Euros to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [CAD To PKR Converter](https://tools.nexorallc.co/cad-to-pkr/): Convert Canadian Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [AUD To PKR Converter](https://tools.nexorallc.co/aud-to-pkr/): Convert Australian Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [QAR To PKR Converter](https://tools.nexorallc.co/qar-to-pkr/): Convert Qatari Riyals to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [KWD To PKR Converter](https://tools.nexorallc.co/kwd-to-pkr/): Convert Kuwaiti Dinars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [OMR To PKR Converter](https://tools.nexorallc.co/omr-to-pkr/): Convert Omani Rials to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [BHD To PKR Converter](https://tools.nexorallc.co/bhd-to-pkr/): Convert Bahraini Dinars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [MYR To PKR Converter](https://tools.nexorallc.co/myr-to-pkr/): Convert Malaysian Ringgits to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [CNY To PKR Converter](https://tools.nexorallc.co/cny-to-pkr/): Convert Chinese Yuans to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [TRY To PKR Converter](https://tools.nexorallc.co/try-to-pkr/): Convert Turkish Liras to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [INR To PKR Converter](https://tools.nexorallc.co/inr-to-pkr/): Convert Indian Rupees to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [PKR To INR Converter](https://tools.nexorallc.co/pkr-to-inr/): Convert Pakistani Rupees to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [PKR To AED Converter](https://tools.nexorallc.co/pkr-to-aed/): Convert Pakistani Rupees to UAE Dirhams at today’s live exchange rate, with a ready conversion table.
+- [PKR To SAR Converter](https://tools.nexorallc.co/pkr-to-sar/): Convert Pakistani Rupees to Saudi Riyals at today’s live exchange rate, with a ready conversion table.
+- [PKR To GBP Converter](https://tools.nexorallc.co/pkr-to-gbp/): Convert Pakistani Rupees to British Pounds at today’s live exchange rate, with a ready conversion table.
+- [PKR To EUR Converter](https://tools.nexorallc.co/pkr-to-eur/): Convert Pakistani Rupees to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To INR Converter](https://tools.nexorallc.co/usd-to-inr/): Convert US Dollars to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [INR To USD Converter](https://tools.nexorallc.co/inr-to-usd/): Convert Indian Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To INR Converter](https://tools.nexorallc.co/gbp-to-inr/): Convert British Pounds to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [EUR To INR Converter](https://tools.nexorallc.co/eur-to-inr/): Convert Euros to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [AED To INR Converter](https://tools.nexorallc.co/aed-to-inr/): Convert UAE Dirhams to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [SAR To INR Converter](https://tools.nexorallc.co/sar-to-inr/): Convert Saudi Riyals to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [PKR To AFN Converter](https://tools.nexorallc.co/pkr-to-afn/): Convert Pakistani Rupees to Afghan Afghanis at today’s live exchange rate, with a ready conversion table.
 
 ### [Health & Fitness](https://tools.nexorallc.co/health/)
 BMI, calories, water, sleep, pregnancy and fitness numbers.
@@ -635,46 +633,7 @@ Age, date differences, time zones, countdowns and calendars.
 - [Time Zone Converter](https://tools.nexorallc.co/time-zone-converter/): Convert a time between cities and time zones.
 - [Printable Monthly Calendar Maker](https://tools.nexorallc.co/monthly-calendar-maker/): Make a printable calendar for any month and year, with big boxes for notes.
 - [Add Or Subtract Days From A Date](https://tools.nexorallc.co/add-days-to-date/): Find the date that is a number of days, weeks or months from another date.
-- [Islamic (Hijri) Date Converter](https://tools.nexorallc.co/islamic-date-converter/): Convert Gregorian dates to the Islamic Hijri calendar.
 - [Age On A Specific Date](https://tools.nexorallc.co/age-on-date-calculator/): Find exactly how old someone was or will be on any date.
-- [EST To IST Converter](https://tools.nexorallc.co/est-to-ist/): Convert Eastern Time (EST/EDT) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To EST Converter](https://tools.nexorallc.co/ist-to-est/): Convert India Standard Time (IST) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
-- [PST To IST Converter](https://tools.nexorallc.co/pst-to-ist/): Convert Pacific Time (PST/PDT) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To PST Converter](https://tools.nexorallc.co/ist-to-pst/): Convert India Standard Time (IST) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
-- [GMT To IST Converter](https://tools.nexorallc.co/gmt-to-ist/): Convert Greenwich Mean Time (GMT) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To GMT Converter](https://tools.nexorallc.co/ist-to-gmt/): Convert India Standard Time (IST) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
-- [UTC To IST Converter](https://tools.nexorallc.co/utc-to-ist/): Convert Coordinated Universal Time (UTC) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To UTC Converter](https://tools.nexorallc.co/ist-to-utc/): Convert India Standard Time (IST) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
-- [GMT To PKT Converter](https://tools.nexorallc.co/gmt-to-pkt/): Convert Greenwich Mean Time (GMT) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
-- [PKT To GMT Converter](https://tools.nexorallc.co/pkt-to-gmt/): Convert Pakistan Standard Time (PKT) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
-- [PKT To EST Converter](https://tools.nexorallc.co/pkt-to-est/): Convert Pakistan Standard Time (PKT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
-- [EST To PKT Converter](https://tools.nexorallc.co/est-to-pkt/): Convert Eastern Time (EST/EDT) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
-- [PKT To IST Converter](https://tools.nexorallc.co/pkt-to-ist/): Convert Pakistan Standard Time (PKT) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To PKT Converter](https://tools.nexorallc.co/ist-to-pkt/): Convert India Standard Time (IST) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
-- [PKT To GST Converter](https://tools.nexorallc.co/pkt-to-gst/): Convert Pakistan Standard Time (PKT) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
-- [GST To PKT Converter](https://tools.nexorallc.co/gst-to-pkt/): Convert Gulf Standard Time (Dubai) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
-- [PKT To AST Converter](https://tools.nexorallc.co/pkt-to-ast/): Convert Pakistan Standard Time (PKT) to Arabia Standard Time (Riyadh), with daylight saving time handled automatically.
-- [AST To PKT Converter](https://tools.nexorallc.co/ast-to-pkt/): Convert Arabia Standard Time (Riyadh) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
-- [PKT To BST Converter](https://tools.nexorallc.co/pkt-to-bst/): Convert Pakistan Standard Time (PKT) to UK Time (GMT/BST), with daylight saving time handled automatically.
-- [BST To PKT Converter](https://tools.nexorallc.co/bst-to-pkt/): Convert UK Time (GMT/BST) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
-- [PKT To PST Converter](https://tools.nexorallc.co/pkt-to-pst/): Convert Pakistan Standard Time (PKT) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
-- [PST To PKT Converter](https://tools.nexorallc.co/pst-to-pkt/): Convert Pacific Time (PST/PDT) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
-- [UTC To PKT Converter](https://tools.nexorallc.co/utc-to-pkt/): Convert Coordinated Universal Time (UTC) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
-- [PKT To UTC Converter](https://tools.nexorallc.co/pkt-to-utc/): Convert Pakistan Standard Time (PKT) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
-- [PKT To CET Converter](https://tools.nexorallc.co/pkt-to-cet/): Convert Pakistan Standard Time (PKT) to Central European Time (CET/CEST), with daylight saving time handled automatically.
-- [IST To CST Converter](https://tools.nexorallc.co/ist-to-cst/): Convert India Standard Time (IST) to Central Time (CST/CDT), with daylight saving time handled automatically.
-- [CST To IST Converter](https://tools.nexorallc.co/cst-to-ist/): Convert Central Time (CST/CDT) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To GST Converter](https://tools.nexorallc.co/ist-to-gst/): Convert India Standard Time (IST) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
-- [GST To IST Converter](https://tools.nexorallc.co/gst-to-ist/): Convert Gulf Standard Time (Dubai) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To SGT Converter](https://tools.nexorallc.co/ist-to-sgt/): Convert India Standard Time (IST) to Singapore Time (SGT), with daylight saving time handled automatically.
-- [SGT To IST Converter](https://tools.nexorallc.co/sgt-to-ist/): Convert Singapore Time (SGT) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To BST Converter](https://tools.nexorallc.co/ist-to-bst/): Convert India Standard Time (IST) to UK Time (GMT/BST), with daylight saving time handled automatically.
-- [BST To IST Converter](https://tools.nexorallc.co/bst-to-ist/): Convert UK Time (GMT/BST) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To CET Converter](https://tools.nexorallc.co/ist-to-cet/): Convert India Standard Time (IST) to Central European Time (CET/CEST), with daylight saving time handled automatically.
-- [CET To IST Converter](https://tools.nexorallc.co/cet-to-ist/): Convert Central European Time (CET/CEST) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To AEST Converter](https://tools.nexorallc.co/ist-to-aest/): Convert India Standard Time (IST) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
-- [AEST To IST Converter](https://tools.nexorallc.co/aest-to-ist/): Convert Australian Eastern Time (AEST/AEDT) to India Standard Time (IST), with daylight saving time handled automatically.
-- [IST To JST Converter](https://tools.nexorallc.co/ist-to-jst/): Convert India Standard Time (IST) to Japan Standard Time (JST), with daylight saving time handled automatically.
 - [Time Duration Calculator](https://tools.nexorallc.co/time-duration-calculator/): Find the time between two clock times, including overnight shifts.
 - [Countdown To A Date](https://tools.nexorallc.co/countdown-timer-to-date/): Count down the days, hours and minutes to any date.
 - [Unix Timestamp Converter](https://tools.nexorallc.co/unix-timestamp-converter/): Convert Unix timestamps to dates and dates to timestamps.
@@ -748,6 +707,44 @@ Age, date differences, time zones, countdowns and calendars.
 - [Days In Month Calculator](https://tools.nexorallc.co/days-in-month-calculator/): How many days, weekdays and weekends are in a month?
 - [Leap Year Checker](https://tools.nexorallc.co/leap-year-checker/): Check if a year is a leap year and list the next leap years.
 - [Half Birthday Calculator](https://tools.nexorallc.co/half-birthday-calculator/): Find your half birthday — six months from your birthday.
+- [EST To IST Converter](https://tools.nexorallc.co/est-to-ist/): Convert Eastern Time (EST/EDT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To EST Converter](https://tools.nexorallc.co/ist-to-est/): Convert India Standard Time (IST) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [PST To IST Converter](https://tools.nexorallc.co/pst-to-ist/): Convert Pacific Time (PST/PDT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To PST Converter](https://tools.nexorallc.co/ist-to-pst/): Convert India Standard Time (IST) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [GMT To IST Converter](https://tools.nexorallc.co/gmt-to-ist/): Convert Greenwich Mean Time (GMT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To GMT Converter](https://tools.nexorallc.co/ist-to-gmt/): Convert India Standard Time (IST) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [UTC To IST Converter](https://tools.nexorallc.co/utc-to-ist/): Convert Coordinated Universal Time (UTC) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To UTC Converter](https://tools.nexorallc.co/ist-to-utc/): Convert India Standard Time (IST) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
+- [GMT To PKT Converter](https://tools.nexorallc.co/gmt-to-pkt/): Convert Greenwich Mean Time (GMT) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To GMT Converter](https://tools.nexorallc.co/pkt-to-gmt/): Convert Pakistan Standard Time (PKT) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [PKT To EST Converter](https://tools.nexorallc.co/pkt-to-est/): Convert Pakistan Standard Time (PKT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To PKT Converter](https://tools.nexorallc.co/est-to-pkt/): Convert Eastern Time (EST/EDT) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To IST Converter](https://tools.nexorallc.co/pkt-to-ist/): Convert Pakistan Standard Time (PKT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To PKT Converter](https://tools.nexorallc.co/ist-to-pkt/): Convert India Standard Time (IST) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To GST Converter](https://tools.nexorallc.co/pkt-to-gst/): Convert Pakistan Standard Time (PKT) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [GST To PKT Converter](https://tools.nexorallc.co/gst-to-pkt/): Convert Gulf Standard Time (Dubai) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To AST Converter](https://tools.nexorallc.co/pkt-to-ast/): Convert Pakistan Standard Time (PKT) to Arabia Standard Time (Riyadh), with daylight saving time handled automatically.
+- [AST To PKT Converter](https://tools.nexorallc.co/ast-to-pkt/): Convert Arabia Standard Time (Riyadh) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To BST Converter](https://tools.nexorallc.co/pkt-to-bst/): Convert Pakistan Standard Time (PKT) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [BST To PKT Converter](https://tools.nexorallc.co/bst-to-pkt/): Convert UK Time (GMT/BST) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To PST Converter](https://tools.nexorallc.co/pkt-to-pst/): Convert Pakistan Standard Time (PKT) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [PST To PKT Converter](https://tools.nexorallc.co/pst-to-pkt/): Convert Pacific Time (PST/PDT) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [UTC To PKT Converter](https://tools.nexorallc.co/utc-to-pkt/): Convert Coordinated Universal Time (UTC) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To UTC Converter](https://tools.nexorallc.co/pkt-to-utc/): Convert Pakistan Standard Time (PKT) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
+- [PKT To CET Converter](https://tools.nexorallc.co/pkt-to-cet/): Convert Pakistan Standard Time (PKT) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [IST To CST Converter](https://tools.nexorallc.co/ist-to-cst/): Convert India Standard Time (IST) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [CST To IST Converter](https://tools.nexorallc.co/cst-to-ist/): Convert Central Time (CST/CDT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To GST Converter](https://tools.nexorallc.co/ist-to-gst/): Convert India Standard Time (IST) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [GST To IST Converter](https://tools.nexorallc.co/gst-to-ist/): Convert Gulf Standard Time (Dubai) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To SGT Converter](https://tools.nexorallc.co/ist-to-sgt/): Convert India Standard Time (IST) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [SGT To IST Converter](https://tools.nexorallc.co/sgt-to-ist/): Convert Singapore Time (SGT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To BST Converter](https://tools.nexorallc.co/ist-to-bst/): Convert India Standard Time (IST) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [BST To IST Converter](https://tools.nexorallc.co/bst-to-ist/): Convert UK Time (GMT/BST) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To CET Converter](https://tools.nexorallc.co/ist-to-cet/): Convert India Standard Time (IST) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [CET To IST Converter](https://tools.nexorallc.co/cet-to-ist/): Convert Central European Time (CET/CEST) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To AEST Converter](https://tools.nexorallc.co/ist-to-aest/): Convert India Standard Time (IST) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [AEST To IST Converter](https://tools.nexorallc.co/aest-to-ist/): Convert Australian Eastern Time (AEST/AEDT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To JST Converter](https://tools.nexorallc.co/ist-to-jst/): Convert India Standard Time (IST) to Japan Standard Time (JST), with daylight saving time handled automatically.
 
 ### [Unit Converters](https://tools.nexorallc.co/units/)
 Length, weight, temperature, area, volume, speed, data and more.
@@ -765,33 +762,27 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Miles To Km Converter](https://tools.nexorallc.co/miles-to-km/): Convert miles to kilometers instantly. 1 Mile = 1.609344 kilometers.
 - [Temperature Converter](https://tools.nexorallc.co/temperature-converter/): Convert between Celsius, Fahrenheit and Kelvin instantly, in both directions.
 - [Cm To Feet Converter](https://tools.nexorallc.co/cm-to-feet/): Convert centimeters to feet instantly. 1 Centimeter = 0.032808 feet.
-- [Area Converter](https://tools.nexorallc.co/area-converter/): Convert square feet, square meters, acres, hectares and Pakistani land units marla and kanal.
+- [Area Converter](https://tools.nexorallc.co/area-converter/): Convert square feet, square meters, acres, hectares and regional land units such as marla and kanal.
 - [Mm To Inches Converter](https://tools.nexorallc.co/mm-to-inches/): Convert millimeters to inches instantly. 1 Millimeter = 0.03937 inches.
 - [Inches To Mm Converter](https://tools.nexorallc.co/inches-to-mm/): Convert inches to millimeters instantly. 1 Inche = 25.4 millimeters.
 - [Feet To Cm Converter](https://tools.nexorallc.co/feet-to-cm/): Convert feet to centimeters instantly. 1 Feet = 30.48 centimeters.
 - [Grams To Ounces Converter](https://tools.nexorallc.co/grams-to-ounces/): Convert grams to ounces instantly. 1 Gram = 0.035274 ounces.
 - [Ounces To Grams Converter](https://tools.nexorallc.co/ounces-to-grams/): Convert ounces to grams instantly. 1 Ounce = 28.349523 grams.
-- [Marla To Sq Ft Converter](https://tools.nexorallc.co/marla-to-sq-ft/): Convert marla (272.25 sq ft) to square feet instantly. 1 Marla (272.25 sq ft) = 272.25 square feet.
 - [Volume Converter](https://tools.nexorallc.co/volume-converter/): Convert liters, milliliters, gallons, cups, tablespoons, fluid ounces and cubic units.
-- [Tola To Grams Converter](https://tools.nexorallc.co/tola-to-grams/): Convert tola to grams instantly. 1 Tola = 11.663813 grams.
 - [Km/h To Mph Converter](https://tools.nexorallc.co/kmh-to-mph/): Convert kilometers per hour to miles per hour instantly. 1 Kilometers Per Hour = 0.621371 miles per hour.
 - [Mph To Km/h Converter](https://tools.nexorallc.co/mph-to-kmh/): Convert miles per hour to kilometers per hour instantly. 1 Miles Per Hour = 1.609344 kilometers per hour.
 - [Sq Ft To Sq M Converter](https://tools.nexorallc.co/sq-ft-to-sq-m/): Convert square feet to square meters instantly. 1 Square Feet = 0.092903 square meters.
 - [Sq M To Sq Ft Converter](https://tools.nexorallc.co/sq-m-to-sq-ft/): Convert square meters to square feet instantly. 1 Square Meter = 10.76391 square feet.
 - [Data Storage Converter](https://tools.nexorallc.co/data-storage-converter/): Convert bytes, KB, MB, GB and TB in both decimal (1000) and binary (1024) units.
-- [Grams To Tola Converter](https://tools.nexorallc.co/grams-to-tola/): Convert grams to tola instantly. 1 Gram = 0.085735 tola.
 - [Liters To Gallons Converter](https://tools.nexorallc.co/liters-to-gallons/): Convert liters to gallons (us) instantly. 1 Liter = 0.264172 gallons (us).
 - [Gallons To Liters Converter](https://tools.nexorallc.co/gallons-to-liters/): Convert gallons (us) to liters instantly. 1 Gallons (US) = 3.785412 liters.
 - [Ml To Oz Converter](https://tools.nexorallc.co/ml-to-oz/): Convert milliliters to fluid ounces (us) instantly. 1 Milliliter = 0.033814 fluid ounces (us).
 - [Oz To Ml Converter](https://tools.nexorallc.co/oz-to-ml/): Convert fluid ounces (us) to milliliters instantly. 1 Fluid Ounces (US) = 29.57353 milliliters.
-- [Kanal To Marla Converter](https://tools.nexorallc.co/kanal-to-marla/): Convert kanal (20 marla) to marla (272.25 sq ft) instantly. 1 Kanal (20 Marla) = 20 marla (272.25 sq ft).
-- [Sq Ft To Marla Converter](https://tools.nexorallc.co/sq-ft-to-marla/): Convert square feet to marla (272.25 sq ft) instantly. 1 Square Feet = 0.003673 marla (272.25 sq ft).
 - [Speed Converter](https://tools.nexorallc.co/speed-converter/): Convert km/h, mph, meters per second, knots and feet per second.
 - [Time Converter](https://tools.nexorallc.co/time-converter/): Convert seconds, minutes, hours, days, weeks, months and years.
 - [Feet To Inches Converter](https://tools.nexorallc.co/feet-to-inches/): Convert feet to inches instantly. 1 Feet = 12 inches.
 - [Inches To Feet Converter](https://tools.nexorallc.co/inches-to-feet/): Convert inches to feet instantly. 1 Inche = 0.083333 feet.
 - [Cups To Ml Converter](https://tools.nexorallc.co/cups-to-ml/): Convert cups (us) to milliliters instantly. 1 Cups (US) = 236.588236 milliliters.
-- [Acre To Kanal Converter](https://tools.nexorallc.co/acre-to-kanal/): Convert acres to kanal (20 marla) instantly. 1 Acre = 8 kanal (20 marla).
 - [MB To GB Converter](https://tools.nexorallc.co/mb-to-gb/): Convert megabytes (1000) to gigabytes (1000) instantly. 1 Megabytes (1000) = 0.001 gigabytes (1000).
 - [GB To MB Converter](https://tools.nexorallc.co/gb-to-mb/): Convert gigabytes (1000) to megabytes (1000) instantly. 1 Gigabytes (1000) = 1,000 megabytes (1000).
 - [Yards To Meters Converter](https://tools.nexorallc.co/yards-to-meters/): Convert yards to meters instantly. 1 Yard = 0.9144 meters.
@@ -808,13 +799,11 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Kw To Hp Converter](https://tools.nexorallc.co/kw-to-hp/): Convert kilowatts to horsepower (mechanical) instantly. 1 Kilowatt = 1.341022 horsepower (mechanical).
 - [Hours To Minutes Converter](https://tools.nexorallc.co/hours-to-minutes/): Convert hours to minutes instantly. 1 Hour = 60 minutes.
 - [Minutes To Hours Converter](https://tools.nexorallc.co/minutes-to-hours/): Convert minutes to hours instantly. 1 Minute = 0.016667 hours.
-- [Kanal To Sq Ft Converter](https://tools.nexorallc.co/kanal-to-sq-ft/): Convert kanal (20 marla) to square feet instantly. 1 Kanal (20 Marla) = 5,445 square feet.
 - [Kelvin To Celsius Converter](https://tools.nexorallc.co/kelvin-to-celsius/): Convert Kelvin to Celsius instantly, with the formula and a ready table.
 - [Celsius To Kelvin Converter](https://tools.nexorallc.co/celsius-to-kelvin/): Convert Celsius to Kelvin instantly, with the formula and a ready table.
 - [Meters To Yards Converter](https://tools.nexorallc.co/meters-to-yards/): Convert meters to yards instantly. 1 Meter = 1.093613 yards.
 - [Cm To Mm Converter](https://tools.nexorallc.co/cm-to-mm/): Convert centimeters to millimeters instantly. 1 Centimeter = 10 millimeters.
 - [Meters To Cm Converter](https://tools.nexorallc.co/meters-to-cm/): Convert meters to centimeters instantly. 1 Meter = 100 centimeters.
-- [Maund To Kg Converter](https://tools.nexorallc.co/maund-to-kg/): Convert maund to kilograms instantly. 1 Maund = 37.3242 kilograms.
 - [Mg To Grams Converter](https://tools.nexorallc.co/mg-to-grams/): Convert milligrams to grams instantly. 1 Milligram = 0.001 grams.
 - [Grams To Kg Converter](https://tools.nexorallc.co/grams-to-kg/): Convert grams to kilograms instantly. 1 Gram = 0.001 kilograms.
 - [Lbs To Ounces Converter](https://tools.nexorallc.co/lbs-to-ounces/): Convert pounds to ounces instantly. 1 Pound = 16 ounces.
@@ -829,7 +818,6 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Degrees To Radians Converter](https://tools.nexorallc.co/degrees-to-radians/): Convert degrees to radians instantly. 1 Degree = 0.017453 radians.
 - [Meters To Inches Converter](https://tools.nexorallc.co/meters-to-inches/): Convert meters to inches instantly. 1 Meter = 39.370079 inches.
 - [Kg To Grams Converter](https://tools.nexorallc.co/kg-to-grams/): Convert kilograms to grams instantly. 1 Kilogram = 1,000 grams.
-- [Sq M To Marla Converter](https://tools.nexorallc.co/sq-m-to-marla/): Convert square meters to marla (272.25 sq ft) instantly. 1 Square Meter = 0.039537 marla (272.25 sq ft).
 - [Cm To Meters Converter](https://tools.nexorallc.co/cm-to-meters/): Convert centimeters to meters instantly. 1 Centimeter = 0.01 meters.
 - [Pressure Converter](https://tools.nexorallc.co/pressure-converter/): Convert PSI, bar, pascals, kilopascals, atmospheres and mmHg — handy for tyres and weather.
 - [Energy Converter](https://tools.nexorallc.co/energy-converter/): Convert joules, calories, kilocalories, watt-hours, kWh and BTU.
@@ -850,21 +838,16 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Miles To Feet Converter](https://tools.nexorallc.co/miles-to-feet/): Convert miles to feet instantly. 1 Mile = 5,280 feet.
 - [Yards To Feet Converter](https://tools.nexorallc.co/yards-to-feet/): Convert yards to feet instantly. 1 Yard = 3 feet.
 - [Tons To Kg Converter](https://tools.nexorallc.co/tons-to-kg/): Convert metric tons to kilograms instantly. 1 Metric Ton = 1,000 kilograms.
-- [Kg To Tola Converter](https://tools.nexorallc.co/kg-to-tola/): Convert kilograms to tola instantly. 1 Kilogram = 85.73526 tola.
-- [Kg To Maund Converter](https://tools.nexorallc.co/kg-to-maund/): Convert kilograms to maund instantly. 1 Kilogram = 0.026792 maund.
 - [Ml To Liters Converter](https://tools.nexorallc.co/ml-to-liters/): Convert milliliters to liters instantly. 1 Milliliter = 0.001 liters.
 - [Liters To Oz Converter](https://tools.nexorallc.co/liters-to-oz/): Convert liters to fluid ounces (us) instantly. 1 Liter = 33.814023 fluid ounces (us).
 - [Cups To Tablespoons Converter](https://tools.nexorallc.co/cups-to-tablespoons/): Convert cups (us) to tablespoons (us) instantly. 1 Cups (US) = 16 tablespoons (us).
 - [Tablespoons To Teaspoons Converter](https://tools.nexorallc.co/tablespoons-to-teaspoons/): Convert tablespoons (us) to teaspoons (us) instantly. 1 Tablespoons (US) = 3 teaspoons (us).
-- [Marla To Sq M Converter](https://tools.nexorallc.co/marla-to-sq-m/): Convert marla (272.25 sq ft) to square meters instantly. 1 Marla (272.25 sq ft) = 25.292853 square meters.
 - [Sq Yards To Sq Ft Converter](https://tools.nexorallc.co/sq-yards-to-sq-ft/): Convert square yards to square feet instantly. 1 Square Yard = 9 square feet.
 - [GB To TB Converter](https://tools.nexorallc.co/gb-to-tb/): Convert gigabytes (1000) to terabytes (1000) instantly. 1 Gigabytes (1000) = 0.001 terabytes (1000).
 - [Meters To Km Converter](https://tools.nexorallc.co/meters-to-km/): Convert meters to kilometers instantly. 1 Meter = 0.001 kilometers.
 - [Lbs To Grams Converter](https://tools.nexorallc.co/lbs-to-grams/): Convert pounds to grams instantly. 1 Pound = 453.59237 grams.
 - [Grams To Lbs Converter](https://tools.nexorallc.co/grams-to-lbs/): Convert grams to pounds instantly. 1 Gram = 0.002205 pounds.
 - [Stones To Lbs Converter](https://tools.nexorallc.co/stones-to-lbs/): Convert stones to pounds instantly. 1 Stone = 14 pounds.
-- [Kanal To Acre Converter](https://tools.nexorallc.co/kanal-to-acre/): Convert kanal (20 marla) to acres instantly. 1 Kanal (20 Marla) = 0.125 acres.
-- [Marla To Kanal Converter](https://tools.nexorallc.co/marla-to-kanal/): Convert marla (272.25 sq ft) to kanal (20 marla) instantly. 1 Marla (272.25 sq ft) = 0.05 kanal (20 marla).
 - [Sq Ft To Sq Yards Converter](https://tools.nexorallc.co/sq-ft-to-sq-yards/): Convert square feet to square yards instantly. 1 Square Feet = 0.111111 square yards.
 - [Cups To Ounces Converter](https://tools.nexorallc.co/cups-to-ounces/): Convert cups (us) to fluid ounces (us) instantly. 1 Cups (US) = 8 fluid ounces (us).
 - [Ounces To Cups Converter](https://tools.nexorallc.co/ounces-to-cups/): Convert fluid ounces (us) to cups (us) instantly. 1 Fluid Ounces (US) = 0.125 cups (us).
@@ -882,7 +865,6 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Mm To Meters Converter](https://tools.nexorallc.co/mm-to-meters/): Convert millimeters to meters instantly. 1 Millimeter = 0.001 meters.
 - [Feet To Yards Converter](https://tools.nexorallc.co/feet-to-yards/): Convert feet to yards instantly. 1 Feet = 0.333333 yards.
 - [Kg To Ounces Converter](https://tools.nexorallc.co/kg-to-ounces/): Convert kilograms to ounces instantly. 1 Kilogram = 35.273962 ounces.
-- [Tola To Kg Converter](https://tools.nexorallc.co/tola-to-kg/): Convert tola to kilograms instantly. 1 Tola = 0.011664 kilograms.
 - [Grams To Mg Converter](https://tools.nexorallc.co/grams-to-mg/): Convert grams to milligrams instantly. 1 Gram = 1,000 milligrams.
 - [Cubic Meters To Liters Converter](https://tools.nexorallc.co/cubic-meters-to-liters/): Convert cubic meters to liters instantly. 1 Cubic Meter = 1,000 liters.
 - [Oz To Liters Converter](https://tools.nexorallc.co/oz-to-liters/): Convert fluid ounces (us) to liters instantly. 1 Fluid Ounces (US) = 0.029574 liters.
@@ -905,8 +887,6 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Ounces To Kg Converter](https://tools.nexorallc.co/ounces-to-kg/): Convert ounces to kilograms instantly. 1 Ounce = 0.02835 kilograms.
 - [Lbs To Stones Converter](https://tools.nexorallc.co/lbs-to-stones/): Convert pounds to stones instantly. 1 Pound = 0.071429 stones.
 - [Sq Miles To Sq Km Converter](https://tools.nexorallc.co/sq-miles-to-sq-km/): Convert square miles to square kilometers instantly. 1 Square Mile = 2.589988 square kilometers.
-- [Hectare To Kanal Converter](https://tools.nexorallc.co/hectare-to-kanal/): Convert hectares to kanal (20 marla) instantly. 1 Hectare = 19.768431 kanal (20 marla).
-- [Marla To Sq Yards Converter](https://tools.nexorallc.co/marla-to-sq-yards/): Convert marla (272.25 sq ft) to square yards instantly. 1 Marla (272.25 sq ft) = 30.25 square yards.
 - [UK Gallons To Liters Converter](https://tools.nexorallc.co/uk-gallons-to-liters/): Convert gallons (uk) to liters instantly. 1 Gallons (UK) = 4.54609 liters.
 - [Teaspoons To Tablespoons Converter](https://tools.nexorallc.co/teaspoons-to-tablespoons/): Convert teaspoons (us) to tablespoons (us) instantly. 1 Teaspoons (US) = 0.333333 tablespoons (us).
 - [Liters To Cups Converter](https://tools.nexorallc.co/liters-to-cups/): Convert liters to cups (us) instantly. 1 Liter = 4.226753 cups (us).
@@ -952,20 +932,12 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Grams To Tons Converter](https://tools.nexorallc.co/grams-to-tons/): Convert grams to metric tons instantly. 1 Gram = 1e-06 metric tons.
 - [Tons To Grams Converter](https://tools.nexorallc.co/tons-to-grams/): Convert metric tons to grams instantly. 1 Metric Ton = 1,000,000 grams.
 - [Lbs To Tons Converter](https://tools.nexorallc.co/lbs-to-tons/): Convert pounds to metric tons instantly. 1 Pound = 0.000454 metric tons.
-- [Tola To Ounces Converter](https://tools.nexorallc.co/tola-to-ounces/): Convert tola to ounces instantly. 1 Tola = 0.411429 ounces.
-- [Ounces To Tola Converter](https://tools.nexorallc.co/ounces-to-tola/): Convert ounces to tola instantly. 1 Ounce = 2.430554 tola.
-- [Maund To Lbs Converter](https://tools.nexorallc.co/maund-to-lbs/): Convert maund to pounds instantly. 1 Maund = 82.285776 pounds.
-- [Lbs To Maund Converter](https://tools.nexorallc.co/lbs-to-maund/): Convert pounds to maund instantly. 1 Pound = 0.012153 maund.
-- [Maund To Tons Converter](https://tools.nexorallc.co/maund-to-tons/): Convert maund to metric tons instantly. 1 Maund = 0.037324 metric tons.
-- [Tons To Maund Converter](https://tools.nexorallc.co/tons-to-maund/): Convert metric tons to maund instantly. 1 Metric Ton = 26.792269 maund.
 - [Carats To Mg Converter](https://tools.nexorallc.co/carats-to-mg/): Convert carats to milligrams instantly. 1 Carat = 200 milligrams.
 - [Mg To Carats Converter](https://tools.nexorallc.co/mg-to-carats/): Convert milligrams to carats instantly. 1 Milligram = 0.005 carats.
 - [Carats To Ounces Converter](https://tools.nexorallc.co/carats-to-ounces/): Convert carats to ounces instantly. 1 Carat = 0.007055 ounces.
 - [Ounces To Carats Converter](https://tools.nexorallc.co/ounces-to-carats/): Convert ounces to carats instantly. 1 Ounce = 141.747616 carats.
 - [Kg To Carats Converter](https://tools.nexorallc.co/kg-to-carats/): Convert kilograms to carats instantly. 1 Kilogram = 5,000 carats.
 - [Carats To Kg Converter](https://tools.nexorallc.co/carats-to-kg/): Convert carats to kilograms instantly. 1 Carat = 0.0002 kilograms.
-- [Lbs To Tola Converter](https://tools.nexorallc.co/lbs-to-tola/): Convert pounds to tola instantly. 1 Pound = 38.88886 tola.
-- [Tola To Lbs Converter](https://tools.nexorallc.co/tola-to-lbs/): Convert tola to pounds instantly. 1 Tola = 0.025714 pounds.
 - [Stones To Ounces Converter](https://tools.nexorallc.co/stones-to-ounces/): Convert stones to ounces instantly. 1 Stone = 224 ounces.
 - [Ounces To Stones Converter](https://tools.nexorallc.co/ounces-to-stones/): Convert ounces to stones instantly. 1 Ounce = 0.004464 stones.
 - [Stones To Grams Converter](https://tools.nexorallc.co/stones-to-grams/): Convert stones to grams instantly. 1 Stone = 6,350.29318 grams.
@@ -996,15 +968,6 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Sq Ft To Hectares Converter](https://tools.nexorallc.co/sq-ft-to-hectares/): Convert square feet to hectares instantly. 1 Square Feet = 9.2903e-06 hectares.
 - [Sq Yards To Acres Converter](https://tools.nexorallc.co/sq-yards-to-acres/): Convert square yards to acres instantly. 1 Square Yard = 0.000207 acres.
 - [Acres To Sq Yards Converter](https://tools.nexorallc.co/acres-to-sq-yards/): Convert acres to square yards instantly. 1 Acre = 4,840 square yards.
-- [Sq Yards To Marla Converter](https://tools.nexorallc.co/sq-yards-to-marla/): Convert square yards to marla (272.25 sq ft) instantly. 1 Square Yard = 0.033058 marla (272.25 sq ft).
-- [Kanal To Sq M Converter](https://tools.nexorallc.co/kanal-to-sq-m/): Convert kanal (20 marla) to square meters instantly. 1 Kanal (20 Marla) = 505.857053 square meters.
-- [Sq M To Kanal Converter](https://tools.nexorallc.co/sq-m-to-kanal/): Convert square meters to kanal (20 marla) instantly. 1 Square Meter = 0.001977 kanal (20 marla).
-- [Kanal To Sq Yards Converter](https://tools.nexorallc.co/kanal-to-sq-yards/): Convert kanal (20 marla) to square yards instantly. 1 Kanal (20 Marla) = 605 square yards.
-- [Sq Yards To Kanal Converter](https://tools.nexorallc.co/sq-yards-to-kanal/): Convert square yards to kanal (20 marla) instantly. 1 Square Yard = 0.001653 kanal (20 marla).
-- [Hectares To Marla Converter](https://tools.nexorallc.co/hectares-to-marla/): Convert hectares to marla (272.25 sq ft) instantly. 1 Hectare = 395.36861 marla (272.25 sq ft).
-- [Marla To Acres Converter](https://tools.nexorallc.co/marla-to-acres/): Convert marla (272.25 sq ft) to acres instantly. 1 Marla (272.25 sq ft) = 0.00625 acres.
-- [Acres To Marla Converter](https://tools.nexorallc.co/acres-to-marla/): Convert acres to marla (272.25 sq ft) instantly. 1 Acre = 160 marla (272.25 sq ft).
-- [Kanal To Hectares Converter](https://tools.nexorallc.co/kanal-to-hectares/): Convert kanal (20 marla) to hectares instantly. 1 Kanal (20 Marla) = 0.050586 hectares.
 - [Sq Mm To Sq Inches Converter](https://tools.nexorallc.co/sq-mm-to-sq-inches/): Convert square millimeters to square inches instantly. 1 Square Millimeter = 0.00155 square inches.
 - [Sq Inches To Sq Mm Converter](https://tools.nexorallc.co/sq-inches-to-sq-mm/): Convert square inches to square millimeters instantly. 1 Square Inche = 645.16 square millimeters.
 - [Sq M To Sq Km Converter](https://tools.nexorallc.co/sq-m-to-sq-km/): Convert square meters to square kilometers instantly. 1 Square Meter = 1e-06 square kilometers.
@@ -1222,10 +1185,23 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [GHz To Hz Converter](https://tools.nexorallc.co/ghz-to-hz/): Convert gigahertz to hertz instantly. 1 Gigahertz = 1e+09 hertz.
 - [KHz To GHz Converter](https://tools.nexorallc.co/khz-to-ghz/): Convert kilohertz to gigahertz instantly. 1 Kilohertz = 1e-06 gigahertz.
 - [GHz To KHz Converter](https://tools.nexorallc.co/ghz-to-khz/): Convert gigahertz to kilohertz instantly. 1 Gigahertz = 1,000,000 kilohertz.
+- [Tola To Grams Converter](https://tools.nexorallc.co/tola-to-grams/): Convert tola to grams instantly. 1 Tola = 11.663813 grams.
+- [Grams To Tola Converter](https://tools.nexorallc.co/grams-to-tola/): Convert grams to tola instantly. 1 Gram = 0.085735 tola.
+- [Maund To Kg Converter](https://tools.nexorallc.co/maund-to-kg/): Convert maund to kilograms instantly. 1 Maund = 37.3242 kilograms.
+- [Marla To Sq Ft Converter](https://tools.nexorallc.co/marla-to-sq-ft/): Convert marla (272.25 sq ft) to square feet instantly. 1 Marla (272.25 sq ft) = 272.25 square feet.
+- [Kanal To Marla Converter](https://tools.nexorallc.co/kanal-to-marla/): Convert kanal (20 marla) to marla (272.25 sq ft) instantly. 1 Kanal (20 Marla) = 20 marla (272.25 sq ft).
+- [Acre To Kanal Converter](https://tools.nexorallc.co/acre-to-kanal/): Convert acres to kanal (20 marla) instantly. 1 Acre = 8 kanal (20 marla).
+- [Sq Ft To Marla Converter](https://tools.nexorallc.co/sq-ft-to-marla/): Convert square feet to marla (272.25 sq ft) instantly. 1 Square Feet = 0.003673 marla (272.25 sq ft).
 - [Kwh To Joules Converter](https://tools.nexorallc.co/kwh-to-joules/): Convert kilowatt hours to joules instantly. 1 Kilowatt Hour = 3,600,000 joules.
+- [Kg To Tola Converter](https://tools.nexorallc.co/kg-to-tola/): Convert kilograms to tola instantly. 1 Kilogram = 85.73526 tola.
+- [Tola To Kg Converter](https://tools.nexorallc.co/tola-to-kg/): Convert tola to kilograms instantly. 1 Tola = 0.011664 kilograms.
+- [Kg To Maund Converter](https://tools.nexorallc.co/kg-to-maund/): Convert kilograms to maund instantly. 1 Kilogram = 0.026792 maund.
 - [Grams To Carats Converter](https://tools.nexorallc.co/grams-to-carats/): Convert grams to carats instantly. 1 Gram = 5 carats.
 - [M/s To Mph Converter](https://tools.nexorallc.co/ms-to-mph/): Convert meters per second to miles per hour instantly. 1 Meters Per Second = 2.236936 miles per hour.
 - [Km/h To Knots Converter](https://tools.nexorallc.co/kmh-to-knots/): Convert kilometers per hour to knots instantly. 1 Kilometers Per Hour = 0.539957 knots.
+- [Sq M To Marla Converter](https://tools.nexorallc.co/sq-m-to-marla/): Convert square meters to marla (272.25 sq ft) instantly. 1 Square Meter = 0.039537 marla (272.25 sq ft).
+- [Marla To Sq M Converter](https://tools.nexorallc.co/marla-to-sq-m/): Convert marla (272.25 sq ft) to square meters instantly. 1 Marla (272.25 sq ft) = 25.292853 square meters.
+- [Kanal To Sq Ft Converter](https://tools.nexorallc.co/kanal-to-sq-ft/): Convert kanal (20 marla) to square feet instantly. 1 Kanal (20 Marla) = 5,445 square feet.
 - [Hectares To Sq M Converter](https://tools.nexorallc.co/hectares-to-sq-m/): Convert hectares to square meters instantly. 1 Hectare = 10,000 square meters.
 - [Sq Km To Sq Miles Converter](https://tools.nexorallc.co/sq-km-to-sq-miles/): Convert square kilometers to square miles instantly. 1 Square Kilometer = 0.386102 square miles.
 - [Bits To Bytes Converter](https://tools.nexorallc.co/bits-to-bytes/): Convert bits to bytes instantly. 1 Bit = 0.125 bytes.
@@ -1241,7 +1217,11 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Inches To Yards Converter](https://tools.nexorallc.co/inches-to-yards/): Convert inches to yards instantly. 1 Inche = 0.027778 yards.
 - [Km To Nautical Miles Converter](https://tools.nexorallc.co/km-to-nautical-miles/): Convert kilometers to nautical miles instantly. 1 Kilometer = 0.539957 nautical miles.
 - [Tons To Lbs Converter](https://tools.nexorallc.co/tons-to-lbs/): Convert metric tons to pounds instantly. 1 Metric Ton = 2,204.622622 pounds.
+- [Kanal To Acre Converter](https://tools.nexorallc.co/kanal-to-acre/): Convert kanal (20 marla) to acres instantly. 1 Kanal (20 Marla) = 0.125 acres.
+- [Marla To Kanal Converter](https://tools.nexorallc.co/marla-to-kanal/): Convert marla (272.25 sq ft) to kanal (20 marla) instantly. 1 Marla (272.25 sq ft) = 0.05 kanal (20 marla).
 - [Sq Cm To Sq Inches Converter](https://tools.nexorallc.co/sq-cm-to-sq-inches/): Convert square centimeters to square inches instantly. 1 Square Centimeter = 0.155 square inches.
+- [Hectare To Kanal Converter](https://tools.nexorallc.co/hectare-to-kanal/): Convert hectares to kanal (20 marla) instantly. 1 Hectare = 19.768431 kanal (20 marla).
+- [Marla To Sq Yards Converter](https://tools.nexorallc.co/marla-to-sq-yards/): Convert marla (272.25 sq ft) to square yards instantly. 1 Marla (272.25 sq ft) = 30.25 square yards.
 - [Liters To Cubic Meters Converter](https://tools.nexorallc.co/liters-to-cubic-meters/): Convert liters to cubic meters instantly. 1 Liter = 0.001 cubic meters.
 - [Liters To UK Gallons Converter](https://tools.nexorallc.co/liters-to-uk-gallons/): Convert liters to gallons (uk) instantly. 1 Liter = 0.219969 gallons (uk).
 - [Gallons To Ounces Converter](https://tools.nexorallc.co/gallons-to-ounces/): Convert gallons (us) to fluid ounces (us) instantly. 1 Gallons (US) = 128 fluid ounces (us).
@@ -1257,6 +1237,23 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [GHz To MHz Converter](https://tools.nexorallc.co/ghz-to-mhz/): Convert gigahertz to megahertz instantly. 1 Gigahertz = 1,000 megahertz.
 - [Days To Minutes Converter](https://tools.nexorallc.co/days-to-minutes/): Convert days to minutes instantly. 1 Day = 1,440 minutes.
 - [Weeks To Hours Converter](https://tools.nexorallc.co/weeks-to-hours/): Convert weeks to hours instantly. 1 Week = 168 hours.
+- [Tola To Ounces Converter](https://tools.nexorallc.co/tola-to-ounces/): Convert tola to ounces instantly. 1 Tola = 0.411429 ounces.
+- [Ounces To Tola Converter](https://tools.nexorallc.co/ounces-to-tola/): Convert ounces to tola instantly. 1 Ounce = 2.430554 tola.
+- [Maund To Lbs Converter](https://tools.nexorallc.co/maund-to-lbs/): Convert maund to pounds instantly. 1 Maund = 82.285776 pounds.
+- [Lbs To Maund Converter](https://tools.nexorallc.co/lbs-to-maund/): Convert pounds to maund instantly. 1 Pound = 0.012153 maund.
+- [Maund To Tons Converter](https://tools.nexorallc.co/maund-to-tons/): Convert maund to metric tons instantly. 1 Maund = 0.037324 metric tons.
+- [Tons To Maund Converter](https://tools.nexorallc.co/tons-to-maund/): Convert metric tons to maund instantly. 1 Metric Ton = 26.792269 maund.
+- [Lbs To Tola Converter](https://tools.nexorallc.co/lbs-to-tola/): Convert pounds to tola instantly. 1 Pound = 38.88886 tola.
+- [Tola To Lbs Converter](https://tools.nexorallc.co/tola-to-lbs/): Convert tola to pounds instantly. 1 Tola = 0.025714 pounds.
+- [Sq Yards To Marla Converter](https://tools.nexorallc.co/sq-yards-to-marla/): Convert square yards to marla (272.25 sq ft) instantly. 1 Square Yard = 0.033058 marla (272.25 sq ft).
+- [Kanal To Sq M Converter](https://tools.nexorallc.co/kanal-to-sq-m/): Convert kanal (20 marla) to square meters instantly. 1 Kanal (20 Marla) = 505.857053 square meters.
+- [Sq M To Kanal Converter](https://tools.nexorallc.co/sq-m-to-kanal/): Convert square meters to kanal (20 marla) instantly. 1 Square Meter = 0.001977 kanal (20 marla).
+- [Kanal To Sq Yards Converter](https://tools.nexorallc.co/kanal-to-sq-yards/): Convert kanal (20 marla) to square yards instantly. 1 Kanal (20 Marla) = 605 square yards.
+- [Sq Yards To Kanal Converter](https://tools.nexorallc.co/sq-yards-to-kanal/): Convert square yards to kanal (20 marla) instantly. 1 Square Yard = 0.001653 kanal (20 marla).
+- [Hectares To Marla Converter](https://tools.nexorallc.co/hectares-to-marla/): Convert hectares to marla (272.25 sq ft) instantly. 1 Hectare = 395.36861 marla (272.25 sq ft).
+- [Marla To Acres Converter](https://tools.nexorallc.co/marla-to-acres/): Convert marla (272.25 sq ft) to acres instantly. 1 Marla (272.25 sq ft) = 0.00625 acres.
+- [Acres To Marla Converter](https://tools.nexorallc.co/acres-to-marla/): Convert acres to marla (272.25 sq ft) instantly. 1 Acre = 160 marla (272.25 sq ft).
+- [Kanal To Hectares Converter](https://tools.nexorallc.co/kanal-to-hectares/): Convert kanal (20 marla) to hectares instantly. 1 Kanal (20 Marla) = 0.050586 hectares.
 - [Degrees To Gradians Converter](https://tools.nexorallc.co/degrees-to-gradians/): Convert degrees to gradians instantly. 1 Degree = 1.111111 gradians.
 - [Turns To Degrees Converter](https://tools.nexorallc.co/turns-to-degrees/): Convert turns to degrees instantly. 1 Turn = 360 degrees.
 - [Arcminutes To Degrees Converter](https://tools.nexorallc.co/arcminutes-to-degrees/): Convert arcminutes to degrees instantly. 1 Arcminute = 0.016667 degrees.
@@ -1273,7 +1270,7 @@ Paint, tiles, concrete, bricks, steel, solar, UPS, AC tonnage and home energy ca
 - [Roof Pitch Calculator](https://tools.nexorallc.co/roof-pitch-calculator/): Find roof pitch, angle, rafter length and roof area from rise and run.
 - [Stair Calculator](https://tools.nexorallc.co/stair-calculator/): Plan comfortable stairs: number of steps, riser height, tread depth and stair length.
 - [Plot Area Calculator (Marla & Kanal)](https://tools.nexorallc.co/plot-area-calculator/): Calculate a plot’s area from its length and width in square feet, marla, kanal and square yards.
-- [AC Tonnage Calculator](https://tools.nexorallc.co/ac-tonnage-calculator/): Find the right air-conditioner size (ton) for your room in hot climates like Pakistan.
+- [AC Tonnage Calculator](https://tools.nexorallc.co/ac-tonnage-calculator/): Find the right air-conditioner size (ton) for your room, tuned for hot climates.
 - [UPS / Inverter Battery Backup Calculator](https://tools.nexorallc.co/ups-battery-backup-calculator/): Find how long your UPS battery will last, or which battery you need for load-shedding.
 - [Solar System Size Calculator](https://tools.nexorallc.co/solar-system-size-calculator/): Estimate how many kW of solar panels, panels and batteries you need for your home.
 - [Generator Size Calculator](https://tools.nexorallc.co/generator-size-calculator/): Find the right generator size (kVA) for your home or shop appliances.
@@ -1306,7 +1303,7 @@ Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce
 - [Receipt Maker](https://tools.nexorallc.co/receipt-maker/): Make a payment receipt for your own sales and services — PDF or image.
 - [Purchase Order Generator](https://tools.nexorallc.co/purchase-order-generator/): Create a purchase order to send to your suppliers.
 - [Letterhead Maker](https://tools.nexorallc.co/letterhead-maker/): Design a company letterhead and write letters on it — download PDF.
-- [Dihari Hazri And Wage Register](https://tools.nexorallc.co/dihari-hazri-register/): Mark daily attendance for labourers and staff on daily wages, deduct advances, and get each person’s weekly payment.
+- [Daily Wage Attendance Register](https://tools.nexorallc.co/daily-wage-attendance-register/): Mark daily attendance for labourers and staff on daily wages, deduct advances, and get each person’s weekly payment.
 - [Profit & Loss Statement Maker](https://tools.nexorallc.co/profit-and-loss-statement/): Make a clean profit and loss (income) statement with automatic totals.
 - [Startup Cost Calculator](https://tools.nexorallc.co/startup-cost-calculator/): List everything you need to start a business and see the total budget.
 - [Privacy Policy Generator](https://tools.nexorallc.co/privacy-policy-generator/): Generate a plain-English privacy policy for your website, blog, store or app.
@@ -1343,7 +1340,7 @@ ATS resume checker, mock interviews, aptitude and personality tests, job tracker
 - [Aptitude Test Practice](https://tools.nexorallc.co/aptitude-test-practice/): Timed aptitude test with numerical, logical and verbal questions — new questions every time, with answers explained.
 - [Big Five Personality Test](https://tools.nexorallc.co/big-five-personality-test/): Take a free 30-question Big Five (OCEAN) personality test and see your five trait scores instantly.
 - [Career Interest Test (RIASEC)](https://tools.nexorallc.co/career-interest-test/): Find careers that fit your interests with a free 30-question Holland Code (RIASEC) test.
-- [Take-Home Salary Breakdown](https://tools.nexorallc.co/take-home-salary-calculator/): See your in-hand salary after tax, provident fund and other deductions (Pakistan slabs built in).
+- [Take-Home Salary Breakdown](https://tools.nexorallc.co/take-home-salary-calculator/): See your in-hand salary after income tax, retirement contributions and other deductions.
 - [Job Application Tracker](https://tools.nexorallc.co/job-application-tracker/): Track every job you apply for — company, role, status, dates, links and notes — with stats and CSV export.
 - [Job Offer Letter Generator](https://tools.nexorallc.co/job-offer-letter-generator/): Create a professional job offer letter with position, salary, joining date and terms.
 - [Resignation Letter Generator](https://tools.nexorallc.co/resignation-letter-generator/): Create a polite, professional resignation letter with your notice period and last working day.
@@ -1387,7 +1384,7 @@ Format, encode, decode, hash and test code and data.
 - [JavaScript Minifier](https://tools.nexorallc.co/javascript-minifier/): Minify and compress JavaScript with Terser — see the size saved.
 - [Color Contrast Checker (WCAG)](https://tools.nexorallc.co/color-contrast-checker/): Check text and background colour contrast for accessibility (AA / AAA).
 - [JSON To Python, Go, Java & C# Classes](https://tools.nexorallc.co/json-to-code-classes/): Generate typed classes/structs from a JSON sample.
-- [Regex Library (Common Patterns)](https://tools.nexorallc.co/regex-library/): Ready-to-use regular expressions for email, phone, CNIC, URL, dates and more — test them live.
+- [Regex Library (Common Patterns)](https://tools.nexorallc.co/regex-library/): Ready-to-use regular expressions for email, phone, URL, dates and more — test them live.
 - [JWT Decoder](https://tools.nexorallc.co/jwt-decoder/): Decode a JSON Web Token to read its header and payload.
 - [UUID Generator](https://tools.nexorallc.co/uuid-generator/): Generate random version 4 UUIDs.
 - [Flexbox & Grid Playground](https://tools.nexorallc.co/flexbox-grid-playground/): Learn and build CSS Flexbox and Grid layouts visually — copy the CSS.
@@ -1501,11 +1498,11 @@ Internet speed test, IP lookup, live currency, crypto, weather and prayer times.
 - [Live Voice Translator](https://tools.nexorallc.co/live-voice-translator/): Speak in any language — it’s transcribed and translated live, with voice playback.
 - [Internet Speed Test](https://tools.nexorallc.co/internet-speed-test/): Test your internet download speed, upload speed and ping — free, no app.
 - [What Is My IP Address](https://tools.nexorallc.co/what-is-my-ip/): See your public IP address, location, internet provider and more.
-- [Currency Converter (Live Rates)](https://tools.nexorallc.co/currency-converter/): Convert PKR, USD, AED, SAR, GBP, EUR and 150+ currencies at today’s rates.
+- [Currency Converter (Live Rates)](https://tools.nexorallc.co/currency-converter/): Convert USD, EUR, GBP, AED, INR, PKR and 150+ currencies at today’s rates.
 - [Prayer Times (Namaz Timings)](https://tools.nexorallc.co/prayer-times/): Today’s Fajr, Zuhr, Asr, Maghrib and Isha times for any city.
 - [Grammar Checker](https://tools.nexorallc.co/grammar-checker/): Find and fix grammar, spelling and punctuation mistakes — free.
 - [Weather Forecast](https://tools.nexorallc.co/weather-forecast/): Live weather and 7-day forecast for any city.
-- [Live Crypto Prices](https://tools.nexorallc.co/crypto-prices/): Live prices of Bitcoin, Ethereum, USDT and top coins in USD and PKR.
+- [Live Crypto Prices](https://tools.nexorallc.co/crypto-prices/): Live prices of Bitcoin, Ethereum, USDT and top coins in USD, EUR and more.
 - [Language Translator](https://tools.nexorallc.co/translator/): Translate between English, Urdu, Arabic, Hindi and 30+ languages.
 - [English Dictionary](https://tools.nexorallc.co/dictionary/): Meanings, pronunciation, synonyms and examples for any English word.
 - [IP Address Lookup](https://tools.nexorallc.co/ip-address-lookup/): Find the location, ISP and details of any IP address or domain.
@@ -1514,7 +1511,7 @@ Internet speed test, IP lookup, live currency, crypto, weather and prayer times.
 - [Domain WHOIS Lookup](https://tools.nexorallc.co/domain-whois-lookup/): Check who a domain is registered with and when it expires.
 
 ## Learn & Everyday
-Education, Pakistan & Islamic tools, games and daily helpers.
+Education, Islamic and regional tools, games and daily helpers.
 
 ### [Education & Science](https://tools.nexorallc.co/edu/)
 Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and quizzes.
@@ -1588,24 +1585,23 @@ Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and qui
 - [PPM Calculator](https://tools.nexorallc.co/ppm-calculator/): Convert between ppm, percent, mg/L and ppb, or work out ppm from the mass of solute and solution.
 - [Writing Prompt Generator](https://tools.nexorallc.co/writing-prompt-generator/): Generate creative writing prompts and story ideas by mixing characters, settings and problems.
 
-### [Pakistan & Islamic Tools](https://tools.nexorallc.co/pk/)
-PTA tax, MDCAT aggregate, pay scales, Qibla, Sehri & Iftar, inheritance and more.
-- [PTA Mobile Tax Calculator](https://tools.nexorallc.co/pta-tax-calculator/): Estimate PTA registration tax on an imported phone on CNIC or passport.
+### [Islamic & Regional Tools](https://tools.nexorallc.co/pk/)
+Qibla direction, fasting timetable, Islamic calendar, inheritance shares and country-specific calculators.
+- [Islamic (Hijri) Date Converter](https://tools.nexorallc.co/islamic-date-converter/): Convert Gregorian dates to the Islamic Hijri calendar.
+- [Zakat Calculator](https://tools.nexorallc.co/zakat-calculator/): Work out your zakat on cash, gold, silver and business goods.
+- [Pakistan Salary Tax Calculator](https://tools.nexorallc.co/pakistan-salary-tax-calculator/): Income tax on salary in Pakistan for tax year 2027 (July 2026 – June 2027).
+- [Cash Counter (Pakistani Rupees)](https://tools.nexorallc.co/cash-denomination-counter/): Count cash quickly by Pakistani note and coin denominations.
 - [MDCAT / ECAT Aggregate Calculator](https://tools.nexorallc.co/mdcat-ecat-aggregate-calculator/): Calculate your merit aggregate for medical and engineering admissions.
+- [PTA Mobile Tax Calculator](https://tools.nexorallc.co/pta-tax-calculator/): Estimate PTA registration tax on an imported phone on CNIC or passport.
+- [Property Transfer Tax Calculator](https://tools.nexorallc.co/property-transfer-tax-calculator/): Estimate buyer and seller taxes on property in Pakistan (236C, 236K, stamp duty).
+- [BPS Pay Scale Salary Calculator](https://tools.nexorallc.co/bps-salary-calculator/): Calculate a federal government salary under Basic Pay Scales 2026.
+- [Bank Profit Tax Calculator](https://tools.nexorallc.co/bank-profit-tax-calculator/): See the withholding tax on profit from savings accounts, term deposits and certificates.
 - [Sehri & Iftar Timetable](https://tools.nexorallc.co/sehri-iftar-timetable/): Ramadan Sehri and Iftar times for any city, with a live countdown.
 - [Qibla Direction Finder](https://tools.nexorallc.co/qibla-direction-finder/): Find the Qibla direction from your location with a live compass.
-- [BPS Pay Scale Salary Calculator](https://tools.nexorallc.co/bps-salary-calculator/): Calculate a federal government salary under Basic Pay Scales 2026.
-- [Property Transfer Tax Calculator](https://tools.nexorallc.co/property-transfer-tax-calculator/): Estimate buyer and seller taxes on property in Pakistan (236C, 236K, stamp duty).
 - [Digital Tasbeeh Counter](https://tools.nexorallc.co/digital-tasbeeh-counter/): An online tasbeeh with targets, vibration and saved counts.
 - [Islamic Inheritance (Mirath) Calculator](https://tools.nexorallc.co/islamic-inheritance-calculator/): Divide an estate among common heirs according to Islamic inheritance shares.
 - [Islamic Calendar (Month View)](https://tools.nexorallc.co/islamic-calendar/): See any month in Hijri and Gregorian dates side by side, with Islamic events.
-- [Bank Profit Tax Calculator](https://tools.nexorallc.co/bank-profit-tax-calculator/): See the withholding tax on profit from savings accounts, term deposits and certificates.
-- [Salami Register (Wedding Gift Money Tracker)](https://tools.nexorallc.co/salami-register/): Record salami and gifts given and received at weddings and functions, and see what you owe each family in return.
-- [Bijli Meter Diary (Units Tracker And Alert)](https://tools.nexorallc.co/bijli-meter-diary/): Log your electricity meter readings and see your daily usage, projected monthly units and when you will cross your unit limit.
-- [Dawat Deg Planner (Food Quantity For Guests)](https://tools.nexorallc.co/dawat-deg-planner/): Work out how many degs of biryani and qorma, how much rice and meat, and how many naan you need for your guests.
 - [Urdu Keyboard Layout Fixer](https://tools.nexorallc.co/urdu-keyboard-layout-fixer/): Typed with the wrong keyboard language on? Convert English gibberish back to Urdu, or Urdu letters back to English.
-- [Doodh Bill Register (Monthly Milk Diary)](https://tools.nexorallc.co/doodh-bill-register/): Keep a daily record of milk delivered and get the exact monthly bill for your doodh wala.
-- [Name Spelling Variants Generator](https://tools.nexorallc.co/pakistani-name-spelling-variants/): Generate every common English spelling of a Pakistani or Muslim name — Muhammad, Mohammad, Mohammed and more.
 
 ### [Games & Brain Training](https://tools.nexorallc.co/games/)
 Chess against the computer, Sudoku, typing lessons and memory games.
@@ -1683,7 +1679,7 @@ Passwords, QR codes, barcodes, names, colours and random picks.
 ### [Everyday Utilities](https://tools.nexorallc.co/life/)
 Timers, stopwatch, typing test, dice, coin flip and more.
 - [Spin The Wheel](https://tools.nexorallc.co/spin-the-wheel/): A colourful random picker wheel — add names or options and spin.
-- [Eid & Birthday Card Maker](https://tools.nexorallc.co/greeting-card-maker/): Design Eid, birthday, wedding and congratulations cards to share on WhatsApp.
+- [Greeting Card Maker](https://tools.nexorallc.co/greeting-card-maker/): Design birthday, wedding, congratulations and festival cards to share with friends and family.
 - [Online Alarm Clock](https://tools.nexorallc.co/online-alarm-clock/): Set alarms in your browser with a loud sound, labels and snooze — no app needed.
 - [Online Teleprompter](https://tools.nexorallc.co/teleprompter/): A smooth scrolling teleprompter for videos, reels and speeches — with mirror mode.
 - [Wedding Invitation Maker](https://tools.nexorallc.co/wedding-invitation-maker/): Create an elegant wedding or event invitation card — PDF and image.
@@ -1691,8 +1687,12 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Online Stopwatch](https://tools.nexorallc.co/stopwatch/): A simple, accurate stopwatch with laps.
 - [Countdown Timer](https://tools.nexorallc.co/countdown-timer/): Set a countdown timer with an alarm sound.
 - [Online Mirror (Front Camera)](https://tools.nexorallc.co/online-mirror/): Use your camera as a mirror — with zoom, brightness and snapshot.
+- [Wedding Gift Money Tracker](https://tools.nexorallc.co/wedding-gift-money-tracker/): Record cash gifts given and received at weddings and family events, and see the running balance with each family.
+- [Electricity Meter Reading Tracker](https://tools.nexorallc.co/electricity-meter-reading-tracker/): Log your electricity meter readings and see your daily usage, projected monthly units and when you will cross your unit limit.
+- [Party Food Quantity Calculator](https://tools.nexorallc.co/party-food-quantity-calculator/): Work out how much rice, meat, bread, dessert and drinks you need to cater for your guests.
 - [Sound Level Meter (dB)](https://tools.nexorallc.co/sound-level-meter/): Measure how loud it is around you with your microphone — live decibel meter.
 - [Online Piano](https://tools.nexorallc.co/online-piano/): Play a two-octave piano with your mouse, touch or computer keyboard.
+- [Milk Delivery Bill Tracker](https://tools.nexorallc.co/milk-delivery-bill-tracker/): Keep a daily record of milk delivered to your home and get the exact monthly bill.
 - [Habit Tracker](https://tools.nexorallc.co/habit-tracker/): Track daily habits with streaks and a month grid — saved on your device.
 - [Phone Wallpaper Maker](https://tools.nexorallc.co/phone-wallpaper-maker/): Create gradient, mesh and quote wallpapers sized for your phone.
 - [Pomodoro Timer](https://tools.nexorallc.co/pomodoro-timer/): Focus timer with 25-minute work sessions and short breaks.
@@ -1701,7 +1701,7 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Weekly Planner Maker](https://tools.nexorallc.co/weekly-planner-maker/): Design and print a weekly planner with a box for each day, priorities and notes.
 - [Online Notepad](https://tools.nexorallc.co/online-notepad/): A simple notepad that saves automatically in your browser.
 - [Drum Machine](https://tools.nexorallc.co/drum-machine/): Make beats with a 16-step drum sequencer — kick, snare, hi-hat and more.
-- [What Should I Eat Generator](https://tools.nexorallc.co/dinner-idea-generator/): Cannot decide what to cook or order? Get random meal ideas — desi, quick, vegetarian or anything.
+- [What Should I Eat Generator](https://tools.nexorallc.co/dinner-idea-generator/): Cannot decide what to cook or order? Get random meal ideas — world favourites, quick, vegetarian or anything.
 - [What Is My Browser](https://tools.nexorallc.co/my-browser-info/): See your browser, version, operating system and user agent.
 - [Tally Counter](https://tools.nexorallc.co/tally-counter/): Count anything with a tap — people, laps, tasbeeh or stock.
 - [Interval Timer (HIIT)](https://tools.nexorallc.co/interval-timer/): A workout timer for work and rest intervals with sound cues.

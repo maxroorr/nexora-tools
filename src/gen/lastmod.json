@@ -1,10 +1,10 @@
 {
 "": [
-"386d102487c0",
+"7b01fcb7ba88",
 "2026-12-04"
 ],
 "52-week-savings-challenge/": [
-"c9af4b848a2a",
+"d05e12307471",
 "2026-12-04"
 ],
 "a1c-calculator/": [
@@ -16,11 +16,11 @@
 "2026-12-04"
 ],
 "about/": [
-"6b0125c0e1dc",
+"c16d476ee3f7",
 "2026-12-04"
 ],
 "ac-tonnage-calculator/": [
-"a1d30c76f39c",
+"d089907826a4",
 "2026-12-04"
 ],
 "acceleration-calculator/": [
@@ -76,7 +76,7 @@
 "2026-12-04"
 ],
 "add-line-numbers/": [
-"d841f6ac7fd2",
+"ba8cb54673b2",
 "2026-12-04"
 ],
 "add-music-to-video/": [
@@ -148,7 +148,7 @@
 "2026-12-04"
 ],
 "age-on-date-calculator/": [
-"ff4ce1be8ce8",
+"14035d7e1ce1",
 "2026-12-04"
 ],
 "ai-3d-photo/": [
@@ -164,7 +164,7 @@
 "2026-12-04"
 ],
 "ai-image-generator/": [
-"7912adbb5aea",
+"79ab8a65bb9a",
 "2026-12-04"
 ],
 "ai-image-upscaler/": [
@@ -196,7 +196,7 @@
 "2026-12-04"
 ],
 "amount-in-words/": [
-"ee74a42e3ba1",
+"dae20dac1e46",
 "2026-12-04"
 ],
 "anagram-checker/": [
@@ -220,11 +220,11 @@
 "2026-12-04"
 ],
 "appointment-letter-generator/": [
-"da3956e25f50",
+"04110cb6bf13",
 "2026-12-04"
 ],
 "aptitude-test-practice/": [
-"b0da86e88f44",
+"cc562c770909",
 "2026-12-04"
 ],
 "aquarium-volume-calculator/": [
@@ -260,7 +260,7 @@
 "2026-12-04"
 ],
 "area-converter/": [
-"3b17e2f20b97",
+"3249f447a6be",
 "2026-12-04"
 ],
 "arithmetic-sequence-calculator/": [
@@ -276,7 +276,7 @@
 "2026-12-04"
 ],
 "assignment-cover-page-maker/": [
-"d07c7c705e72",
+"a3e8897c9a96",
 "2026-12-04"
 ],
 "ast-to-pkt/": [
@@ -308,7 +308,7 @@
 "2026-12-04"
 ],
 "ats-resume-checker/": [
-"3c0cf63aa2c4",
+"e4ca0b460afa",
 "2026-12-04"
 ],
 "attendance-percentage-calculator/": [
@@ -316,7 +316,7 @@
 "2026-12-04"
 ],
 "attendance-sheet-maker/": [
-"f3592cdef955",
+"eec4556b2c45",
 "2026-12-04"
 ],
 "aud-to-pkr/": [
@@ -348,7 +348,7 @@
 "2026-12-04"
 ],
 "audiogram-maker/": [
-"b3a75ca7cc9d",
+"f94ed5922972",
 "2026-12-04"
 ],
 "auto-face-blur/": [
@@ -596,7 +596,7 @@
 "2026-12-04"
 ],
 "brick-calculator/": [
-"934c181b9283",
+"9de745bb4107",
 "2026-12-04"
 ],
 "broken-link-checker/": [
@@ -680,7 +680,7 @@
 "2026-12-04"
 ],
 "business-card-maker/": [
-"05bb6ba3ec6c",
+"a481882824b5",
 "2026-12-04"
 ],
 "business-name-generator/": [
@@ -688,7 +688,7 @@
 "2026-12-04"
 ],
 "business/": [
-"70ecaed206e2",
+"14830cba1df4",
 "2026-12-04"
 ],
 "bytes-to-bits/": [
@@ -756,11 +756,11 @@
 "2026-12-04"
 ],
 "car-lease-calculator/": [
-"558f79d9cc1d",
+"ca8ca6561e34",
 "2026-12-04"
 ],
 "car-loan-calculator/": [
-"b467033ecb5f",
+"97c4ae5eb2a1",
 "2026-12-04"
 ],
 "carats-to-grams/": [
@@ -824,7 +824,7 @@
 "2026-12-04"
 ],
 "certificate-maker/": [
-"d7abe00d708b",
+"a7276c4db8f4",
 "2026-12-04"
 ],
 "cet-to-est/": [
@@ -844,7 +844,7 @@
 "2026-12-04"
 ],
 "cgpa-to-percentage-calculator/": [
-"5a6f073af7a2",
+"636a6adde11b",
 "2026-12-04"
 ],
 "change-video-speed/": [
@@ -900,7 +900,7 @@
 "2026-12-04"
 ],
 "citation-generator/": [
-"7c67ad9cc21b",
+"30f4302a0930",
 "2026-12-04"
 ],
 "clap-text-generator/": [
@@ -988,7 +988,7 @@
 "2026-12-04"
 ],
 "comma-separator/": [
-"0947c76a3494",
+"012491a4b094",
 "2026-12-04"
 ],
 "commission-calculator/": [
@@ -996,7 +996,7 @@
 "2026-12-04"
 ],
 "committee-calculator/": [
-"8d45b85810c5",
+"3adb8d4f155c",
 "2026-12-04"
 ],
 "compare-pdf/": [
@@ -1024,7 +1024,7 @@
 "2026-12-04"
 ],
 "compress-pdf/": [
-"1c1f49f8aa50",
+"86af7b94fd37",
 "2026-12-04"
 ],
 "compress-video/": [
@@ -1088,11 +1088,11 @@
 "2026-12-04"
 ],
 "country-calling-codes/": [
-"a8547f5bd22b",
+"9e860b7bfc9b",
 "2026-12-04"
 ],
 "cover-letter-generator/": [
-"f573af368f59",
+"e32c5a68174e",
 "2026-12-04"
 ],
 "cpc-calculator/": [
@@ -1104,7 +1104,7 @@
 "2026-12-04"
 ],
 "credit-card-interest-calculator/": [
-"83fea746802f",
+"3e3642566184",
 "2026-12-04"
 ],
 "credit-card-payoff-calculator/": [
@@ -1136,7 +1136,7 @@
 "2026-12-04"
 ],
 "crypto-prices/": [
-"57e4a3b386f6",
+"bc5bb5dc5809",
 "2026-12-04"
 ],
 "crypto-profit-calculator/": [
@@ -1200,19 +1200,19 @@
 "2026-12-04"
 ],
 "csv-to-html-table/": [
-"eee6c1fca0e5",
+"e3af809a1f33",
 "2026-12-04"
 ],
 "csv-to-json/": [
-"b1d6846ce541",
+"c13e7547175c",
 "2026-12-04"
 ],
 "csv-to-sql-insert/": [
-"084731ec2c5b",
+"9ba2f8a3ea48",
 "2026-12-04"
 ],
 "csv-to-tsv/": [
-"4e944328a426",
+"19c6feaddcc6",
 "2026-12-04"
 ],
 "ctr-calculator/": [
@@ -1304,7 +1304,7 @@
 "2026-12-04"
 ],
 "currency-converter/": [
-"410cd10071a3",
+"e5040bcff1b0",
 "2026-12-04"
 ],
 "cursive-text-generator/": [
@@ -1312,11 +1312,15 @@
 "2026-12-04"
 ],
 "customer-lifetime-value-calculator/": [
-"25bcdd72e730",
+"2345f6c049aa",
 "2026-12-04"
 ],
 "cylinder-calculator/": [
 "88343259a2ae",
+"2026-12-04"
+],
+"daily-wage-attendance-register/": [
+"d1dd67494b5e",
 "2026-12-04"
 ],
 "data-analyzer/": [
@@ -1336,7 +1340,7 @@
 "2026-12-04"
 ],
 "date/": [
-"a5d311da77c0",
+"b54bd863be00",
 "2026-12-04"
 ],
 "dawat-deg-planner/": [
@@ -1388,7 +1392,7 @@
 "2026-12-04"
 ],
 "debt-payoff-planner/": [
-"162955973073",
+"cd0478f0215f",
 "2026-12-04"
 ],
 "debt-to-income-calculator/": [
@@ -1492,11 +1496,11 @@
 "2026-12-04"
 ],
 "dinner-idea-generator/": [
-"f1daba7b33a5",
+"d9e107c69b57",
 "2026-12-04"
 ],
 "disclaimer-generator/": [
-"f3cea33c176d",
+"264053459c42",
 "2026-12-04"
 ],
 "discount-calculator/": [
@@ -1576,7 +1580,7 @@
 "2026-12-04"
 ],
 "ecommerce-profit-calculator/": [
-"c28b5d3a94b1",
+"d218dfcba075",
 "2026-12-04"
 ],
 "economic-order-quantity-calculator/": [
@@ -1599,6 +1603,10 @@
 "91f81fbd5cf3",
 "2026-12-04"
 ],
+"electricity-meter-reading-tracker/": [
+"e5b7f1abcf01",
+"2026-12-04"
+],
 "ellipse-calculator/": [
 "5b01f1fc6e68",
 "2026-12-04"
@@ -1608,7 +1616,7 @@
 "2026-12-04"
 ],
 "email-signature-generator/": [
-"e5e0852c936d",
+"c231a68e1ebe",
 "2026-12-04"
 ],
 "emergency-fund-calculator/": [
@@ -1616,7 +1624,7 @@
 "2026-12-04"
 ],
 "emoji-keyboard/": [
-"efc92f1c9b5a",
+"5fae454d8d17",
 "2026-12-04"
 ],
 "energy-converter/": [
@@ -1704,11 +1712,11 @@
 "2026-12-04"
 ],
 "expense-tracker/": [
-"673883fd7bb6",
+"c158032bafa6",
 "2026-12-04"
 ],
 "experience-letter-generator/": [
-"a8b71a73c25b",
+"1234965854cf",
 "2026-12-04"
 ],
 "exponent-calculator/": [
@@ -1720,7 +1728,7 @@
 "2026-12-04"
 ],
 "extract-hashtags/": [
-"900d17a4698d",
+"9242f44e9a55",
 "2026-12-04"
 ],
 "extract-images-from-pdf/": [
@@ -1732,7 +1740,7 @@
 "2026-12-04"
 ],
 "extract-phone-numbers/": [
-"6d6dc5719e2d",
+"151932366621",
 "2026-12-04"
 ],
 "extract-urls/": [
@@ -1756,11 +1764,11 @@
 "2026-12-04"
 ],
 "fake-address-generator/": [
-"76c88682a5f3",
+"42d349bda222",
 "2026-12-04"
 ],
 "fake-json-data-generator/": [
-"b8d4d56ee703",
+"cb10cd59be3c",
 "2026-12-04"
 ],
 "fancy-text-generator/": [
@@ -1836,7 +1844,7 @@
 "2026-12-04"
 ],
 "finance/": [
-"f8bee52d9061",
+"185b138c6caf",
 "2026-12-04"
 ],
 "find-and-replace/": [
@@ -1872,7 +1880,7 @@
 "2026-12-04"
 ],
 "flashcard-maker/": [
-"f7d3ff04e3f6",
+"58e2e55cf59e",
 "2026-12-04"
 ],
 "flashlight/": [
@@ -2004,7 +2012,7 @@
 "2026-12-04"
 ],
 "gate-pass-maker/": [
-"831bbfc3514b",
+"79c53981e324",
 "2026-12-04"
 ],
 "gb-to-bits/": [
@@ -2172,7 +2180,7 @@
 "2026-12-04"
 ],
 "grade-calculator/": [
-"00a2b99a0851",
+"48cabf29f340",
 "2026-12-04"
 ],
 "gradians-to-degrees/": [
@@ -2216,7 +2224,7 @@
 "2026-12-04"
 ],
 "grams-to-tola/": [
-"8bbce09f5c9c",
+"12f67f1e6740",
 "2026-12-04"
 ],
 "grams-to-tons/": [
@@ -2240,11 +2248,11 @@
 "2026-12-04"
 ],
 "greeting-card-maker/": [
-"3c419418427c",
+"1660ef7490c0",
 "2026-12-04"
 ],
 "gst-calculator/": [
-"bdc322930583",
+"9614a4d7ddd4",
 "2026-12-04"
 ],
 "gst-to-est/": [
@@ -2488,7 +2496,7 @@
 "2026-12-04"
 ],
 "id-card-maker/": [
-"a87773bafd52",
+"beb6d5f4b52b",
 "2026-12-04"
 ],
 "ideal-gas-law-calculator/": [
@@ -2584,7 +2592,7 @@
 "2026-12-04"
 ],
 "instagram-bio-generator/": [
-"22149a084592",
+"feb02cf72d1a",
 "2026-12-04"
 ],
 "instagram-caption-generator/": [
@@ -2608,7 +2616,7 @@
 "2026-12-04"
 ],
 "installment-calculator/": [
-"9f676804d218",
+"505bfa7d93fb",
 "2026-12-04"
 ],
 "integral-calculator/": [
@@ -2640,7 +2648,7 @@
 "2026-12-04"
 ],
 "invigilation-duty-roster-generator/": [
-"19325c4d03f1",
+"235945a65cc3",
 "2026-12-04"
 ],
 "invisible-character/": [
@@ -2648,7 +2656,7 @@
 "2026-12-04"
 ],
 "invoice-generator/": [
-"2eb4a1f7222f",
+"94c9554e8d24",
 "2026-12-04"
 ],
 "ip-address-lookup/": [
@@ -2664,7 +2672,7 @@
 "2026-12-04"
 ],
 "islamic-date-converter/": [
-"3e78933b3a68",
+"7215f56f5638",
 "2026-12-04"
 ],
 "islamic-inheritance-calculator/": [
@@ -2740,11 +2748,11 @@
 "2026-12-04"
 ],
 "job-description-generator/": [
-"ee0a2d127a31",
+"d89621cb3682",
 "2026-12-04"
 ],
 "job-offer-letter-generator/": [
-"63308a401eab",
+"bf1796f7b99c",
 "2026-12-04"
 ],
 "joules-to-btu/": [
@@ -2792,19 +2800,19 @@
 "2026-12-04"
 ],
 "json-to-code-classes/": [
-"b726488d7f7c",
+"39419e0d8ffa",
 "2026-12-04"
 ],
 "json-to-csv/": [
-"b77781b47809",
+"42b1c030be5d",
 "2026-12-04"
 ],
 "json-to-typescript/": [
-"85b60443e139",
+"7cd368e61b03",
 "2026-12-04"
 ],
 "json-to-xml-converter/": [
-"f9580ef78c3e",
+"80b9403e93c7",
 "2026-12-04"
 ],
 "json-to-yaml/": [
@@ -2916,7 +2924,7 @@
 "2026-12-04"
 ],
 "keyword-research-tool/": [
-"6e2299ef0827",
+"c5a6ca08f336",
 "2026-12-04"
 ],
 "kg-to-carats/": [
@@ -2948,7 +2956,7 @@
 "2026-12-04"
 ],
 "kg-to-tola/": [
-"5529b99e8c60",
+"cc584c640edd",
 "2026-12-04"
 ],
 "kg-to-tons/": [
@@ -3176,7 +3184,7 @@
 "2026-12-04"
 ],
 "lbs-to-tola/": [
-"0b5bcd551188",
+"340b3b120330",
 "2026-12-04"
 ],
 "lbs-to-tons/": [
@@ -3200,7 +3208,7 @@
 "2026-12-04"
 ],
 "leave-application-generator/": [
-"534e053340bd",
+"d98b8a8273c1",
 "2026-12-04"
 ],
 "led-resistor-calculator/": [
@@ -3224,7 +3232,7 @@
 "2026-12-04"
 ],
 "letterhead-maker/": [
-"3d37b5872c30",
+"cb48e507353f",
 "2026-12-04"
 ],
 "leverage-liquidation-calculator/": [
@@ -3236,7 +3244,7 @@
 "2026-12-04"
 ],
 "life/": [
-"be053b592a34",
+"5503ed61e628",
 "2026-12-04"
 ],
 "lights-out-game/": [
@@ -3312,7 +3320,7 @@
 "2026-12-04"
 ],
 "loan-comparison-calculator/": [
-"4179f69b560d",
+"191bf0cf986c",
 "2026-12-04"
 ],
 "loan-emi-calculator/": [
@@ -3356,7 +3364,7 @@
 "2026-12-04"
 ],
 "lump-sum-investment-calculator/": [
-"823c1b845243",
+"b934ef4a729d",
 "2026-12-04"
 ],
 "mach-to-kmh/": [
@@ -3392,7 +3400,7 @@
 "2026-12-04"
 ],
 "markdown-table-generator/": [
-"d0e898d84bbe",
+"178badd85d2d",
 "2026-12-04"
 ],
 "markdown-to-html/": [
@@ -3400,11 +3408,11 @@
 "2026-12-04"
 ],
 "markdown-to-pdf/": [
-"db4118edcce3",
+"2d0d77042b78",
 "2026-12-04"
 ],
 "marks-percentage-calculator/": [
-"ba34c65726c1",
+"3e3c645bdfb5",
 "2026-12-04"
 ],
 "markup-calculator/": [
@@ -3432,7 +3440,7 @@
 "2026-12-04"
 ],
 "marriage-biodata-maker/": [
-"cf9f55aefdf0",
+"073a9bac58a5",
 "2026-12-04"
 ],
 "math-worksheet-generator/": [
@@ -3480,7 +3488,7 @@
 "2026-12-04"
 ],
 "mcq-paper-shuffler/": [
-"3bc9ddc68128",
+"51c2564b8170",
 "2026-12-04"
 ],
 "mdcat-ecat-aggregate-calculator/": [
@@ -3496,11 +3504,11 @@
 "2026-12-04"
 ],
 "meeting-cost-calculator/": [
-"f515bd426fcf",
+"bb9165223146",
 "2026-12-04"
 ],
 "meeting-planner/": [
-"edd76b98489f",
+"8ac5f4d93d70",
 "2026-12-04"
 ],
 "megawatts-to-hp/": [
@@ -3524,7 +3532,7 @@
 "2026-12-04"
 ],
 "menu-card-maker/": [
-"64fb78c28a91",
+"22880d713a68",
 "2026-12-04"
 ],
 "merge-audio/": [
@@ -3693,6 +3701,10 @@
 ],
 "military-time-converter/": [
 "fe6cb4d02031",
+"2026-12-04"
+],
+"milk-delivery-bill-tracker/": [
+"07c4887e0215",
 "2026-12-04"
 ],
 "milliseconds-to-minutes/": [
@@ -3947,6 +3959,10 @@
 "c12aab404b12",
 "2026-12-04"
 ],
+"name-spelling-variants-generator/": [
+"1a1fa013cf77",
+"2026-12-04"
+],
 "nato-phonetic-alphabet/": [
 "0cfdf3e01e01",
 "2026-12-04"
@@ -3992,11 +4008,11 @@
 "2026-12-04"
 ],
 "new/": [
-"cc0c93467b72",
+"afdbb7369459",
 "2026-12-04"
 ],
 "noc-letter-generator/": [
-"15759013e761",
+"367247d2080d",
 "2026-12-04"
 ],
 "nth-root-calculator/": [
@@ -4008,7 +4024,7 @@
 "2026-12-04"
 ],
 "number-to-words/": [
-"a9962a2e72b7",
+"dacec89036a3",
 "2026-12-04"
 ],
 "ocr-pdf/": [
@@ -4052,7 +4068,7 @@
 "2026-12-04"
 ],
 "on-screen-ruler/": [
-"857b76f59339",
+"69d1dd165f28",
 "2026-12-04"
 ],
 "one-rep-max-calculator/": [
@@ -4128,7 +4144,7 @@
 "2026-12-04"
 ],
 "ounces-to-tola/": [
-"8a6cc9a83a00",
+"be8feb87993d",
 "2026-12-04"
 ],
 "oven-temperature-converter/": [
@@ -4175,6 +4191,10 @@
 "cc71ab9118e3",
 "2026-12-04"
 ],
+"party-food-quantity-calculator/": [
+"ce3a1f10d3ee",
+"2026-12-04"
+],
 "pascal-to-atm/": [
 "073b679fbe11",
 "2026-12-04"
@@ -4192,7 +4212,7 @@
 "2026-12-04"
 ],
 "passport-photo-maker/": [
-"12fdf523b2c3",
+"13c4b0c60dfa",
 "2026-12-04"
 ],
 "password-generator/": [
@@ -4208,7 +4228,7 @@
 "2026-12-04"
 ],
 "payment-voucher-maker/": [
-"549ca9f14eb3",
+"0a2959fe8e92",
 "2026-12-04"
 ],
 "pdf-annotator/": [
@@ -4396,7 +4416,7 @@
 "2026-12-04"
 ],
 "pixelate-image/": [
-"ddd51bedbca2",
+"7093baf0b76c",
 "2026-12-04"
 ],
 "pizza-calculator/": [
@@ -4404,7 +4424,7 @@
 "2026-12-04"
 ],
 "pk/": [
-"7b5ee491b038",
+"313685644108",
 "2026-12-04"
 ],
 "pkr-to-aed/": [
@@ -4504,7 +4524,7 @@
 "2026-12-04"
 ],
 "poster-designer/": [
-"68db5777c654",
+"3dfd00994928",
 "2026-12-04"
 ],
 "potential-energy-calculator/": [
@@ -4524,7 +4544,7 @@
 "2026-12-04"
 ],
 "prayer-times/": [
-"a3c7237417be",
+"87cc801f2e11",
 "2026-12-04"
 ],
 "pregnancy-due-date-calculator/": [
@@ -4556,7 +4576,7 @@
 "2026-12-04"
 ],
 "price-tag-label-maker/": [
-"8b0c46db4d3f",
+"de22c5db72d7",
 "2026-12-04"
 ],
 "prime-factorization-calculator/": [
@@ -4568,7 +4588,7 @@
 "2026-12-04"
 ],
 "privacy-policy-generator/": [
-"3809c9a7c4f4",
+"27f141e079dd",
 "2026-12-04"
 ],
 "privacy/": [
@@ -4592,7 +4612,7 @@
 "2026-12-04"
 ],
 "profit-and-loss-statement/": [
-"1668be5f53dd",
+"44ad68026791",
 "2026-12-04"
 ],
 "profit-margin-calculator/": [
@@ -4664,7 +4684,7 @@
 "2026-12-04"
 ],
 "purchase-order-generator/": [
-"8e6f3b667674",
+"940df76394ce",
 "2026-12-04"
 ],
 "px-to-rem-converter/": [
@@ -4680,7 +4700,7 @@
 "2026-12-04"
 ],
 "python-online-runner/": [
-"b92dfffbee21",
+"01337b874d35",
 "2026-12-04"
 ],
 "qar-to-pkr/": [
@@ -4692,7 +4712,7 @@
 "2026-12-04"
 ],
 "qr-code-generator/": [
-"80d495f9bc76",
+"aee230ecee6e",
 "2026-12-04"
 ],
 "qr-code-scanner/": [
@@ -4740,11 +4760,11 @@
 "2026-12-04"
 ],
 "quiz-maker/": [
-"2eaad27cf41f",
+"d812a7705016",
 "2026-12-04"
 ],
 "quotation-generator/": [
-"c439d4bf65eb",
+"9e4e7df9e633",
 "2026-12-04"
 ],
 "quote-post-maker/": [
@@ -4788,7 +4808,7 @@
 "2026-12-04"
 ],
 "random-country-generator/": [
-"24a39a3a6066",
+"a43307d82b70",
 "2026-12-04"
 ],
 "random-date-generator/": [
@@ -4812,7 +4832,7 @@
 "2026-12-04"
 ],
 "random-name-picker/": [
-"ef6566ef5656",
+"be9af647b6e0",
 "2026-12-04"
 ],
 "random-number-generator/": [
@@ -4832,7 +4852,7 @@
 "2026-12-04"
 ],
 "random-team-generator/": [
-"ab450e8e6a50",
+"1d0d966e6647",
 "2026-12-04"
 ],
 "random-word-generator/": [
@@ -4864,11 +4884,11 @@
 "2026-12-04"
 ],
 "receipt-maker/": [
-"e0864c33afe6",
+"a50cf29658ce",
 "2026-12-04"
 ],
 "recommendation-letter-generator/": [
-"dd8fefe4daf0",
+"2863bca763c9",
 "2026-12-04"
 ],
 "rectangle-calculator/": [
@@ -4880,7 +4900,7 @@
 "2026-12-04"
 ],
 "redact-pdf/": [
-"fd4bba4ebcfa",
+"3bf1974b7f98",
 "2026-12-04"
 ],
 "redirect-checker/": [
@@ -4888,15 +4908,15 @@
 "2026-12-04"
 ],
 "reel-cover-maker/": [
-"788a7497c994",
+"624b2563842d",
 "2026-12-04"
 ],
 "refund-policy-generator/": [
-"6405559516bb",
+"37ab70e6a9fe",
 "2026-12-04"
 ],
 "regex-library/": [
-"c2613c266750",
+"68e0df7ce478",
 "2026-12-04"
 ],
 "regex-tester/": [
@@ -4908,7 +4928,7 @@
 "2026-12-04"
 ],
 "relieving-letter-generator/": [
-"b3ad927912b8",
+"a6becd16ceff",
 "2026-12-04"
 ],
 "remove-accents/": [
@@ -4948,7 +4968,7 @@
 "2026-12-04"
 ],
 "rent-vs-buy-calculator/": [
-"2f5a84458e73",
+"7422c2c61494",
 "2026-12-04"
 ],
 "rental-yield-calculator/": [
@@ -4960,11 +4980,11 @@
 "2026-12-04"
 ],
 "report-card-maker/": [
-"e8bf47b7ddbc",
+"8293f456c02f",
 "2026-12-04"
 ],
 "resignation-letter-generator/": [
-"d79762b18846",
+"d2df5d9a6892",
 "2026-12-04"
 ],
 "resistor-color-code/": [
@@ -4980,7 +5000,7 @@
 "2026-12-04"
 ],
 "resume-builder/": [
-"1f33931b523b",
+"377b2d60acff",
 "2026-12-04"
 ],
 "resume-bullet-improver/": [
@@ -5028,7 +5048,7 @@
 "2026-12-04"
 ],
 "roas-cac-calculator/": [
-"532c45015166",
+"356c684e8068",
 "2026-12-04"
 ],
 "robots-txt-generator/": [
@@ -5104,7 +5124,7 @@
 "2026-12-04"
 ],
 "salary-certificate-generator/": [
-"3cbc63c83d2a",
+"eccb3ac27c2b",
 "2026-12-04"
 ],
 "salary-increment-calculator/": [
@@ -5112,11 +5132,11 @@
 "2026-12-04"
 ],
 "salary-negotiation-email-generator/": [
-"cb788b96f6a7",
+"37ec97308bd2",
 "2026-12-04"
 ],
 "salary-slip-generator/": [
-"e0d61882ee10",
+"74a802357793",
 "2026-12-04"
 ],
 "salary-to-hourly-calculator/": [
@@ -5124,7 +5144,7 @@
 "2026-12-04"
 ],
 "sales-tax-calculator/": [
-"99e7ce05aed7",
+"87965a8b7273",
 "2026-12-04"
 ],
 "sample-size-calculator/": [
@@ -5156,11 +5176,11 @@
 "2026-12-04"
 ],
 "schema-markup-generator/": [
-"a94c2bd509b7",
+"e0a8dbd7f454",
 "2026-12-04"
 ],
 "school-timetable-generator/": [
-"fac8b6430eeb",
+"fcd2e61b0ffa",
 "2026-12-04"
 ],
 "scientific-calculator/": [
@@ -5216,7 +5236,7 @@
 "2026-12-04"
 ],
 "secret-santa-generator/": [
-"964de1697bb7",
+"27000eeb1ab8",
 "2026-12-04"
 ],
 "sector-area-calculator/": [
@@ -5240,7 +5260,7 @@
 "2026-12-04"
 ],
 "serp-snippet-preview/": [
-"aa6dbc2ad116",
+"0c834b2b3e6e",
 "2026-12-04"
 ],
 "sgt-to-est/": [
@@ -5256,7 +5276,7 @@
 "2026-12-04"
 ],
 "shuffle-lines/": [
-"c66ea4608dc3",
+"e8dc35dd6894",
 "2026-12-04"
 ],
 "sign-pdf/": [
@@ -5340,7 +5360,7 @@
 "2026-12-04"
 ],
 "solar-system-size-calculator/": [
-"f60abf158bab",
+"22c01c82ee36",
 "2026-12-04"
 ],
 "sort-lines/": [
@@ -5384,7 +5404,7 @@
 "2026-12-04"
 ],
 "spin-the-wheel/": [
-"7541cd6cad63",
+"6ca915af35b2",
 "2026-12-04"
 ],
 "split-bill-calculator/": [
@@ -5396,7 +5416,7 @@
 "2026-12-04"
 ],
 "sponsorship-rate-calculator/": [
-"0fee2bc7869b",
+"fdeacc09e8ed",
 "2026-12-04"
 ],
 "sq-cm-to-sq-inches/": [
@@ -5536,7 +5556,7 @@
 "2026-12-04"
 ],
 "sql-playground/": [
-"40236c9fac6c",
+"15cb06622d35",
 "2026-12-04"
 ],
 "square-root-calculator/": [
@@ -5556,7 +5576,7 @@
 "2026-12-04"
 ],
 "startup-cost-calculator/": [
-"3231416d894f",
+"1bd311994d01",
 "2026-12-04"
 ],
 "steel-bar-weight-calculator/": [
@@ -5632,7 +5652,7 @@
 "2026-12-04"
 ],
 "sunrise-sunset-calculator/": [
-"0f0733ba5b8e",
+"0e8f184dfce1",
 "2026-12-04"
 ],
 "superhero-name-generator/": [
@@ -5692,7 +5712,7 @@
 "2026-12-04"
 ],
 "take-home-salary-calculator/": [
-"fdbb5bde43f3",
+"0eb67177f103",
 "2026-12-04"
 ],
 "tally-counter/": [
@@ -5752,7 +5772,7 @@
 "2026-12-04"
 ],
 "terms-and-conditions-generator/": [
-"1b5dda358246",
+"51a2a8fc6d41",
 "2026-12-04"
 ],
 "terms/": [
@@ -5784,7 +5804,7 @@
 "2026-12-04"
 ],
 "text-summarizer/": [
-"41028e5b44f7",
+"c33949d97a1e",
 "2026-12-04"
 ],
 "text-to-ascii/": [
@@ -5800,7 +5820,7 @@
 "2026-12-04"
 ],
 "text-to-hashtags/": [
-"c330affb3b69",
+"680bae2c76a8",
 "2026-12-04"
 ],
 "text-to-hex/": [
@@ -5828,7 +5848,7 @@
 "2026-12-04"
 ],
 "text/": [
-"5ca25c062c86",
+"f5bfe5741c40",
 "2026-12-04"
 ],
 "things-to-do-when-bored-generator/": [
@@ -5852,7 +5872,7 @@
 "2026-12-04"
 ],
 "tiktok-money-calculator/": [
-"a0655cf34932",
+"3bc87f9abac4",
 "2026-12-04"
 ],
 "tile-calculator/": [
@@ -5880,7 +5900,7 @@
 "2026-12-04"
 ],
 "time-zone-converter/": [
-"eed2937b2621",
+"a758eba8ae27",
 "2026-12-04"
 ],
 "tip-calculator/": [
@@ -5892,19 +5912,19 @@
 "2026-12-04"
 ],
 "tola-to-grams/": [
-"e125ffe17a63",
+"c74d5dec9e75",
 "2026-12-04"
 ],
 "tola-to-kg/": [
-"30a7ee1d0520",
+"3e8073733d37",
 "2026-12-04"
 ],
 "tola-to-lbs/": [
-"3e9e58fa1e85",
+"c440ad3161f8",
 "2026-12-04"
 ],
 "tola-to-ounces/": [
-"f4bd06375bb9",
+"fbbe2ecb4b4c",
 "2026-12-04"
 ],
 "tone-generator/": [
@@ -5964,7 +5984,7 @@
 "2026-12-04"
 ],
 "tuition-fee-register/": [
-"fb89729a4118",
+"5d93e92cf1a9",
 "2026-12-04"
 ],
 "turns-to-degrees/": [
@@ -5988,7 +6008,7 @@
 "2026-12-04"
 ],
 "typing-tutor/": [
-"aa382166e0ad",
+"5c9d869da19e",
 "2026-12-04"
 ],
 "uk-gallons-to-gallons/": [
@@ -6024,7 +6044,7 @@
 "2026-12-04"
 ],
 "units/": [
-"e947a38890a8",
+"e611897b5f9a",
 "2026-12-04"
 ],
 "unix-timestamp-converter/": [
@@ -6040,7 +6060,7 @@
 "2026-12-04"
 ],
 "urdu-keyboard-layout-fixer/": [
-"4ee4e519e9c9",
+"fca733873a95",
 "2026-12-04"
 ],
 "urdu-keyboard/": [
@@ -6056,7 +6076,7 @@
 "2026-12-04"
 ],
 "url-encode-decode/": [
-"ce33145b6c44",
+"aa35408f6a5f",
 "2026-12-04"
 ],
 "url-parser/": [
@@ -6308,7 +6328,7 @@
 "2026-12-04"
 ],
 "warning-letter-generator/": [
-"4b58b3c61b97",
+"9956e1bd2edf",
 "2026-12-04"
 ],
 "water-intake-calculator/": [
@@ -6368,7 +6388,7 @@
 "2026-12-04"
 ],
 "weather-forecast/": [
-"63c561345e93",
+"eb15ce2eb2ee",
 "2026-12-04"
 ],
 "webcam-test/": [
@@ -6395,8 +6415,12 @@
 "7933794fc740",
 "2026-12-04"
 ],
+"wedding-gift-money-tracker/": [
+"10198616c9af",
+"2026-12-04"
+],
 "wedding-invitation-maker/": [
-"fda2d5b1b949",
+"e67a6160444d",
 "2026-12-04"
 ],
 "week-number-calculator/": [
@@ -6444,7 +6468,7 @@
 "2026-12-04"
 ],
 "whatsapp-link-generator/": [
-"b3c8fdab7592",
+"0e5082aea7cf",
 "2026-12-04"
 ],
 "whatsapp-status-splitter/": [
@@ -6516,11 +6540,11 @@
 "2026-12-04"
 ],
 "world-clock/": [
-"8373f3150efb",
+"00d942c7fc35",
 "2026-12-04"
 ],
 "would-you-rather-generator/": [
-"914024d7871b",
+"58c69fe0cf6d",
 "2026-12-04"
 ],
 "writing-prompt-generator/": [
@@ -6528,7 +6552,7 @@
 "2026-12-04"
 ],
 "xml-formatter/": [
-"bdfbc6920e2d",
+"ecd927557b52",
 "2026-12-04"
 ],
 "xml-sitemap-checker/": [
@@ -6536,7 +6560,7 @@
 "2026-12-04"
 ],
 "xml-to-json-converter/": [
-"9e2fe319abb2",
+"b5694c40cb1e",
 "2026-12-04"
 ],
 "yaml-to-json/": [
@@ -6612,7 +6636,7 @@
 "2026-12-04"
 ],
 "youtube-channel-name-generator/": [
-"15030cf48a54",
+"8837a0380765",
 "2026-12-04"
 ],
 "youtube-description-generator/": [
@@ -6636,7 +6660,7 @@
 "2026-12-04"
 ],
 "youtube-money-calculator/": [
-"49eee20f21b1",
+"2cdcbfa703a3",
 "2026-12-04"
 ],
 "youtube-playlist-length-calculator/": [
@@ -6644,7 +6668,7 @@
 "2026-12-04"
 ],
 "youtube-shorts-money-calculator/": [
-"ea3163bf8484",
+"ad8357e7d35c",
 "2026-12-04"
 ],
 "youtube-shorts-safe-zone-checker/": [
@@ -6672,7 +6696,7 @@
 "2026-12-04"
 ],
 "youtube-thumbnail-preview/": [
-"e6efe860a528",
+"85691359316c",
 "2026-12-04"
 ],
 "youtube-timestamp-link/": [

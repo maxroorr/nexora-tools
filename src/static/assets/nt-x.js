@@ -23,7 +23,6 @@ const hd = $('.hd .hd-top') || $('.hd .wrap');
 if (hd && !EMBED) {
   const box = document.createElement('div'); box.className = 'x-ctl';
   box.innerHTML = `<button class="x-btn x-install" hidden title="Install NEXORA Tools As An App" aria-label="Install as app"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>Install App</span></button>
-<button class="x-btn x-lang" title="اردو / English" aria-label="Switch language">اردو</button>
 <button class="x-btn x-theme" aria-label="Dark mode"><svg class="moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>`;
   const bgr = hd.querySelector('.burger'); bgr ? hd.insertBefore(box, bgr) : hd.append(box);
   $('.x-theme').onclick = () => { theme = theme === 'dark' ? 'light' : 'dark'; store.set('theme', theme); applyTheme(theme); };
@@ -137,47 +136,6 @@ if (tr && API) {
   }).catch(() => {});
 }
 
-/* ---------- Urdu interface ---------- */
-const UR = {
-  'Math Calculators': 'میتھ کیلکولیٹرز', 'Finance Calculators': 'فنانس کیلکولیٹرز', 'Health & Fitness': 'صحت اور فٹنس', 'Date & Time': 'تاریخ اور وقت', 'Unit Converters': 'یونٹ کنورٹرز', 'Text Tools': 'ٹیکسٹ ٹولز', 'Developer Tools': 'ڈیولپر ٹولز', 'Image Tools': 'تصویر ٹولز', 'PDF Tools': 'پی ڈی ایف ٹولز', 'Generators': 'جنریٹرز', 'Live & Network Tools': 'لائیو اور نیٹ ورک ٹولز', 'Audio & Video Tools': 'آڈیو اور ویڈیو ٹولز', 'YouTube Creator Tools': 'یوٹیوب کریئیٹر ٹولز', 'Pro Studio': 'پرو اسٹوڈیو', 'Business Tools': 'بزنس ٹولز', 'Social Media Tools': 'سوشل میڈیا ٹولز', 'Education & Science': 'تعلیم اور سائنس', 'Pakistan & Islamic Tools': 'پاکستان اور اسلامی ٹولز', 'Everyday Utilities': 'روزمرہ ٹولز',
-  'Math': 'میتھ', 'Finance': 'فنانس', 'Health': 'صحت', 'Converters': 'کنورٹرز', 'Text': 'ٹیکسٹ', 'Developer': 'ڈیولپر', 'Image': 'تصویر', 'PDF': 'پی ڈی ایف', 'Live & Network': 'لائیو اور نیٹ ورک', 'Audio & Video': 'آڈیو اور ویڈیو', 'YouTube': 'یوٹیوب', 'Business': 'بزنس', 'Social Media': 'سوشل میڈیا', 'Education': 'تعلیم', 'Pakistan & Islamic': 'پاکستان اور اسلامی', 'Everyday': 'روزمرہ',
-  'AI & Pro': 'اے آئی اور پرو', 'SEO & Marketing Tools': 'ایس ای او اور مارکیٹنگ ٹولز', 'SEO': 'ایس ای او', 'Career & Employment Tools': 'کیریئر اور ملازمت کے ٹولز', 'Career': 'کیریئر', 'Construction & Home Calculators': 'تعمیرات اور گھر کے کیلکولیٹرز', 'Construction': 'تعمیرات', 'PDF & Text': 'پی ڈی ایف اور ٹیکسٹ', 'Image & Video': 'تصویر اور ویڈیو', 'Creators': 'کریئیٹرز', 'Calculators': 'کیلکولیٹرز', 'Business & Dev': 'بزنس اور ڈیولپر', 'Learn & Everyday': 'تعلیم اور روزمرہ', 'AI Studio': 'اے آئی اسٹوڈیو', 'Office Suite': 'آفس سویٹ', 'Office': 'آفس', 'Games & Brain Training': 'گیمز اور دماغی تربیت', 'Games': 'گیمز', 'See All': 'سب دیکھیں', 'Newly Added': 'نئے شامل کردہ', 'Newly Added Tools': 'نئے شامل کردہ ٹولز', 'See All New Tools': 'تمام نئے ٹولز دیکھیں', 'New': 'نیا', 'Just Launched': 'ابھی لانچ ہوا', 'Open Tool': 'ٹول کھولیں', 'Most Popular': 'سب سے مقبول', 'A To Z': 'الف سے ی',
-  'Your Tools': 'آپ کے ٹولز', 'Pick A Toolbox': 'ٹول باکس منتخب کریں', 'Most Popular Right Now': 'اس وقت سب سے مقبول', 'Trending This Week': 'اس ہفتے ٹرینڈنگ', 'Why People Love NEXORA Tools': 'لوگ نیکسورا ٹولز کیوں پسند کرتے ہیں', 'Get New Tools First': 'نئے ٹولز سب سے پہلے حاصل کریں', 'Every Tool, A To Z': 'تمام ٹولز، الف سے ی تک', 'Request A Tool': 'ٹول کی درخواست کریں', 'Need A Tool We Do Not Have?': 'کوئی ٹول چاہیے جو یہاں نہیں ہے؟',
-  'About This Tool': 'اس ٹول کے بارے میں', 'Frequently Asked Questions': 'عام سوالات', 'Related Tools': 'متعلقہ ٹولز', 'Formula': 'فارمولا', 'Home': 'ہوم', 'Favourites': 'پسندیدہ', 'Recently Used': 'حال ہی میں استعمال شدہ',
-  'Subscribe Free': 'مفت سبسکرائب کریں', 'Copy': 'کاپی', 'Convert': 'تبدیل کریں', 'Download': 'ڈاؤن لوڈ', 'Reset': 'ری سیٹ', 'Clear': 'صاف کریں', 'Print': 'پرنٹ', 'Upload': 'اپ لوڈ', 'Remove': 'ہٹائیں', 'Start': 'شروع', 'Stop': 'روکیں', 'Generate': 'بنائیں', 'Calculate': 'حساب لگائیں', 'Copy Result': 'نتیجہ کاپی کریں', 'Download PDF': 'پی ڈی ایف ڈاؤن لوڈ', 'Download PNG': 'پی این جی ڈاؤن لوڈ', 'Download Image': 'تصویر ڈاؤن لوڈ', 'Choose A File': 'فائل منتخب کریں', 'Choose Files': 'فائلیں منتخب کریں', 'Choose Another': 'دوسری منتخب کریں', 'Undo': 'واپس', 'Pause': 'وقفہ', 'Play': 'چلائیں', 'Send Request': 'درخواست بھیجیں', 'Send': 'بھیجیں',
-  'Share': 'شیئر', 'Print / PDF': 'پرنٹ / پی ڈی ایف', 'Embed': 'ایمبیڈ', 'Was this tool helpful?': 'کیا یہ ٹول مددگار تھا؟', '👍 Yes': '👍 جی ہاں', '👎 No': '👎 نہیں', 'Install App': 'ایپ انسٹال کریں',
-  'About': 'ہمارے بارے میں', 'Contact': 'رابطہ', 'Privacy Policy': 'پرائیویسی پالیسی', 'Terms Of Use': 'استعمال کی شرائط', 'Sitemap': 'سائٹ میپ', 'Filter Tools': 'ٹولز فلٹر کریں', 'All': 'سب',
-  'or drag and drop here. Files stay on your device — nothing is uploaded.': 'یا یہاں ڈریگ کریں۔ فائلیں آپ کے ڈیوائس پر رہتی ہیں — کچھ بھی اپ لوڈ نہیں ہوتا۔',
-  'Your favourites and recently used tools, saved on this device.': 'آپ کے پسندیدہ اور حال ہی میں استعمال شدہ ٹولز، اسی ڈیوائس پر محفوظ۔',
-  'The tools people opened most in the last 7 days.': 'پچھلے 7 دنوں میں سب سے زیادہ کھولے گئے ٹولز۔',
-};
-const PAT = [[/^How To Use The (.+)$/, 'استعمال کا طریقہ: $1'], [/^All (.+) Tools$/, 'تمام $1 ٹولز'], [/^(\d+) Tools$/, '$1 ٹولز'], [/^(\d+) tools$/, '$1 ٹولز'], [/^Open (.+)$/, '$1 کھولیں'], [/^Search ([\d,]+)\+ free tools$/, '$1+ مفت ٹولز تلاش کریں']];
-let lang = store.get('lang', 'en');
-const orig = new WeakMap(), origPh = new WeakMap();
-const tr2 = s => { const t = s.trim(); if (!t) return null; if (UR[t]) return s.replace(t, UR[t]); for (const [re, r] of PAT) if (re.test(t)) { const v = t.replace(re, r).replace(/\$1/g, ''); const m = t.match(re); return s.replace(t, v.replace(m[1], UR[m[1]] || m[1])); } return null; };
-const walk = (root) => {
-  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement && !n.parentElement.closest('script,style,textarea,.x-modal pre,code,.paper,#doc,#ed,[contenteditable]') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
-  const L = []; while (w.nextNode()) L.push(w.currentNode);
-  L.forEach(n => { const v = tr2(n.nodeValue); if (v) { if (!orig.has(n)) orig.set(n, n.nodeValue); n.nodeValue = v; n.parentElement.classList.add('ur'); } });
-  root.querySelectorAll && root.querySelectorAll('input[placeholder]').forEach(i => { const v = tr2(i.placeholder); if (v) { origPh.set(i, i.placeholder); i.placeholder = v; } });
-};
-let obs = null;
-const setLang = l => {
-  lang = l; store.set('lang', l); H.lang = l === 'ur' ? 'ur' : 'en'; H.classList.toggle('lang-ur', l === 'ur');
-  $$('.x-lang').forEach(b => b.textContent = l === 'ur' ? 'English' : 'اردو');
-  if (l === 'ur') {
-    if (!document.getElementById('x-ur-font')) { const k = document.createElement('link'); k.id = 'x-ur-font'; k.rel = 'stylesheet'; k.href = 'https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500;700&display=swap'; document.head.append(k); }
-    walk(document.body);
-    obs = obs || new MutationObserver(ms => { if (lang !== 'ur') return; ms.forEach(m => m.addedNodes.forEach(n => { if (n.nodeType === 1 && !n.closest('.paper,#doc,#ed,[contenteditable]')) walk(n); })); });
-    obs.observe(document.body, { childList: true, subtree: true });
-  } else {
-    obs && obs.disconnect();
-    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); while (w.nextNode()) { const n = w.currentNode; if (orig.has(n)) { n.nodeValue = orig.get(n); n.parentElement && n.parentElement.classList.remove('ur'); } }
-    $$('input[placeholder]').forEach(i => { if (origPh.has(i)) i.placeholder = origPh.get(i); });
-  }
-};
-document.addEventListener('click', e => { if (e.target.closest('.x-lang')) setLang(lang === 'ur' ? 'en' : 'ur'); });
-if (lang === 'ur') setLang('ur');
 })();
 
 /* relative "added" labels: stay correct between deploys */

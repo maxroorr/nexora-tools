@@ -28,7 +28,7 @@ K('gst-calculator', 'GST Calculator', FI, 'Add GST to a price or remove GST from
   [I('a', 'Amount', 1000), I('r', 'GST Rate', 18, unit='%'), S('m', 'Calculation', [['add', 'Add GST (Amount Is Before Tax)'], ['rem', 'Remove GST (Amount Includes Tax)']])],
   F + "v=>{if(bad(v.a,v.r))return[];const net=v.m==='add'?v.a:v.a/(1+v.r/100),tax=net*v.r/100;return[['Net Amount (Before GST)',$m(net)],['GST ('+v.r+'%)',$m(tax)],['Gross Amount (With GST)',$m(net+tax)],['Half Each (CGST / SGST)',$m(tax/2)]]}",
   'GST = net × rate; net = gross ÷ (1 + rate)', 'gst calculator add gst remove gst inclusive exclusive gst 18% calculator',
-  'Use 17% or 18% for Pakistan sales tax, 5/12/18/28% for India, 10% for Australia or 15% for New Zealand.'),
+  'Use 20% for UK VAT, 5/12/18/28% for India, 18% for Pakistan, 10% for Australia or 15% for New Zealand.'),
 K('savings-calculator', 'Savings Calculator', FI, 'See how your savings grow with a starting balance, regular monthly deposits and compound interest.',
   [I('p', 'Starting Balance', 50000), I('m', 'Monthly Deposit', 10000), I('r', 'Annual Interest Rate', 10, unit='%'), I('y', 'Years', 10)],
   F + "v=>{if(bad(v.p,v.m,v.r,v.y))return[];const i=v.r/1200,n=v.y*12;const fv=i?v.p*Math.pow(1+i,n)+v.m*(Math.pow(1+i,n)-1)/i:v.p+v.m*n;const dep=v.p+v.m*n;return[['Final Balance',$m(fv)],['Total Deposited',$m(dep)],['Interest Earned',$m(fv-dep)],['Interest Share',f((fv-dep)/fv*100,1)+'%']]}",
