@@ -145,3 +145,11 @@ for key, a, b, slug, name, pop in PAIRS:
       'faq': ([(f'How many {lb_.lower()} are in one {la.lower().rstrip("s")}?', f'One {la.lower().rstrip("s")} equals {nice(one)} {lb_.lower()}.'), (f'How do I convert {la.lower()} to {lb_.lower()}?', f'Use the formula {formula}. Or just type the value above and the tool does it for you.')] if linear else [(f'How do I convert {la} to {lb_}?', f'Use the formula {formula}.')]) +
              ([('How big is a marla?', 'This converter uses the standard marla of 272.25 square feet (30.25 square yards). Some areas use 225 square feet — check what your local land record uses.')] if 'marla' in (a, b) or 'kanal' in (a, b) else []) +
              ([('How much is one tola?', 'One tola is 11.6638 grams, the standard used for gold in Pakistan and India.')] if 'tola' in (a, b) else [])})
+
+_DESC = {
+ 'gallons-to-oz': 'Gallons to oz converter: turn US gallons into fluid ounces for recipes, water intake and bottle sizes. 1 gallon = 128 fl oz.',
+ 'kilometers-to-miles': 'Change kilometers into miles for road trips, running and maps, with a ready km to miles chart. 1 kilometer = 0.621371 miles.',
+ 'microns-to-mm': 'Microns to mm converter for filters, coatings and machining tolerances. 1 micron (µm) = 0.001 millimeters.',
+}
+for _t in TOOLS:
+    if _t['slug'] in _DESC: _t['desc'] = _DESC[_t['slug']]

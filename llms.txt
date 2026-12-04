@@ -409,7 +409,7 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Loan Comparison Calculator](https://tools.nexorallc.co/loan-comparison-calculator/): Compare up to three loans side by side: monthly payment, total interest and total cost.
 - [Take-Home Salary Breakdown](https://tools.nexorallc.co/take-home-salary-calculator/): See your in-hand salary after tax, provident fund and other deductions (Pakistan slabs built in).
 - [Installment (Qist) Calculator](https://tools.nexorallc.co/installment-calculator/): Work out monthly instalments for phones, bikes, cars and appliances on easy installments.
-- [50/30/20 Budget Planner](https://tools.nexorallc.co/budget-planner-50-30-20/): Split your income into needs, wants and savings with the 50/30/20 rule.
+- [50/30/20 Budget Planner](https://tools.nexorallc.co/budget-planner-50-30-20/): Plan a monthly budget with adjustable needs, wants and savings percentages — start from 50/30/20 and tune it to your rent.
 - [Mortgage Calculator](https://tools.nexorallc.co/mortgage-calculator/): Estimate monthly home loan payments with down payment, tax and insurance.
 - [Profit Margin Calculator](https://tools.nexorallc.co/profit-margin-calculator/): Find profit, margin and markup from cost and selling price.
 - [Zakat Calculator](https://tools.nexorallc.co/zakat-calculator/): Work out your zakat on cash, gold, silver and business goods.
@@ -684,7 +684,7 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Marla To Sq M Converter](https://tools.nexorallc.co/marla-to-sq-m/): Convert marla (272.25 sq ft) to square meters instantly. 1 Marla (272.25 sq ft) = 25.292853 square meters.
 - [Sq Yards To Sq Ft Converter](https://tools.nexorallc.co/sq-yards-to-sq-ft/): Convert square yards to square feet instantly. 1 Square Yard = 9 square feet.
 - [GB To TB Converter](https://tools.nexorallc.co/gb-to-tb/): Convert gigabytes (1000) to terabytes (1000) instantly. 1 Gigabytes (1000) = 0.001 terabytes (1000).
-- [Kilometers To Miles Converter](https://tools.nexorallc.co/kilometers-to-miles/): Convert kilometers to miles instantly. 1 Kilometer = 0.621371 miles.
+- [Kilometers To Miles Converter](https://tools.nexorallc.co/kilometers-to-miles/): Change kilometers into miles for road trips, running and maps, with a ready km to miles chart. 1 kilometer = 0.621371 miles.
 - [Meters To Km Converter](https://tools.nexorallc.co/meters-to-km/): Convert meters to kilometers instantly. 1 Meter = 0.001 kilometers.
 - [Lbs To Grams Converter](https://tools.nexorallc.co/lbs-to-grams/): Convert pounds to grams instantly. 1 Pound = 453.59237 grams.
 - [Grams To Lbs Converter](https://tools.nexorallc.co/grams-to-lbs/): Convert grams to pounds instantly. 1 Gram = 0.002205 pounds.
@@ -746,9 +746,9 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Hours To Seconds Converter](https://tools.nexorallc.co/hours-to-seconds/): Convert hours to seconds instantly. 1 Hour = 3,600 seconds.
 - [Milliseconds To Seconds Converter](https://tools.nexorallc.co/milliseconds-to-seconds/): Convert milliseconds to seconds instantly. 1 Millisecond = 0.001 seconds.
 - [Kwh To Joules Converter](https://tools.nexorallc.co/kwh-to-joules/): Convert kilowatt hours to joules instantly. 1 Kilowatt Hour = 3,600,000 joules.
-- [Microns To Mm Converter](https://tools.nexorallc.co/microns-to-mm/): Convert micrometers to millimeters instantly. 1 Micrometer = 0.001 millimeters.
+- [Microns To Mm Converter](https://tools.nexorallc.co/microns-to-mm/): Microns to mm converter for filters, coatings and machining tolerances. 1 micron (µm) = 0.001 millimeters.
 - [Grams To Carats Converter](https://tools.nexorallc.co/grams-to-carats/): Convert grams to carats instantly. 1 Gram = 5 carats.
-- [Gallons To Oz Converter](https://tools.nexorallc.co/gallons-to-oz/): Convert gallons (us) to fluid ounces (us) instantly. 1 Gallons (US) = 128 fluid ounces (us).
+- [Gallons To Oz Converter](https://tools.nexorallc.co/gallons-to-oz/): Gallons to oz converter: turn US gallons into fluid ounces for recipes, water intake and bottle sizes. 1 gallon = 128 fl oz.
 - [M/s To Mph Converter](https://tools.nexorallc.co/ms-to-mph/): Convert meters per second to miles per hour instantly. 1 Meters Per Second = 2.236936 miles per hour.
 - [Km/h To Knots Converter](https://tools.nexorallc.co/kmh-to-knots/): Convert kilometers per hour to knots instantly. 1 Kilometers Per Hour = 0.539957 knots.
 - [Hectares To Sq M Converter](https://tools.nexorallc.co/hectares-to-sq-m/): Convert hectares to square meters instantly. 1 Hectare = 10,000 square meters.
