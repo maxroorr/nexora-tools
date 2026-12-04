@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 1024+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 1528+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -136,6 +136,27 @@ Count, clean, convert and format any text in one click.
 - [Morse Code Translator](https://tools.nexorallc.co/morse-code-translator/): Translate text to Morse code and Morse code to text.
 - [Email Extractor](https://tools.nexorallc.co/extract-emails/): Extract all email addresses from any text.
 - [Hashtag Generator](https://tools.nexorallc.co/text-to-hashtags/): Turn keywords or a caption into hashtags.
+- [Caesar Cipher Encoder And Decoder](https://tools.nexorallc.co/caesar-cipher/): Encrypt or decrypt text with a Caesar shift cipher using any shift from 1 to 25.
+- [Vigenère Cipher Encoder And Decoder](https://tools.nexorallc.co/vigenere-cipher/): Encrypt or decrypt a message with the Vigenère cipher and a keyword.
+- [Atbash Cipher Translator](https://tools.nexorallc.co/atbash-cipher/): Encode or decode text with the Atbash cipher, which swaps A with Z, B with Y and so on.
+- [A1Z26 Cipher Translator](https://tools.nexorallc.co/a1z26-cipher/): Convert letters to numbers (A=1, B=2 … Z=26) and numbers back to letters.
+- [ROT47 Encoder And Decoder](https://tools.nexorallc.co/rot47-cipher/): Encode or decode text with ROT47, which rotates letters, digits and symbols.
+- [Rail Fence Cipher Encoder And Decoder](https://tools.nexorallc.co/rail-fence-cipher/): Encrypt or decrypt text with the zig-zag rail fence transposition cipher.
+- [Bacon Cipher Translator](https://tools.nexorallc.co/bacon-cipher/): Encode text into Bacon’s cipher (groups of A and B) or decode it back.
+- [Tap Code Translator](https://tools.nexorallc.co/tap-code-translator/): Translate text into tap code (the knock code) and back.
+- [Pig Latin Translator](https://tools.nexorallc.co/pig-latin-translator/): Translate English text into Pig Latin instantly.
+- [Leetspeak Translator](https://tools.nexorallc.co/leetspeak-translator/): Convert normal text to 1337 speak (leet) and back.
+- [Braille Translator](https://tools.nexorallc.co/braille-translator/): Translate English text into Grade 1 Braille Unicode characters and back.
+- [Wide Text Generator](https://tools.nexorallc.co/wide-text-generator/): Turn text into ｗｉｄｅ full-width (vaporwave) letters you can copy and paste.
+- [Superscript And Subscript Generator](https://tools.nexorallc.co/superscript-generator/): Convert text and numbers into ˢᵘᵖᵉʳˢᶜʳⁱᵖᵗ or ₛᵤᵦₛ꜀ᵣᵢₚₜ characters to copy and paste.
+- [Remove Accents From Text](https://tools.nexorallc.co/remove-accents/): Strip accents and diacritics from letters — é becomes e, ñ becomes n, ü becomes u.
+- [Remove Duplicate Words](https://tools.nexorallc.co/remove-duplicate-words/): Delete repeated words from text and keep only the first time each word appears.
+- [Sort Numbers](https://tools.nexorallc.co/sort-numbers/): Sort a list of numbers from smallest to largest or largest to smallest.
+- [Extract Phone Numbers From Text](https://tools.nexorallc.co/extract-phone-numbers/): Pull every phone number out of a block of text into a clean list.
+- [Text Truncator](https://tools.nexorallc.co/text-truncator/): Cut text to an exact number of characters or words, with an optional ending such as “…”.
+- [Longest Word Finder](https://tools.nexorallc.co/longest-word-finder/): Find the longest and shortest words in any text, with the average word length.
+- [Sentence Counter](https://tools.nexorallc.co/sentence-counter/): Count the sentences in your text, with average sentence length and the longest sentence.
+- [Add Commas To Numbers](https://tools.nexorallc.co/add-commas-to-numbers/): Add thousands separators to every number in your text — 1234567 becomes 1,234,567.
 - [Bubble Text Generator](https://tools.nexorallc.co/bubble-text-generator/): Turn letters into ⓑⓤⓑⓑⓛⓔ circles.
 - [Add Line Numbers](https://tools.nexorallc.co/add-line-numbers/): Number every line of your text.
 - [Remove Emojis](https://tools.nexorallc.co/remove-emojis/): Strip all emojis and symbols from text.
@@ -215,6 +236,20 @@ Resize, compress, crop and convert images in your browser.
 - [Circle Crop Image](https://tools.nexorallc.co/circle-crop-image/): Crop a photo into a circle for profile pictures.
 - [Meme Generator](https://tools.nexorallc.co/meme-generator/): Add top and bottom captions to any image to make a meme.
 - [GIF Frame Extractor](https://tools.nexorallc.co/gif-frame-extractor/): Split an animated GIF into individual frames (PNG).
+- [BMP To JPG Converter](https://tools.nexorallc.co/bmp-to-jpg/): Convert BMP images to JPG in your browser — free, private and with no upload.
+- [BMP To PNG Converter](https://tools.nexorallc.co/bmp-to-png/): Convert BMP images to PNG in your browser — free, private and with no upload.
+- [BMP To WebP Converter](https://tools.nexorallc.co/bmp-to-webp/): Convert BMP images to WebP in your browser — free, private and with no upload.
+- [GIF To PNG Converter](https://tools.nexorallc.co/gif-to-png/): Convert GIF images to PNG in your browser — free, private and with no upload.
+- [GIF To JPG Converter](https://tools.nexorallc.co/gif-to-jpg/): Convert GIF images to JPG in your browser — free, private and with no upload.
+- [GIF To WebP Converter](https://tools.nexorallc.co/gif-to-webp/): Convert GIF images to WebP in your browser — free, private and with no upload.
+- [AVIF To JPG Converter](https://tools.nexorallc.co/avif-to-jpg/): Convert AVIF images to JPG in your browser — free, private and with no upload.
+- [AVIF To PNG Converter](https://tools.nexorallc.co/avif-to-png/): Convert AVIF images to PNG in your browser — free, private and with no upload.
+- [AVIF To WebP Converter](https://tools.nexorallc.co/avif-to-webp/): Convert AVIF images to WebP in your browser — free, private and with no upload.
+- [SVG To JPG Converter](https://tools.nexorallc.co/svg-to-jpg/): Convert SVG images to JPG in your browser — free, private and with no upload.
+- [SVG To WebP Converter](https://tools.nexorallc.co/svg-to-webp/): Convert SVG images to WebP in your browser — free, private and with no upload.
+- [JFIF To JPG Converter](https://tools.nexorallc.co/jfif-to-jpg/): Convert JFIF images to JPG in your browser — free, private and with no upload.
+- [JFIF To PNG Converter](https://tools.nexorallc.co/jfif-to-png/): Convert JFIF images to PNG in your browser — free, private and with no upload.
+- [ICO To PNG Converter](https://tools.nexorallc.co/ico-to-png/): Convert ICO images to PNG in your browser — free, private and with no upload.
 - [Image To Base64](https://tools.nexorallc.co/image-to-base64/): Convert an image to a Base64 data URI for HTML and CSS.
 - [Pixelate And Blur Image](https://tools.nexorallc.co/pixelate-image/): Pixelate or blur a photo — great for hiding faces and number plates.
 - [Add Border To Image](https://tools.nexorallc.co/add-border-to-image/): Add a coloured frame or padding around any image.
@@ -309,6 +344,7 @@ Instagram, TikTok, LinkedIn and X tools: captions, bios, grid splitters, engagem
 - [LinkedIn Headline Generator](https://tools.nexorallc.co/linkedin-headline-generator/): Write a LinkedIn headline that gets you found by recruiters and clients.
 - [X (Twitter) Thread Splitter](https://tools.nexorallc.co/twitter-thread-splitter/): Split long text into numbered posts that fit X’s character limit.
 - [Hashtag Counter & Analyzer](https://tools.nexorallc.co/hashtag-counter-analyzer/): Count, clean and check the hashtags in any caption.
+- [Extract Hashtags From Text](https://tools.nexorallc.co/extract-hashtags/): Pull all #hashtags or @mentions out of a caption or post into a list.
 
 ## Calculators
 Maths, money, health, dates, units and construction.
@@ -334,8 +370,6 @@ Percentages, fractions, averages, equations and everyday maths.
 - [Multiplication Table Generator](https://tools.nexorallc.co/multiplication-table-generator/): Print the times table of any number, up to any limit.
 - [Sum Calculator](https://tools.nexorallc.co/sum-calculator/): Add up a list of numbers instantly — paste a column from Excel.
 - [Percentage Difference Calculator](https://tools.nexorallc.co/percentage-difference-calculator/): Find the percentage difference between two numbers, plus the percentage change in each direction.
-- [Decimal To Fraction Calculator](https://tools.nexorallc.co/decimal-to-fraction-calculator/): Convert any decimal number into a simplified fraction and a mixed number.
-- [Fraction To Decimal Calculator](https://tools.nexorallc.co/fraction-to-decimal-calculator/): Convert a fraction or mixed number into a decimal and a percentage.
 - [Simplify Fractions Calculator](https://tools.nexorallc.co/simplify-fractions-calculator/): Reduce any fraction to its lowest terms and see the greatest common divisor used.
 - [Prime Factorization Calculator](https://tools.nexorallc.co/prime-factorization-calculator/): Break any whole number into its prime factors, shown in exponent form.
 - [Factors Calculator](https://tools.nexorallc.co/factors-calculator/): List all the factors (divisors) of a number, its factor pairs and their sum.
@@ -367,7 +401,6 @@ Percentages, fractions, averages, equations and everyday maths.
 - [Nth Root Calculator](https://tools.nexorallc.co/nth-root-calculator/): Calculate any root of a number — fourth root, fifth root or any nth root.
 - [Vector Calculator](https://tools.nexorallc.co/vector-calculator/): Add two 3D vectors and find their dot product, cross product, magnitudes and the angle between them.
 - [Complex Number Calculator](https://tools.nexorallc.co/complex-number-calculator/): Add, subtract, multiply and divide two complex numbers and get modulus and argument.
-- [Time To Decimal Calculator](https://tools.nexorallc.co/time-to-decimal-calculator/): Convert hours, minutes and seconds into decimal hours and minutes for timesheets and payroll.
 - [Quadratic Equation Solver](https://tools.nexorallc.co/quadratic-equation-solver/): Solve ax² + bx + c = 0 with real or complex roots.
 - [Binary, Decimal And Hex Converter](https://tools.nexorallc.co/binary-converter/): Convert numbers between binary, decimal, hexadecimal and octal.
 - [Cube Root Calculator](https://tools.nexorallc.co/cube-root-calculator/): Find the cube root or any nth root of a number.
@@ -409,7 +442,28 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Loan Comparison Calculator](https://tools.nexorallc.co/loan-comparison-calculator/): Compare up to three loans side by side: monthly payment, total interest and total cost.
 - [Take-Home Salary Breakdown](https://tools.nexorallc.co/take-home-salary-calculator/): See your in-hand salary after tax, provident fund and other deductions (Pakistan slabs built in).
 - [Installment (Qist) Calculator](https://tools.nexorallc.co/installment-calculator/): Work out monthly instalments for phones, bikes, cars and appliances on easy installments.
-- [50/30/20 Budget Planner](https://tools.nexorallc.co/budget-planner-50-30-20/): Plan a monthly budget with adjustable needs, wants and savings percentages — start from 50/30/20 and tune it to your rent.
+- [USD To PKR Converter](https://tools.nexorallc.co/usd-to-pkr/): Convert US Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [PKR To USD Converter](https://tools.nexorallc.co/pkr-to-usd/): Convert Pakistani Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [AED To PKR Converter](https://tools.nexorallc.co/aed-to-pkr/): Convert UAE Dirhams to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [SAR To PKR Converter](https://tools.nexorallc.co/sar-to-pkr/): Convert Saudi Riyals to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [GBP To PKR Converter](https://tools.nexorallc.co/gbp-to-pkr/): Convert British Pounds to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [EUR To PKR Converter](https://tools.nexorallc.co/eur-to-pkr/): Convert Euros to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [CAD To PKR Converter](https://tools.nexorallc.co/cad-to-pkr/): Convert Canadian Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [AUD To PKR Converter](https://tools.nexorallc.co/aud-to-pkr/): Convert Australian Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [QAR To PKR Converter](https://tools.nexorallc.co/qar-to-pkr/): Convert Qatari Riyals to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [KWD To PKR Converter](https://tools.nexorallc.co/kwd-to-pkr/): Convert Kuwaiti Dinars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [OMR To PKR Converter](https://tools.nexorallc.co/omr-to-pkr/): Convert Omani Rials to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [BHD To PKR Converter](https://tools.nexorallc.co/bhd-to-pkr/): Convert Bahraini Dinars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [MYR To PKR Converter](https://tools.nexorallc.co/myr-to-pkr/): Convert Malaysian Ringgits to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [CNY To PKR Converter](https://tools.nexorallc.co/cny-to-pkr/): Convert Chinese Yuans to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [TRY To PKR Converter](https://tools.nexorallc.co/try-to-pkr/): Convert Turkish Liras to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [INR To PKR Converter](https://tools.nexorallc.co/inr-to-pkr/): Convert Indian Rupees to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
+- [PKR To INR Converter](https://tools.nexorallc.co/pkr-to-inr/): Convert Pakistani Rupees to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [PKR To AED Converter](https://tools.nexorallc.co/pkr-to-aed/): Convert Pakistani Rupees to UAE Dirhams at today’s live exchange rate, with a ready conversion table.
+- [PKR To SAR Converter](https://tools.nexorallc.co/pkr-to-sar/): Convert Pakistani Rupees to Saudi Riyals at today’s live exchange rate, with a ready conversion table.
+- [PKR To GBP Converter](https://tools.nexorallc.co/pkr-to-gbp/): Convert Pakistani Rupees to British Pounds at today’s live exchange rate, with a ready conversion table.
+- [PKR To EUR Converter](https://tools.nexorallc.co/pkr-to-eur/): Convert Pakistani Rupees to Euros at today’s live exchange rate, with a ready conversion table.
+- [PKR To AFN Converter](https://tools.nexorallc.co/pkr-to-afn/): Convert Pakistani Rupees to Afghan Afghanis at today’s live exchange rate, with a ready conversion table.
 - [Mortgage Calculator](https://tools.nexorallc.co/mortgage-calculator/): Estimate monthly home loan payments with down payment, tax and insurance.
 - [Profit Margin Calculator](https://tools.nexorallc.co/profit-margin-calculator/): Find profit, margin and markup from cost and selling price.
 - [Zakat Calculator](https://tools.nexorallc.co/zakat-calculator/): Work out your zakat on cash, gold, silver and business goods.
@@ -448,7 +502,6 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Loan Prepayment Calculator](https://tools.nexorallc.co/loan-prepayment-calculator/): See how much interest and time you save by paying extra on your loan every month.
 - [Interest Rate Calculator](https://tools.nexorallc.co/interest-rate-calculator/): Find the real annual interest rate of a loan from the amount borrowed, monthly payment and number of months.
 - [Down Payment Calculator](https://tools.nexorallc.co/down-payment-calculator/): Work out the down payment and loan amount for a house or car, and how long it takes to save it.
-- [Debt-To-Income Ratio Calculator](https://tools.nexorallc.co/debt-to-income-ratio-calculator/): Calculate your DTI ratio — the share of monthly income that goes to debt payments — the way lenders do.
 - [Price Per Square Foot Calculator](https://tools.nexorallc.co/price-per-square-foot-calculator/): Compare properties by price per square foot, square metre, square yard and marla.
 - [Rental Yield Calculator](https://tools.nexorallc.co/rental-yield-calculator/): Calculate the gross and net rental yield of a property and how many years the rent takes to pay it back.
 - [Cap Rate Calculator](https://tools.nexorallc.co/cap-rate-calculator/): Calculate the capitalization rate and net operating income of an investment property.
@@ -465,6 +518,50 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Crypto Profit Calculator](https://tools.nexorallc.co/crypto-profit-calculator/): Calculate profit or loss on a crypto trade, including fees.
 - [Freelance Hourly Rate Calculator](https://tools.nexorallc.co/freelance-rate-calculator/): Work out the hourly rate you need to charge as a freelancer.
 - [Leverage & Liquidation Calculator](https://tools.nexorallc.co/leverage-liquidation-calculator/): Estimate your liquidation price and profit for leveraged long or short trades.
+- [USD To INR Converter](https://tools.nexorallc.co/usd-to-inr/): Convert US Dollars to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [USD To EUR Converter](https://tools.nexorallc.co/usd-to-eur/): Convert US Dollars to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To GBP Converter](https://tools.nexorallc.co/usd-to-gbp/): Convert US Dollars to British Pounds at today’s live exchange rate, with a ready conversion table.
+- [USD To CAD Converter](https://tools.nexorallc.co/usd-to-cad/): Convert US Dollars to Canadian Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To AUD Converter](https://tools.nexorallc.co/usd-to-aud/): Convert US Dollars to Australian Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To AED Converter](https://tools.nexorallc.co/usd-to-aed/): Convert US Dollars to UAE Dirhams at today’s live exchange rate, with a ready conversion table.
+- [USD To SAR Converter](https://tools.nexorallc.co/usd-to-sar/): Convert US Dollars to Saudi Riyals at today’s live exchange rate, with a ready conversion table.
+- [USD To JPY Converter](https://tools.nexorallc.co/usd-to-jpy/): Convert US Dollars to Japanese Yens at today’s live exchange rate, with a ready conversion table.
+- [USD To CNY Converter](https://tools.nexorallc.co/usd-to-cny/): Convert US Dollars to Chinese Yuans at today’s live exchange rate, with a ready conversion table.
+- [USD To BDT Converter](https://tools.nexorallc.co/usd-to-bdt/): Convert US Dollars to Bangladeshi Takas at today’s live exchange rate, with a ready conversion table.
+- [USD To NGN Converter](https://tools.nexorallc.co/usd-to-ngn/): Convert US Dollars to Nigerian Nairas at today’s live exchange rate, with a ready conversion table.
+- [USD To PHP Converter](https://tools.nexorallc.co/usd-to-php/): Convert US Dollars to Philippine Pesos at today’s live exchange rate, with a ready conversion table.
+- [USD To MXN Converter](https://tools.nexorallc.co/usd-to-mxn/): Convert US Dollars to Mexican Pesos at today’s live exchange rate, with a ready conversion table.
+- [USD To BRL Converter](https://tools.nexorallc.co/usd-to-brl/): Convert US Dollars to Brazilian Reals at today’s live exchange rate, with a ready conversion table.
+- [USD To TRY Converter](https://tools.nexorallc.co/usd-to-try/): Convert US Dollars to Turkish Liras at today’s live exchange rate, with a ready conversion table.
+- [USD To IDR Converter](https://tools.nexorallc.co/usd-to-idr/): Convert US Dollars to Indonesian Rupiahs at today’s live exchange rate, with a ready conversion table.
+- [USD To EGP Converter](https://tools.nexorallc.co/usd-to-egp/): Convert US Dollars to Egyptian Pounds at today’s live exchange rate, with a ready conversion table.
+- [USD To ZAR Converter](https://tools.nexorallc.co/usd-to-zar/): Convert US Dollars to South African Rands at today’s live exchange rate, with a ready conversion table.
+- [USD To KES Converter](https://tools.nexorallc.co/usd-to-kes/): Convert US Dollars to Kenyan Shillings at today’s live exchange rate, with a ready conversion table.
+- [USD To NPR Converter](https://tools.nexorallc.co/usd-to-npr/): Convert US Dollars to Nepalese Rupees at today’s live exchange rate, with a ready conversion table.
+- [USD To LKR Converter](https://tools.nexorallc.co/usd-to-lkr/): Convert US Dollars to Sri Lankan Rupees at today’s live exchange rate, with a ready conversion table.
+- [USD To SGD Converter](https://tools.nexorallc.co/usd-to-sgd/): Convert US Dollars to Singapore Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To CHF Converter](https://tools.nexorallc.co/usd-to-chf/): Convert US Dollars to Swiss Francs at today’s live exchange rate, with a ready conversion table.
+- [USD To KRW Converter](https://tools.nexorallc.co/usd-to-krw/): Convert US Dollars to South Korean Wons at today’s live exchange rate, with a ready conversion table.
+- [USD To THB Converter](https://tools.nexorallc.co/usd-to-thb/): Convert US Dollars to Thai Bahts at today’s live exchange rate, with a ready conversion table.
+- [EUR To USD Converter](https://tools.nexorallc.co/eur-to-usd/): Convert Euros to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To USD Converter](https://tools.nexorallc.co/gbp-to-usd/): Convert British Pounds to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [INR To USD Converter](https://tools.nexorallc.co/inr-to-usd/): Convert Indian Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [CAD To USD Converter](https://tools.nexorallc.co/cad-to-usd/): Convert Canadian Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [AUD To USD Converter](https://tools.nexorallc.co/aud-to-usd/): Convert Australian Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [JPY To USD Converter](https://tools.nexorallc.co/jpy-to-usd/): Convert Japanese Yens to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To EUR Converter](https://tools.nexorallc.co/gbp-to-eur/): Convert British Pounds to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To GBP Converter](https://tools.nexorallc.co/eur-to-gbp/): Convert Euros to British Pounds at today’s live exchange rate, with a ready conversion table.
+- [GBP To INR Converter](https://tools.nexorallc.co/gbp-to-inr/): Convert British Pounds to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [EUR To INR Converter](https://tools.nexorallc.co/eur-to-inr/): Convert Euros to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [AED To INR Converter](https://tools.nexorallc.co/aed-to-inr/): Convert UAE Dirhams to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [SAR To INR Converter](https://tools.nexorallc.co/sar-to-inr/): Convert Saudi Riyals to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [AED To USD Converter](https://tools.nexorallc.co/aed-to-usd/): Convert UAE Dirhams to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [AED To BDT Converter](https://tools.nexorallc.co/aed-to-bdt/): Convert UAE Dirhams to Bangladeshi Takas at today’s live exchange rate, with a ready conversion table.
+- [SAR To BDT Converter](https://tools.nexorallc.co/sar-to-bdt/): Convert Saudi Riyals to Bangladeshi Takas at today’s live exchange rate, with a ready conversion table.
+- [AED To PHP Converter](https://tools.nexorallc.co/aed-to-php/): Convert UAE Dirhams to Philippine Pesos at today’s live exchange rate, with a ready conversion table.
+- [SAR To PHP Converter](https://tools.nexorallc.co/sar-to-php/): Convert Saudi Riyals to Philippine Pesos at today’s live exchange rate, with a ready conversion table.
+- [AED To NPR Converter](https://tools.nexorallc.co/aed-to-npr/): Convert UAE Dirhams to Nepalese Rupees at today’s live exchange rate, with a ready conversion table.
+- [USD To AFN Converter](https://tools.nexorallc.co/usd-to-afn/): Convert US Dollars to Afghan Afghanis at today’s live exchange rate, with a ready conversion table.
 - [CAGR Calculator](https://tools.nexorallc.co/cagr-calculator/): Find the compound annual growth rate between two values.
 - [Selling Price Calculator](https://tools.nexorallc.co/selling-price-calculator/): Find the price to charge for a target profit margin or markup.
 - [Break-Even Calculator](https://tools.nexorallc.co/break-even-calculator/): Find how many units you must sell to cover your costs.
@@ -506,7 +603,6 @@ BMI, calories, water, sleep, pregnancy and fitness numbers.
 - [FFMI Calculator](https://tools.nexorallc.co/ffmi-calculator/): Calculate your fat-free mass index from weight, height and body fat to gauge muscular development.
 - [Body Adiposity Index Calculator](https://tools.nexorallc.co/body-adiposity-index-calculator/): Estimate body fat percentage from hip circumference and height — no scales needed.
 - [VO2 Max Calculator](https://tools.nexorallc.co/vo2-max-calculator/): Estimate your VO2 max from a 12-minute Cooper run test or from your resting heart rate.
-- [Steps To Distance Calculator](https://tools.nexorallc.co/steps-to-distance-calculator/): Convert your daily steps into kilometres, miles, walking time and calories burned.
 - [Child Height Predictor](https://tools.nexorallc.co/child-height-predictor/): Predict a child’s likely adult height from the heights of both parents (mid-parental method).
 - [Conception Date Calculator](https://tools.nexorallc.co/conception-date-calculator/): Estimate the likely conception date and fertile window from a due date or last period.
 - [Child Blood Type Calculator](https://tools.nexorallc.co/child-blood-type-calculator/): See which blood types a child can inherit from the mother’s and father’s ABO and Rh blood groups.
@@ -541,11 +637,48 @@ Age, date differences, time zones, countdowns and calendars.
 - [Add Or Subtract Days From A Date](https://tools.nexorallc.co/add-days-to-date/): Find the date that is a number of days, weeks or months from another date.
 - [Islamic (Hijri) Date Converter](https://tools.nexorallc.co/islamic-date-converter/): Convert Gregorian dates to the Islamic Hijri calendar.
 - [Age On A Specific Date](https://tools.nexorallc.co/age-on-date-calculator/): Find exactly how old someone was or will be on any date.
+- [EST To IST Converter](https://tools.nexorallc.co/est-to-ist/): Convert Eastern Time (EST/EDT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To EST Converter](https://tools.nexorallc.co/ist-to-est/): Convert India Standard Time (IST) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [PST To IST Converter](https://tools.nexorallc.co/pst-to-ist/): Convert Pacific Time (PST/PDT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To PST Converter](https://tools.nexorallc.co/ist-to-pst/): Convert India Standard Time (IST) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [GMT To IST Converter](https://tools.nexorallc.co/gmt-to-ist/): Convert Greenwich Mean Time (GMT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To GMT Converter](https://tools.nexorallc.co/ist-to-gmt/): Convert India Standard Time (IST) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [UTC To IST Converter](https://tools.nexorallc.co/utc-to-ist/): Convert Coordinated Universal Time (UTC) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To UTC Converter](https://tools.nexorallc.co/ist-to-utc/): Convert India Standard Time (IST) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
+- [GMT To PKT Converter](https://tools.nexorallc.co/gmt-to-pkt/): Convert Greenwich Mean Time (GMT) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To GMT Converter](https://tools.nexorallc.co/pkt-to-gmt/): Convert Pakistan Standard Time (PKT) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [PKT To EST Converter](https://tools.nexorallc.co/pkt-to-est/): Convert Pakistan Standard Time (PKT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To PKT Converter](https://tools.nexorallc.co/est-to-pkt/): Convert Eastern Time (EST/EDT) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To IST Converter](https://tools.nexorallc.co/pkt-to-ist/): Convert Pakistan Standard Time (PKT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To PKT Converter](https://tools.nexorallc.co/ist-to-pkt/): Convert India Standard Time (IST) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To GST Converter](https://tools.nexorallc.co/pkt-to-gst/): Convert Pakistan Standard Time (PKT) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [GST To PKT Converter](https://tools.nexorallc.co/gst-to-pkt/): Convert Gulf Standard Time (Dubai) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To AST Converter](https://tools.nexorallc.co/pkt-to-ast/): Convert Pakistan Standard Time (PKT) to Arabia Standard Time (Riyadh), with daylight saving time handled automatically.
+- [AST To PKT Converter](https://tools.nexorallc.co/ast-to-pkt/): Convert Arabia Standard Time (Riyadh) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To BST Converter](https://tools.nexorallc.co/pkt-to-bst/): Convert Pakistan Standard Time (PKT) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [BST To PKT Converter](https://tools.nexorallc.co/bst-to-pkt/): Convert UK Time (GMT/BST) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To PST Converter](https://tools.nexorallc.co/pkt-to-pst/): Convert Pakistan Standard Time (PKT) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [PST To PKT Converter](https://tools.nexorallc.co/pst-to-pkt/): Convert Pacific Time (PST/PDT) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [UTC To PKT Converter](https://tools.nexorallc.co/utc-to-pkt/): Convert Coordinated Universal Time (UTC) to Pakistan Standard Time (PKT), with daylight saving time handled automatically.
+- [PKT To UTC Converter](https://tools.nexorallc.co/pkt-to-utc/): Convert Pakistan Standard Time (PKT) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
+- [PKT To CET Converter](https://tools.nexorallc.co/pkt-to-cet/): Convert Pakistan Standard Time (PKT) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [IST To CST Converter](https://tools.nexorallc.co/ist-to-cst/): Convert India Standard Time (IST) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [CST To IST Converter](https://tools.nexorallc.co/cst-to-ist/): Convert Central Time (CST/CDT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To GST Converter](https://tools.nexorallc.co/ist-to-gst/): Convert India Standard Time (IST) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [GST To IST Converter](https://tools.nexorallc.co/gst-to-ist/): Convert Gulf Standard Time (Dubai) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To SGT Converter](https://tools.nexorallc.co/ist-to-sgt/): Convert India Standard Time (IST) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [SGT To IST Converter](https://tools.nexorallc.co/sgt-to-ist/): Convert Singapore Time (SGT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To BST Converter](https://tools.nexorallc.co/ist-to-bst/): Convert India Standard Time (IST) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [BST To IST Converter](https://tools.nexorallc.co/bst-to-ist/): Convert UK Time (GMT/BST) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To CET Converter](https://tools.nexorallc.co/ist-to-cet/): Convert India Standard Time (IST) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [CET To IST Converter](https://tools.nexorallc.co/cet-to-ist/): Convert Central European Time (CET/CEST) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To AEST Converter](https://tools.nexorallc.co/ist-to-aest/): Convert India Standard Time (IST) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [AEST To IST Converter](https://tools.nexorallc.co/aest-to-ist/): Convert Australian Eastern Time (AEST/AEDT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To JST Converter](https://tools.nexorallc.co/ist-to-jst/): Convert India Standard Time (IST) to Japan Standard Time (JST), with daylight saving time handled automatically.
 - [Time Duration Calculator](https://tools.nexorallc.co/time-duration-calculator/): Find the time between two clock times, including overnight shifts.
 - [Countdown To A Date](https://tools.nexorallc.co/countdown-timer-to-date/): Count down the days, hours and minutes to any date.
 - [Unix Timestamp Converter](https://tools.nexorallc.co/unix-timestamp-converter/): Convert Unix timestamps to dates and dates to timestamps.
 - [Time Calculator](https://tools.nexorallc.co/time-calculator/): Add or subtract hours, minutes and seconds.
-- [Add Or Subtract Days Calculator](https://tools.nexorallc.co/date-add-subtract-calculator/): Add or subtract days, weeks, months and years from any date to find the resulting date.
 - [How Many Days Old Am I](https://tools.nexorallc.co/how-many-days-old-calculator/): Find out exactly how many days, weeks, hours and minutes you have been alive.
 - [Chinese Zodiac Calculator](https://tools.nexorallc.co/chinese-zodiac-calculator/): Find your Chinese zodiac animal and element from your year of birth.
 - [Life Path Number Calculator](https://tools.nexorallc.co/life-path-number-calculator/): Calculate your numerology life path number from your date of birth, with master numbers 11, 22 and 33.
@@ -564,6 +697,48 @@ Age, date differences, time zones, countdowns and calendars.
 - [Hours And Minutes Calculator](https://tools.nexorallc.co/hours-calculator/): Add or subtract hours and minutes.
 - [Birthday Countdown](https://tools.nexorallc.co/birthday-countdown/): See how many days until your next birthday and how old you will be.
 - [Days Until Calculator](https://tools.nexorallc.co/days-until-calculator/): Count how many days are left until a date.
+- [PST To EST Converter](https://tools.nexorallc.co/pst-to-est/): Convert Pacific Time (PST/PDT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To PST Converter](https://tools.nexorallc.co/est-to-pst/): Convert Eastern Time (EST/EDT) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [EST To GMT Converter](https://tools.nexorallc.co/est-to-gmt/): Convert Eastern Time (EST/EDT) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [GMT To EST Converter](https://tools.nexorallc.co/gmt-to-est/): Convert Greenwich Mean Time (GMT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [UTC To EST Converter](https://tools.nexorallc.co/utc-to-est/): Convert Coordinated Universal Time (UTC) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To UTC Converter](https://tools.nexorallc.co/est-to-utc/): Convert Eastern Time (EST/EDT) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
+- [CST To EST Converter](https://tools.nexorallc.co/cst-to-est/): Convert Central Time (CST/CDT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To CST Converter](https://tools.nexorallc.co/est-to-cst/): Convert Eastern Time (EST/EDT) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [PST To CST Converter](https://tools.nexorallc.co/pst-to-cst/): Convert Pacific Time (PST/PDT) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [CST To PST Converter](https://tools.nexorallc.co/cst-to-pst/): Convert Central Time (CST/CDT) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [MST To EST Converter](https://tools.nexorallc.co/mst-to-est/): Convert Mountain Time (MST/MDT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To MST Converter](https://tools.nexorallc.co/est-to-mst/): Convert Eastern Time (EST/EDT) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [PST To MST Converter](https://tools.nexorallc.co/pst-to-mst/): Convert Pacific Time (PST/PDT) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [MST To PST Converter](https://tools.nexorallc.co/mst-to-pst/): Convert Mountain Time (MST/MDT) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [UTC To PST Converter](https://tools.nexorallc.co/utc-to-pst/): Convert Coordinated Universal Time (UTC) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [PST To UTC Converter](https://tools.nexorallc.co/pst-to-utc/): Convert Pacific Time (PST/PDT) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
+- [UTC To CST Converter](https://tools.nexorallc.co/utc-to-cst/): Convert Coordinated Universal Time (UTC) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [CST To UTC Converter](https://tools.nexorallc.co/cst-to-utc/): Convert Central Time (CST/CDT) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
+- [GMT To PST Converter](https://tools.nexorallc.co/gmt-to-pst/): Convert Greenwich Mean Time (GMT) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [PST To GMT Converter](https://tools.nexorallc.co/pst-to-gmt/): Convert Pacific Time (PST/PDT) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [GMT To CST Converter](https://tools.nexorallc.co/gmt-to-cst/): Convert Greenwich Mean Time (GMT) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [CET To EST Converter](https://tools.nexorallc.co/cet-to-est/): Convert Central European Time (CET/CEST) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To CET Converter](https://tools.nexorallc.co/est-to-cet/): Convert Eastern Time (EST/EDT) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [BST To EST Converter](https://tools.nexorallc.co/bst-to-est/): Convert UK Time (GMT/BST) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To BST Converter](https://tools.nexorallc.co/est-to-bst/): Convert Eastern Time (EST/EDT) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [JST To EST Converter](https://tools.nexorallc.co/jst-to-est/): Convert Japan Standard Time (JST) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To JST Converter](https://tools.nexorallc.co/est-to-jst/): Convert Eastern Time (EST/EDT) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [AEST To EST Converter](https://tools.nexorallc.co/aest-to-est/): Convert Australian Eastern Time (AEST/AEDT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [EST To AEST Converter](https://tools.nexorallc.co/est-to-aest/): Convert Eastern Time (EST/EDT) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [UTC To CET Converter](https://tools.nexorallc.co/utc-to-cet/): Convert Coordinated Universal Time (UTC) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [CET To UTC Converter](https://tools.nexorallc.co/cet-to-utc/): Convert Central European Time (CET/CEST) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
+- [UTC To JST Converter](https://tools.nexorallc.co/utc-to-jst/): Convert Coordinated Universal Time (UTC) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [UTC To AEST Converter](https://tools.nexorallc.co/utc-to-aest/): Convert Coordinated Universal Time (UTC) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [GMT To CET Converter](https://tools.nexorallc.co/gmt-to-cet/): Convert Greenwich Mean Time (GMT) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [CET To GMT Converter](https://tools.nexorallc.co/cet-to-gmt/): Convert Central European Time (CET/CEST) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [HKT To EST Converter](https://tools.nexorallc.co/hkt-to-est/): Convert Hong Kong Time (HKT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [SGT To EST Converter](https://tools.nexorallc.co/sgt-to-est/): Convert Singapore Time (SGT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [KST To EST Converter](https://tools.nexorallc.co/kst-to-est/): Convert Korea Standard Time (KST) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [PHT To EST Converter](https://tools.nexorallc.co/pht-to-est/): Convert Philippine Time (PHT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
+- [PHT To PST Converter](https://tools.nexorallc.co/pht-to-pst/): Convert Philippine Time (PHT) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [UTC To GST Converter](https://tools.nexorallc.co/utc-to-gst/): Convert Coordinated Universal Time (UTC) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [GST To EST Converter](https://tools.nexorallc.co/gst-to-est/): Convert Gulf Standard Time (Dubai) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
 - [Week Number Calculator](https://tools.nexorallc.co/week-number-calculator/): Find the ISO week number of any date.
 - [12 Hour To 24 Hour Time Converter](https://tools.nexorallc.co/military-time-converter/): Convert between 12-hour (AM/PM) and 24-hour time.
 - [Weekly Timesheet Calculator](https://tools.nexorallc.co/time-card-calculator/): Add up hours worked across the week and calculate pay.
@@ -684,7 +859,6 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Marla To Sq M Converter](https://tools.nexorallc.co/marla-to-sq-m/): Convert marla (272.25 sq ft) to square meters instantly. 1 Marla (272.25 sq ft) = 25.292853 square meters.
 - [Sq Yards To Sq Ft Converter](https://tools.nexorallc.co/sq-yards-to-sq-ft/): Convert square yards to square feet instantly. 1 Square Yard = 9 square feet.
 - [GB To TB Converter](https://tools.nexorallc.co/gb-to-tb/): Convert gigabytes (1000) to terabytes (1000) instantly. 1 Gigabytes (1000) = 0.001 terabytes (1000).
-- [Kilometers To Miles Converter](https://tools.nexorallc.co/kilometers-to-miles/): Change kilometers into miles for road trips, running and maps, with a ready km to miles chart. 1 kilometer = 0.621371 miles.
 - [Meters To Km Converter](https://tools.nexorallc.co/meters-to-km/): Convert meters to kilometers instantly. 1 Meter = 0.001 kilometers.
 - [Lbs To Grams Converter](https://tools.nexorallc.co/lbs-to-grams/): Convert pounds to grams instantly. 1 Pound = 453.59237 grams.
 - [Grams To Lbs Converter](https://tools.nexorallc.co/grams-to-lbs/): Convert grams to pounds instantly. 1 Gram = 0.002205 pounds.
@@ -745,10 +919,311 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Months To Days Converter](https://tools.nexorallc.co/months-to-days/): Convert months (average) to days instantly. 1 Months (Average) = 30.436875 days.
 - [Hours To Seconds Converter](https://tools.nexorallc.co/hours-to-seconds/): Convert hours to seconds instantly. 1 Hour = 3,600 seconds.
 - [Milliseconds To Seconds Converter](https://tools.nexorallc.co/milliseconds-to-seconds/): Convert milliseconds to seconds instantly. 1 Millisecond = 0.001 seconds.
+- [Feet To Km Converter](https://tools.nexorallc.co/feet-to-km/): Convert feet to kilometers instantly. 1 Feet = 0.000305 kilometers.
+- [Km To Yards Converter](https://tools.nexorallc.co/km-to-yards/): Convert kilometers to yards instantly. 1 Kilometer = 1,093.613298 yards.
+- [Yards To Km Converter](https://tools.nexorallc.co/yards-to-km/): Convert yards to kilometers instantly. 1 Yard = 0.000914 kilometers.
+- [Yards To Inches Converter](https://tools.nexorallc.co/yards-to-inches/): Convert yards to inches instantly. 1 Yard = 36 inches.
+- [Yards To Miles Converter](https://tools.nexorallc.co/yards-to-miles/): Convert yards to miles instantly. 1 Yard = 0.000568 miles.
+- [Miles To Yards Converter](https://tools.nexorallc.co/miles-to-yards/): Convert miles to yards instantly. 1 Mile = 1,760 yards.
+- [Meters To Mm Converter](https://tools.nexorallc.co/meters-to-mm/): Convert meters to millimeters instantly. 1 Meter = 1,000 millimeters.
+- [Meters To Nautical Miles Converter](https://tools.nexorallc.co/meters-to-nautical-miles/): Convert meters to nautical miles instantly. 1 Meter = 0.00054 nautical miles.
+- [Nautical Miles To Meters Converter](https://tools.nexorallc.co/nautical-miles-to-meters/): Convert nautical miles to meters instantly. 1 Nautical Mile = 1,852 meters.
+- [Nautical Miles To Miles Converter](https://tools.nexorallc.co/nautical-miles-to-miles/): Convert nautical miles to miles instantly. 1 Nautical Mile = 1.150779 miles.
+- [Miles To Nautical Miles Converter](https://tools.nexorallc.co/miles-to-nautical-miles/): Convert miles to nautical miles instantly. 1 Mile = 0.868976 nautical miles.
+- [Inches To Micrometers Converter](https://tools.nexorallc.co/inches-to-micrometers/): Convert inches to micrometers instantly. 1 Inche = 25,400 micrometers.
+- [Micrometers To Inches Converter](https://tools.nexorallc.co/micrometers-to-inches/): Convert micrometers to inches instantly. 1 Micrometer = 0.000039 inches.
+- [Mm To Micrometers Converter](https://tools.nexorallc.co/mm-to-micrometers/): Convert millimeters to micrometers instantly. 1 Millimeter = 1,000 micrometers.
+- [Micrometers To Cm Converter](https://tools.nexorallc.co/micrometers-to-cm/): Convert micrometers to centimeters instantly. 1 Micrometer = 0.0001 centimeters.
+- [Cm To Micrometers Converter](https://tools.nexorallc.co/cm-to-micrometers/): Convert centimeters to micrometers instantly. 1 Centimeter = 10,000 micrometers.
+- [Km To Cm Converter](https://tools.nexorallc.co/km-to-cm/): Convert kilometers to centimeters instantly. 1 Kilometer = 100,000 centimeters.
+- [Feet To Nautical Miles Converter](https://tools.nexorallc.co/feet-to-nautical-miles/): Convert feet to nautical miles instantly. 1 Feet = 0.000165 nautical miles.
+- [Nautical Miles To Feet Converter](https://tools.nexorallc.co/nautical-miles-to-feet/): Convert nautical miles to feet instantly. 1 Nautical Mile = 6,076.115486 feet.
+- [Meters To Micrometers Converter](https://tools.nexorallc.co/meters-to-micrometers/): Convert meters to micrometers instantly. 1 Meter = 1,000,000 micrometers.
+- [Micrometers To Meters Converter](https://tools.nexorallc.co/micrometers-to-meters/): Convert micrometers to meters instantly. 1 Micrometer = 1e-06 meters.
+- [Yards To Cm Converter](https://tools.nexorallc.co/yards-to-cm/): Convert yards to centimeters instantly. 1 Yard = 91.44 centimeters.
+- [Cm To Yards Converter](https://tools.nexorallc.co/cm-to-yards/): Convert centimeters to yards instantly. 1 Centimeter = 0.010936 yards.
+- [Yards To Mm Converter](https://tools.nexorallc.co/yards-to-mm/): Convert yards to millimeters instantly. 1 Yard = 914.4 millimeters.
+- [Mm To Yards Converter](https://tools.nexorallc.co/mm-to-yards/): Convert millimeters to yards instantly. 1 Millimeter = 0.001094 yards.
+- [Miles To Inches Converter](https://tools.nexorallc.co/miles-to-inches/): Convert miles to inches instantly. 1 Mile = 63,360 inches.
+- [Mg To Kg Converter](https://tools.nexorallc.co/mg-to-kg/): Convert milligrams to kilograms instantly. 1 Milligram = 1e-06 kilograms.
+- [Kg To Mg Converter](https://tools.nexorallc.co/kg-to-mg/): Convert kilograms to milligrams instantly. 1 Kilogram = 1,000,000 milligrams.
+- [Mg To Ounces Converter](https://tools.nexorallc.co/mg-to-ounces/): Convert milligrams to ounces instantly. 1 Milligram = 0.000035 ounces.
+- [Ounces To Mg Converter](https://tools.nexorallc.co/ounces-to-mg/): Convert ounces to milligrams instantly. 1 Ounce = 28,349.523125 milligrams.
+- [Grams To Tons Converter](https://tools.nexorallc.co/grams-to-tons/): Convert grams to metric tons instantly. 1 Gram = 1e-06 metric tons.
+- [Tons To Grams Converter](https://tools.nexorallc.co/tons-to-grams/): Convert metric tons to grams instantly. 1 Metric Ton = 1,000,000 grams.
+- [Lbs To Tons Converter](https://tools.nexorallc.co/lbs-to-tons/): Convert pounds to metric tons instantly. 1 Pound = 0.000454 metric tons.
+- [Tola To Ounces Converter](https://tools.nexorallc.co/tola-to-ounces/): Convert tola to ounces instantly. 1 Tola = 0.411429 ounces.
+- [Ounces To Tola Converter](https://tools.nexorallc.co/ounces-to-tola/): Convert ounces to tola instantly. 1 Ounce = 2.430554 tola.
+- [Maund To Lbs Converter](https://tools.nexorallc.co/maund-to-lbs/): Convert maund to pounds instantly. 1 Maund = 82.285776 pounds.
+- [Lbs To Maund Converter](https://tools.nexorallc.co/lbs-to-maund/): Convert pounds to maund instantly. 1 Pound = 0.012153 maund.
+- [Maund To Tons Converter](https://tools.nexorallc.co/maund-to-tons/): Convert maund to metric tons instantly. 1 Maund = 0.037324 metric tons.
+- [Tons To Maund Converter](https://tools.nexorallc.co/tons-to-maund/): Convert metric tons to maund instantly. 1 Metric Ton = 26.792269 maund.
+- [Carats To Mg Converter](https://tools.nexorallc.co/carats-to-mg/): Convert carats to milligrams instantly. 1 Carat = 200 milligrams.
+- [Mg To Carats Converter](https://tools.nexorallc.co/mg-to-carats/): Convert milligrams to carats instantly. 1 Milligram = 0.005 carats.
+- [Carats To Ounces Converter](https://tools.nexorallc.co/carats-to-ounces/): Convert carats to ounces instantly. 1 Carat = 0.007055 ounces.
+- [Ounces To Carats Converter](https://tools.nexorallc.co/ounces-to-carats/): Convert ounces to carats instantly. 1 Ounce = 141.747616 carats.
+- [Kg To Carats Converter](https://tools.nexorallc.co/kg-to-carats/): Convert kilograms to carats instantly. 1 Kilogram = 5,000 carats.
+- [Carats To Kg Converter](https://tools.nexorallc.co/carats-to-kg/): Convert carats to kilograms instantly. 1 Carat = 0.0002 kilograms.
+- [Lbs To Tola Converter](https://tools.nexorallc.co/lbs-to-tola/): Convert pounds to tola instantly. 1 Pound = 38.88886 tola.
+- [Tola To Lbs Converter](https://tools.nexorallc.co/tola-to-lbs/): Convert tola to pounds instantly. 1 Tola = 0.025714 pounds.
+- [Stones To Ounces Converter](https://tools.nexorallc.co/stones-to-ounces/): Convert stones to ounces instantly. 1 Stone = 224 ounces.
+- [Ounces To Stones Converter](https://tools.nexorallc.co/ounces-to-stones/): Convert ounces to stones instantly. 1 Ounce = 0.004464 stones.
+- [Stones To Grams Converter](https://tools.nexorallc.co/stones-to-grams/): Convert stones to grams instantly. 1 Stone = 6,350.29318 grams.
+- [Grams To Stones Converter](https://tools.nexorallc.co/grams-to-stones/): Convert grams to stones instantly. 1 Gram = 0.000157 stones.
+- [Tons To Stones Converter](https://tools.nexorallc.co/tons-to-stones/): Convert metric tons to stones instantly. 1 Metric Ton = 157.473044 stones.
+- [Stones To Tons Converter](https://tools.nexorallc.co/stones-to-tons/): Convert stones to metric tons instantly. 1 Stone = 0.00635 metric tons.
+- [Fahrenheit To Kelvin Converter](https://tools.nexorallc.co/fahrenheit-to-kelvin/): Convert Fahrenheit to Kelvin instantly, with the formula and a ready table.
+- [Kelvin To Fahrenheit Converter](https://tools.nexorallc.co/kelvin-to-fahrenheit/): Convert Kelvin to Fahrenheit instantly, with the formula and a ready table.
+- [Sq M To Sq Yards Converter](https://tools.nexorallc.co/sq-m-to-sq-yards/): Convert square meters to square yards instantly. 1 Square Meter = 1.19599 square yards.
+- [Sq Yards To Sq M Converter](https://tools.nexorallc.co/sq-yards-to-sq-m/): Convert square yards to square meters instantly. 1 Square Yard = 0.836127 square meters.
+- [Sq M To Acres Converter](https://tools.nexorallc.co/sq-m-to-acres/): Convert square meters to acres instantly. 1 Square Meter = 0.000247 acres.
+- [Sq M To Hectares Converter](https://tools.nexorallc.co/sq-m-to-hectares/): Convert square meters to hectares instantly. 1 Square Meter = 0.0001 hectares.
+- [Sq Ft To Acres Converter](https://tools.nexorallc.co/sq-ft-to-acres/): Convert square feet to acres instantly. 1 Square Feet = 0.000023 acres.
+- [Sq Ft To Sq Inches Converter](https://tools.nexorallc.co/sq-ft-to-sq-inches/): Convert square feet to square inches instantly. 1 Square Feet = 144 square inches.
+- [Sq Inches To Sq Ft Converter](https://tools.nexorallc.co/sq-inches-to-sq-ft/): Convert square inches to square feet instantly. 1 Square Inche = 0.006944 square feet.
+- [Sq Inches To Sq Cm Converter](https://tools.nexorallc.co/sq-inches-to-sq-cm/): Convert square inches to square centimeters instantly. 1 Square Inche = 6.4516 square centimeters.
+- [Sq Cm To Sq M Converter](https://tools.nexorallc.co/sq-cm-to-sq-m/): Convert square centimeters to square meters instantly. 1 Square Centimeter = 0.0001 square meters.
+- [Sq M To Sq Cm Converter](https://tools.nexorallc.co/sq-m-to-sq-cm/): Convert square meters to square centimeters instantly. 1 Square Meter = 10,000 square centimeters.
+- [Sq Mm To Sq Cm Converter](https://tools.nexorallc.co/sq-mm-to-sq-cm/): Convert square millimeters to square centimeters instantly. 1 Square Millimeter = 0.01 square centimeters.
+- [Sq Cm To Sq Mm Converter](https://tools.nexorallc.co/sq-cm-to-sq-mm/): Convert square centimeters to square millimeters instantly. 1 Square Centimeter = 100 square millimeters.
+- [Sq Km To Hectares Converter](https://tools.nexorallc.co/sq-km-to-hectares/): Convert square kilometers to hectares instantly. 1 Square Kilometer = 100 hectares.
+- [Hectares To Sq Km Converter](https://tools.nexorallc.co/hectares-to-sq-km/): Convert hectares to square kilometers instantly. 1 Hectare = 0.01 square kilometers.
+- [Sq Km To Acres Converter](https://tools.nexorallc.co/sq-km-to-acres/): Convert square kilometers to acres instantly. 1 Square Kilometer = 247.105381 acres.
+- [Acres To Sq Km Converter](https://tools.nexorallc.co/acres-to-sq-km/): Convert acres to square kilometers instantly. 1 Acre = 0.004047 square kilometers.
+- [Sq Miles To Acres Converter](https://tools.nexorallc.co/sq-miles-to-acres/): Convert square miles to acres instantly. 1 Square Mile = 640 acres.
+- [Acres To Sq Miles Converter](https://tools.nexorallc.co/acres-to-sq-miles/): Convert acres to square miles instantly. 1 Acre = 0.001563 square miles.
+- [Hectares To Sq Ft Converter](https://tools.nexorallc.co/hectares-to-sq-ft/): Convert hectares to square feet instantly. 1 Hectare = 107,639.104167 square feet.
+- [Sq Ft To Hectares Converter](https://tools.nexorallc.co/sq-ft-to-hectares/): Convert square feet to hectares instantly. 1 Square Feet = 9.2903e-06 hectares.
+- [Sq Yards To Acres Converter](https://tools.nexorallc.co/sq-yards-to-acres/): Convert square yards to acres instantly. 1 Square Yard = 0.000207 acres.
+- [Acres To Sq Yards Converter](https://tools.nexorallc.co/acres-to-sq-yards/): Convert acres to square yards instantly. 1 Acre = 4,840 square yards.
+- [Sq Yards To Marla Converter](https://tools.nexorallc.co/sq-yards-to-marla/): Convert square yards to marla (272.25 sq ft) instantly. 1 Square Yard = 0.033058 marla (272.25 sq ft).
+- [Kanal To Sq M Converter](https://tools.nexorallc.co/kanal-to-sq-m/): Convert kanal (20 marla) to square meters instantly. 1 Kanal (20 Marla) = 505.857053 square meters.
+- [Sq M To Kanal Converter](https://tools.nexorallc.co/sq-m-to-kanal/): Convert square meters to kanal (20 marla) instantly. 1 Square Meter = 0.001977 kanal (20 marla).
+- [Kanal To Sq Yards Converter](https://tools.nexorallc.co/kanal-to-sq-yards/): Convert kanal (20 marla) to square yards instantly. 1 Kanal (20 Marla) = 605 square yards.
+- [Sq Yards To Kanal Converter](https://tools.nexorallc.co/sq-yards-to-kanal/): Convert square yards to kanal (20 marla) instantly. 1 Square Yard = 0.001653 kanal (20 marla).
+- [Hectares To Marla Converter](https://tools.nexorallc.co/hectares-to-marla/): Convert hectares to marla (272.25 sq ft) instantly. 1 Hectare = 395.36861 marla (272.25 sq ft).
+- [Marla To Acres Converter](https://tools.nexorallc.co/marla-to-acres/): Convert marla (272.25 sq ft) to acres instantly. 1 Marla (272.25 sq ft) = 0.00625 acres.
+- [Acres To Marla Converter](https://tools.nexorallc.co/acres-to-marla/): Convert acres to marla (272.25 sq ft) instantly. 1 Acre = 160 marla (272.25 sq ft).
+- [Kanal To Hectares Converter](https://tools.nexorallc.co/kanal-to-hectares/): Convert kanal (20 marla) to hectares instantly. 1 Kanal (20 Marla) = 0.050586 hectares.
+- [Sq Mm To Sq Inches Converter](https://tools.nexorallc.co/sq-mm-to-sq-inches/): Convert square millimeters to square inches instantly. 1 Square Millimeter = 0.00155 square inches.
+- [Sq Inches To Sq Mm Converter](https://tools.nexorallc.co/sq-inches-to-sq-mm/): Convert square inches to square millimeters instantly. 1 Square Inche = 645.16 square millimeters.
+- [Sq M To Sq Km Converter](https://tools.nexorallc.co/sq-m-to-sq-km/): Convert square meters to square kilometers instantly. 1 Square Meter = 1e-06 square kilometers.
+- [Sq Km To Sq M Converter](https://tools.nexorallc.co/sq-km-to-sq-m/): Convert square kilometers to square meters instantly. 1 Square Kilometer = 1,000,000 square meters.
+- [Liters To Pints Converter](https://tools.nexorallc.co/liters-to-pints/): Convert liters to pints (us) instantly. 1 Liter = 2.113376 pints (us).
+- [Liters To Quarts Converter](https://tools.nexorallc.co/liters-to-quarts/): Convert liters to quarts (us) instantly. 1 Liter = 1.056688 quarts (us).
+- [Pints To Ml Converter](https://tools.nexorallc.co/pints-to-ml/): Convert pints (us) to milliliters instantly. 1 Pints (US) = 473.176473 milliliters.
+- [Ml To Pints Converter](https://tools.nexorallc.co/ml-to-pints/): Convert milliliters to pints (us) instantly. 1 Milliliter = 0.002113 pints (us).
+- [Quarts To Ml Converter](https://tools.nexorallc.co/quarts-to-ml/): Convert quarts (us) to milliliters instantly. 1 Quarts (US) = 946.352946 milliliters.
+- [Ml To Quarts Converter](https://tools.nexorallc.co/ml-to-quarts/): Convert milliliters to quarts (us) instantly. 1 Milliliter = 0.001057 quarts (us).
+- [Quarts To Gallons Converter](https://tools.nexorallc.co/quarts-to-gallons/): Convert quarts (us) to gallons (us) instantly. 1 Quarts (US) = 0.25 gallons (us).
+- [Gallons To Quarts Converter](https://tools.nexorallc.co/gallons-to-quarts/): Convert gallons (us) to quarts (us) instantly. 1 Gallons (US) = 4 quarts (us).
+- [Pints To Quarts Converter](https://tools.nexorallc.co/pints-to-quarts/): Convert pints (us) to quarts (us) instantly. 1 Pints (US) = 0.5 quarts (us).
+- [Quarts To Pints Converter](https://tools.nexorallc.co/quarts-to-pints/): Convert quarts (us) to pints (us) instantly. 1 Quarts (US) = 2 pints (us).
+- [Pints To Cups Converter](https://tools.nexorallc.co/pints-to-cups/): Convert pints (us) to cups (us) instantly. 1 Pints (US) = 2 cups (us).
+- [Cups To Pints Converter](https://tools.nexorallc.co/cups-to-pints/): Convert cups (us) to pints (us) instantly. 1 Cups (US) = 0.5 pints (us).
+- [Cups To Quarts Converter](https://tools.nexorallc.co/cups-to-quarts/): Convert cups (us) to quarts (us) instantly. 1 Cups (US) = 0.25 quarts (us).
+- [Quarts To Cups Converter](https://tools.nexorallc.co/quarts-to-cups/): Convert quarts (us) to cups (us) instantly. 1 Quarts (US) = 4 cups (us).
+- [Cups To Gallons Converter](https://tools.nexorallc.co/cups-to-gallons/): Convert cups (us) to gallons (us) instantly. 1 Cups (US) = 0.0625 gallons (us).
+- [Gallons To Cups Converter](https://tools.nexorallc.co/gallons-to-cups/): Convert gallons (us) to cups (us) instantly. 1 Gallons (US) = 16 cups (us).
+- [Gallons To Pints Converter](https://tools.nexorallc.co/gallons-to-pints/): Convert gallons (us) to pints (us) instantly. 1 Gallons (US) = 8 pints (us).
+- [Pints To Gallons Converter](https://tools.nexorallc.co/pints-to-gallons/): Convert pints (us) to gallons (us) instantly. 1 Pints (US) = 0.125 gallons (us).
+- [Teaspoons To Cups Converter](https://tools.nexorallc.co/teaspoons-to-cups/): Convert teaspoons (us) to cups (us) instantly. 1 Teaspoons (US) = 0.020833 cups (us).
+- [Cups To Teaspoons Converter](https://tools.nexorallc.co/cups-to-teaspoons/): Convert cups (us) to teaspoons (us) instantly. 1 Cups (US) = 48 teaspoons (us).
+- [Tablespoons To Cups Converter](https://tools.nexorallc.co/tablespoons-to-cups/): Convert tablespoons (us) to cups (us) instantly. 1 Tablespoons (US) = 0.0625 cups (us).
+- [Tablespoons To Fl Oz Converter](https://tools.nexorallc.co/tablespoons-to-fl-oz/): Convert tablespoons (us) to fluid ounces (us) instantly. 1 Tablespoons (US) = 0.5 fluid ounces (us).
+- [Fl Oz To Tablespoons Converter](https://tools.nexorallc.co/fl-oz-to-tablespoons/): Convert fluid ounces (us) to tablespoons (us) instantly. 1 Fluid Ounces (US) = 2 tablespoons (us).
+- [Fl Oz To Teaspoons Converter](https://tools.nexorallc.co/fl-oz-to-teaspoons/): Convert fluid ounces (us) to teaspoons (us) instantly. 1 Fluid Ounces (US) = 6 teaspoons (us).
+- [Teaspoons To Fl Oz Converter](https://tools.nexorallc.co/teaspoons-to-fl-oz/): Convert teaspoons (us) to fluid ounces (us) instantly. 1 Teaspoons (US) = 0.166667 fluid ounces (us).
+- [Fl Oz To Gallons Converter](https://tools.nexorallc.co/fl-oz-to-gallons/): Convert fluid ounces (us) to gallons (us) instantly. 1 Fluid Ounces (US) = 0.007812 gallons (us).
+- [Fl Oz To Pints Converter](https://tools.nexorallc.co/fl-oz-to-pints/): Convert fluid ounces (us) to pints (us) instantly. 1 Fluid Ounces (US) = 0.0625 pints (us).
+- [Pints To Fl Oz Converter](https://tools.nexorallc.co/pints-to-fl-oz/): Convert pints (us) to fluid ounces (us) instantly. 1 Pints (US) = 16 fluid ounces (us).
+- [Fl Oz To Quarts Converter](https://tools.nexorallc.co/fl-oz-to-quarts/): Convert fluid ounces (us) to quarts (us) instantly. 1 Fluid Ounces (US) = 0.03125 quarts (us).
+- [Quarts To Fl Oz Converter](https://tools.nexorallc.co/quarts-to-fl-oz/): Convert quarts (us) to fluid ounces (us) instantly. 1 Quarts (US) = 32 fluid ounces (us).
+- [Gallons To UK Gallons Converter](https://tools.nexorallc.co/gallons-to-uk-gallons/): Convert gallons (us) to gallons (uk) instantly. 1 Gallons (US) = 0.832674 gallons (uk).
+- [UK Gallons To Gallons Converter](https://tools.nexorallc.co/uk-gallons-to-gallons/): Convert gallons (uk) to gallons (us) instantly. 1 Gallons (UK) = 1.20095 gallons (us).
+- [Gallons To Ml Converter](https://tools.nexorallc.co/gallons-to-ml/): Convert gallons (us) to milliliters instantly. 1 Gallons (US) = 3,785.411784 milliliters.
+- [Ml To Gallons Converter](https://tools.nexorallc.co/ml-to-gallons/): Convert milliliters to gallons (us) instantly. 1 Milliliter = 0.000264 gallons (us).
+- [Gallons To Cubic Meters Converter](https://tools.nexorallc.co/gallons-to-cubic-meters/): Convert gallons (us) to cubic meters instantly. 1 Gallons (US) = 0.003785 cubic meters.
+- [Cubic Meters To Gallons Converter](https://tools.nexorallc.co/cubic-meters-to-gallons/): Convert cubic meters to gallons (us) instantly. 1 Cubic Meter = 264.172052 gallons (us).
+- [Gallons To Cubic Feet Converter](https://tools.nexorallc.co/gallons-to-cubic-feet/): Convert gallons (us) to cubic feet instantly. 1 Gallons (US) = 0.133681 cubic feet.
+- [Cubic Feet To Gallons Converter](https://tools.nexorallc.co/cubic-feet-to-gallons/): Convert cubic feet to gallons (us) instantly. 1 Cubic Feet = 7.480519 gallons (us).
+- [Cubic Feet To Liters Converter](https://tools.nexorallc.co/cubic-feet-to-liters/): Convert cubic feet to liters instantly. 1 Cubic Feet = 28.316847 liters.
+- [Liters To Cubic Feet Converter](https://tools.nexorallc.co/liters-to-cubic-feet/): Convert liters to cubic feet instantly. 1 Liter = 0.035315 cubic feet.
+- [Cubic Inches To Ml Converter](https://tools.nexorallc.co/cubic-inches-to-ml/): Convert cubic inches to milliliters instantly. 1 Cubic Inche = 16.387064 milliliters.
+- [Ml To Cubic Inches Converter](https://tools.nexorallc.co/ml-to-cubic-inches/): Convert milliliters to cubic inches instantly. 1 Milliliter = 0.061024 cubic inches.
+- [Cubic Inches To Liters Converter](https://tools.nexorallc.co/cubic-inches-to-liters/): Convert cubic inches to liters instantly. 1 Cubic Inche = 0.016387 liters.
+- [Liters To Cubic Inches Converter](https://tools.nexorallc.co/liters-to-cubic-inches/): Convert liters to cubic inches instantly. 1 Liter = 61.023744 cubic inches.
+- [Cubic Inches To Cubic Feet Converter](https://tools.nexorallc.co/cubic-inches-to-cubic-feet/): Convert cubic inches to cubic feet instantly. 1 Cubic Inche = 0.000579 cubic feet.
+- [Cubic Feet To Cubic Inches Converter](https://tools.nexorallc.co/cubic-feet-to-cubic-inches/): Convert cubic feet to cubic inches instantly. 1 Cubic Feet = 1,728 cubic inches.
+- [Cubic Inches To Gallons Converter](https://tools.nexorallc.co/cubic-inches-to-gallons/): Convert cubic inches to gallons (us) instantly. 1 Cubic Inche = 0.004329 gallons (us).
+- [Gallons To Cubic Inches Converter](https://tools.nexorallc.co/gallons-to-cubic-inches/): Convert gallons (us) to cubic inches instantly. 1 Gallons (US) = 231 cubic inches.
+- [Mph To Meters Per Second Converter](https://tools.nexorallc.co/mph-to-meters-per-second/): Convert miles per hour to meters per second instantly. 1 Miles Per Hour = 0.44704 meters per second.
+- [Knots To Mph Converter](https://tools.nexorallc.co/knots-to-mph/): Convert knots to miles per hour instantly. 1 Knot = 1.150779 miles per hour.
+- [Knots To Meters Per Second Converter](https://tools.nexorallc.co/knots-to-meters-per-second/): Convert knots to meters per second instantly. 1 Knot = 0.514444 meters per second.
+- [Meters Per Second To Knots Converter](https://tools.nexorallc.co/meters-per-second-to-knots/): Convert meters per second to knots instantly. 1 Meters Per Second = 1.943844 knots.
+- [Feet Per Second To Meters Per Second Converter](https://tools.nexorallc.co/feet-per-second-to-meters-per-second/): Convert feet per second to meters per second instantly. 1 Feet Per Second = 0.3048 meters per second.
+- [Meters Per Second To Feet Per Second Converter](https://tools.nexorallc.co/meters-per-second-to-feet-per-second/): Convert meters per second to feet per second instantly. 1 Meters Per Second = 3.28084 feet per second.
+- [Feet Per Second To Mph Converter](https://tools.nexorallc.co/feet-per-second-to-mph/): Convert feet per second to miles per hour instantly. 1 Feet Per Second = 0.681818 miles per hour.
+- [Mph To Feet Per Second Converter](https://tools.nexorallc.co/mph-to-feet-per-second/): Convert miles per hour to feet per second instantly. 1 Miles Per Hour = 1.466667 feet per second.
+- [Feet Per Second To Kmh Converter](https://tools.nexorallc.co/feet-per-second-to-kmh/): Convert feet per second to kilometers per hour instantly. 1 Feet Per Second = 1.09728 kilometers per hour.
+- [Kmh To Feet Per Second Converter](https://tools.nexorallc.co/kmh-to-feet-per-second/): Convert kilometers per hour to feet per second instantly. 1 Kilometers Per Hour = 0.911344 feet per second.
+- [Mach To Mph Converter](https://tools.nexorallc.co/mach-to-mph/): Convert mach (sea level) to miles per hour instantly. 1 Mach (Sea Level) = 761.207051 miles per hour.
+- [Mph To Mach Converter](https://tools.nexorallc.co/mph-to-mach/): Convert miles per hour to mach (sea level) instantly. 1 Miles Per Hour = 0.001314 mach (sea level).
+- [Kmh To Mach Converter](https://tools.nexorallc.co/kmh-to-mach/): Convert kilometers per hour to mach (sea level) instantly. 1 Kilometers Per Hour = 0.000816 mach (sea level).
+- [Mach To Meters Per Second Converter](https://tools.nexorallc.co/mach-to-meters-per-second/): Convert mach (sea level) to meters per second instantly. 1 Mach (Sea Level) = 340.29 meters per second.
+- [Mach To Knots Converter](https://tools.nexorallc.co/mach-to-knots/): Convert mach (sea level) to knots instantly. 1 Mach (Sea Level) = 661.470842 knots.
+- [Seconds To Milliseconds Converter](https://tools.nexorallc.co/seconds-to-milliseconds/): Convert seconds to milliseconds instantly. 1 Second = 1,000 milliseconds.
+- [Seconds To Hours Converter](https://tools.nexorallc.co/seconds-to-hours/): Convert seconds to hours instantly. 1 Second = 0.000278 hours.
+- [Hours To Days Converter](https://tools.nexorallc.co/hours-to-days/): Convert hours to days instantly. 1 Hour = 0.041667 days.
+- [Minutes To Days Converter](https://tools.nexorallc.co/minutes-to-days/): Convert minutes to days instantly. 1 Minute = 0.000694 days.
+- [Days To Seconds Converter](https://tools.nexorallc.co/days-to-seconds/): Convert days to seconds instantly. 1 Day = 86,400 seconds.
+- [Days To Months Converter](https://tools.nexorallc.co/days-to-months/): Convert days to months (average) instantly. 1 Day = 0.032855 months (average).
+- [Days To Years Converter](https://tools.nexorallc.co/days-to-years/): Convert days to years (average) instantly. 1 Day = 0.002738 years (average).
+- [Weeks To Months Converter](https://tools.nexorallc.co/weeks-to-months/): Convert weeks to months (average) instantly. 1 Week = 0.229984 months (average).
+- [Weeks To Years Converter](https://tools.nexorallc.co/weeks-to-years/): Convert weeks to years (average) instantly. 1 Week = 0.019165 years (average).
+- [Weeks To Minutes Converter](https://tools.nexorallc.co/weeks-to-minutes/): Convert weeks to minutes instantly. 1 Week = 10,080 minutes.
+- [Weeks To Seconds Converter](https://tools.nexorallc.co/weeks-to-seconds/): Convert weeks to seconds instantly. 1 Week = 604,800 seconds.
+- [Months To Years Converter](https://tools.nexorallc.co/months-to-years/): Convert months (average) to years (average) instantly. 1 Months (Average) = 0.083333 years (average).
+- [Years To Months Converter](https://tools.nexorallc.co/years-to-months/): Convert years (average) to months (average) instantly. 1 Years (Average) = 12 months (average).
+- [Years To Weeks Converter](https://tools.nexorallc.co/years-to-weeks/): Convert years (average) to weeks instantly. 1 Years (Average) = 52.1775 weeks.
+- [Years To Hours Converter](https://tools.nexorallc.co/years-to-hours/): Convert years (average) to hours instantly. 1 Years (Average) = 8,765.82 hours.
+- [Years To Minutes Converter](https://tools.nexorallc.co/years-to-minutes/): Convert years (average) to minutes instantly. 1 Years (Average) = 525,949.2 minutes.
+- [Years To Seconds Converter](https://tools.nexorallc.co/years-to-seconds/): Convert years (average) to seconds instantly. 1 Years (Average) = 31,556,952 seconds.
+- [Months To Hours Converter](https://tools.nexorallc.co/months-to-hours/): Convert months (average) to hours instantly. 1 Months (Average) = 730.485 hours.
+- [Hours To Weeks Converter](https://tools.nexorallc.co/hours-to-weeks/): Convert hours to weeks instantly. 1 Hour = 0.005952 weeks.
+- [Hours To Years Converter](https://tools.nexorallc.co/hours-to-years/): Convert hours to years (average) instantly. 1 Hour = 0.000114 years (average).
+- [Seconds To Days Converter](https://tools.nexorallc.co/seconds-to-days/): Convert seconds to days instantly. 1 Second = 0.000012 days.
+- [Milliseconds To Minutes Converter](https://tools.nexorallc.co/milliseconds-to-minutes/): Convert milliseconds to minutes instantly. 1 Millisecond = 0.000017 minutes.
+- [Minutes To Milliseconds Converter](https://tools.nexorallc.co/minutes-to-milliseconds/): Convert minutes to milliseconds instantly. 1 Minute = 60,000 milliseconds.
+- [Hours To Milliseconds Converter](https://tools.nexorallc.co/hours-to-milliseconds/): Convert hours to milliseconds instantly. 1 Hour = 3,600,000 milliseconds.
+- [Months To Minutes Converter](https://tools.nexorallc.co/months-to-minutes/): Convert months (average) to minutes instantly. 1 Months (Average) = 43,829.1 minutes.
+- [Months To Seconds Converter](https://tools.nexorallc.co/months-to-seconds/): Convert months (average) to seconds instantly. 1 Months (Average) = 2,629,746 seconds.
+- [Minutes To Weeks Converter](https://tools.nexorallc.co/minutes-to-weeks/): Convert minutes to weeks instantly. 1 Minute = 0.000099 weeks.
+- [Seconds To Weeks Converter](https://tools.nexorallc.co/seconds-to-weeks/): Convert seconds to weeks instantly. 1 Second = 1.65344e-06 weeks.
+- [Seconds To Years Converter](https://tools.nexorallc.co/seconds-to-years/): Convert seconds to years (average) instantly. 1 Second = 3.16887e-08 years (average).
+- [Minutes To Years Converter](https://tools.nexorallc.co/minutes-to-years/): Convert minutes to years (average) instantly. 1 Minute = 1.90132e-06 years (average).
+- [Bytes To Bits Converter](https://tools.nexorallc.co/bytes-to-bits/): Convert bytes to bits instantly. 1 Byte = 8 bits.
+- [Bits To KB Converter](https://tools.nexorallc.co/bits-to-kb/): Convert bits to kilobytes (1000) instantly. 1 Bit = 0.000125 kilobytes (1000).
+- [KB To Bits Converter](https://tools.nexorallc.co/kb-to-bits/): Convert kilobytes (1000) to bits instantly. 1 Kilobytes (1000) = 8,000 bits.
+- [Bits To MB Converter](https://tools.nexorallc.co/bits-to-mb/): Convert bits to megabytes (1000) instantly. 1 Bit = 1.25e-07 megabytes (1000).
+- [MB To Bits Converter](https://tools.nexorallc.co/mb-to-bits/): Convert megabytes (1000) to bits instantly. 1 Megabytes (1000) = 8,000,000 bits.
+- [KB To Bytes Converter](https://tools.nexorallc.co/kb-to-bytes/): Convert kilobytes (1000) to bytes instantly. 1 Kilobytes (1000) = 1,000 bytes.
+- [Bytes To MB Converter](https://tools.nexorallc.co/bytes-to-mb/): Convert bytes to megabytes (1000) instantly. 1 Byte = 1e-06 megabytes (1000).
+- [MB To Bytes Converter](https://tools.nexorallc.co/mb-to-bytes/): Convert megabytes (1000) to bytes instantly. 1 Megabytes (1000) = 1,000,000 bytes.
+- [Bytes To GB Converter](https://tools.nexorallc.co/bytes-to-gb/): Convert bytes to gigabytes (1000) instantly. 1 Byte = 1e-09 gigabytes (1000).
+- [GB To Bytes Converter](https://tools.nexorallc.co/gb-to-bytes/): Convert gigabytes (1000) to bytes instantly. 1 Gigabytes (1000) = 1e+09 bytes.
+- [KB To GB Converter](https://tools.nexorallc.co/kb-to-gb/): Convert kilobytes (1000) to gigabytes (1000) instantly. 1 Kilobytes (1000) = 1e-06 gigabytes (1000).
+- [GB To KB Converter](https://tools.nexorallc.co/gb-to-kb/): Convert gigabytes (1000) to kilobytes (1000) instantly. 1 Gigabytes (1000) = 1,000,000 kilobytes (1000).
+- [MB To TB Converter](https://tools.nexorallc.co/mb-to-tb/): Convert megabytes (1000) to terabytes (1000) instantly. 1 Megabytes (1000) = 1e-06 terabytes (1000).
+- [TB To MB Converter](https://tools.nexorallc.co/tb-to-mb/): Convert terabytes (1000) to megabytes (1000) instantly. 1 Terabytes (1000) = 1,000,000 megabytes (1000).
+- [KB To KiB Converter](https://tools.nexorallc.co/kb-to-kib/): Convert kilobytes (1000) to kibibytes (1024) instantly. 1 Kilobytes (1000) = 0.976562 kibibytes (1024).
+- [KiB To KB Converter](https://tools.nexorallc.co/kib-to-kb/): Convert kibibytes (1024) to kilobytes (1000) instantly. 1 Kibibytes (1024) = 1.024 kilobytes (1000).
+- [MB To MiB Converter](https://tools.nexorallc.co/mb-to-mib/): Convert megabytes (1000) to mebibytes (1024) instantly. 1 Megabytes (1000) = 0.953674 mebibytes (1024).
+- [GiB To MiB Converter](https://tools.nexorallc.co/gib-to-mib/): Convert gibibytes (1024) to mebibytes (1024) instantly. 1 Gibibytes (1024) = 1,024 mebibytes (1024).
+- [MiB To GiB Converter](https://tools.nexorallc.co/mib-to-gib/): Convert mebibytes (1024) to gibibytes (1024) instantly. 1 Mebibytes (1024) = 0.000977 gibibytes (1024).
+- [KiB To MiB Converter](https://tools.nexorallc.co/kib-to-mib/): Convert kibibytes (1024) to mebibytes (1024) instantly. 1 Kibibytes (1024) = 0.000977 mebibytes (1024).
+- [MiB To KiB Converter](https://tools.nexorallc.co/mib-to-kib/): Convert mebibytes (1024) to kibibytes (1024) instantly. 1 Mebibytes (1024) = 1,024 kibibytes (1024).
+- [TB To TiB Converter](https://tools.nexorallc.co/tb-to-tib/): Convert terabytes (1000) to tebibytes (1024) instantly. 1 Terabytes (1000) = 0.909495 tebibytes (1024).
+- [TiB To TB Converter](https://tools.nexorallc.co/tib-to-tb/): Convert tebibytes (1024) to terabytes (1000) instantly. 1 Tebibytes (1024) = 1.099512 terabytes (1000).
+- [TiB To GiB Converter](https://tools.nexorallc.co/tib-to-gib/): Convert tebibytes (1024) to gibibytes (1024) instantly. 1 Tebibytes (1024) = 1,024 gibibytes (1024).
+- [GiB To TiB Converter](https://tools.nexorallc.co/gib-to-tib/): Convert gibibytes (1024) to tebibytes (1024) instantly. 1 Gibibytes (1024) = 0.000977 tebibytes (1024).
+- [GB To MiB Converter](https://tools.nexorallc.co/gb-to-mib/): Convert gigabytes (1000) to mebibytes (1024) instantly. 1 Gigabytes (1000) = 953.674316 mebibytes (1024).
+- [MiB To GB Converter](https://tools.nexorallc.co/mib-to-gb/): Convert mebibytes (1024) to gigabytes (1000) instantly. 1 Mebibytes (1024) = 0.001049 gigabytes (1000).
+- [Bits To GB Converter](https://tools.nexorallc.co/bits-to-gb/): Convert bits to gigabytes (1000) instantly. 1 Bit = 1.25e-10 gigabytes (1000).
+- [GB To Bits Converter](https://tools.nexorallc.co/gb-to-bits/): Convert gigabytes (1000) to bits instantly. 1 Gigabytes (1000) = 8e+09 bits.
+- [TB To KB Converter](https://tools.nexorallc.co/tb-to-kb/): Convert terabytes (1000) to kilobytes (1000) instantly. 1 Terabytes (1000) = 1e+09 kilobytes (1000).
+- [PSI To Pascal Converter](https://tools.nexorallc.co/psi-to-pascal/): Convert psi to pascals instantly. 1 PSI = 6,894.757293 pascals.
+- [PSI To Atm Converter](https://tools.nexorallc.co/psi-to-atm/): Convert psi to atmospheres instantly. 1 PSI = 0.068046 atmospheres.
+- [Atm To PSI Converter](https://tools.nexorallc.co/atm-to-psi/): Convert atmospheres to psi instantly. 1 Atmosphere = 14.695949 psi.
+- [Atm To KPa Converter](https://tools.nexorallc.co/atm-to-kpa/): Convert atmospheres to kilopascals instantly. 1 Atmosphere = 101.325 kilopascals.
+- [KPa To Atm Converter](https://tools.nexorallc.co/kpa-to-atm/): Convert kilopascals to atmospheres instantly. 1 Kilopascal = 0.009869 atmospheres.
+- [KPa To Bar Converter](https://tools.nexorallc.co/kpa-to-bar/): Convert kilopascals to bar instantly. 1 Kilopascal = 0.01 bar.
+- [Bar To KPa Converter](https://tools.nexorallc.co/bar-to-kpa/): Convert bar to kilopascals instantly. 1 Bar = 100 kilopascals.
+- [Bar To Pascal Converter](https://tools.nexorallc.co/bar-to-pascal/): Convert bar to pascals instantly. 1 Bar = 100,000 pascals.
+- [Pascal To Bar Converter](https://tools.nexorallc.co/pascal-to-bar/): Convert pascals to bar instantly. 1 Pascal = 0.00001 bar.
+- [Pascal To KPa Converter](https://tools.nexorallc.co/pascal-to-kpa/): Convert pascals to kilopascals instantly. 1 Pascal = 0.001 kilopascals.
+- [KPa To Pascal Converter](https://tools.nexorallc.co/kpa-to-pascal/): Convert kilopascals to pascals instantly. 1 Kilopascal = 1,000 pascals.
+- [Pascal To Atm Converter](https://tools.nexorallc.co/pascal-to-atm/): Convert pascals to atmospheres instantly. 1 Pascal = 9.86923e-06 atmospheres.
+- [MmHg To PSI Converter](https://tools.nexorallc.co/mmhg-to-psi/): Convert mmhg to psi instantly. 1 mmHg = 0.019337 psi.
+- [PSI To MmHg Converter](https://tools.nexorallc.co/psi-to-mmhg/): Convert psi to mmhg instantly. 1 PSI = 51.714925 mmhg.
+- [MmHg To Atm Converter](https://tools.nexorallc.co/mmhg-to-atm/): Convert mmhg to atmospheres instantly. 1 mmHg = 0.001316 atmospheres.
+- [Atm To MmHg Converter](https://tools.nexorallc.co/atm-to-mmhg/): Convert atmospheres to mmhg instantly. 1 Atmosphere = 759.999892 mmhg.
+- [MmHg To Bar Converter](https://tools.nexorallc.co/mmhg-to-bar/): Convert mmhg to bar instantly. 1 mmHg = 0.001333 bar.
+- [Bar To MmHg Converter](https://tools.nexorallc.co/bar-to-mmhg/): Convert bar to mmhg instantly. 1 Bar = 750.061576 mmhg.
+- [KPa To MmHg Converter](https://tools.nexorallc.co/kpa-to-mmhg/): Convert kilopascals to mmhg instantly. 1 Kilopascal = 7.500616 mmhg.
+- [Joules To KJ Converter](https://tools.nexorallc.co/joules-to-kj/): Convert joules to kilojoules instantly. 1 Joule = 0.001 kilojoules.
+- [KJ To Joules Converter](https://tools.nexorallc.co/kj-to-joules/): Convert kilojoules to joules instantly. 1 Kilojoule = 1,000 joules.
+- [Joules To Kcal Converter](https://tools.nexorallc.co/joules-to-kcal/): Convert joules to kilocalories instantly. 1 Joule = 0.000239 kilocalories.
+- [Kcal To Joules Converter](https://tools.nexorallc.co/kcal-to-joules/): Convert kilocalories to joules instantly. 1 Kilocalorie = 4,184 joules.
+- [Calories To Kcal Converter](https://tools.nexorallc.co/calories-to-kcal/): Convert calories to kilocalories instantly. 1 Calorie = 0.001 kilocalories.
+- [Kcal To Calories Converter](https://tools.nexorallc.co/kcal-to-calories/): Convert kilocalories to calories instantly. 1 Kilocalorie = 1,000 calories.
+- [KJ To Calories Converter](https://tools.nexorallc.co/kj-to-calories/): Convert kilojoules to calories instantly. 1 Kilojoule = 239.005736 calories.
+- [Calories To KJ Converter](https://tools.nexorallc.co/calories-to-kj/): Convert calories to kilojoules instantly. 1 Calorie = 0.004184 kilojoules.
+- [Joules To Watt Hours Converter](https://tools.nexorallc.co/joules-to-watt-hours/): Convert joules to watt hours instantly. 1 Joule = 0.000278 watt hours.
+- [Watt Hours To Joules Converter](https://tools.nexorallc.co/watt-hours-to-joules/): Convert watt hours to joules instantly. 1 Watt Hour = 3,600 joules.
+- [Watt Hours To KWh Converter](https://tools.nexorallc.co/watt-hours-to-kwh/): Convert watt hours to kilowatt hours instantly. 1 Watt Hour = 0.001 kilowatt hours.
+- [KWh To Watt Hours Converter](https://tools.nexorallc.co/kwh-to-watt-hours/): Convert kilowatt hours to watt hours instantly. 1 Kilowatt Hour = 1,000 watt hours.
+- [KWh To Kcal Converter](https://tools.nexorallc.co/kwh-to-kcal/): Convert kilowatt hours to kilocalories instantly. 1 Kilowatt Hour = 860.42065 kilocalories.
+- [Kcal To KWh Converter](https://tools.nexorallc.co/kcal-to-kwh/): Convert kilocalories to kilowatt hours instantly. 1 Kilocalorie = 0.001162 kilowatt hours.
+- [BTU To Joules Converter](https://tools.nexorallc.co/btu-to-joules/): Convert btu to joules instantly. 1 BTU = 1,055.055853 joules.
+- [Joules To BTU Converter](https://tools.nexorallc.co/joules-to-btu/): Convert joules to btu instantly. 1 Joule = 0.000948 btu.
+- [BTU To KJ Converter](https://tools.nexorallc.co/btu-to-kj/): Convert btu to kilojoules instantly. 1 BTU = 1.055056 kilojoules.
+- [KJ To BTU Converter](https://tools.nexorallc.co/kj-to-btu/): Convert kilojoules to btu instantly. 1 Kilojoule = 0.947817 btu.
+- [BTU To Kcal Converter](https://tools.nexorallc.co/btu-to-kcal/): Convert btu to kilocalories instantly. 1 BTU = 0.252164 kilocalories.
+- [Kcal To BTU Converter](https://tools.nexorallc.co/kcal-to-btu/): Convert kilocalories to btu instantly. 1 Kilocalorie = 3.965667 btu.
+- [KJ To KWh Converter](https://tools.nexorallc.co/kj-to-kwh/): Convert kilojoules to kilowatt hours instantly. 1 Kilojoule = 0.000278 kilowatt hours.
+- [Joules To KWh Converter](https://tools.nexorallc.co/joules-to-kwh/): Convert joules to kilowatt hours instantly. 1 Joule = 2.77778e-07 kilowatt hours.
+- [BTU To Watt Hours Converter](https://tools.nexorallc.co/btu-to-watt-hours/): Convert btu to watt hours instantly. 1 BTU = 0.293071 watt hours.
+- [Watt Hours To BTU Converter](https://tools.nexorallc.co/watt-hours-to-btu/): Convert watt hours to btu instantly. 1 Watt Hour = 3.412142 btu.
+- [Kcal To Watt Hours Converter](https://tools.nexorallc.co/kcal-to-watt-hours/): Convert kilocalories to watt hours instantly. 1 Kilocalorie = 1.162222 watt hours.
+- [Watt Hours To Kcal Converter](https://tools.nexorallc.co/watt-hours-to-kcal/): Convert watt hours to kilocalories instantly. 1 Watt Hour = 0.860421 kilocalories.
+- [Watt Hours To KJ Converter](https://tools.nexorallc.co/watt-hours-to-kj/): Convert watt hours to kilojoules instantly. 1 Watt Hour = 3.6 kilojoules.
+- [KJ To Watt Hours Converter](https://tools.nexorallc.co/kj-to-watt-hours/): Convert kilojoules to watt hours instantly. 1 Kilojoule = 0.277778 watt hours.
+- [Watts To KW Converter](https://tools.nexorallc.co/watts-to-kw/): Convert watts to kilowatts instantly. 1 Watt = 0.001 kilowatts.
+- [Watts To Megawatts Converter](https://tools.nexorallc.co/watts-to-megawatts/): Convert watts to megawatts instantly. 1 Watt = 1e-06 megawatts.
+- [Megawatts To Watts Converter](https://tools.nexorallc.co/megawatts-to-watts/): Convert megawatts to watts instantly. 1 Megawatt = 1,000,000 watts.
+- [KW To Megawatts Converter](https://tools.nexorallc.co/kw-to-megawatts/): Convert kilowatts to megawatts instantly. 1 Kilowatt = 0.001 megawatts.
+- [Megawatts To KW Converter](https://tools.nexorallc.co/megawatts-to-kw/): Convert megawatts to kilowatts instantly. 1 Megawatt = 1,000 kilowatts.
+- [KW To BTU Per Hour Converter](https://tools.nexorallc.co/kw-to-btu-per-hour/): Convert kilowatts to btu per hour instantly. 1 Kilowatt = 3,412.141635 btu per hour.
+- [BTU Per Hour To KW Converter](https://tools.nexorallc.co/btu-per-hour-to-kw/): Convert btu per hour to kilowatts instantly. 1 BTU Per Hour = 0.000293 kilowatts.
+- [HP To BTU Per Hour Converter](https://tools.nexorallc.co/hp-to-btu-per-hour/): Convert horsepower (mechanical) to btu per hour instantly. 1 Horsepower (Mechanical) = 2,544.433579 btu per hour.
+- [BTU Per Hour To HP Converter](https://tools.nexorallc.co/btu-per-hour-to-hp/): Convert btu per hour to horsepower (mechanical) instantly. 1 BTU Per Hour = 0.000393 horsepower (mechanical).
+- [Megawatts To HP Converter](https://tools.nexorallc.co/megawatts-to-hp/): Convert megawatts to horsepower (mechanical) instantly. 1 Megawatt = 1,341.02209 horsepower (mechanical).
+- [Km Per Liter To MPG Converter](https://tools.nexorallc.co/km-per-liter-to-mpg/): Convert kilometers per liter to miles per gallon (us) instantly. 1 Kilometers Per Liter = 2.352146 miles per gallon (us).
+- [MPG To Km Per Liter Converter](https://tools.nexorallc.co/mpg-to-km-per-liter/): Convert miles per gallon (us) to kilometers per liter instantly. 1 Miles Per Gallon (US) = 0.425144 kilometers per liter.
+- [L100km To Km Per Liter Converter](https://tools.nexorallc.co/l100km-to-km-per-liter/): Convert Liters Per 100 km to Kilometers Per Liter instantly, with the formula and a ready table.
+- [UK MPG To L100km Converter](https://tools.nexorallc.co/uk-mpg-to-l100km/): Convert Miles Per Gallon (UK) to Liters Per 100 km instantly, with the formula and a ready table.
+- [L100km To UK MPG Converter](https://tools.nexorallc.co/l100km-to-uk-mpg/): Convert Liters Per 100 km to Miles Per Gallon (UK) instantly, with the formula and a ready table.
+- [MPG To UK MPG Converter](https://tools.nexorallc.co/mpg-to-uk-mpg/): Convert miles per gallon (us) to miles per gallon (uk) instantly. 1 Miles Per Gallon (US) = 1.20095 miles per gallon (uk).
+- [UK MPG To MPG Converter](https://tools.nexorallc.co/uk-mpg-to-mpg/): Convert miles per gallon (uk) to miles per gallon (us) instantly. 1 Miles Per Gallon (UK) = 0.832674 miles per gallon (us).
+- [Km Per Liter To UK MPG Converter](https://tools.nexorallc.co/km-per-liter-to-uk-mpg/): Convert kilometers per liter to miles per gallon (uk) instantly. 1 Kilometers Per Liter = 2.824809 miles per gallon (uk).
+- [UK MPG To Km Per Liter Converter](https://tools.nexorallc.co/uk-mpg-to-km-per-liter/): Convert miles per gallon (uk) to kilometers per liter instantly. 1 Miles Per Gallon (UK) = 0.354006 kilometers per liter.
+- [Gradians To Degrees Converter](https://tools.nexorallc.co/gradians-to-degrees/): Convert gradians to degrees instantly. 1 Gradian = 0.9 degrees.
+- [Radians To Gradians Converter](https://tools.nexorallc.co/radians-to-gradians/): Convert radians to gradians instantly. 1 Radian = 63.661977 gradians.
+- [Gradians To Radians Converter](https://tools.nexorallc.co/gradians-to-radians/): Convert gradians to radians instantly. 1 Gradian = 0.015708 radians.
+- [Degrees To Arcminutes Converter](https://tools.nexorallc.co/degrees-to-arcminutes/): Convert degrees to arcminutes instantly. 1 Degree = 60 arcminutes.
+- [Degrees To Arcseconds Converter](https://tools.nexorallc.co/degrees-to-arcseconds/): Convert degrees to arcseconds instantly. 1 Degree = 3,600 arcseconds.
+- [Arcseconds To Degrees Converter](https://tools.nexorallc.co/arcseconds-to-degrees/): Convert arcseconds to degrees instantly. 1 Arcsecond = 0.000278 degrees.
+- [Arcminutes To Arcseconds Converter](https://tools.nexorallc.co/arcminutes-to-arcseconds/): Convert arcminutes to arcseconds instantly. 1 Arcminute = 60 arcseconds.
+- [Arcseconds To Arcminutes Converter](https://tools.nexorallc.co/arcseconds-to-arcminutes/): Convert arcseconds to arcminutes instantly. 1 Arcsecond = 0.016667 arcminutes.
+- [Degrees To Turns Converter](https://tools.nexorallc.co/degrees-to-turns/): Convert degrees to turns instantly. 1 Degree = 0.002778 turns.
+- [Radians To Turns Converter](https://tools.nexorallc.co/radians-to-turns/): Convert radians to turns instantly. 1 Radian = 0.159155 turns.
+- [Turns To Radians Converter](https://tools.nexorallc.co/turns-to-radians/): Convert turns to radians instantly. 1 Turn = 6.283185 radians.
+- [Radians To Arcseconds Converter](https://tools.nexorallc.co/radians-to-arcseconds/): Convert radians to arcseconds instantly. 1 Radian = 206,264.806247 arcseconds.
+- [Radians To Arcminutes Converter](https://tools.nexorallc.co/radians-to-arcminutes/): Convert radians to arcminutes instantly. 1 Radian = 3,437.746771 arcminutes.
+- [Arcminutes To Radians Converter](https://tools.nexorallc.co/arcminutes-to-radians/): Convert arcminutes to radians instantly. 1 Arcminute = 0.000291 radians.
+- [Hz To KHz Converter](https://tools.nexorallc.co/hz-to-khz/): Convert hertz to kilohertz instantly. 1 Hertz = 0.001 kilohertz.
+- [KHz To Hz Converter](https://tools.nexorallc.co/khz-to-hz/): Convert kilohertz to hertz instantly. 1 Kilohertz = 1,000 hertz.
+- [Hz To MHz Converter](https://tools.nexorallc.co/hz-to-mhz/): Convert hertz to megahertz instantly. 1 Hertz = 1e-06 megahertz.
+- [MHz To Hz Converter](https://tools.nexorallc.co/mhz-to-hz/): Convert megahertz to hertz instantly. 1 Megahertz = 1,000,000 hertz.
+- [KHz To MHz Converter](https://tools.nexorallc.co/khz-to-mhz/): Convert kilohertz to megahertz instantly. 1 Kilohertz = 0.001 megahertz.
+- [MHz To KHz Converter](https://tools.nexorallc.co/mhz-to-khz/): Convert megahertz to kilohertz instantly. 1 Megahertz = 1,000 kilohertz.
+- [Hz To GHz Converter](https://tools.nexorallc.co/hz-to-ghz/): Convert hertz to gigahertz instantly. 1 Hertz = 1e-09 gigahertz.
+- [GHz To Hz Converter](https://tools.nexorallc.co/ghz-to-hz/): Convert gigahertz to hertz instantly. 1 Gigahertz = 1e+09 hertz.
+- [KHz To GHz Converter](https://tools.nexorallc.co/khz-to-ghz/): Convert kilohertz to gigahertz instantly. 1 Kilohertz = 1e-06 gigahertz.
+- [GHz To KHz Converter](https://tools.nexorallc.co/ghz-to-khz/): Convert gigahertz to kilohertz instantly. 1 Gigahertz = 1,000,000 kilohertz.
 - [Kwh To Joules Converter](https://tools.nexorallc.co/kwh-to-joules/): Convert kilowatt hours to joules instantly. 1 Kilowatt Hour = 3,600,000 joules.
-- [Microns To Mm Converter](https://tools.nexorallc.co/microns-to-mm/): Microns to mm converter for filters, coatings and machining tolerances. 1 micron (µm) = 0.001 millimeters.
 - [Grams To Carats Converter](https://tools.nexorallc.co/grams-to-carats/): Convert grams to carats instantly. 1 Gram = 5 carats.
-- [Gallons To Oz Converter](https://tools.nexorallc.co/gallons-to-oz/): Gallons to oz converter: turn US gallons into fluid ounces for recipes, water intake and bottle sizes. 1 gallon = 128 fl oz.
 - [M/s To Mph Converter](https://tools.nexorallc.co/ms-to-mph/): Convert meters per second to miles per hour instantly. 1 Meters Per Second = 2.236936 miles per hour.
 - [Km/h To Knots Converter](https://tools.nexorallc.co/kmh-to-knots/): Convert kilometers per hour to knots instantly. 1 Kilometers Per Hour = 0.539957 knots.
 - [Hectares To Sq M Converter](https://tools.nexorallc.co/hectares-to-sq-m/): Convert hectares to square meters instantly. 1 Hectare = 10,000 square meters.
@@ -886,6 +1361,19 @@ Format, encode, decode, hash and test code and data.
 - [PX To REM Converter](https://tools.nexorallc.co/px-to-rem-converter/): Convert pixels to rem, em, points and percent for any base font size.
 - [CSS Clip-Path Generator](https://tools.nexorallc.co/css-clip-path-generator/): Create CSS clip-path shapes visually — drag the points.
 - [JWT Encoder (HS256)](https://tools.nexorallc.co/jwt-encoder/): Create and sign JSON Web Tokens with HS256, HS384 or HS512.
+- [HEX To RGB Converter](https://tools.nexorallc.co/hex-to-rgb/): Convert HEX colour codes to RGB, and see the same colour in every other format.
+- [RGB To HEX Converter](https://tools.nexorallc.co/rgb-to-hex/): Convert RGB colour codes to HEX, and see the same colour in every other format.
+- [HEX To HSL Converter](https://tools.nexorallc.co/hex-to-hsl/): Convert HEX colour codes to HSL, and see the same colour in every other format.
+- [HSL To HEX Converter](https://tools.nexorallc.co/hsl-to-hex/): Convert HSL colour codes to HEX, and see the same colour in every other format.
+- [RGB To HSL Converter](https://tools.nexorallc.co/rgb-to-hsl/): Convert RGB colour codes to HSL, and see the same colour in every other format.
+- [HSL To RGB Converter](https://tools.nexorallc.co/hsl-to-rgb/): Convert HSL colour codes to RGB, and see the same colour in every other format.
+- [RGB To CMYK Converter](https://tools.nexorallc.co/rgb-to-cmyk/): Convert RGB colour codes to CMYK, and see the same colour in every other format.
+- [CMYK To RGB Converter](https://tools.nexorallc.co/cmyk-to-rgb/): Convert CMYK colour codes to RGB, and see the same colour in every other format.
+- [HEX To CMYK Converter](https://tools.nexorallc.co/hex-to-cmyk/): Convert HEX colour codes to CMYK, and see the same colour in every other format.
+- [CMYK To HEX Converter](https://tools.nexorallc.co/cmyk-to-hex/): Convert CMYK colour codes to HEX, and see the same colour in every other format.
+- [RGB To HSV Converter](https://tools.nexorallc.co/rgb-to-hsv/): Convert RGB colour codes to HSV, and see the same colour in every other format.
+- [HEX To HSV Converter](https://tools.nexorallc.co/hex-to-hsv/): Convert HEX colour codes to HSV, and see the same colour in every other format.
+- [Complementary Color Finder](https://tools.nexorallc.co/complementary-color-finder/): Find the complementary, triadic, analogous and split-complementary colours for any HEX code.
 - [HTML Entity Encoder And Decoder](https://tools.nexorallc.co/html-entity-encoder/): Escape HTML special characters or decode HTML entities.
 - [CSS Minifier](https://tools.nexorallc.co/css-minifier/): Minify CSS to make your stylesheet smaller and faster.
 - [SQL Formatter](https://tools.nexorallc.co/sql-formatter/): Beautify SQL queries with clean line breaks and indentation.
@@ -895,6 +1383,22 @@ Format, encode, decode, hash and test code and data.
 - [HTML Live Editor](https://tools.nexorallc.co/html-live-editor/): Write HTML, CSS and JavaScript and see the result live.
 - [Base64 To Image Converter](https://tools.nexorallc.co/base64-to-image/): Decode a Base64 string or data URL back into an image.
 - [Neumorphism Generator](https://tools.nexorallc.co/neumorphism-generator/): Generate soft UI (neumorphic) CSS shadows for buttons and cards.
+- [Binary To Decimal Converter](https://tools.nexorallc.co/binary-to-decimal/): Convert binary numbers to decimal instantly — one number or a whole list, with no size limit.
+- [Binary To Hex Converter](https://tools.nexorallc.co/binary-to-hex/): Convert binary numbers to hex instantly — one number or a whole list, with no size limit.
+- [Binary To Octal Converter](https://tools.nexorallc.co/binary-to-octal/): Convert binary numbers to octal instantly — one number or a whole list, with no size limit.
+- [Decimal To Binary Converter](https://tools.nexorallc.co/decimal-to-binary/): Convert decimal numbers to binary instantly — one number or a whole list, with no size limit.
+- [Decimal To Hex Converter](https://tools.nexorallc.co/decimal-to-hex/): Convert decimal numbers to hex instantly — one number or a whole list, with no size limit.
+- [Decimal To Octal Converter](https://tools.nexorallc.co/decimal-to-octal/): Convert decimal numbers to octal instantly — one number or a whole list, with no size limit.
+- [Hex To Binary Converter](https://tools.nexorallc.co/hex-to-binary/): Convert hex numbers to binary instantly — one number or a whole list, with no size limit.
+- [Hex To Decimal Converter](https://tools.nexorallc.co/hex-to-decimal/): Convert hex numbers to decimal instantly — one number or a whole list, with no size limit.
+- [Hex To Octal Converter](https://tools.nexorallc.co/hex-to-octal/): Convert hex numbers to octal instantly — one number or a whole list, with no size limit.
+- [Octal To Binary Converter](https://tools.nexorallc.co/octal-to-binary/): Convert octal numbers to binary instantly — one number or a whole list, with no size limit.
+- [Octal To Decimal Converter](https://tools.nexorallc.co/octal-to-decimal/): Convert octal numbers to decimal instantly — one number or a whole list, with no size limit.
+- [Octal To Hex Converter](https://tools.nexorallc.co/octal-to-hex/): Convert octal numbers to hex instantly — one number or a whole list, with no size limit.
+- [Color Mixer](https://tools.nexorallc.co/color-mixer/): Mix two colours in any ratio and get the blended HEX, RGB and HSL values.
+- [Text To Hex Converter](https://tools.nexorallc.co/text-to-hex/): Convert text to hexadecimal bytes and hex back to readable text.
+- [Base32 Encode And Decode](https://tools.nexorallc.co/base32-encode-decode/): Encode text to Base32 (RFC 4648) or decode Base32 back to text.
+- [CSV To TSV Converter](https://tools.nexorallc.co/csv-to-tsv/): Convert comma-separated data to tab-separated (and back), handling quoted fields correctly.
 - [IP Subnet Calculator](https://tools.nexorallc.co/subnet-calculator/): Calculate network, broadcast, host range and mask from an IPv4 CIDR.
 - [Chmod Calculator](https://tools.nexorallc.co/chmod-calculator/): Work out Linux file permissions in numeric and symbolic form.
 - [HTTP Status Code Lookup](https://tools.nexorallc.co/http-status-codes/): Look up what any HTTP status code means.

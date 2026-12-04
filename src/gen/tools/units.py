@@ -119,6 +119,48 @@ PAIRS += [
  ('time','yr','d','years-to-days','Years To Days',6),('time','d','wk','days-to-weeks','Days To Weeks',6),('time','mo','d','months-to-days','Months To Days',6),('time','h','s','hours-to-seconds','Hours To Seconds',6),('time','ms','s','milliseconds-to-seconds','Milliseconds To Seconds',6),('time','d','min','days-to-minutes','Days To Minutes',4),('time','wk','h','weeks-to-hours','Weeks To Hours',4),
  ('angle','deg','grad','degrees-to-gradians','Degrees To Gradians',2),('angle','turn','deg','turns-to-degrees','Turns To Degrees',2),('angle','arcmin','deg','arcminutes-to-degrees','Arcminutes To Degrees',2),
 ]
+
+# ---- batch 2 of pairs: written as "from>to" per quantity; names come from _NM; pairs that already exist are dropped ----
+_NM = {
+ 'length': {'mm': 'Mm', 'cm': 'Cm', 'm': 'Meters', 'km': 'Km', 'in': 'Inches', 'ft': 'Feet', 'yd': 'Yards', 'mi': 'Miles', 'nmi': 'Nautical Miles', 'um': 'Micrometers'},
+ 'weight': {'mg': 'Mg', 'g': 'Grams', 'kg': 'Kg', 't': 'Tons', 'oz': 'Ounces', 'lb': 'Lbs', 'st': 'Stones', 'tola': 'Tola', 'maund': 'Maund', 'ct': 'Carats'},
+ 'temperature': {'C': 'Celsius', 'F': 'Fahrenheit', 'K': 'Kelvin'},
+ 'area': {'mm2': 'Sq Mm', 'cm2': 'Sq Cm', 'm2': 'Sq M', 'km2': 'Sq Km', 'in2': 'Sq Inches', 'ft2': 'Sq Ft', 'yd2': 'Sq Yards', 'ac': 'Acres', 'ha': 'Hectares', 'mi2': 'Sq Miles', 'marla': 'Marla', 'kanal': 'Kanal'},
+ 'volume': {'ml': 'Ml', 'L': 'Liters', 'm3': 'Cubic Meters', 'tsp': 'Teaspoons', 'tbsp': 'Tablespoons', 'floz': 'Fl Oz', 'cup': 'Cups', 'pt': 'Pints', 'qt': 'Quarts', 'gal': 'Gallons', 'galuk': 'UK Gallons', 'in3': 'Cubic Inches', 'ft3': 'Cubic Feet'},
+ 'speed': {'ms': 'Meters Per Second', 'kmh': 'Kmh', 'mph': 'Mph', 'kn': 'Knots', 'fts': 'Feet Per Second', 'mach': 'Mach'},
+ 'time': {'ms': 'Milliseconds', 's': 'Seconds', 'min': 'Minutes', 'h': 'Hours', 'd': 'Days', 'wk': 'Weeks', 'mo': 'Months', 'yr': 'Years'},
+ 'data': {'bit': 'Bits', 'B': 'Bytes', 'KB': 'KB', 'MB': 'MB', 'GB': 'GB', 'TB': 'TB', 'KiB': 'KiB', 'MiB': 'MiB', 'GiB': 'GiB', 'TiB': 'TiB'},
+ 'pressure': {'Pa': 'Pascal', 'kPa': 'KPa', 'bar': 'Bar', 'psi': 'PSI', 'atm': 'Atm', 'mmHg': 'MmHg'},
+ 'energy': {'J': 'Joules', 'kJ': 'KJ', 'cal': 'Calories', 'kcal': 'Kcal', 'Wh': 'Watt Hours', 'kWh': 'KWh', 'BTU': 'BTU'},
+ 'power': {'W': 'Watts', 'kW': 'KW', 'MW': 'Megawatts', 'hp': 'HP', 'BTUh': 'BTU Per Hour'},
+ 'fuel': {'kml': 'Km Per Liter', 'l100': 'L100km', 'mpg': 'MPG', 'mpguk': 'UK MPG'},
+ 'angle': {'deg': 'Degrees', 'rad': 'Radians', 'grad': 'Gradians', 'arcmin': 'Arcminutes', 'arcsec': 'Arcseconds', 'turn': 'Turns'},
+ 'frequency': {'Hz': 'Hz', 'kHz': 'KHz', 'MHz': 'MHz', 'GHz': 'GHz', 'rpm': 'RPM'},
+}
+_MORE = {
+ 'length': 'ft>km km>yd yd>km yd>in yd>mi mi>yd m>mm m>nmi nmi>m nmi>mi mi>nmi in>um um>in mm>um um>cm cm>um km>cm ft>nmi nmi>ft m>um um>m yd>cm cm>yd yd>mm mm>yd mi>in',
+ 'weight': 'mg>kg kg>mg mg>oz oz>mg g>t t>g lb>t tola>oz oz>tola maund>lb lb>maund maund>t t>maund ct>mg mg>ct ct>oz oz>ct kg>ct ct>kg lb>tola tola>lb st>oz oz>st st>g g>st t>st st>t',
+ 'temperature': 'F>K K>F',
+ 'area': 'm2>yd2 yd2>m2 m2>ac m2>ha ft2>ac ft2>in2 in2>ft2 in2>cm2 cm2>m2 m2>cm2 mm2>cm2 cm2>mm2 km2>ha ha>km2 km2>ac ac>km2 mi2>ac ac>mi2 ha>ft2 ft2>ha yd2>ac ac>yd2 yd2>marla kanal>m2 m2>kanal kanal>yd2 yd2>kanal ha>marla marla>ac ac>marla kanal>ha mm2>in2 in2>mm2 m2>km2 km2>m2',
+ 'volume': 'L>pt L>qt pt>ml ml>pt qt>ml ml>qt qt>gal gal>qt pt>qt qt>pt pt>cup cup>pt cup>qt qt>cup cup>gal gal>cup gal>pt pt>gal tsp>cup cup>tsp tbsp>cup tbsp>floz floz>tbsp floz>tsp tsp>floz floz>gal floz>pt pt>floz floz>qt qt>floz gal>galuk galuk>gal gal>ml ml>gal gal>m3 m3>gal gal>ft3 ft3>gal ft3>L L>ft3 in3>ml ml>in3 in3>L L>in3 in3>ft3 ft3>in3 in3>gal gal>in3',
+ 'speed': 'mph>ms kn>mph kn>ms ms>kn fts>ms ms>fts fts>mph mph>fts fts>kmh kmh>fts mach>mph mph>mach kmh>mach mach>ms mach>kn',
+ 'time': 's>ms s>h h>d min>d d>s d>mo d>yr wk>mo wk>yr wk>min wk>s mo>yr yr>mo yr>wk yr>h yr>min yr>s mo>h h>wk h>yr s>d ms>min min>ms h>ms mo>min mo>s min>wk s>wk s>yr min>yr',
+ 'data': 'B>bit bit>KB KB>bit bit>MB MB>bit KB>B B>MB MB>B B>GB GB>B KB>GB GB>KB MB>TB TB>MB KB>KiB KiB>KB MB>MiB GiB>MiB MiB>GiB KiB>MiB MiB>KiB TB>TiB TiB>TB TiB>GiB GiB>TiB GB>MiB MiB>GB bit>GB GB>bit TB>KB',
+ 'pressure': 'psi>Pa psi>atm atm>psi atm>kPa kPa>atm kPa>bar bar>kPa bar>Pa Pa>bar Pa>kPa kPa>Pa Pa>atm mmHg>psi psi>mmHg mmHg>atm atm>mmHg mmHg>bar bar>mmHg kPa>mmHg',
+ 'energy': 'J>kJ kJ>J J>kcal kcal>J cal>kcal kcal>cal kJ>cal cal>kJ J>Wh Wh>J Wh>kWh kWh>Wh kWh>kcal kcal>kWh BTU>J J>BTU BTU>kJ kJ>BTU BTU>kcal kcal>BTU kJ>kWh J>kWh BTU>Wh Wh>BTU kcal>Wh Wh>kcal Wh>kJ kJ>Wh',
+ 'power': 'W>kW W>MW MW>W kW>MW MW>kW kW>BTUh BTUh>kW hp>BTUh BTUh>hp MW>hp',
+ 'fuel': 'kml>mpg mpg>kml l100>kml mpguk>l100 l100>mpguk mpg>mpguk mpguk>mpg kml>mpguk mpguk>kml',
+ 'angle': 'grad>deg rad>grad grad>rad deg>arcmin deg>arcsec arcsec>deg arcmin>arcsec arcsec>arcmin deg>turn rad>turn turn>rad rad>arcsec rad>arcmin arcmin>rad',
+ 'frequency': 'Hz>kHz kHz>Hz Hz>MHz MHz>Hz kHz>MHz MHz>kHz Hz>GHz GHz>Hz kHz>GHz GHz>kHz',
+}
+_have = {(p[0], p[1], p[2]) for p in PAIRS}; _slugs = {p[3] for p in PAIRS}
+for _k, _ps in _MORE.items():
+    for _p in _ps.split():
+        _a, _b = _p.split('>')
+        if (_k, _a, _b) in _have: continue
+        _n = f'{_NM[_k][_a]} To {_NM[_k][_b]}'; _s = _n.lower().replace(' ', '-')
+        assert _s not in _slugs, _s
+        PAIRS.append((_k, _a, _b, _s, _n, 5)); _have.add((_k, _a, _b)); _slugs.add(_s)
 _seen = set(); PAIRS = [p for p in PAIRS if not (p[3] in _seen or _seen.add(p[3]))]
 VALS = [0.1, 0.25, 0.5, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 40, 50, 75, 100, 250, 500, 1000]
 for key, a, b, slug, name, pop in PAIRS:

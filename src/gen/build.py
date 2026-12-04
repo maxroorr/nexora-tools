@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '3.3.0'
+VER = '3.4.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -55,10 +55,29 @@ def load_tools():
     MOVE = {s: 'seo' for s in ['website-seo-analyzer', 'website-technology-detector', 'meta-tag-generator', 'robots-txt-generator', 'keyword-density-checker', 'utm-builder', 'htaccess-redirect-generator', 'open-graph-preview-checker', 'ssl-certificate-checker', 'xml-sitemap-generator']}
     for t in tools:
         if t['slug'] in MOVE: t['cat'] = MOVE[t['slug']]
-    seen = set(); keep = []
+    # ---- duplicate guard: same slug, same normalised name, or same unit pair is built only once ----
+    REMOVED = {'decimal-to-fraction-calculator', 'fraction-to-decimal-calculator', 'debt-to-income-ratio-calculator', 'kilometers-to-miles', 'microns-to-mm', 'gallons-to-oz',
+               'date-add-subtract-calculator', 'steps-to-distance-calculator', 'time-to-decimal-calculator', 'budget-planner-50-30-20'}
+    DISTINCT = {'area-calculator', 'area-converter', 'volume-calculator', 'volume-converter', 'time-calculator', 'time-converter', 'length-converter', 'weight-converter', 'pressure-converter', 'fuel-economy-converter'}
+    SYN = {'kilometers': 'km', 'kilometer': 'km', 'ounces': 'oz', 'ounce': 'oz', 'micrometers': 'microns', 'percent': 'percentage', 'pounds': 'lbs', 'photo': 'image', 'picture': 'image', 'jpeg': 'jpg', 'ratio': '', 'online': '', 'free': '', 'calculator': '', 'converter': '', 'generator': '', 'tool': '', 'maker': '', 'the': '', 'a': '', 'my': ''}
+    def nkey(n):
+        ws = [SYN.get(x, x) for x in re.findall(r'[a-z0-9]+', n.lower())]
+        return ' '.join(x[:-1] if len(x) > 3 and x.endswith('s') and not x.endswith('ss') else x for x in ws if x)
+    seen = set(); names = {}; pairs = {}; keep = []
     for t in tools:
-        if t['slug'] in seen: print('skip duplicate', t['slug']); continue
-        seen.add(t['slug']); keep.append(t)
+        sl = t['slug']
+        if sl in REMOVED: continue
+        if sl in seen: print('skip duplicate', sl); continue
+        if sl not in DISTINCT:
+            k = nkey(t['name'])
+            if k in names: print('skip duplicate name', sl, '==', names[k]); continue
+            m = re.search(r'from:"([^"]*)",to:"([^"]*)"', t.get('cfg', '')) if t.get('kind') == 'unit' and '-to-' in sl else None
+            if m:
+                pk = (t['cfg'][:60], m.group(1), m.group(2))
+                if pk in pairs: print('skip duplicate unit pair', sl, '==', pairs[pk]); continue
+                pairs[pk] = sl
+            names[k] = sl
+        seen.add(sl); keep.append(t)
     tools = keep
     for t in tools:
         assert t['cat'] in CATS, t['slug']

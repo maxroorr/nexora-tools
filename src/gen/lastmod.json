@@ -1,6 +1,6 @@
 {
 "": [
-"83c0fd488ae8",
+"c47e4209e41a",
 "2026-12-04"
 ],
 "52-week-savings-challenge/": [
@@ -9,6 +9,10 @@
 ],
 "a1c-calculator/": [
 "34c9fd6945c3",
+"2026-12-04"
+],
+"a1z26-cipher/": [
+"f3f372073b5b",
 "2026-12-04"
 ],
 "about/": [
@@ -31,12 +35,28 @@
 "f48d3b27edc0",
 "2026-12-04"
 ],
+"acres-to-marla/": [
+"3dfcc000c116",
+"2026-12-04"
+],
 "acres-to-sq-ft/": [
 "cb08940a992e",
 "2026-12-04"
 ],
+"acres-to-sq-km/": [
+"67e817094d0c",
+"2026-12-04"
+],
 "acres-to-sq-m/": [
 "e9aac86b5062",
+"2026-12-04"
+],
+"acres-to-sq-miles/": [
+"053123022ac6",
+"2026-12-04"
+],
+"acres-to-sq-yards/": [
+"c4afd60f80af",
 "2026-12-04"
 ],
 "acronym-generator/": [
@@ -45,6 +65,10 @@
 ],
 "add-border-to-image/": [
 "18e9dd2f6c05",
+"2026-12-04"
+],
+"add-commas-to-numbers/": [
+"6b9546a660ab",
 "2026-12-04"
 ],
 "add-days-to-date/": [
@@ -81,6 +105,38 @@
 ],
 "add-watermark-to-image/": [
 "4ac566dcdeb9",
+"2026-12-04"
+],
+"aed-to-bdt/": [
+"d5ca9c2bc07a",
+"2026-12-04"
+],
+"aed-to-inr/": [
+"9c0ce59af881",
+"2026-12-04"
+],
+"aed-to-npr/": [
+"b5a78d9b91c2",
+"2026-12-04"
+],
+"aed-to-php/": [
+"9a3155ca3250",
+"2026-12-04"
+],
+"aed-to-pkr/": [
+"61544f46e93f",
+"2026-12-04"
+],
+"aed-to-usd/": [
+"530c5ea66265",
+"2026-12-04"
+],
+"aest-to-est/": [
+"f3f03de07fcd",
+"2026-12-04"
+],
+"aest-to-ist/": [
+"b18d8dc80dd0",
 "2026-12-04"
 ],
 "age-calculator/": [
@@ -167,8 +223,24 @@
 "8beeaf7545c5",
 "2026-12-04"
 ],
+"arcminutes-to-arcseconds/": [
+"7271fc19567f",
+"2026-12-04"
+],
 "arcminutes-to-degrees/": [
 "20e04fa8a631",
+"2026-12-04"
+],
+"arcminutes-to-radians/": [
+"564b22ad70a4",
+"2026-12-04"
+],
+"arcseconds-to-arcminutes/": [
+"acaa97283396",
+"2026-12-04"
+],
+"arcseconds-to-degrees/": [
+"d10b43eac75e",
 "2026-12-04"
 ],
 "area-calculator/": [
@@ -187,16 +259,44 @@
 "4728e4a03491",
 "2026-12-04"
 ],
+"ast-to-pkt/": [
+"484aaf327584",
+"2026-12-04"
+],
+"atbash-cipher/": [
+"192b4be4e9e8",
+"2026-12-04"
+],
 "atm-to-bar/": [
 "6e2bf212a89b",
+"2026-12-04"
+],
+"atm-to-kpa/": [
+"c8a37e18b525",
+"2026-12-04"
+],
+"atm-to-mmhg/": [
+"a7955c58a493",
 "2026-12-04"
 ],
 "atm-to-pascal/": [
 "e30443db7846",
 "2026-12-04"
 ],
+"atm-to-psi/": [
+"fbdc7800fc0d",
+"2026-12-04"
+],
 "attendance-percentage-calculator/": [
 "d6691a3c60f8",
+"2026-12-04"
+],
+"aud-to-pkr/": [
+"106f168be2b3",
+"2026-12-04"
+],
+"aud-to-usd/": [
+"2d8094db4335",
 "2026-12-04"
 ],
 "audio-converter/": [
@@ -239,12 +339,28 @@
 "1470bf017d81",
 "2026-12-04"
 ],
+"avif-to-jpg/": [
+"9e45f7f10450",
+"2026-12-04"
+],
+"avif-to-png/": [
+"046ff2c9bce7",
+"2026-12-04"
+],
+"avif-to-webp/": [
+"008778e16219",
+"2026-12-04"
+],
 "background-changer/": [
 "239cd0d0048d",
 "2026-12-04"
 ],
 "background-remover/": [
 "bb1c49a907ba",
+"2026-12-04"
+],
+"bacon-cipher/": [
+"879b9af96b46",
 "2026-12-04"
 ],
 "bank-profit-tax-calculator/": [
@@ -255,12 +371,28 @@
 "0287dacdb295",
 "2026-12-04"
 ],
+"bar-to-kpa/": [
+"1e8b694e1961",
+"2026-12-04"
+],
+"bar-to-mmhg/": [
+"6b14a9b0fa9a",
+"2026-12-04"
+],
+"bar-to-pascal/": [
+"96f4811f1e13",
+"2026-12-04"
+],
 "bar-to-psi/": [
 "192c7f4dc5e0",
 "2026-12-04"
 ],
 "barcode-generator/": [
 "d5be605cc293",
+"2026-12-04"
+],
+"base32-encode-decode/": [
+"c3e824b3e084",
 "2026-12-04"
 ],
 "base64-encode-decode/": [
@@ -275,12 +407,28 @@
 "8d2e460d6ec1",
 "2026-12-04"
 ],
+"bhd-to-pkr/": [
+"9110550500f1",
+"2026-12-04"
+],
 "big-number-calculator/": [
 "3aad32c24898",
 "2026-12-04"
 ],
 "binary-converter/": [
 "a2819e2a1c20",
+"2026-12-04"
+],
+"binary-to-decimal/": [
+"50f442e3aa10",
+"2026-12-04"
+],
+"binary-to-hex/": [
+"983869172b0f",
+"2026-12-04"
+],
+"binary-to-octal/": [
+"556807511fff",
 "2026-12-04"
 ],
 "birthday-countdown/": [
@@ -293,6 +441,18 @@
 ],
 "bits-to-bytes/": [
 "0603c9cb6bf6",
+"2026-12-04"
+],
+"bits-to-gb/": [
+"8d0ff4d8e195",
+"2026-12-04"
+],
+"bits-to-kb/": [
+"a9ff2c7b69f6",
+"2026-12-04"
+],
+"bits-to-mb/": [
+"3d8b15790afc",
 "2026-12-04"
 ],
 "bitwise-calculator/": [
@@ -321,6 +481,18 @@
 ],
 "bmi-calculator/": [
 "71a7a872ef96",
+"2026-12-04"
+],
+"bmp-to-jpg/": [
+"d2cad8240814",
+"2026-12-04"
+],
+"bmp-to-png/": [
+"c5827001b147",
+"2026-12-04"
+],
+"bmp-to-webp/": [
+"697ba21e9349",
 "2026-12-04"
 ],
 "bmr-calculator/": [
@@ -363,6 +535,10 @@
 "1644f90c51ab",
 "2026-12-04"
 ],
+"braille-translator/": [
+"5c71920f2c4a",
+"2026-12-04"
+],
 "brain-training-games/": [
 "d071e56453e0",
 "2026-12-04"
@@ -387,8 +563,44 @@
 "de082c3c6dda",
 "2026-12-04"
 ],
+"bst-to-est/": [
+"ce549aaa1647",
+"2026-12-04"
+],
+"bst-to-ist/": [
+"0cfd7200f0e2",
+"2026-12-04"
+],
+"bst-to-pkt/": [
+"dd8f573746c9",
+"2026-12-04"
+],
+"btu-per-hour-to-hp/": [
+"68223205e489",
+"2026-12-04"
+],
+"btu-per-hour-to-kw/": [
+"441e3c55afd4",
+"2026-12-04"
+],
+"btu-to-joules/": [
+"784f5672861e",
+"2026-12-04"
+],
+"btu-to-kcal/": [
+"170f94d6d180",
+"2026-12-04"
+],
+"btu-to-kj/": [
+"4404cf6d6942",
+"2026-12-04"
+],
 "btu-to-kwh/": [
 "dd2359d2109c",
+"2026-12-04"
+],
+"btu-to-watt-hours/": [
+"0b532cd16cfe",
 "2026-12-04"
 ],
 "btu-to-watts/": [
@@ -435,8 +647,32 @@
 "318876d5fbd7",
 "2026-12-04"
 ],
+"bytes-to-bits/": [
+"2f71e2950c2f",
+"2026-12-04"
+],
+"bytes-to-gb/": [
+"d93f09f3ea27",
+"2026-12-04"
+],
 "bytes-to-kb/": [
 "21f98dff82f2",
+"2026-12-04"
+],
+"bytes-to-mb/": [
+"7a3184624e6f",
+"2026-12-04"
+],
+"cad-to-pkr/": [
+"5130dffba911",
+"2026-12-04"
+],
+"cad-to-usd/": [
+"6570e9c516b6",
+"2026-12-04"
+],
+"caesar-cipher/": [
+"f73b9e2b480b",
 "2026-12-04"
 ],
 "caffeine-calculator/": [
@@ -448,7 +684,7 @@
 "2026-12-04"
 ],
 "calc/": [
-"534b06d49ec8",
+"b1e989d93834",
 "2026-12-04"
 ],
 "calorie-calculator/": [
@@ -461,6 +697,14 @@
 ],
 "calories-to-joules/": [
 "aeade841e07b",
+"2026-12-04"
+],
+"calories-to-kcal/": [
+"006da0e86bda",
+"2026-12-04"
+],
+"calories-to-kj/": [
+"251d93fb0864",
 "2026-12-04"
 ],
 "cap-rate-calculator/": [
@@ -477,6 +721,18 @@
 ],
 "carats-to-grams/": [
 "882a7bd8df87",
+"2026-12-04"
+],
+"carats-to-kg/": [
+"715fd5e60d98",
+"2026-12-04"
+],
+"carats-to-mg/": [
+"771e137cf80d",
+"2026-12-04"
+],
+"carats-to-ounces/": [
+"b3e4a02873fb",
 "2026-12-04"
 ],
 "carpet-calculator/": [
@@ -517,6 +773,22 @@
 ],
 "certificate-maker/": [
 "d7abe00d708b",
+"2026-12-04"
+],
+"cet-to-est/": [
+"db37897b6868",
+"2026-12-04"
+],
+"cet-to-gmt/": [
+"e361961de211",
+"2026-12-04"
+],
+"cet-to-ist/": [
+"cf9f8d90e982",
+"2026-12-04"
+],
+"cet-to-utc/": [
+"a9defd8803aa",
 "2026-12-04"
 ],
 "cgpa-to-percentage-calculator/": [
@@ -591,8 +863,28 @@
 "fe99222a85b0",
 "2026-12-04"
 ],
+"cm-to-micrometers/": [
+"138d17927475",
+"2026-12-04"
+],
 "cm-to-mm/": [
 "2f64c0458c78",
+"2026-12-04"
+],
+"cm-to-yards/": [
+"63f75a880e86",
+"2026-12-04"
+],
+"cmyk-to-hex/": [
+"42095031adf5",
+"2026-12-04"
+],
+"cmyk-to-rgb/": [
+"511060bf69e1",
+"2026-12-04"
+],
+"cny-to-pkr/": [
+"58304c9e4e72",
 "2026-12-04"
 ],
 "code-beautifier/": [
@@ -623,6 +915,10 @@
 "62f1a977169c",
 "2026-12-04"
 ],
+"color-mixer/": [
+"0bf2c31a28c3",
+"2026-12-04"
+],
 "color-palette-generator/": [
 "c123f3e1877e",
 "2026-12-04"
@@ -645,6 +941,10 @@
 ],
 "compare-pdf/": [
 "3590f77aca3b",
+"2026-12-04"
+],
+"complementary-color-finder/": [
+"5632c9827685",
 "2026-12-04"
 ],
 "complex-number-calculator/": [
@@ -779,8 +1079,28 @@
 "dd20688f8170",
 "2026-12-04"
 ],
+"cst-to-est/": [
+"539a1fa2c0d2",
+"2026-12-04"
+],
+"cst-to-ist/": [
+"634b21e11e88",
+"2026-12-04"
+],
+"cst-to-pst/": [
+"efd003b0d3d9",
+"2026-12-04"
+],
+"cst-to-utc/": [
+"34c8dad32de6",
+"2026-12-04"
+],
 "csv-to-json/": [
 "b1d6846ce541",
+"2026-12-04"
+],
+"csv-to-tsv/": [
+"4e944328a426",
 "2026-12-04"
 ],
 "ctr-calculator/": [
@@ -795,16 +1115,52 @@
 "e81aa559e40d",
 "2026-12-04"
 ],
+"cubic-feet-to-cubic-inches/": [
+"4785252d8b9d",
+"2026-12-04"
+],
 "cubic-feet-to-cubic-meters/": [
 "06a04c9c00c2",
+"2026-12-04"
+],
+"cubic-feet-to-gallons/": [
+"96b3e7427881",
+"2026-12-04"
+],
+"cubic-feet-to-liters/": [
+"baf234d72586",
+"2026-12-04"
+],
+"cubic-inches-to-cubic-feet/": [
+"e733f9d42e5e",
+"2026-12-04"
+],
+"cubic-inches-to-gallons/": [
+"b15b6bf5382c",
+"2026-12-04"
+],
+"cubic-inches-to-liters/": [
+"68c81d3b728a",
+"2026-12-04"
+],
+"cubic-inches-to-ml/": [
+"fff9e28501b9",
 "2026-12-04"
 ],
 "cubic-meters-to-cubic-feet/": [
 "482a3be1e4ab",
 "2026-12-04"
 ],
+"cubic-meters-to-gallons/": [
+"620bcf18333a",
+"2026-12-04"
+],
 "cubic-meters-to-liters/": [
 "03054cff3743",
+"2026-12-04"
+],
+"cups-to-gallons/": [
+"e2df9527d608",
 "2026-12-04"
 ],
 "cups-to-liters/": [
@@ -819,8 +1175,20 @@
 "148ceaa8b62c",
 "2026-12-04"
 ],
+"cups-to-pints/": [
+"8706e35dc290",
+"2026-12-04"
+],
+"cups-to-quarts/": [
+"f6ad20d63179",
+"2026-12-04"
+],
 "cups-to-tablespoons/": [
 "9339539068da",
+"2026-12-04"
+],
+"cups-to-teaspoons/": [
+"1b3ce63de599",
 "2026-12-04"
 ],
 "currency-converter/": [
@@ -856,7 +1224,7 @@
 "2026-12-04"
 ],
 "date/": [
-"54af471e836a",
+"2f3883bd4c9e",
 "2026-12-04"
 ],
 "day-of-week-calculator/": [
@@ -879,8 +1247,20 @@
 "2e371b68e6e8",
 "2026-12-04"
 ],
+"days-to-months/": [
+"fcd34f90aac4",
+"2026-12-04"
+],
+"days-to-seconds/": [
+"2079a5e30b15",
+"2026-12-04"
+],
 "days-to-weeks/": [
 "f7267081d556",
+"2026-12-04"
+],
+"days-to-years/": [
+"c85fbb097f47",
 "2026-12-04"
 ],
 "days-until-calculator/": [
@@ -903,6 +1283,10 @@
 "c8b4211dbb0c",
 "2026-12-04"
 ],
+"decimal-to-binary/": [
+"0d661cd4c698",
+"2026-12-04"
+],
 "decimal-to-fraction-calculator/": [
 "bb50bd862e0a",
 "2026-12-04"
@@ -911,8 +1295,24 @@
 "274bc7ea33ca",
 "2026-12-04"
 ],
+"decimal-to-hex/": [
+"bc2eb0cded95",
+"2026-12-04"
+],
 "decimal-to-hours-converter/": [
 "898d51498b5f",
+"2026-12-04"
+],
+"decimal-to-octal/": [
+"7566272a987e",
+"2026-12-04"
+],
+"degrees-to-arcminutes/": [
+"df5b63954f66",
+"2026-12-04"
+],
+"degrees-to-arcseconds/": [
+"3ff1158a6a1e",
 "2026-12-04"
 ],
 "degrees-to-gradians/": [
@@ -921,6 +1321,10 @@
 ],
 "degrees-to-radians/": [
 "f103e30f72bc",
+"2026-12-04"
+],
+"degrees-to-turns/": [
+"df8c4a5659ef",
 "2026-12-04"
 ],
 "delete-pdf-pages/": [
@@ -940,7 +1344,7 @@
 "2026-12-04"
 ],
 "dev/": [
-"867b20fe15a3",
+"9116dfd26996",
 "2026-12-04"
 ],
 "device-mockup-generator/": [
@@ -1071,6 +1475,66 @@
 "1cc04356d45c",
 "2026-12-04"
 ],
+"est-to-aest/": [
+"2fd5a2ba996c",
+"2026-12-04"
+],
+"est-to-bst/": [
+"e4001e484819",
+"2026-12-04"
+],
+"est-to-cet/": [
+"26869f06fa92",
+"2026-12-04"
+],
+"est-to-cst/": [
+"9606d41032e6",
+"2026-12-04"
+],
+"est-to-gmt/": [
+"e1da82911d35",
+"2026-12-04"
+],
+"est-to-ist/": [
+"eb22d8f96fa3",
+"2026-12-04"
+],
+"est-to-jst/": [
+"ac36e01f5566",
+"2026-12-04"
+],
+"est-to-mst/": [
+"19a19a05d1c3",
+"2026-12-04"
+],
+"est-to-pkt/": [
+"7d53d35c4974",
+"2026-12-04"
+],
+"est-to-pst/": [
+"726d5358f57a",
+"2026-12-04"
+],
+"est-to-utc/": [
+"e102b2ffcc3d",
+"2026-12-04"
+],
+"eur-to-gbp/": [
+"41611c05a96c",
+"2026-12-04"
+],
+"eur-to-inr/": [
+"0ec5ab9ae329",
+"2026-12-04"
+],
+"eur-to-pkr/": [
+"cf5b5832427f",
+"2026-12-04"
+],
+"eur-to-usd/": [
+"c6e8f7da8a9a",
+"2026-12-04"
+],
 "even-odd-checker/": [
 "a62304ee258f",
 "2026-12-04"
@@ -1099,12 +1563,20 @@
 "7c9c636c112b",
 "2026-12-04"
 ],
+"extract-hashtags/": [
+"900d17a4698d",
+"2026-12-04"
+],
 "extract-images-from-pdf/": [
 "432995667763",
 "2026-12-04"
 ],
 "extract-numbers/": [
 "c06de5be0602",
+"2026-12-04"
+],
+"extract-phone-numbers/": [
+"6d6dc5719e2d",
 "2026-12-04"
 ],
 "extract-urls/": [
@@ -1123,6 +1595,10 @@
 "d97848e28066",
 "2026-12-04"
 ],
+"fahrenheit-to-kelvin/": [
+"aa3664de3924",
+"2026-12-04"
+],
 "fake-address-generator/": [
 "76c88682a5f3",
 "2026-12-04"
@@ -1139,12 +1615,28 @@
 "8d3a2ed8cb89",
 "2026-12-04"
 ],
+"feet-per-second-to-kmh/": [
+"1d0be94e7148",
+"2026-12-04"
+],
+"feet-per-second-to-meters-per-second/": [
+"45362b49605e",
+"2026-12-04"
+],
+"feet-per-second-to-mph/": [
+"8a41d781fe86",
+"2026-12-04"
+],
 "feet-to-cm/": [
 "cee5bb90f077",
 "2026-12-04"
 ],
 "feet-to-inches/": [
 "f510993ac8d6",
+"2026-12-04"
+],
+"feet-to-km/": [
+"d94e9e353bf4",
 "2026-12-04"
 ],
 "feet-to-meters/": [
@@ -1157,6 +1649,10 @@
 ],
 "feet-to-mm/": [
 "1678cb1b0223",
+"2026-12-04"
+],
+"feet-to-nautical-miles/": [
+"7ba5d73100c0",
 "2026-12-04"
 ],
 "feet-to-yards/": [
@@ -1180,7 +1676,7 @@
 "2026-12-04"
 ],
 "finance/": [
-"38d0067268e5",
+"762b85da26ef",
 "2026-12-04"
 ],
 "find-and-replace/": [
@@ -1193,6 +1689,26 @@
 ],
 "fixed-deposit-calculator/": [
 "b3bc62823fb7",
+"2026-12-04"
+],
+"fl-oz-to-gallons/": [
+"59f8d498ef35",
+"2026-12-04"
+],
+"fl-oz-to-pints/": [
+"63955dff7971",
+"2026-12-04"
+],
+"fl-oz-to-quarts/": [
+"00deb819dbbd",
+"2026-12-04"
+],
+"fl-oz-to-tablespoons/": [
+"512779293fd8",
+"2026-12-04"
+],
+"fl-oz-to-teaspoons/": [
+"9e161462a799",
 "2026-12-04"
 ],
 "flashcard-maker/": [
@@ -1267,8 +1783,28 @@
 "5da2b9198937",
 "2026-12-04"
 ],
+"gallons-to-cubic-feet/": [
+"0f80af0b5dff",
+"2026-12-04"
+],
+"gallons-to-cubic-inches/": [
+"2ffcbdfa5d94",
+"2026-12-04"
+],
+"gallons-to-cubic-meters/": [
+"daa08aaabc78",
+"2026-12-04"
+],
+"gallons-to-cups/": [
+"ac01b0ad2d48",
+"2026-12-04"
+],
 "gallons-to-liters/": [
 "47f7d1d48631",
+"2026-12-04"
+],
+"gallons-to-ml/": [
+"a189dee3cd1f",
 "2026-12-04"
 ],
 "gallons-to-ounces/": [
@@ -1277,6 +1813,18 @@
 ],
 "gallons-to-oz/": [
 "dd6e3b862484",
+"2026-12-04"
+],
+"gallons-to-pints/": [
+"cbda2d7a192f",
+"2026-12-04"
+],
+"gallons-to-quarts/": [
+"4514d248fdbf",
+"2026-12-04"
+],
+"gallons-to-uk-gallons/": [
+"64cd6ff3934e",
 "2026-12-04"
 ],
 "game-2048/": [
@@ -1291,16 +1839,48 @@
 "5f8e60b079bf",
 "2026-12-04"
 ],
+"gb-to-bits/": [
+"9d207c76dc3e",
+"2026-12-04"
+],
+"gb-to-bytes/": [
+"298814eab79d",
+"2026-12-04"
+],
 "gb-to-gib/": [
 "8a6183f11cc2",
+"2026-12-04"
+],
+"gb-to-kb/": [
+"13a3878a189f",
 "2026-12-04"
 ],
 "gb-to-mb/": [
 "f07916fecf45",
 "2026-12-04"
 ],
+"gb-to-mib/": [
+"3d4f583c555e",
+"2026-12-04"
+],
 "gb-to-tb/": [
 "eb2aba3dad43",
+"2026-12-04"
+],
+"gbp-to-eur/": [
+"f1f72211fa76",
+"2026-12-04"
+],
+"gbp-to-inr/": [
+"c1ae766d0acb",
+"2026-12-04"
+],
+"gbp-to-pkr/": [
+"6dd7b4d94d8b",
+"2026-12-04"
+],
+"gbp-to-usd/": [
+"fe9863f4290e",
 "2026-12-04"
 ],
 "gear-ratio-calculator/": [
@@ -1327,6 +1907,14 @@
 "2a6ea106b4a4",
 "2026-12-04"
 ],
+"ghz-to-hz/": [
+"57d505b74bf8",
+"2026-12-04"
+],
+"ghz-to-khz/": [
+"e699f936dd1e",
+"2026-12-04"
+],
 "ghz-to-mhz/": [
 "a2698956f932",
 "2026-12-04"
@@ -1335,12 +1923,32 @@
 "b6725f6b91d8",
 "2026-12-04"
 ],
+"gib-to-mib/": [
+"62decd48102b",
+"2026-12-04"
+],
+"gib-to-tib/": [
+"d98fbb489f81",
+"2026-12-04"
+],
 "gif-frame-extractor/": [
 "e54f40b1cd79",
 "2026-12-04"
 ],
 "gif-maker/": [
 "b7355a0cbca8",
+"2026-12-04"
+],
+"gif-to-jpg/": [
+"9cd1dd629fe9",
+"2026-12-04"
+],
+"gif-to-png/": [
+"6a26f7becf01",
+"2026-12-04"
+],
+"gif-to-webp/": [
+"46d1cb570876",
 "2026-12-04"
 ],
 "gitignore-generator/": [
@@ -1359,6 +1967,30 @@
 "469c86289b9b",
 "2026-12-04"
 ],
+"gmt-to-cet/": [
+"30149c3a2ce7",
+"2026-12-04"
+],
+"gmt-to-cst/": [
+"fba1af6c5bf9",
+"2026-12-04"
+],
+"gmt-to-est/": [
+"212d0e2051fa",
+"2026-12-04"
+],
+"gmt-to-ist/": [
+"41b75bef1e72",
+"2026-12-04"
+],
+"gmt-to-pkt/": [
+"53a8e1ebbf58",
+"2026-12-04"
+],
+"gmt-to-pst/": [
+"a1c6b88f626e",
+"2026-12-04"
+],
 "gold-price-calculator/": [
 "ee19bfd2c4c7",
 "2026-12-04"
@@ -1373,6 +2005,14 @@
 ],
 "grade-calculator/": [
 "00a2b99a0851",
+"2026-12-04"
+],
+"gradians-to-degrees/": [
+"01ecab7de048",
+"2026-12-04"
+],
+"gradians-to-radians/": [
+"768ecb308076",
 "2026-12-04"
 ],
 "grammar-checker/": [
@@ -1403,8 +2043,16 @@
 "df8503f28d6e",
 "2026-12-04"
 ],
+"grams-to-stones/": [
+"105b6e2cbc12",
+"2026-12-04"
+],
 "grams-to-tola/": [
 "8bbce09f5c9c",
+"2026-12-04"
+],
+"grams-to-tons/": [
+"2bfe2e405a6d",
 "2026-12-04"
 ],
 "graphing-calculator/": [
@@ -1429,6 +2077,18 @@
 ],
 "gst-calculator/": [
 "bdc322930583",
+"2026-12-04"
+],
+"gst-to-est/": [
+"167e79ba6580",
+"2026-12-04"
+],
+"gst-to-ist/": [
+"95e2f9792463",
+"2026-12-04"
+],
+"gst-to-pkt/": [
+"80a9165377fe",
 "2026-12-04"
 ],
 "guitar-tuner/": [
@@ -1456,7 +2116,7 @@
 "2026-12-04"
 ],
 "health/": [
-"eaa42fe87c0f",
+"5a06f505e5a4",
 "2026-12-04"
 ],
 "heart-rate-zone-calculator/": [
@@ -1475,12 +2135,56 @@
 "40d572974145",
 "2026-12-04"
 ],
+"hectares-to-marla/": [
+"6150b3faefcf",
+"2026-12-04"
+],
+"hectares-to-sq-ft/": [
+"01a6a8daaaa3",
+"2026-12-04"
+],
+"hectares-to-sq-km/": [
+"1d3a091be0ef",
+"2026-12-04"
+],
 "hectares-to-sq-m/": [
 "79db594c6d19",
 "2026-12-04"
 ],
 "heic-to-jpg/": [
 "3fa99a6ccc9c",
+"2026-12-04"
+],
+"hex-to-binary/": [
+"b55c4e489e62",
+"2026-12-04"
+],
+"hex-to-cmyk/": [
+"7c0bbcd21234",
+"2026-12-04"
+],
+"hex-to-decimal/": [
+"da3074c19960",
+"2026-12-04"
+],
+"hex-to-hsl/": [
+"3c18b407da54",
+"2026-12-04"
+],
+"hex-to-hsv/": [
+"0eca45f53e4f",
+"2026-12-04"
+],
+"hex-to-octal/": [
+"a73750724413",
+"2026-12-04"
+],
+"hex-to-rgb/": [
+"85188a81af2a",
+"2026-12-04"
+],
+"hkt-to-est/": [
+"9ee3e5f93291",
 "2026-12-04"
 ],
 "hmac-bcrypt-generator/": [
@@ -1499,8 +2203,16 @@
 "d69f7d94c727",
 "2026-12-04"
 ],
+"hours-to-days/": [
+"285b2dce52a8",
+"2026-12-04"
+],
 "hours-to-decimal-converter/": [
 "f36ab88fc0a8",
+"2026-12-04"
+],
+"hours-to-milliseconds/": [
+"41e0da47edcd",
 "2026-12-04"
 ],
 "hours-to-minutes/": [
@@ -1511,8 +2223,20 @@
 "8f4c9baa0384",
 "2026-12-04"
 ],
+"hours-to-weeks/": [
+"d9756faad336",
+"2026-12-04"
+],
+"hours-to-years/": [
+"0df062f389c9",
+"2026-12-04"
+],
 "how-many-days-old-calculator/": [
 "9cc30c80d9ea",
+"2026-12-04"
+],
+"hp-to-btu-per-hour/": [
+"6ad78b6b0cba",
 "2026-12-04"
 ],
 "hp-to-kw/": [
@@ -1521,6 +2245,14 @@
 ],
 "hp-to-watts/": [
 "f135e4a7b007",
+"2026-12-04"
+],
+"hsl-to-hex/": [
+"b1fe7ee41bd0",
+"2026-12-04"
+],
+"hsl-to-rgb/": [
+"fcd593bdadba",
 "2026-12-04"
 ],
 "htaccess-redirect-generator/": [
@@ -1551,8 +2283,24 @@
 "bb53dd0094b9",
 "2026-12-04"
 ],
+"hz-to-ghz/": [
+"8db6ce9aee6b",
+"2026-12-04"
+],
+"hz-to-khz/": [
+"369633f7d97b",
+"2026-12-04"
+],
+"hz-to-mhz/": [
+"77681b3f63d1",
+"2026-12-04"
+],
 "hz-to-rpm/": [
 "e9ca3ddea38d",
+"2026-12-04"
+],
+"ico-to-png/": [
+"0178c7bbbad7",
 "2026-12-04"
 ],
 "id-card-maker/": [
@@ -1608,7 +2356,7 @@
 "2026-12-04"
 ],
 "image/": [
-"715f2bc73e1a",
+"229e82d7be66",
 "2026-12-04"
 ],
 "inches-to-cm/": [
@@ -1621,6 +2369,10 @@
 ],
 "inches-to-meters/": [
 "d042be184ca4",
+"2026-12-04"
+],
+"inches-to-micrometers/": [
+"df908ff7d000",
 "2026-12-04"
 ],
 "inches-to-mm/": [
@@ -1637,6 +2389,14 @@
 ],
 "initials-avatar-generator/": [
 "ac8815e90616",
+"2026-12-04"
+],
+"inr-to-pkr/": [
+"8f93963bbfec",
+"2026-12-04"
+],
+"inr-to-usd/": [
+"eb62d8a22cf2",
 "2026-12-04"
 ],
 "instagram-bio-generator/": [
@@ -1723,6 +2483,54 @@
 "b9731e4c92be",
 "2026-12-04"
 ],
+"ist-to-aest/": [
+"fd68b0010c2a",
+"2026-12-04"
+],
+"ist-to-bst/": [
+"890b49f49c11",
+"2026-12-04"
+],
+"ist-to-cet/": [
+"0777da669e49",
+"2026-12-04"
+],
+"ist-to-cst/": [
+"f81c08366b13",
+"2026-12-04"
+],
+"ist-to-est/": [
+"160588406b2d",
+"2026-12-04"
+],
+"ist-to-gmt/": [
+"01bdc53d2f6b",
+"2026-12-04"
+],
+"ist-to-gst/": [
+"892a2ef7a225",
+"2026-12-04"
+],
+"ist-to-jst/": [
+"eef106a3f576",
+"2026-12-04"
+],
+"ist-to-pkt/": [
+"80b00832375c",
+"2026-12-04"
+],
+"ist-to-pst/": [
+"3e109ba4accb",
+"2026-12-04"
+],
+"ist-to-sgt/": [
+"4c59c57b2660",
+"2026-12-04"
+],
+"ist-to-utc/": [
+"8b75c17a390d",
+"2026-12-04"
+],
 "italic-text-generator/": [
 "6306b728f71d",
 "2026-12-04"
@@ -1731,8 +2539,36 @@
 "e99b12493168",
 "2026-12-04"
 ],
+"jfif-to-jpg/": [
+"4b914d58da3a",
+"2026-12-04"
+],
+"jfif-to-png/": [
+"9bc3754b8215",
+"2026-12-04"
+],
+"joules-to-btu/": [
+"a570edb20479",
+"2026-12-04"
+],
 "joules-to-calories/": [
 "f93c62315a40",
+"2026-12-04"
+],
+"joules-to-kcal/": [
+"049cfebf6dc8",
+"2026-12-04"
+],
+"joules-to-kj/": [
+"582453b44940",
+"2026-12-04"
+],
+"joules-to-kwh/": [
+"65c9509db586",
+"2026-12-04"
+],
+"joules-to-watt-hours/": [
+"92bf688a7257",
 "2026-12-04"
 ],
 "jpg-to-pdf/": [
@@ -1745,6 +2581,10 @@
 ],
 "jpg-to-webp/": [
 "3a3351e63e13",
+"2026-12-04"
+],
+"jpy-to-usd/": [
+"5568b53d2f3e",
 "2026-12-04"
 ],
 "json-formatter/": [
@@ -1771,6 +2611,10 @@
 "82819260c67b",
 "2026-12-04"
 ],
+"jst-to-est/": [
+"785b32042b81",
+"2026-12-04"
+],
 "julian-date-converter/": [
 "c666741b5559",
 "2026-12-04"
@@ -1787,6 +2631,10 @@
 "186fbf42b3ec",
 "2026-12-04"
 ],
+"kanal-to-hectares/": [
+"165940cca303",
+"2026-12-04"
+],
 "kanal-to-marla/": [
 "24d287f1de5e",
 "2026-12-04"
@@ -1795,16 +2643,64 @@
 "ff0365255ad3",
 "2026-12-04"
 ],
+"kanal-to-sq-m/": [
+"0f19c009ac08",
+"2026-12-04"
+],
+"kanal-to-sq-yards/": [
+"c729dc00b1f0",
+"2026-12-04"
+],
+"kb-to-bits/": [
+"ad8cba1e6530",
+"2026-12-04"
+],
+"kb-to-bytes/": [
+"ac35c5502714",
+"2026-12-04"
+],
+"kb-to-gb/": [
+"7b7d08bf3be4",
+"2026-12-04"
+],
+"kb-to-kib/": [
+"45a2a09f8173",
+"2026-12-04"
+],
 "kb-to-mb/": [
 "267bdfe9bf8e",
+"2026-12-04"
+],
+"kcal-to-btu/": [
+"ca8fde8ee711",
+"2026-12-04"
+],
+"kcal-to-calories/": [
+"6d1346c65ced",
+"2026-12-04"
+],
+"kcal-to-joules/": [
+"bc7cc779d606",
 "2026-12-04"
 ],
 "kcal-to-kj/": [
 "5df65dadffbe",
 "2026-12-04"
 ],
+"kcal-to-kwh/": [
+"e3564393c2b8",
+"2026-12-04"
+],
+"kcal-to-watt-hours/": [
+"893817cd3256",
+"2026-12-04"
+],
 "kelvin-to-celsius/": [
 "098b0e149ce3",
+"2026-12-04"
+],
+"kelvin-to-fahrenheit/": [
+"9c8da85528f8",
 "2026-12-04"
 ],
 "keyboard-tester/": [
@@ -1823,6 +2719,10 @@
 "6e2299ef0827",
 "2026-12-04"
 ],
+"kg-to-carats/": [
+"3c8c412f868e",
+"2026-12-04"
+],
 "kg-to-grams/": [
 "6cbc26b86e42",
 "2026-12-04"
@@ -1833,6 +2733,10 @@
 ],
 "kg-to-maund/": [
 "815d7f32325b",
+"2026-12-04"
+],
+"kg-to-mg/": [
+"8f297f70ced0",
 "2026-12-04"
 ],
 "kg-to-ounces/": [
@@ -1851,6 +2755,26 @@
 "c1de1efe5da1",
 "2026-12-04"
 ],
+"khz-to-ghz/": [
+"cf6c41217cab",
+"2026-12-04"
+],
+"khz-to-hz/": [
+"f8e77d368be9",
+"2026-12-04"
+],
+"khz-to-mhz/": [
+"5da2708e8cfc",
+"2026-12-04"
+],
+"kib-to-kb/": [
+"3d9d72eb37ed",
+"2026-12-04"
+],
+"kib-to-mib/": [
+"ba65c62356e0",
+"2026-12-04"
+],
 "kilometers-to-miles/": [
 "386d145043a6",
 "2026-12-04"
@@ -1859,12 +2783,44 @@
 "aad463de872f",
 "2026-12-04"
 ],
+"kj-to-btu/": [
+"5e363f66dbe5",
+"2026-12-04"
+],
+"kj-to-calories/": [
+"513b5dd1b689",
+"2026-12-04"
+],
+"kj-to-joules/": [
+"d18ad35f03db",
+"2026-12-04"
+],
 "kj-to-kcal/": [
 "0d730867c799",
 "2026-12-04"
 ],
+"kj-to-kwh/": [
+"6547519dcce8",
+"2026-12-04"
+],
+"kj-to-watt-hours/": [
+"4ead8c16e319",
+"2026-12-04"
+],
 "km-per-liter-to-l100km/": [
 "f621046561bc",
+"2026-12-04"
+],
+"km-per-liter-to-mpg/": [
+"2c21f8a225ba",
+"2026-12-04"
+],
+"km-per-liter-to-uk-mpg/": [
+"ebe496f47eda",
+"2026-12-04"
+],
+"km-to-cm/": [
+"2c30a15f787b",
 "2026-12-04"
 ],
 "km-to-feet/": [
@@ -1883,8 +2839,20 @@
 "9babf5e85208",
 "2026-12-04"
 ],
+"km-to-yards/": [
+"08c8497ff584",
+"2026-12-04"
+],
+"kmh-to-feet-per-second/": [
+"465cb85808f3",
+"2026-12-04"
+],
 "kmh-to-knots/": [
 "3bd2f45dbc11",
+"2026-12-04"
+],
+"kmh-to-mach/": [
+"a880bc0b6eef",
 "2026-12-04"
 ],
 "kmh-to-mph/": [
@@ -1899,20 +2867,60 @@
 "9e9b7bad19a4",
 "2026-12-04"
 ],
+"knots-to-meters-per-second/": [
+"755393b38262",
+"2026-12-04"
+],
+"knots-to-mph/": [
+"57bc4325adfc",
+"2026-12-04"
+],
+"kpa-to-atm/": [
+"08b196a45441",
+"2026-12-04"
+],
+"kpa-to-bar/": [
+"0eab98580ab5",
+"2026-12-04"
+],
+"kpa-to-mmhg/": [
+"5c7326c5ac2e",
+"2026-12-04"
+],
+"kpa-to-pascal/": [
+"57cb8135bbfd",
+"2026-12-04"
+],
 "kpa-to-psi/": [
 "062af28f338c",
+"2026-12-04"
+],
+"kst-to-est/": [
+"6697cebd19b5",
 "2026-12-04"
 ],
 "kva-to-amps-calculator/": [
 "afb4f2931d21",
 "2026-12-04"
 ],
+"kw-to-btu-per-hour/": [
+"705825f42e7b",
+"2026-12-04"
+],
 "kw-to-hp/": [
 "ae4250507aba",
 "2026-12-04"
 ],
+"kw-to-megawatts/": [
+"d9208d3dfdb0",
+"2026-12-04"
+],
 "kw-to-watts/": [
 "9c045d70dafe",
+"2026-12-04"
+],
+"kwd-to-pkr/": [
+"fd24b64d5fd6",
 "2026-12-04"
 ],
 "kwh-to-btu/": [
@@ -1923,12 +2931,28 @@
 "687a1f0fd19c",
 "2026-12-04"
 ],
+"kwh-to-kcal/": [
+"d8e454a60f43",
+"2026-12-04"
+],
 "kwh-to-kj/": [
 "6fbfd0abeaf1",
 "2026-12-04"
 ],
+"kwh-to-watt-hours/": [
+"541307b83245",
+"2026-12-04"
+],
+"l100km-to-km-per-liter/": [
+"8fc0ec587da0",
+"2026-12-04"
+],
 "l100km-to-mpg/": [
 "bead74c9c88a",
+"2026-12-04"
+],
+"l100km-to-uk-mpg/": [
+"c4feca4673d9",
 "2026-12-04"
 ],
 "lbs-to-grams/": [
@@ -1939,12 +2963,24 @@
 "94e9e4d93ecb",
 "2026-12-04"
 ],
+"lbs-to-maund/": [
+"b32393a36af5",
+"2026-12-04"
+],
 "lbs-to-ounces/": [
 "3c68e2f7ec89",
 "2026-12-04"
 ],
 "lbs-to-stones/": [
 "672d3b08b2a2",
+"2026-12-04"
+],
+"lbs-to-tola/": [
+"0b5bcd551188",
+"2026-12-04"
+],
+"lbs-to-tons/": [
+"ec254455f648",
 "2026-12-04"
 ],
 "lcm-gcd-calculator/": [
@@ -1965,6 +3001,10 @@
 ],
 "led-resistor-calculator/": [
 "d592e0257911",
+"2026-12-04"
+],
+"leetspeak-translator/": [
+"80e5facbc067",
 "2026-12-04"
 ],
 "length-converter/": [
@@ -2007,6 +3047,14 @@
 "0df0e8acfc8c",
 "2026-12-04"
 ],
+"liters-to-cubic-feet/": [
+"d2a21e00a09a",
+"2026-12-04"
+],
+"liters-to-cubic-inches/": [
+"b91ef4b9d343",
+"2026-12-04"
+],
 "liters-to-cubic-meters/": [
 "9254bcf46560",
 "2026-12-04"
@@ -2025,6 +3073,14 @@
 ],
 "liters-to-oz/": [
 "cc215466b161",
+"2026-12-04"
+],
+"liters-to-pints/": [
+"4ce19a55d909",
+"2026-12-04"
+],
+"liters-to-quarts/": [
+"861aa8f6b0eb",
 "2026-12-04"
 ],
 "liters-to-uk-gallons/": [
@@ -2063,6 +3119,10 @@
 "cc020ef83b08",
 "2026-12-04"
 ],
+"longest-word-finder/": [
+"79ad76d26b61",
+"2026-12-04"
+],
 "loop-video/": [
 "07fe165d22ae",
 "2026-12-04"
@@ -2085,6 +3145,18 @@
 ],
 "mach-to-kmh/": [
 "0010cfc7167a",
+"2026-12-04"
+],
+"mach-to-knots/": [
+"f8b487d2974d",
+"2026-12-04"
+],
+"mach-to-meters-per-second/": [
+"03dda3e09b6a",
+"2026-12-04"
+],
+"mach-to-mph/": [
+"64d7833ac583",
 "2026-12-04"
 ],
 "macro-calculator/": [
@@ -2123,6 +3195,10 @@
 "3859ff002851",
 "2026-12-04"
 ],
+"marla-to-acres/": [
+"28d230eed539",
+"2026-12-04"
+],
 "marla-to-kanal/": [
 "e1b69c1d4fa7",
 "2026-12-04"
@@ -2151,12 +3227,36 @@
 "607379e50c2f",
 "2026-12-04"
 ],
+"maund-to-lbs/": [
+"94741df4fdf9",
+"2026-12-04"
+],
+"maund-to-tons/": [
+"54d631ec875a",
+"2026-12-04"
+],
+"mb-to-bits/": [
+"8a508b88b6bf",
+"2026-12-04"
+],
+"mb-to-bytes/": [
+"63b3b4744781",
+"2026-12-04"
+],
 "mb-to-gb/": [
 "d4bbccd8519a",
 "2026-12-04"
 ],
 "mb-to-kb/": [
 "cdebcded1728",
+"2026-12-04"
+],
+"mb-to-mib/": [
+"5b25945d937d",
+"2026-12-04"
+],
+"mb-to-tb/": [
+"534f9b555705",
 "2026-12-04"
 ],
 "mdcat-ecat-aggregate-calculator/": [
@@ -2177,6 +3277,18 @@
 ],
 "meeting-planner/": [
 "edd76b98489f",
+"2026-12-04"
+],
+"megawatts-to-hp/": [
+"bd60d19e17d3",
+"2026-12-04"
+],
+"megawatts-to-kw/": [
+"09a0e89dcceb",
+"2026-12-04"
+],
+"megawatts-to-watts/": [
+"05922cf9cae6",
 "2026-12-04"
 ],
 "meme-generator/": [
@@ -2207,6 +3319,14 @@
 "28f36e0e9f0c",
 "2026-12-04"
 ],
+"meters-per-second-to-feet-per-second/": [
+"9b484b648e4d",
+"2026-12-04"
+],
+"meters-per-second-to-knots/": [
+"4b357f8f05d0",
+"2026-12-04"
+],
 "meters-to-cm/": [
 "86591a4075f4",
 "2026-12-04"
@@ -2223,8 +3343,20 @@
 "9f6650e3525c",
 "2026-12-04"
 ],
+"meters-to-micrometers/": [
+"ae593bef4f47",
+"2026-12-04"
+],
 "meters-to-miles/": [
 "7b865ac87439",
+"2026-12-04"
+],
+"meters-to-mm/": [
+"abd8af42fb76",
+"2026-12-04"
+],
+"meters-to-nautical-miles/": [
+"40b38366cf99",
 "2026-12-04"
 ],
 "meters-to-yards/": [
@@ -2235,16 +3367,60 @@
 "5a3e70b62106",
 "2026-12-04"
 ],
+"mg-to-carats/": [
+"e41dc54d7123",
+"2026-12-04"
+],
 "mg-to-grams/": [
 "2300c6679983",
+"2026-12-04"
+],
+"mg-to-kg/": [
+"a09cfbe0221b",
+"2026-12-04"
+],
+"mg-to-ounces/": [
+"5814b9e04c4e",
 "2026-12-04"
 ],
 "mhz-to-ghz/": [
 "ab4aa6db60a8",
 "2026-12-04"
 ],
+"mhz-to-hz/": [
+"5eb88dbe43fb",
+"2026-12-04"
+],
+"mhz-to-khz/": [
+"0caaee9e6aea",
+"2026-12-04"
+],
+"mib-to-gb/": [
+"3c4644fea943",
+"2026-12-04"
+],
+"mib-to-gib/": [
+"467886d9e6d8",
+"2026-12-04"
+],
+"mib-to-kib/": [
+"6397233a7ac3",
+"2026-12-04"
+],
 "mib-to-mb/": [
 "8da1719afea2",
+"2026-12-04"
+],
+"micrometers-to-cm/": [
+"5bdee526d636",
+"2026-12-04"
+],
+"micrometers-to-inches/": [
+"e13191b57087",
+"2026-12-04"
+],
+"micrometers-to-meters/": [
+"d626aecbdf65",
 "2026-12-04"
 ],
 "micrometers-to-mm/": [
@@ -2267,6 +3443,10 @@
 "f34446f0ac5e",
 "2026-12-04"
 ],
+"miles-to-inches/": [
+"db4fe083440b",
+"2026-12-04"
+],
 "miles-to-km/": [
 "34ca862ae68d",
 "2026-12-04"
@@ -2275,8 +3455,20 @@
 "fa1ec29b7e9a",
 "2026-12-04"
 ],
+"miles-to-nautical-miles/": [
+"caad01087be3",
+"2026-12-04"
+],
+"miles-to-yards/": [
+"5af924d1b559",
+"2026-12-04"
+],
 "military-time-converter/": [
 "fe6cb4d02031",
+"2026-12-04"
+],
+"milliseconds-to-minutes/": [
+"c55012192238",
 "2026-12-04"
 ],
 "milliseconds-to-seconds/": [
@@ -2291,16 +3483,40 @@
 "8e004582c586",
 "2026-12-04"
 ],
+"minutes-to-days/": [
+"38844e8ed150",
+"2026-12-04"
+],
 "minutes-to-hours/": [
 "ec4221f6e6d8",
+"2026-12-04"
+],
+"minutes-to-milliseconds/": [
+"c37ee7e19b66",
 "2026-12-04"
 ],
 "minutes-to-seconds/": [
 "74e09e0b2cef",
 "2026-12-04"
 ],
+"minutes-to-weeks/": [
+"0a302f7ee21e",
+"2026-12-04"
+],
+"minutes-to-years/": [
+"52e964b6f03f",
+"2026-12-04"
+],
+"ml-to-cubic-inches/": [
+"754793840a42",
+"2026-12-04"
+],
 "ml-to-cups/": [
 "66d95d708ab4",
+"2026-12-04"
+],
+"ml-to-gallons/": [
+"98dbd22e124c",
 "2026-12-04"
 ],
 "ml-to-liters/": [
@@ -2309,6 +3525,14 @@
 ],
 "ml-to-oz/": [
 "600c44d14254",
+"2026-12-04"
+],
+"ml-to-pints/": [
+"2be525e1c7cf",
+"2026-12-04"
+],
+"ml-to-quarts/": [
+"8300fd9d3c53",
 "2026-12-04"
 ],
 "ml-to-tablespoons/": [
@@ -2335,8 +3559,28 @@
 "1754e873d5e5",
 "2026-12-04"
 ],
+"mm-to-micrometers/": [
+"40345aefaa43",
+"2026-12-04"
+],
+"mm-to-yards/": [
+"3e6ae52ceb87",
+"2026-12-04"
+],
+"mmhg-to-atm/": [
+"c86c1cf71b39",
+"2026-12-04"
+],
+"mmhg-to-bar/": [
+"4154f5e97965",
+"2026-12-04"
+],
 "mmhg-to-kpa/": [
 "4a85a822c8cb",
+"2026-12-04"
+],
+"mmhg-to-psi/": [
+"72acece03b6b",
 "2026-12-04"
 ],
 "modulo-calculator/": [
@@ -2359,8 +3603,24 @@
 "8d429eea0d5c",
 "2026-12-04"
 ],
+"months-to-hours/": [
+"cecd8a69053d",
+"2026-12-04"
+],
+"months-to-minutes/": [
+"4bf10879e3fe",
+"2026-12-04"
+],
+"months-to-seconds/": [
+"2abaa2b4ecf5",
+"2026-12-04"
+],
 "months-to-weeks/": [
 "98abf66b577e",
+"2026-12-04"
+],
+"months-to-years/": [
+"a0e99b34f992",
 "2026-12-04"
 ],
 "moon-phase-calculator/": [
@@ -2375,8 +3635,20 @@
 "ac76492b5908",
 "2026-12-04"
 ],
+"mpg-to-km-per-liter/": [
+"6345917c2dbe",
+"2026-12-04"
+],
 "mpg-to-l100km/": [
 "56631bc1e8c6",
+"2026-12-04"
+],
+"mpg-to-uk-mpg/": [
+"112c048d266a",
+"2026-12-04"
+],
+"mph-to-feet-per-second/": [
+"e0f17006ef68",
 "2026-12-04"
 ],
 "mph-to-kmh/": [
@@ -2385,6 +3657,14 @@
 ],
 "mph-to-knots/": [
 "4c24a799e008",
+"2026-12-04"
+],
+"mph-to-mach/": [
+"43991e70e08e",
+"2026-12-04"
+],
+"mph-to-meters-per-second/": [
+"9fdd4e416c93",
 "2026-12-04"
 ],
 "mrr-arr-calculator/": [
@@ -2397,6 +3677,14 @@
 ],
 "ms-to-mph/": [
 "06cd7ec47e45",
+"2026-12-04"
+],
+"mst-to-est/": [
+"43b1da678eff",
+"2026-12-04"
+],
+"mst-to-pst/": [
+"1126fc1d425e",
 "2026-12-04"
 ],
 "mulch-soil-calculator/": [
@@ -2419,6 +3707,10 @@
 "b52a7c19cf12",
 "2026-12-04"
 ],
+"myr-to-pkr/": [
+"c12aab404b12",
+"2026-12-04"
+],
 "nato-phonetic-alphabet/": [
 "0cfdf3e01e01",
 "2026-12-04"
@@ -2427,8 +3719,20 @@
 "be9e4795cbc4",
 "2026-12-04"
 ],
+"nautical-miles-to-feet/": [
+"6d3048a70848",
+"2026-12-04"
+],
 "nautical-miles-to-km/": [
 "59024d98b876",
+"2026-12-04"
+],
+"nautical-miles-to-meters/": [
+"0fc077aaa1c3",
+"2026-12-04"
+],
+"nautical-miles-to-miles/": [
+"0aeabc9669ad",
 "2026-12-04"
 ],
 "net-present-value-calculator/": [
@@ -2448,7 +3752,7 @@
 "2026-12-04"
 ],
 "new/": [
-"d47f758ca425",
+"34dc92309a43",
 "2026-12-04"
 ],
 "nth-root-calculator/": [
@@ -2461,6 +3765,18 @@
 ],
 "ocr-pdf/": [
 "818d67aecfe6",
+"2026-12-04"
+],
+"octal-to-binary/": [
+"2f202152e3e2",
+"2026-12-04"
+],
+"octal-to-decimal/": [
+"b42eed385e94",
+"2026-12-04"
+],
+"octal-to-hex/": [
+"defa7d498606",
 "2026-12-04"
 ],
 "office/": [
@@ -2477,6 +3793,10 @@
 ],
 "ohms-law-calculator/": [
 "584a84e20fda",
+"2026-12-04"
+],
+"omr-to-pkr/": [
+"11af8a2a4abd",
 "2026-12-04"
 ],
 "on-screen-ruler/": [
@@ -2527,6 +3847,10 @@
 "d047e7b10aea",
 "2026-12-04"
 ],
+"ounces-to-carats/": [
+"825b9c561ea8",
+"2026-12-04"
+],
 "ounces-to-cups/": [
 "982c3fdaef00",
 "2026-12-04"
@@ -2541,6 +3865,18 @@
 ],
 "ounces-to-lbs/": [
 "5b956e6d22d4",
+"2026-12-04"
+],
+"ounces-to-mg/": [
+"5a189d40ee89",
+"2026-12-04"
+],
+"ounces-to-stones/": [
+"35f8bb63d108",
+"2026-12-04"
+],
+"ounces-to-tola/": [
+"8a6cc9a83a00",
 "2026-12-04"
 ],
 "oven-temperature-converter/": [
@@ -2581,6 +3917,18 @@
 ],
 "palindrome-checker/": [
 "cc71ab9118e3",
+"2026-12-04"
+],
+"pascal-to-atm/": [
+"073b679fbe11",
+"2026-12-04"
+],
+"pascal-to-bar/": [
+"e944d57b39e6",
+"2026-12-04"
+],
+"pascal-to-kpa/": [
+"16b20da1d07f",
 "2026-12-04"
 ],
 "pascal-to-psi/": [
@@ -2739,12 +4087,44 @@
 "ff324783c856",
 "2026-12-04"
 ],
+"pht-to-est/": [
+"0b1b3fc58cfa",
+"2026-12-04"
+],
+"pht-to-pst/": [
+"2bf890a71152",
+"2026-12-04"
+],
+"pig-latin-translator/": [
+"1b9acefece74",
+"2026-12-04"
+],
 "pin-generator/": [
 "548af027dd9a",
 "2026-12-04"
 ],
+"pints-to-cups/": [
+"459dda0f007b",
+"2026-12-04"
+],
+"pints-to-fl-oz/": [
+"a8ca822f9566",
+"2026-12-04"
+],
+"pints-to-gallons/": [
+"56216e92b499",
+"2026-12-04"
+],
 "pints-to-liters/": [
 "0fdce39efbad",
+"2026-12-04"
+],
+"pints-to-ml/": [
+"3c72363e26d1",
+"2026-12-04"
+],
+"pints-to-quarts/": [
+"a4e3b4a74211",
 "2026-12-04"
 ],
 "pixel-art-maker/": [
@@ -2761,6 +4141,70 @@
 ],
 "pk/": [
 "fb74b3d3df68",
+"2026-12-04"
+],
+"pkr-to-aed/": [
+"a6ccfeb81091",
+"2026-12-04"
+],
+"pkr-to-afn/": [
+"280db95b776a",
+"2026-12-04"
+],
+"pkr-to-eur/": [
+"0b73c531087e",
+"2026-12-04"
+],
+"pkr-to-gbp/": [
+"82e1a65565a9",
+"2026-12-04"
+],
+"pkr-to-inr/": [
+"05086ee4f0e7",
+"2026-12-04"
+],
+"pkr-to-sar/": [
+"ebe9a10481a1",
+"2026-12-04"
+],
+"pkr-to-usd/": [
+"f59e0c748fc7",
+"2026-12-04"
+],
+"pkt-to-ast/": [
+"3fc6a72771f5",
+"2026-12-04"
+],
+"pkt-to-bst/": [
+"6a99be0f7028",
+"2026-12-04"
+],
+"pkt-to-cet/": [
+"c57b76061d24",
+"2026-12-04"
+],
+"pkt-to-est/": [
+"6c19b9e56d8e",
+"2026-12-04"
+],
+"pkt-to-gmt/": [
+"49572d02a0e1",
+"2026-12-04"
+],
+"pkt-to-gst/": [
+"b2fd4e6de1bc",
+"2026-12-04"
+],
+"pkt-to-ist/": [
+"b3e8cb8e7a3e",
+"2026-12-04"
+],
+"pkt-to-pst/": [
+"6dba9f7c50f7",
+"2026-12-04"
+],
+"pkt-to-utc/": [
+"e173c59054cf",
 "2026-12-04"
 ],
 "placeholder-image-generator/": [
@@ -2895,12 +4339,52 @@
 "fe0b8ce2fc9f",
 "2026-12-04"
 ],
+"psi-to-atm/": [
+"36eae3721bdb",
+"2026-12-04"
+],
 "psi-to-bar/": [
 "614d3331b4b3",
 "2026-12-04"
 ],
 "psi-to-kpa/": [
 "30b01a7e1363",
+"2026-12-04"
+],
+"psi-to-mmhg/": [
+"3ccbb28e73a6",
+"2026-12-04"
+],
+"psi-to-pascal/": [
+"3c9fde7d4cba",
+"2026-12-04"
+],
+"pst-to-cst/": [
+"cb6bd959bdef",
+"2026-12-04"
+],
+"pst-to-est/": [
+"049d05200b4c",
+"2026-12-04"
+],
+"pst-to-gmt/": [
+"f3edcc33e09e",
+"2026-12-04"
+],
+"pst-to-ist/": [
+"46968b0186e6",
+"2026-12-04"
+],
+"pst-to-mst/": [
+"ac5f902bf239",
+"2026-12-04"
+],
+"pst-to-pkt/": [
+"db1b15fd2466",
+"2026-12-04"
+],
+"pst-to-utc/": [
+"1441e2feb9e2",
 "2026-12-04"
 ],
 "pta-tax-calculator/": [
@@ -2927,6 +4411,10 @@
 "b92dfffbee21",
 "2026-12-04"
 ],
+"qar-to-pkr/": [
+"743439accc46",
+"2026-12-04"
+],
 "qibla-direction-finder/": [
 "42cd3d97ef35",
 "2026-12-04"
@@ -2951,8 +4439,28 @@
 "03675751f88a",
 "2026-12-04"
 ],
+"quarts-to-cups/": [
+"86c91e7c3283",
+"2026-12-04"
+],
+"quarts-to-fl-oz/": [
+"45a6c1cf3532",
+"2026-12-04"
+],
+"quarts-to-gallons/": [
+"bcefc61bc385",
+"2026-12-04"
+],
 "quarts-to-liters/": [
 "e8ecd2fc4bd0",
+"2026-12-04"
+],
+"quarts-to-ml/": [
+"8cbd66b43b17",
+"2026-12-04"
+],
+"quarts-to-pints/": [
+"470f0c4c1879",
 "2026-12-04"
 ],
 "quiz-maker/": [
@@ -2971,8 +4479,28 @@
 "a6f8f0859a08",
 "2026-12-04"
 ],
+"radians-to-arcminutes/": [
+"9ef9ab17b90b",
+"2026-12-04"
+],
+"radians-to-arcseconds/": [
+"d1376d02f9a7",
+"2026-12-04"
+],
 "radians-to-degrees/": [
 "fe091222e972",
+"2026-12-04"
+],
+"radians-to-gradians/": [
+"68ced4c079e8",
+"2026-12-04"
+],
+"radians-to-turns/": [
+"c63b65654b7e",
+"2026-12-04"
+],
+"rail-fence-cipher/": [
+"22d9278ef5b4",
 "2026-12-04"
 ],
 "random-color-generator/": [
@@ -3059,8 +4587,16 @@
 "da33ea62d912",
 "2026-12-04"
 ],
+"remove-accents/": [
+"944be05a3920",
+"2026-12-04"
+],
 "remove-duplicate-lines/": [
 "a38b5da4656e",
+"2026-12-04"
+],
+"remove-duplicate-words/": [
+"89878a7e97d4",
 "2026-12-04"
 ],
 "remove-emojis/": [
@@ -3135,6 +4671,22 @@
 "d819747cf6c1",
 "2026-12-04"
 ],
+"rgb-to-cmyk/": [
+"1f86455510b2",
+"2026-12-04"
+],
+"rgb-to-hex/": [
+"72439498402c",
+"2026-12-04"
+],
+"rgb-to-hsl/": [
+"4b85410f3f29",
+"2026-12-04"
+],
+"rgb-to-hsv/": [
+"ee53254afc4c",
+"2026-12-04"
+],
 "rich-text-editor/": [
 "60eb71782038",
 "2026-12-04"
@@ -3173,6 +4725,10 @@
 ],
 "rot13/": [
 "19a1be4cd1de",
+"2026-12-04"
+],
+"rot47-cipher/": [
+"2cf204650031",
 "2026-12-04"
 ],
 "rotate-image/": [
@@ -3223,6 +4779,22 @@
 "126dafabe326",
 "2026-12-04"
 ],
+"sar-to-bdt/": [
+"891c00b5a63f",
+"2026-12-04"
+],
+"sar-to-inr/": [
+"32b22dd12b72",
+"2026-12-04"
+],
+"sar-to-php/": [
+"2b67df815c2e",
+"2026-12-04"
+],
+"sar-to-pkr/": [
+"ff077ffacb3b",
+"2026-12-04"
+],
 "savings-calculator/": [
 "b3cad5aea54e",
 "2026-12-04"
@@ -3259,12 +4831,32 @@
 "c405a6ac6de8",
 "2026-12-04"
 ],
+"seconds-to-days/": [
+"3d58391a7bca",
+"2026-12-04"
+],
+"seconds-to-hours/": [
+"093f5570d9e2",
+"2026-12-04"
+],
+"seconds-to-milliseconds/": [
+"f1218543899d",
+"2026-12-04"
+],
 "seconds-to-minutes/": [
 "888500101b4f",
 "2026-12-04"
 ],
 "seconds-to-time-converter/": [
 "91f3f2ed9c29",
+"2026-12-04"
+],
+"seconds-to-weeks/": [
+"ed7a7db68ae6",
+"2026-12-04"
+],
+"seconds-to-years/": [
+"f3cfa9706c2e",
 "2026-12-04"
 ],
 "secret-santa-generator/": [
@@ -3283,12 +4875,24 @@
 "be4c4b602fc4",
 "2026-12-04"
 ],
+"sentence-counter/": [
+"00b5fc94f4db",
+"2026-12-04"
+],
 "seo/": [
 "6fe4e76a68f6",
 "2026-12-04"
 ],
 "serp-snippet-preview/": [
 "aa6dbc2ad116",
+"2026-12-04"
+],
+"sgt-to-est/": [
+"04f88af8a63b",
+"2026-12-04"
+],
+"sgt-to-ist/": [
+"f03fe76859d2",
 "2026-12-04"
 ],
 "shoe-size-converter/": [
@@ -3368,7 +4972,7 @@
 "2026-12-04"
 ],
 "social/": [
-"214b8a5a38be",
+"65914f66780d",
 "2026-12-04"
 ],
 "solar-system-size-calculator/": [
@@ -3377,6 +4981,10 @@
 ],
 "sort-lines/": [
 "65190799bc72",
+"2026-12-04"
+],
+"sort-numbers/": [
+"72a1f2f9d4bd",
 "2026-12-04"
 ],
 "sort-words-alphabetically/": [
@@ -3427,8 +5035,28 @@
 "825dd7ef3262",
 "2026-12-04"
 ],
+"sq-cm-to-sq-m/": [
+"e27a33ed8b2b",
+"2026-12-04"
+],
+"sq-cm-to-sq-mm/": [
+"d110143bda6b",
+"2026-12-04"
+],
+"sq-ft-to-acres/": [
+"c3d9d878e0d1",
+"2026-12-04"
+],
+"sq-ft-to-hectares/": [
+"f55b41454c88",
+"2026-12-04"
+],
 "sq-ft-to-marla/": [
 "19b7f873389c",
+"2026-12-04"
+],
+"sq-ft-to-sq-inches/": [
+"12c59fe7e6b5",
 "2026-12-04"
 ],
 "sq-ft-to-sq-m/": [
@@ -3439,24 +5067,100 @@
 "ec8b2e498f9a",
 "2026-12-04"
 ],
+"sq-inches-to-sq-cm/": [
+"4fdcbd687eac",
+"2026-12-04"
+],
+"sq-inches-to-sq-ft/": [
+"c847aa3a8c5d",
+"2026-12-04"
+],
+"sq-inches-to-sq-mm/": [
+"d0707cc96a3e",
+"2026-12-04"
+],
+"sq-km-to-acres/": [
+"2193c3cd8820",
+"2026-12-04"
+],
+"sq-km-to-hectares/": [
+"c7584ed89058",
+"2026-12-04"
+],
+"sq-km-to-sq-m/": [
+"debf168f60c0",
+"2026-12-04"
+],
 "sq-km-to-sq-miles/": [
 "f81a027472cb",
+"2026-12-04"
+],
+"sq-m-to-acres/": [
+"24fc259e782d",
+"2026-12-04"
+],
+"sq-m-to-hectares/": [
+"8a8e5e93af3d",
+"2026-12-04"
+],
+"sq-m-to-kanal/": [
+"0e2e942acbf1",
 "2026-12-04"
 ],
 "sq-m-to-marla/": [
 "a9811f5ec5bc",
 "2026-12-04"
 ],
+"sq-m-to-sq-cm/": [
+"4293e0d018c5",
+"2026-12-04"
+],
 "sq-m-to-sq-ft/": [
 "188cdf21771b",
+"2026-12-04"
+],
+"sq-m-to-sq-km/": [
+"09b3c814db31",
+"2026-12-04"
+],
+"sq-m-to-sq-yards/": [
+"e83ec849f04a",
+"2026-12-04"
+],
+"sq-miles-to-acres/": [
+"6c7eb8752a07",
 "2026-12-04"
 ],
 "sq-miles-to-sq-km/": [
 "94d0a39913c4",
 "2026-12-04"
 ],
+"sq-mm-to-sq-cm/": [
+"71a103b6dd2f",
+"2026-12-04"
+],
+"sq-mm-to-sq-inches/": [
+"52f3dcf2dc16",
+"2026-12-04"
+],
+"sq-yards-to-acres/": [
+"d45995e3d0c7",
+"2026-12-04"
+],
+"sq-yards-to-kanal/": [
+"c774f40edd36",
+"2026-12-04"
+],
+"sq-yards-to-marla/": [
+"c55cc486be36",
+"2026-12-04"
+],
 "sq-yards-to-sq-ft/": [
 "c06e113ba53d",
+"2026-12-04"
+],
+"sq-yards-to-sq-m/": [
+"7beb58c55216",
 "2026-12-04"
 ],
 "sql-formatter/": [
@@ -3507,12 +5211,24 @@
 "77eb54f8557b",
 "2026-12-04"
 ],
+"stones-to-grams/": [
+"9351903648c3",
+"2026-12-04"
+],
 "stones-to-kg/": [
 "fc63d6fc13a0",
 "2026-12-04"
 ],
 "stones-to-lbs/": [
 "71741c6e00aa",
+"2026-12-04"
+],
+"stones-to-ounces/": [
+"bdc0eef3a804",
+"2026-12-04"
+],
+"stones-to-tons/": [
+"53616048dec3",
 "2026-12-04"
 ],
 "stopwatch/": [
@@ -3547,8 +5263,20 @@
 "0f0733ba5b8e",
 "2026-12-04"
 ],
+"superscript-generator/": [
+"be4a61ae8454",
+"2026-12-04"
+],
+"svg-to-jpg/": [
+"7d8c1755c18f",
+"2026-12-04"
+],
 "svg-to-png/": [
 "e0bc58377125",
+"2026-12-04"
+],
+"svg-to-webp/": [
+"0d8d31d5e028",
 "2026-12-04"
 ],
 "svg-wave-blob-generator/": [
@@ -3561,6 +5289,14 @@
 ],
 "system-of-equations-solver/": [
 "f9517e8776d2",
+"2026-12-04"
+],
+"tablespoons-to-cups/": [
+"92a2270dbd43",
+"2026-12-04"
+],
+"tablespoons-to-fl-oz/": [
+"f8b0234cb312",
 "2026-12-04"
 ],
 "tablespoons-to-ml/": [
@@ -3583,12 +5319,36 @@
 "e39e07cf8353",
 "2026-12-04"
 ],
+"tap-code-translator/": [
+"8b99c13f9499",
+"2026-12-04"
+],
 "tb-to-gb/": [
 "afcd4ec0d64e",
 "2026-12-04"
 ],
+"tb-to-kb/": [
+"646ed6211c20",
+"2026-12-04"
+],
+"tb-to-mb/": [
+"bd6cffbcd153",
+"2026-12-04"
+],
+"tb-to-tib/": [
+"ef47199cd2ac",
+"2026-12-04"
+],
 "tdee-calculator/": [
 "d0be50069b83",
+"2026-12-04"
+],
+"teaspoons-to-cups/": [
+"e2e114a0d7b9",
+"2026-12-04"
+],
+"teaspoons-to-fl-oz/": [
+"307335c815ea",
 "2026-12-04"
 ],
 "teaspoons-to-ml/": [
@@ -3647,6 +5407,10 @@
 "c330affb3b69",
 "2026-12-04"
 ],
+"text-to-hex/": [
+"16cedd7068ec",
+"2026-12-04"
+],
 "text-to-pdf/": [
 "e6b26d7ab438",
 "2026-12-04"
@@ -3663,8 +5427,20 @@
 "9b5e29c637db",
 "2026-12-04"
 ],
+"text-truncator/": [
+"60348d156d40",
+"2026-12-04"
+],
 "text/": [
-"d8052121940b",
+"b90e16366c0d",
+"2026-12-04"
+],
+"tib-to-gib/": [
+"ecaf49a3d5ba",
+"2026-12-04"
+],
+"tib-to-tb/": [
+"00e25c3788b8",
 "2026-12-04"
 ],
 "tic-tac-toe/": [
@@ -3723,8 +5499,20 @@
 "30a7ee1d0520",
 "2026-12-04"
 ],
+"tola-to-lbs/": [
+"3e9e58fa1e85",
+"2026-12-04"
+],
+"tola-to-ounces/": [
+"f4bd06375bb9",
+"2026-12-04"
+],
 "tone-generator/": [
 "0e1a62655be3",
+"2026-12-04"
+],
+"tons-to-grams/": [
+"9ecd97f8c84d",
 "2026-12-04"
 ],
 "tons-to-kg/": [
@@ -3733,6 +5521,14 @@
 ],
 "tons-to-lbs/": [
 "63fcb1742590",
+"2026-12-04"
+],
+"tons-to-maund/": [
+"88587ff685fa",
+"2026-12-04"
+],
+"tons-to-stones/": [
+"f36eee2031b0",
 "2026-12-04"
 ],
 "torque-calculator/": [
@@ -3759,8 +5555,16 @@
 "d300da3fd92c",
 "2026-12-04"
 ],
+"try-to-pkr/": [
+"00b89f2a061d",
+"2026-12-04"
+],
 "turns-to-degrees/": [
 "14713ba6da7c",
+"2026-12-04"
+],
+"turns-to-radians/": [
+"75d7e123f459",
 "2026-12-04"
 ],
 "tv-viewing-distance-calculator/": [
@@ -3779,8 +5583,24 @@
 "aa382166e0ad",
 "2026-12-04"
 ],
+"uk-gallons-to-gallons/": [
+"2ee46a3087cd",
+"2026-12-04"
+],
 "uk-gallons-to-liters/": [
 "6c92f190d55b",
+"2026-12-04"
+],
+"uk-mpg-to-km-per-liter/": [
+"aa2b164e7804",
+"2026-12-04"
+],
+"uk-mpg-to-l100km/": [
+"e78a6190a9eb",
+"2026-12-04"
+],
+"uk-mpg-to-mpg/": [
+"04116b3df8c5",
 "2026-12-04"
 ],
 "underline-text-generator/": [
@@ -3792,7 +5612,7 @@
 "2026-12-04"
 ],
 "units/": [
-"d64e817d7ca1",
+"e947a38890a8",
 "2026-12-04"
 ],
 "unix-timestamp-converter/": [
@@ -3827,8 +5647,152 @@
 "3e8dd6ee9bd6",
 "2026-12-04"
 ],
+"usd-to-aed/": [
+"3575f6f544df",
+"2026-12-04"
+],
+"usd-to-afn/": [
+"86aa8740d336",
+"2026-12-04"
+],
+"usd-to-aud/": [
+"4f64a9b17dce",
+"2026-12-04"
+],
+"usd-to-bdt/": [
+"1fbd7e3b56c3",
+"2026-12-04"
+],
+"usd-to-brl/": [
+"dbd19c59dada",
+"2026-12-04"
+],
+"usd-to-cad/": [
+"eb0a93e2c71f",
+"2026-12-04"
+],
+"usd-to-chf/": [
+"6516d941cb2e",
+"2026-12-04"
+],
+"usd-to-cny/": [
+"5c64cbdfc447",
+"2026-12-04"
+],
+"usd-to-egp/": [
+"a99a5771bf4c",
+"2026-12-04"
+],
+"usd-to-eur/": [
+"4b9f22b3b7da",
+"2026-12-04"
+],
+"usd-to-gbp/": [
+"93f3b81483c3",
+"2026-12-04"
+],
+"usd-to-idr/": [
+"869f34fdbb10",
+"2026-12-04"
+],
+"usd-to-inr/": [
+"71ee790489cf",
+"2026-12-04"
+],
+"usd-to-jpy/": [
+"8b130514b524",
+"2026-12-04"
+],
+"usd-to-kes/": [
+"7757c04c3bb0",
+"2026-12-04"
+],
+"usd-to-krw/": [
+"f5ce7f663154",
+"2026-12-04"
+],
+"usd-to-lkr/": [
+"5d055d0d1fd4",
+"2026-12-04"
+],
+"usd-to-mxn/": [
+"060bd3a4d72b",
+"2026-12-04"
+],
+"usd-to-ngn/": [
+"372e7f43054b",
+"2026-12-04"
+],
+"usd-to-npr/": [
+"9ac5ec0b8e91",
+"2026-12-04"
+],
+"usd-to-php/": [
+"8a347e7abb8c",
+"2026-12-04"
+],
+"usd-to-pkr/": [
+"0758002c4d0b",
+"2026-12-04"
+],
+"usd-to-sar/": [
+"e159f0ce7c2b",
+"2026-12-04"
+],
+"usd-to-sgd/": [
+"fb1b87732355",
+"2026-12-04"
+],
+"usd-to-thb/": [
+"378a4430c0b0",
+"2026-12-04"
+],
+"usd-to-try/": [
+"1ef788a5780a",
+"2026-12-04"
+],
+"usd-to-zar/": [
+"0ccb0bdef26a",
+"2026-12-04"
+],
 "username-generator/": [
 "a8833b441417",
+"2026-12-04"
+],
+"utc-to-aest/": [
+"19788ddba269",
+"2026-12-04"
+],
+"utc-to-cet/": [
+"38932b9d8fbe",
+"2026-12-04"
+],
+"utc-to-cst/": [
+"231f8b5f7f0d",
+"2026-12-04"
+],
+"utc-to-est/": [
+"9b45edb4e0e8",
+"2026-12-04"
+],
+"utc-to-gst/": [
+"a9c5fc47949f",
+"2026-12-04"
+],
+"utc-to-ist/": [
+"2d8ebe592309",
+"2026-12-04"
+],
+"utc-to-jst/": [
+"4d68bf106550",
+"2026-12-04"
+],
+"utc-to-pkt/": [
+"6e9b18049008",
+"2026-12-04"
+],
+"utc-to-pst/": [
+"d36062a54747",
 "2026-12-04"
 ],
 "utm-builder/": [
@@ -3873,6 +5837,10 @@
 ],
 "video-to-mp3/": [
 "83e4933b8a43",
+"2026-12-04"
+],
+"vigenere-cipher/": [
+"1151750e5ca1",
 "2026-12-04"
 ],
 "vo2-max-calculator/": [
@@ -3935,6 +5903,26 @@
 "9e5363de81c7",
 "2026-12-04"
 ],
+"watt-hours-to-btu/": [
+"a4aabbff49d0",
+"2026-12-04"
+],
+"watt-hours-to-joules/": [
+"a1c4254aeb96",
+"2026-12-04"
+],
+"watt-hours-to-kcal/": [
+"cd9ca72138d5",
+"2026-12-04"
+],
+"watt-hours-to-kj/": [
+"13019fa43f86",
+"2026-12-04"
+],
+"watt-hours-to-kwh/": [
+"85a14a796b20",
+"2026-12-04"
+],
 "watts-to-amps-calculator/": [
 "4e474d8543d9",
 "2026-12-04"
@@ -3945,6 +5933,14 @@
 ],
 "watts-to-hp/": [
 "cc5dbcdc29ed",
+"2026-12-04"
+],
+"watts-to-kw/": [
+"a876389af14f",
+"2026-12-04"
+],
+"watts-to-megawatts/": [
+"735900f4a888",
 "2026-12-04"
 ],
 "wavelength-frequency-calculator/": [
@@ -3995,6 +5991,22 @@
 "5f934c307e0e",
 "2026-12-04"
 ],
+"weeks-to-minutes/": [
+"dc62a3b70c70",
+"2026-12-04"
+],
+"weeks-to-months/": [
+"70e6afb34af9",
+"2026-12-04"
+],
+"weeks-to-seconds/": [
+"9bc6aaca5f62",
+"2026-12-04"
+],
+"weeks-to-years/": [
+"d069cc91b528",
+"2026-12-04"
+],
 "weight-converter/": [
 "bd51b5f19133",
 "2026-12-04"
@@ -4021,6 +6033,10 @@
 ],
 "white-noise-generator/": [
 "033e4c450b6c",
+"2026-12-04"
+],
+"wide-text-generator/": [
+"dd568c72dcc4",
 "2026-12-04"
 ],
 "wind-chill-calculator/": [
@@ -4087,16 +6103,56 @@
 "51ce77c426c0",
 "2026-12-04"
 ],
+"yards-to-cm/": [
+"1e985ce21da6",
+"2026-12-04"
+],
 "yards-to-feet/": [
 "c4ac674a1dbf",
+"2026-12-04"
+],
+"yards-to-inches/": [
+"442351527c6e",
+"2026-12-04"
+],
+"yards-to-km/": [
+"90c2b077b2ed",
 "2026-12-04"
 ],
 "yards-to-meters/": [
 "b09a09972d9f",
 "2026-12-04"
 ],
+"yards-to-miles/": [
+"a27101aefbc7",
+"2026-12-04"
+],
+"yards-to-mm/": [
+"5c939afde953",
+"2026-12-04"
+],
 "years-to-days/": [
 "cd7f24ced962",
+"2026-12-04"
+],
+"years-to-hours/": [
+"0827e4d685dc",
+"2026-12-04"
+],
+"years-to-minutes/": [
+"63ed449a9612",
+"2026-12-04"
+],
+"years-to-months/": [
+"be107e0d8ed9",
+"2026-12-04"
+],
+"years-to-seconds/": [
+"752f42e001dc",
+"2026-12-04"
+],
+"years-to-weeks/": [
+"7b91a166abae",
 "2026-12-04"
 ],
 "yes-or-no-picker/": [
