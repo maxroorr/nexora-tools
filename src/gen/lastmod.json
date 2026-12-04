@@ -1,6 +1,6 @@
 {
 "": [
-"c47e4209e41a",
+"c5992ad70069",
 "2026-12-04"
 ],
 "52-week-savings-challenge/": [
@@ -199,6 +199,10 @@
 "ee74a42e3ba1",
 "2026-12-04"
 ],
+"anagram-checker/": [
+"038f538aa885",
+"2026-12-04"
+],
 "angle-converter/": [
 "1850045d4c98",
 "2026-12-04"
@@ -255,6 +259,10 @@
 "75eb91b590c0",
 "2026-12-04"
 ],
+"ascii-table/": [
+"ecd8ed5961a8",
+"2026-12-04"
+],
 "aspect-ratio-calculator/": [
 "4728e4a03491",
 "2026-12-04"
@@ -289,6 +297,10 @@
 ],
 "attendance-percentage-calculator/": [
 "d6691a3c60f8",
+"2026-12-04"
+],
+"attendance-sheet-maker/": [
+"f3592cdef955",
 "2026-12-04"
 ],
 "aud-to-pkr/": [
@@ -351,6 +363,10 @@
 "008778e16219",
 "2026-12-04"
 ],
+"baby-name-generator/": [
+"b7b1d43723bb",
+"2026-12-04"
+],
 "background-changer/": [
 "239cd0d0048d",
 "2026-12-04"
@@ -361,6 +377,10 @@
 ],
 "bacon-cipher/": [
 "879b9af96b46",
+"2026-12-04"
+],
+"band-name-generator/": [
+"4045b9fac61a",
 "2026-12-04"
 ],
 "bank-profit-tax-calculator/": [
@@ -644,7 +664,7 @@
 "2026-12-04"
 ],
 "business/": [
-"318876d5fbd7",
+"ee937b10a409",
 "2026-12-04"
 ],
 "bytes-to-bits/": [
@@ -803,6 +823,10 @@
 "abe7d16e19d1",
 "2026-12-04"
 ],
+"charades-word-generator/": [
+"c43367c4a32a",
+"2026-12-04"
+],
 "chat-with-pdf/": [
 "d549edfa3237",
 "2026-12-04"
@@ -845,6 +869,10 @@
 ],
 "citation-generator/": [
 "7c67ad9cc21b",
+"2026-12-04"
+],
+"clap-text-generator/": [
+"24005d899225",
 "2026-12-04"
 ],
 "click-speed-test/": [
@@ -951,6 +979,10 @@
 "d7ff9586366f",
 "2026-12-04"
 ],
+"compliment-generator/": [
+"4270e7afcaf6",
+"2026-12-04"
+],
 "compound-interest-calculator/": [
 "d722c5721a1c",
 "2026-12-04"
@@ -983,6 +1015,10 @@
 "51a8d8686df2",
 "2026-12-04"
 ],
+"connect-four/": [
+"a41b852b7ded",
+"2026-12-04"
+],
 "contact/": [
 "d8624999508c",
 "2026-12-04"
@@ -991,12 +1027,20 @@
 "21463833f428",
 "2026-12-04"
 ],
+"conversation-starters-generator/": [
+"99c2ba9d8a78",
+"2026-12-04"
+],
 "conversion-rate-calculator/": [
 "bba121af753f",
 "2026-12-04"
 ],
 "cooking-measurement-converter/": [
 "16e9ed7a0bd6",
+"2026-12-04"
+],
+"copy-paste-symbols/": [
+"6e2db435f2cf",
 "2026-12-04"
 ],
 "correlation-coefficient-calculator/": [
@@ -1009,6 +1053,14 @@
 ],
 "countdown-timer/": [
 "3286b28473d7",
+"2026-12-04"
+],
+"country-calling-codes/": [
+"a8547f5bd22b",
+"2026-12-04"
+],
+"cover-letter-generator/": [
+"f573af368f59",
 "2026-12-04"
 ],
 "cpc-calculator/": [
@@ -1067,16 +1119,36 @@
 "a54e7ffbd69a",
 "2026-12-04"
 ],
+"css-button-generator/": [
+"69eb9d2fd630",
+"2026-12-04"
+],
 "css-clip-path-generator/": [
 "6e57fffdb496",
+"2026-12-04"
+],
+"css-filter-generator/": [
+"4c4e87459df1",
 "2026-12-04"
 ],
 "css-gradient-generator/": [
 "24ef6703239f",
 "2026-12-04"
 ],
+"css-loader-generator/": [
+"92826f349287",
+"2026-12-04"
+],
 "css-minifier/": [
 "dd20688f8170",
+"2026-12-04"
+],
+"css-text-shadow-generator/": [
+"ee12b6bb17b9",
+"2026-12-04"
+],
+"css-triangle-generator/": [
+"3322b90a316e",
 "2026-12-04"
 ],
 "cst-to-est/": [
@@ -1095,8 +1167,16 @@
 "34c8dad32de6",
 "2026-12-04"
 ],
+"csv-to-html-table/": [
+"eee6c1fca0e5",
+"2026-12-04"
+],
 "csv-to-json/": [
 "b1d6846ce541",
+"2026-12-04"
+],
+"csv-to-sql-insert/": [
+"084731ec2c5b",
 "2026-12-04"
 ],
 "csv-to-tsv/": [
@@ -1224,7 +1304,7 @@
 "2026-12-04"
 ],
 "date/": [
-"2f3883bd4c9e",
+"a5d311da77c0",
 "2026-12-04"
 ],
 "day-of-week-calculator/": [
@@ -1344,7 +1424,7 @@
 "2026-12-04"
 ],
 "dev/": [
-"9116dfd26996",
+"cca02f634902",
 "2026-12-04"
 ],
 "device-mockup-generator/": [
@@ -1369,6 +1449,14 @@
 ],
 "dilution-calculator/": [
 "426b1bc5fdc0",
+"2026-12-04"
+],
+"dinner-idea-generator/": [
+"f1daba7b33a5",
+"2026-12-04"
+],
+"disclaimer-generator/": [
+"f3cea33c176d",
 "2026-12-04"
 ],
 "discount-calculator/": [
@@ -1403,6 +1491,10 @@
 "58980fd28ce8",
 "2026-12-04"
 ],
+"domain-name-generator/": [
+"6c48c1810e04",
+"2026-12-04"
+],
 "domain-whois-lookup/": [
 "9e9a51da6f8b",
 "2026-12-04"
@@ -1415,8 +1507,16 @@
 "9607ec480387",
 "2026-12-04"
 ],
+"drawing-prompt-generator/": [
+"c59f0d592ed8",
+"2026-12-04"
+],
 "drum-machine/": [
 "dc7e5eb6d9e9",
+"2026-12-04"
+],
+"duplicate-line-finder/": [
+"f4a09bb7e518",
 "2026-12-04"
 ],
 "duplicate-photo-finder/": [
@@ -1440,7 +1540,7 @@
 "2026-12-04"
 ],
 "edu/": [
-"2c1f7de45dfd",
+"27b23920dc09",
 "2026-12-04"
 ],
 "effective-annual-rate-calculator/": [
@@ -1457,6 +1557,10 @@
 ],
 "ellipse-calculator/": [
 "5b01f1fc6e68",
+"2026-12-04"
+],
+"email-list-validator/": [
+"db7cca4c0443",
 "2026-12-04"
 ],
 "email-signature-generator/": [
@@ -1555,6 +1659,10 @@
 "673883fd7bb6",
 "2026-12-04"
 ],
+"experience-letter-generator/": [
+"a8b71a73c25b",
+"2026-12-04"
+],
 "exponent-calculator/": [
 "544383721b47",
 "2026-12-04"
@@ -1609,6 +1717,10 @@
 ],
 "fancy-text-generator/": [
 "dbba2c251254",
+"2026-12-04"
+],
+"fantasy-name-generator/": [
+"b02cd46b3be5",
 "2026-12-04"
 ],
 "favicon-generator/": [
@@ -1747,6 +1859,10 @@
 "1befa32a02fe",
 "2026-12-04"
 ],
+"fortune-cookie-generator/": [
+"0583ba0f50d7",
+"2026-12-04"
+],
 "fraction-calculator/": [
 "e3f34252c9db",
 "2026-12-04"
@@ -1832,11 +1948,15 @@
 "2026-12-04"
 ],
 "games/": [
-"b7f9bb479513",
+"914a064c5885",
 "2026-12-04"
 ],
 "gantt-chart-maker/": [
 "5f8e60b079bf",
+"2026-12-04"
+],
+"gate-pass-maker/": [
+"831bbfc3514b",
 "2026-12-04"
 ],
 "gb-to-bits/": [
@@ -1888,7 +2008,7 @@
 "2026-12-04"
 ],
 "gen/": [
-"8203cddf6b69",
+"e916738842fa",
 "2026-12-04"
 ],
 "generation-calculator/": [
@@ -2107,6 +2227,10 @@
 "7c3d7a11e9e8",
 "2026-12-04"
 ],
+"hangman-game/": [
+"4fa1fdab22d5",
+"2026-12-04"
+],
 "hash-generator/": [
 "c131c83814bf",
 "2026-12-04"
@@ -2259,6 +2383,10 @@
 "7e4e53236b03",
 "2026-12-04"
 ],
+"html-color-names/": [
+"bb432dbaa713",
+"2026-12-04"
+],
 "html-entity-encoder/": [
 "acbe2f54aaf0",
 "2026-12-04"
@@ -2273,6 +2401,10 @@
 ],
 "html-table-generator/": [
 "7857b6e99d05",
+"2026-12-04"
+],
+"html-to-markdown/": [
+"f7708fb067f0",
 "2026-12-04"
 ],
 "html-to-text/": [
@@ -2999,6 +3131,10 @@
 "f47e86c7ef70",
 "2026-12-04"
 ],
+"leave-application-generator/": [
+"534e053340bd",
+"2026-12-04"
+],
 "led-resistor-calculator/": [
 "d592e0257911",
 "2026-12-04"
@@ -3009,6 +3145,10 @@
 ],
 "length-converter/": [
 "d68fd9ab61d4",
+"2026-12-04"
+],
+"letter-spacing-text-generator/": [
+"75245da569be",
 "2026-12-04"
 ],
 "letterhead-maker/": [
@@ -3024,7 +3164,11 @@
 "2026-12-04"
 ],
 "life/": [
-"aeba8ac6150f",
+"dee919e6f239",
+"2026-12-04"
+],
+"lights-out-game/": [
+"06ef319acce6",
 "2026-12-04"
 ],
 "line-counter/": [
@@ -3215,6 +3359,10 @@
 "73df0538f1f0",
 "2026-12-04"
 ],
+"marriage-biodata-maker/": [
+"cf9f55aefdf0",
+"2026-12-04"
+],
 "math-worksheet-generator/": [
 "2708ca7a71dc",
 "2026-12-04"
@@ -3293,6 +3441,10 @@
 ],
 "meme-generator/": [
 "bc523157400a",
+"2026-12-04"
+],
+"memory-sequence-game/": [
+"ba0e749cc4b5",
 "2026-12-04"
 ],
 "menu-card-maker/": [
@@ -3599,6 +3751,10 @@
 "ae4bf172b50c",
 "2026-12-04"
 ],
+"monthly-calendar-maker/": [
+"5904021326be",
+"2026-12-04"
+],
 "months-to-days/": [
 "8d429eea0d5c",
 "2026-12-04"
@@ -3744,19 +3900,31 @@
 "2026-12-04"
 ],
 "net/": [
-"1d73e74f7d79",
+"94951657e101",
 "2026-12-04"
 ],
 "neumorphism-generator/": [
 "5c09d76fdc1a",
 "2026-12-04"
 ],
+"never-have-i-ever-generator/": [
+"3979c6934f6b",
+"2026-12-04"
+],
 "new/": [
-"13be5e32297c",
+"32f7e691a05d",
+"2026-12-04"
+],
+"noc-letter-generator/": [
+"15759013e761",
 "2026-12-04"
 ],
 "nth-root-calculator/": [
 "0c39616f9ee4",
+"2026-12-04"
+],
+"number-guessing-game/": [
+"633fdc290e1d",
 "2026-12-04"
 ],
 "number-to-words/": [
@@ -3951,6 +4119,10 @@
 "95ff8f5b84f4",
 "2026-12-04"
 ],
+"payment-voucher-maker/": [
+"549ca9f14eb3",
+"2026-12-04"
+],
 "pdf-annotator/": [
 "0b2c91c55dea",
 "2026-12-04"
@@ -4049,6 +4221,10 @@
 ],
 "permutation-combination-calculator/": [
 "d32293d2a706",
+"2026-12-04"
+],
+"pet-name-generator/": [
+"564816b184e7",
 "2026-12-04"
 ],
 "ph-calculator/": [
@@ -4299,6 +4475,10 @@
 "c980dd421bc2",
 "2026-12-04"
 ],
+"privacy-policy-generator/": [
+"3809c9a7c4f4",
+"2026-12-04"
+],
 "privacy/": [
 "5acd637e8e2e",
 "2026-12-04"
@@ -4503,16 +4683,36 @@
 "22d9278ef5b4",
 "2026-12-04"
 ],
+"random-animal-generator/": [
+"e61c367203eb",
+"2026-12-04"
+],
 "random-color-generator/": [
 "920bf1b94663",
+"2026-12-04"
+],
+"random-country-generator/": [
+"24a39a3a6066",
 "2026-12-04"
 ],
 "random-date-generator/": [
 "1f6d661f6c1f",
 "2026-12-04"
 ],
+"random-emoji-generator/": [
+"ba2c1964f66d",
+"2026-12-04"
+],
+"random-ip-address-generator/": [
+"6b142a78cbc1",
+"2026-12-04"
+],
 "random-letter-generator/": [
 "09e5e1e35954",
+"2026-12-04"
+],
+"random-mac-address-generator/": [
+"102f3999a612",
 "2026-12-04"
 ],
 "random-name-picker/": [
@@ -4523,12 +4723,24 @@
 "79ecc4d34b7f",
 "2026-12-04"
 ],
+"random-sentence-generator/": [
+"c88207abad24",
+"2026-12-04"
+],
 "random-string-generator/": [
 "c9aa8ab34504",
 "2026-12-04"
 ],
+"random-superpower-generator/": [
+"fec87e989725",
+"2026-12-04"
+],
 "random-team-generator/": [
 "ab450e8e6a50",
+"2026-12-04"
+],
+"random-word-generator/": [
+"bd3092150135",
 "2026-12-04"
 ],
 "ratio-calculator/": [
@@ -4573,6 +4785,10 @@
 ],
 "reel-cover-maker/": [
 "788a7497c994",
+"2026-12-04"
+],
+"refund-policy-generator/": [
+"6405559516bb",
 "2026-12-04"
 ],
 "regex-library/": [
@@ -4633,6 +4849,10 @@
 ],
 "replace-image-color/": [
 "e10468157c83",
+"2026-12-04"
+],
+"resignation-letter-generator/": [
+"d79762b18846",
 "2026-12-04"
 ],
 "resistor-color-code/": [
@@ -4697,6 +4917,10 @@
 ],
 "robots-txt-generator/": [
 "357a9d8bd9fc",
+"2026-12-04"
+],
+"rock-paper-scissors/": [
+"4a982f5cc339",
 "2026-12-04"
 ],
 "roi-calculator/": [
@@ -4951,6 +5175,14 @@
 "3da49d67006c",
 "2026-12-04"
 ],
+"sliding-puzzle/": [
+"94dd9fdf7a42",
+"2026-12-04"
+],
+"slogan-generator/": [
+"3f8ecdec8e48",
+"2026-12-04"
+],
 "slope-calculator/": [
 "080c50906a3f",
 "2026-12-04"
@@ -4972,7 +5204,7 @@
 "2026-12-04"
 ],
 "social/": [
-"65914f66780d",
+"57ef23097ea9",
 "2026-12-04"
 ],
 "solar-system-size-calculator/": [
@@ -5263,6 +5495,10 @@
 "0f0733ba5b8e",
 "2026-12-04"
 ],
+"superhero-name-generator/": [
+"b872992ee152",
+"2026-12-04"
+],
 "superscript-generator/": [
 "be4a61ae8454",
 "2026-12-04"
@@ -5285,6 +5521,10 @@
 ],
 "swot-analysis-maker/": [
 "bcad4905c04b",
+"2026-12-04"
+],
+"syllable-counter/": [
+"477ce86b243f",
 "2026-12-04"
 ],
 "system-of-equations-solver/": [
@@ -5343,6 +5583,10 @@
 "d0be50069b83",
 "2026-12-04"
 ],
+"team-name-generator/": [
+"7cfdef6d3e53",
+"2026-12-04"
+],
 "teaspoons-to-cups/": [
 "e2e114a0d7b9",
 "2026-12-04"
@@ -5367,6 +5611,10 @@
 "6d94909acb66",
 "2026-12-04"
 ],
+"terms-and-conditions-generator/": [
+"1b5dda358246",
+"2026-12-04"
+],
 "terms/": [
 "74cf353a3939",
 "2026-12-04"
@@ -5375,12 +5623,20 @@
 "b91618ee0a5b",
 "2026-12-04"
 ],
+"text-box-generator/": [
+"75ad84e95a55",
+"2026-12-04"
+],
 "text-diff-checker/": [
 "c8d51c9d4b8c",
 "2026-12-04"
 ],
 "text-encrypt-decrypt/": [
 "9d7362c7d069",
+"2026-12-04"
+],
+"text-faces-kaomoji/": [
+"71cdab11c6ea",
 "2026-12-04"
 ],
 "text-repeater/": [
@@ -5432,7 +5688,11 @@
 "2026-12-04"
 ],
 "text/": [
-"b90e16366c0d",
+"5ca25c062c86",
+"2026-12-04"
+],
+"things-to-do-when-bored-generator/": [
+"29de59f3d45c",
 "2026-12-04"
 ],
 "tib-to-gib/": [
@@ -5555,6 +5815,10 @@
 "d300da3fd92c",
 "2026-12-04"
 ],
+"truth-or-dare-generator/": [
+"71802ceb5be7",
+"2026-12-04"
+],
 "try-to-pkr/": [
 "00b89f2a061d",
 "2026-12-04"
@@ -5605,6 +5869,10 @@
 ],
 "underline-text-generator/": [
 "57fdb10f1f88",
+"2026-12-04"
+],
+"unicode-character-inspector/": [
+"585e574bd3e9",
 "2026-12-04"
 ],
 "unit-price-calculator/": [
@@ -5983,6 +6251,10 @@
 "6657afa32acb",
 "2026-12-04"
 ],
+"weekly-planner-maker/": [
+"2946379a4979",
+"2026-12-04"
+],
 "weeks-to-days/": [
 "8a1e63d72d62",
 "2026-12-04"
@@ -6039,6 +6311,10 @@
 "dd568c72dcc4",
 "2026-12-04"
 ],
+"wifi-name-generator/": [
+"0f78b4dfba3d",
+"2026-12-04"
+],
 "wind-chill-calculator/": [
 "7e1a1ae028f1",
 "2026-12-04"
@@ -6053,6 +6329,10 @@
 ],
 "word-frequency-counter/": [
 "95cf4c1e68dd",
+"2026-12-04"
+],
+"word-guess-game/": [
+"a71ac01e8ff9",
 "2026-12-04"
 ],
 "word-scrambler/": [
@@ -6085,6 +6365,14 @@
 ],
 "world-clock/": [
 "8373f3150efb",
+"2026-12-04"
+],
+"would-you-rather-generator/": [
+"914024d7871b",
+"2026-12-04"
+],
+"writing-prompt-generator/": [
+"fda93a291c2f",
 "2026-12-04"
 ],
 "xml-formatter/": [

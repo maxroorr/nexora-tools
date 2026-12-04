@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 1528+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 1600+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -113,8 +113,10 @@ Count, clean, convert and format any text in one click.
 - [Readability Score Checker](https://tools.nexorallc.co/readability-score-checker/): Check how easy your writing is to read — Flesch, grade level, Gunning Fog and more.
 - [Remove Duplicate Lines](https://tools.nexorallc.co/remove-duplicate-lines/): Delete repeated lines from a list and keep the unique ones.
 - [Text Encrypt & Decrypt (AES)](https://tools.nexorallc.co/text-encrypt-decrypt/): Lock any message with a password using strong AES-256 encryption.
+- [Copy And Paste Symbols](https://tools.nexorallc.co/copy-paste-symbols/): Hundreds of special characters and symbols — stars, arrows, hearts, maths, currency — ready to copy.
 - [Lorem Ipsum Generator](https://tools.nexorallc.co/lorem-ipsum-generator/): Generate placeholder text by paragraphs, sentences or words.
 - [Bulk Find & Replace](https://tools.nexorallc.co/bulk-find-and-replace/): Apply many find-and-replace rules to your text at once, with regex support.
+- [Text Faces And Kaomoji](https://tools.nexorallc.co/text-faces-kaomoji/): Copy and paste text faces, Lenny faces, shrugs and Japanese kaomoji emoticons.
 - [Cursive Text Generator](https://tools.nexorallc.co/cursive-text-generator/): Write in 𝓬𝓾𝓻𝓼𝓲𝓿𝓮 script letters for bios and captions.
 - [Sort Lines Alphabetically](https://tools.nexorallc.co/sort-lines/): Sort a list A–Z, Z–A, by length, numerically or randomly.
 - [Remove Extra Spaces](https://tools.nexorallc.co/remove-extra-spaces/): Clean up double spaces, tabs and blank lines.
@@ -130,6 +132,10 @@ Count, clean, convert and format any text in one click.
 - [Strikethrough Text Generator](https://tools.nexorallc.co/strikethrough-text-generator/): Add s̶t̶r̶i̶k̶e̶t̶h̶r̶o̶u̶g̶h̶ to any text.
 - [Shuffle Lines (List Randomizer)](https://tools.nexorallc.co/shuffle-lines/): Randomly shuffle the order of lines in a list.
 - [HTML To Text Converter](https://tools.nexorallc.co/html-to-text/): Strip HTML tags and get clean readable text.
+- [Syllable Counter](https://tools.nexorallc.co/syllable-counter/): Count the syllables in a word, line or whole poem — with a count for every line.
+- [Anagram Checker](https://tools.nexorallc.co/anagram-checker/): Check whether two words or phrases are anagrams of each other, and see which letters differ.
+- [Spaced Text Generator](https://tools.nexorallc.co/letter-spacing-text-generator/): Add spaces between every letter to make s p a c e d  o u t text for titles and bios.
+- [Duplicate Line Finder](https://tools.nexorallc.co/duplicate-line-finder/): Find which lines are repeated in a list and how many times each one appears.
 - [Slug Generator](https://tools.nexorallc.co/text-to-slug/): Turn titles into clean, SEO-friendly URL slugs.
 - [Word Frequency Counter](https://tools.nexorallc.co/word-frequency-counter/): See how often each word appears in your text.
 - [Text To Binary Converter](https://tools.nexorallc.co/text-to-binary/): Convert text to binary code and binary back to text.
@@ -344,6 +350,7 @@ Instagram, TikTok, LinkedIn and X tools: captions, bios, grid splitters, engagem
 - [LinkedIn Headline Generator](https://tools.nexorallc.co/linkedin-headline-generator/): Write a LinkedIn headline that gets you found by recruiters and clients.
 - [X (Twitter) Thread Splitter](https://tools.nexorallc.co/twitter-thread-splitter/): Split long text into numbered posts that fit X’s character limit.
 - [Hashtag Counter & Analyzer](https://tools.nexorallc.co/hashtag-counter-analyzer/): Count, clean and check the hashtags in any caption.
+- [Clap Text Generator](https://tools.nexorallc.co/clap-text-generator/): Put 👏 (or any emoji) between every word to make your point loud and clear.
 - [Extract Hashtags From Text](https://tools.nexorallc.co/extract-hashtags/): Pull all #hashtags or @mentions out of a caption or post into a list.
 
 ## Calculators
@@ -634,6 +641,7 @@ Age, date differences, time zones, countdowns and calendars.
 - [Meeting Planner (Best Time Across Time Zones)](https://tools.nexorallc.co/meeting-planner/): Find the best meeting time for people in different cities and time zones.
 - [Date Difference Calculator](https://tools.nexorallc.co/date-difference-calculator/): Count the days, weeks, months and years between two dates.
 - [Time Zone Converter](https://tools.nexorallc.co/time-zone-converter/): Convert a time between cities and time zones.
+- [Printable Monthly Calendar Maker](https://tools.nexorallc.co/monthly-calendar-maker/): Make a printable calendar for any month and year, with big boxes for notes.
 - [Add Or Subtract Days From A Date](https://tools.nexorallc.co/add-days-to-date/): Find the date that is a number of days, weeks or months from another date.
 - [Islamic (Hijri) Date Converter](https://tools.nexorallc.co/islamic-date-converter/): Convert Gregorian dates to the Islamic Hijri calendar.
 - [Age On A Specific Date](https://tools.nexorallc.co/age-on-date-calculator/): Find exactly how old someone was or will be on any date.
@@ -1305,11 +1313,22 @@ Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce
 - [Quotation Generator](https://tools.nexorallc.co/quotation-generator/): Create a professional price quotation (estimate) and download it as PDF.
 - [Receipt Maker](https://tools.nexorallc.co/receipt-maker/): Make a payment receipt for your own sales and services — PDF or image.
 - [Purchase Order Generator](https://tools.nexorallc.co/purchase-order-generator/): Create a purchase order to send to your suppliers.
+- [Resignation Letter Generator](https://tools.nexorallc.co/resignation-letter-generator/): Create a polite, professional resignation letter with your notice period and last working day.
+- [Cover Letter Generator](https://tools.nexorallc.co/cover-letter-generator/): Write a job application cover letter tailored to the role, company and your skills.
 - [Letterhead Maker](https://tools.nexorallc.co/letterhead-maker/): Design a company letterhead and write letters on it — download PDF.
 - [Profit & Loss Statement Maker](https://tools.nexorallc.co/profit-and-loss-statement/): Make a clean profit and loss (income) statement with automatic totals.
 - [Startup Cost Calculator](https://tools.nexorallc.co/startup-cost-calculator/): List everything you need to start a business and see the total budget.
+- [Experience Letter Generator](https://tools.nexorallc.co/experience-letter-generator/): Generate an employee experience certificate on a company letterhead, ready to sign and stamp.
+- [NOC Letter Generator](https://tools.nexorallc.co/noc-letter-generator/): Create a No Objection Certificate (NOC) for visa, studies, a new job, travel or a bank account.
+- [Privacy Policy Generator](https://tools.nexorallc.co/privacy-policy-generator/): Generate a plain-English privacy policy for your website, blog, store or app.
+- [Terms And Conditions Generator](https://tools.nexorallc.co/terms-and-conditions-generator/): Generate website terms and conditions (terms of use) in clear, simple English.
+- [Disclaimer Generator](https://tools.nexorallc.co/disclaimer-generator/): Generate a website disclaimer — general, affiliate, advertising, medical, financial or professional advice.
+- [Refund Policy Generator](https://tools.nexorallc.co/refund-policy-generator/): Generate a clear return and refund policy for your online store or service business.
 - [Customer Lifetime Value Calculator](https://tools.nexorallc.co/customer-lifetime-value-calculator/): Calculate customer lifetime value (CLV / LTV) and the most you can spend to win a customer.
 - [Price Tag & Label Maker](https://tools.nexorallc.co/price-tag-label-maker/): Print sheets of price tags, product labels or shelf labels on A4.
+- [Slogan Generator](https://tools.nexorallc.co/slogan-generator/): Generate catchy slogans and taglines for your business, brand or product from one keyword.
+- [Payment Voucher Maker](https://tools.nexorallc.co/payment-voucher-maker/): Create a cash or bank payment voucher with amount in words and signature lines.
+- [Gate Pass Maker](https://tools.nexorallc.co/gate-pass-maker/): Create a material or visitor gate pass with an item list and authorisation signatures.
 - [SWOT Analysis Maker](https://tools.nexorallc.co/swot-analysis-maker/): Build a colourful SWOT analysis chart and download it.
 - [Gantt Chart Maker](https://tools.nexorallc.co/gantt-chart-maker/): Plan a project timeline with tasks, dates and progress — download as image or PDF.
 - [Mind Map Maker](https://tools.nexorallc.co/mind-map-maker/): Create a mind map by typing an indented list — instant colourful diagram.
@@ -1321,6 +1340,7 @@ Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce
 - [Burn Rate And Runway Calculator](https://tools.nexorallc.co/burn-rate-runway-calculator/): Work out your startup’s net burn rate and how many months of cash runway you have left.
 - [Inventory Turnover Calculator](https://tools.nexorallc.co/inventory-turnover-calculator/): Calculate inventory turnover ratio and the average number of days stock sits before it sells.
 - [EOQ Calculator](https://tools.nexorallc.co/economic-order-quantity-calculator/): Find the economic order quantity that minimises ordering and holding costs for your stock.
+- [Domain Name Generator](https://tools.nexorallc.co/domain-name-generator/): Get domain name ideas for your business or blog from a keyword, with popular extensions.
 - [Inventory Reorder Point Calculator](https://tools.nexorallc.co/inventory-reorder-point-calculator/): Know exactly when to reorder stock and how much safety stock to keep.
 - [Lean Canvas Maker](https://tools.nexorallc.co/lean-canvas-maker/): Fill in a one-page Lean Canvas business plan and download it.
 - [Meeting Cost Calculator](https://tools.nexorallc.co/meeting-cost-calculator/): See what a meeting really costs — with a live running cost ticker.
@@ -1359,8 +1379,15 @@ Format, encode, decode, hash and test code and data.
 - [CSS Animation Generator](https://tools.nexorallc.co/css-animation-generator/): Pick ready-made CSS animations — bounce, fade, pulse, shake and more — and copy the code.
 - [Bitwise Calculator](https://tools.nexorallc.co/bitwise-calculator/): Run AND, OR, XOR, NOT and bit-shift operations on two integers, with binary and hex output.
 - [PX To REM Converter](https://tools.nexorallc.co/px-to-rem-converter/): Convert pixels to rem, em, points and percent for any base font size.
+- [ASCII Table](https://tools.nexorallc.co/ascii-table/): Full ASCII table with decimal, hex, octal, binary and HTML codes for every character.
+- [HTML Color Names](https://tools.nexorallc.co/html-color-names/): Every named CSS / HTML colour (140+) with swatches, HEX and RGB values — tap to copy.
 - [CSS Clip-Path Generator](https://tools.nexorallc.co/css-clip-path-generator/): Create CSS clip-path shapes visually — drag the points.
 - [JWT Encoder (HS256)](https://tools.nexorallc.co/jwt-encoder/): Create and sign JSON Web Tokens with HS256, HS384 or HS512.
+- [CSS Button Generator](https://tools.nexorallc.co/css-button-generator/): Design a button visually — colours, padding, radius, shadow, hover — and copy the CSS.
+- [CSS Triangle Generator](https://tools.nexorallc.co/css-triangle-generator/): Create pure-CSS triangles and arrows in any direction, size and colour.
+- [CSS Text Shadow Generator](https://tools.nexorallc.co/css-text-shadow-generator/): Create text shadows, glows and 3D text effects with a live preview and copy the CSS.
+- [CSS Filter Generator](https://tools.nexorallc.co/css-filter-generator/): Combine blur, brightness, contrast, grayscale, hue, saturation and sepia filters and copy the CSS.
+- [CSS Loader Generator](https://tools.nexorallc.co/css-loader-generator/): Generate pure-CSS loading spinners — ring, dots, bars and pulse — in your colour and size.
 - [HEX To RGB Converter](https://tools.nexorallc.co/hex-to-rgb/): Convert HEX colour codes to RGB, and see the same colour in every other format.
 - [RGB To HEX Converter](https://tools.nexorallc.co/rgb-to-hex/): Convert RGB colour codes to HEX, and see the same colour in every other format.
 - [HEX To HSL Converter](https://tools.nexorallc.co/hex-to-hsl/): Convert HEX colour codes to HSL, and see the same colour in every other format.
@@ -1396,6 +1423,14 @@ Format, encode, decode, hash and test code and data.
 - [Octal To Decimal Converter](https://tools.nexorallc.co/octal-to-decimal/): Convert octal numbers to decimal instantly — one number or a whole list, with no size limit.
 - [Octal To Hex Converter](https://tools.nexorallc.co/octal-to-hex/): Convert octal numbers to hex instantly — one number or a whole list, with no size limit.
 - [Color Mixer](https://tools.nexorallc.co/color-mixer/): Mix two colours in any ratio and get the blended HEX, RGB and HSL values.
+- [Random IP Address Generator](https://tools.nexorallc.co/random-ip-address-generator/): Generate random IPv4 and IPv6 addresses for testing, sample data and documentation.
+- [Random MAC Address Generator](https://tools.nexorallc.co/random-mac-address-generator/): Generate random MAC addresses in colon, hyphen or dot format for testing and virtual machines.
+- [Text Box Generator (ASCII Frame)](https://tools.nexorallc.co/text-box-generator/): Wrap text in a neat box made of line-drawing characters for READMEs, comments and chats.
+- [CSV To HTML Table Converter](https://tools.nexorallc.co/csv-to-html-table/): Turn CSV or spreadsheet data into a clean HTML table you can paste into any web page.
+- [CSV To SQL Insert Converter](https://tools.nexorallc.co/csv-to-sql-insert/): Convert CSV data into SQL INSERT statements for MySQL, PostgreSQL, SQLite and SQL Server.
+- [HTML To Markdown Converter](https://tools.nexorallc.co/html-to-markdown/): Convert HTML into clean Markdown — headings, links, lists, bold, images and code.
+- [Email List Validator](https://tools.nexorallc.co/email-list-validator/): Check a list of email addresses for format errors and separate the valid from the invalid.
+- [Unicode Character Inspector](https://tools.nexorallc.co/unicode-character-inspector/): See the code point, UTF-8 bytes, HTML entity and escape sequence of every character in your text.
 - [Text To Hex Converter](https://tools.nexorallc.co/text-to-hex/): Convert text to hexadecimal bytes and hex back to readable text.
 - [Base32 Encode And Decode](https://tools.nexorallc.co/base32-encode-decode/): Encode text to Base32 (RFC 4648) or decode Base32 back to text.
 - [CSV To TSV Converter](https://tools.nexorallc.co/csv-to-tsv/): Convert comma-separated data to tab-separated (and back), handling quoted fields correctly.
@@ -1452,6 +1487,7 @@ Internet speed test, IP lookup, live currency, crypto, weather and prayer times.
 - [Language Translator](https://tools.nexorallc.co/translator/): Translate between English, Urdu, Arabic, Hindi and 30+ languages.
 - [English Dictionary](https://tools.nexorallc.co/dictionary/): Meanings, pronunciation, synonyms and examples for any English word.
 - [IP Address Lookup](https://tools.nexorallc.co/ip-address-lookup/): Find the location, ISP and details of any IP address or domain.
+- [Country Calling Codes](https://tools.nexorallc.co/country-calling-codes/): International dialling codes for every major country, with flags and ISO codes — search and copy.
 - [DNS Lookup](https://tools.nexorallc.co/dns-lookup/): Check A, AAAA, MX, TXT, CNAME and NS records of any domain.
 - [Domain WHOIS Lookup](https://tools.nexorallc.co/domain-whois-lookup/): Check who a domain is registered with and when it expires.
 
@@ -1469,9 +1505,11 @@ Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and qui
 - [Math Worksheet Generator](https://tools.nexorallc.co/math-worksheet-generator/): Make printable maths worksheets with an answer key — addition to division and more.
 - [Flashcard Maker](https://tools.nexorallc.co/flashcard-maker/): Make flashcards, study them with flip and shuffle, and share a deck by link.
 - [Quiz Maker](https://tools.nexorallc.co/quiz-maker/): Create a multiple-choice quiz, share it by link and see the score instantly.
+- [Leave Application Generator](https://tools.nexorallc.co/leave-application-generator/): Write a formal leave application for school, college or office in seconds — ready to print or send.
 - [Matrix Calculator](https://tools.nexorallc.co/matrix-calculator/): Add, multiply, invert and find the determinant, transpose and rank of matrices.
 - [Integral Calculator (Definite)](https://tools.nexorallc.co/integral-calculator/): Calculate definite integrals (area under a curve) with a shaded graph.
 - [Ohm's Law Calculator](https://tools.nexorallc.co/ohms-law-calculator/): Find voltage, current, resistance and power — enter any two values.
+- [Attendance Sheet Maker](https://tools.nexorallc.co/attendance-sheet-maker/): Create a printable monthly attendance register for a class, team or staff — just paste the names.
 - [Resistor Color Code Calculator](https://tools.nexorallc.co/resistor-color-code/): Decode 4, 5 and 6-band resistor colour codes with a visual resistor.
 - [Linear Regression Calculator](https://tools.nexorallc.co/linear-regression-calculator/): Find the line of best fit, correlation and R² from your data — with a scatter chart.
 - [Normal & Binomial Distribution Calculator](https://tools.nexorallc.co/probability-distribution-calculator/): Calculate normal and binomial probabilities with a shaded chart.
@@ -1511,6 +1549,7 @@ Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and qui
 - [Pendulum Period Calculator](https://tools.nexorallc.co/pendulum-period-calculator/): Calculate the period and frequency of a simple pendulum from its length.
 - [Grams To Moles Calculator](https://tools.nexorallc.co/grams-to-moles-calculator/): Convert grams to moles and number of particles (or moles back to grams) using molar mass.
 - [PPM Calculator](https://tools.nexorallc.co/ppm-calculator/): Convert between ppm, percent, mg/L and ppb, or work out ppm from the mass of solute and solution.
+- [Writing Prompt Generator](https://tools.nexorallc.co/writing-prompt-generator/): Generate creative writing prompts and story ideas by mixing characters, settings and problems.
 
 ### [Pakistan & Islamic Tools](https://tools.nexorallc.co/pk/)
 PTA tax, MDCAT aggregate, pay scales, Qibla, Sehri & Iftar, inheritance and more.
@@ -1536,6 +1575,18 @@ Chess against the computer, Sudoku, typing lessons and memory games.
 - [Tic Tac Toe (Vs Computer Or Friend)](https://tools.nexorallc.co/tic-tac-toe/): Play Tic Tac Toe against an unbeatable AI, an easy computer, or a friend on the same device.
 - [Minesweeper](https://tools.nexorallc.co/minesweeper/): Play classic Minesweeper — Beginner, Intermediate and Expert boards, with flags and a timer.
 - [Word Search Puzzle Maker](https://tools.nexorallc.co/word-search-generator/): Create printable word search puzzles from your own words — play online or download a PDF.
+- [Word Guess Game (5 Letters)](https://tools.nexorallc.co/word-guess-game/): Guess the secret five-letter word in six tries with green, yellow and grey hints.
+- [Connect Four (Vs Computer Or Friend)](https://tools.nexorallc.co/connect-four/): Drop discs and connect four in a row — against the computer or a friend on the same screen.
+- [Truth Or Dare Generator](https://tools.nexorallc.co/truth-or-dare-generator/): Get random, family-friendly truth questions and dares for parties, sleepovers and road trips.
+- [Would You Rather Generator](https://tools.nexorallc.co/would-you-rather-generator/): Random “Would you rather…?” questions for parties, classrooms, icebreakers and long drives.
+- [Rock Paper Scissors](https://tools.nexorallc.co/rock-paper-scissors/): Play rock, paper, scissors against the computer and keep score.
+- [Hangman Game](https://tools.nexorallc.co/hangman-game/): Guess the hidden word one letter at a time before you run out of lives.
+- [Number Guessing Game](https://tools.nexorallc.co/number-guessing-game/): Guess the secret number with “higher” and “lower” hints in as few tries as you can.
+- [Memory Sequence Game](https://tools.nexorallc.co/memory-sequence-game/): Watch the colour pattern, repeat it, and see how long a sequence you can remember.
+- [Sliding Puzzle (15 Puzzle)](https://tools.nexorallc.co/sliding-puzzle/): Slide the numbered tiles into order in the classic 15 puzzle — also in 3×3 and 5×5.
+- [Lights Out Puzzle](https://tools.nexorallc.co/lights-out-game/): Turn off every light on the grid — each tap flips a light and its neighbours.
+- [Never Have I Ever Generator](https://tools.nexorallc.co/never-have-i-ever-generator/): Clean “Never have I ever…” statements for parties, family gatherings and team games.
+- [Charades Word Generator](https://tools.nexorallc.co/charades-word-generator/): Random words to act out in charades or draw in Pictionary — actions, animals, jobs and objects.
 
 ### [Generators](https://tools.nexorallc.co/gen/)
 Passwords, QR codes, barcodes, names, colours and random picks.
@@ -1548,15 +1599,33 @@ Passwords, QR codes, barcodes, names, colours and random picks.
 - [QR Code With Logo](https://tools.nexorallc.co/qr-code-with-logo/): Create branded QR codes with your logo in the centre and custom colours.
 - [WhatsApp Link Generator](https://tools.nexorallc.co/whatsapp-link-generator/): Create a wa.me click-to-chat link with a ready message.
 - [Email Signature Generator](https://tools.nexorallc.co/email-signature-generator/): Create a professional HTML email signature for Gmail and Outlook.
+- [Marriage Biodata Maker](https://tools.nexorallc.co/marriage-biodata-maker/): Make a clean, respectful marriage biodata (rishta profile) with photo — PDF ready to share.
 - [Color Palette Generator](https://tools.nexorallc.co/color-palette-generator/): Generate beautiful colour palettes and copy their HEX codes.
 - [Signature Generator](https://tools.nexorallc.co/signature-generator/): Draw or type your signature and download it as a transparent PNG.
 - [Barcode Generator](https://tools.nexorallc.co/barcode-generator/): Create barcodes (Code 128, EAN-13, UPC, Code 39) and download them.
+- [Baby Name Generator](https://tools.nexorallc.co/baby-name-generator/): Find baby names for boys and girls — Muslim, English and modern names — at random.
 - [Password Strength Checker](https://tools.nexorallc.co/password-strength-checker/): Check how strong a password is and how long it would take to crack.
 - [Business Name Generator](https://tools.nexorallc.co/business-name-generator/): Get brandable business name ideas from a keyword.
 - [Random PIN Generator](https://tools.nexorallc.co/pin-generator/): Generate secure random PIN codes of any length, avoiding easy-to-guess patterns.
+- [Team Name Generator](https://tools.nexorallc.co/team-name-generator/): Create team names for sports, work, quiz nights, gaming squads and school projects.
+- [Fantasy Name Generator](https://tools.nexorallc.co/fantasy-name-generator/): Generate fantasy character names for elves, dwarves, orcs, dragons and human heroes.
+- [Conversation Starters Generator](https://tools.nexorallc.co/conversation-starters-generator/): Random conversation starters and icebreaker questions for meetings, dates, dinners and classrooms.
+- [Drawing Prompt Generator](https://tools.nexorallc.co/drawing-prompt-generator/): Get random drawing ideas and art prompts for sketchbooks, challenges and classroom art.
 - [Random Team Generator](https://tools.nexorallc.co/random-team-generator/): Split a list of people into random, fair teams.
 - [CSS Gradient Generator](https://tools.nexorallc.co/css-gradient-generator/): Create linear and radial CSS gradients and copy the code.
 - [Coin Flip](https://tools.nexorallc.co/coin-flip/): Flip a virtual coin — heads or tails.
+- [Random Word Generator](https://tools.nexorallc.co/random-word-generator/): Generate random English words — nouns, verbs or adjectives — for games, writing and brainstorming.
+- [Random Sentence Generator](https://tools.nexorallc.co/random-sentence-generator/): Generate random, grammatical English sentences for writing practice, typing tests and placeholder text.
+- [Random Country Generator](https://tools.nexorallc.co/random-country-generator/): Pick random countries of the world with their capital cities — for quizzes, travel ideas and geography games.
+- [Random Animal Generator](https://tools.nexorallc.co/random-animal-generator/): Generate random animals for drawing prompts, charades, classroom games and stories.
+- [Random Emoji Generator](https://tools.nexorallc.co/random-emoji-generator/): Get random emojis to copy and paste — one at a time or as a random emoji combo.
+- [Pet Name Generator](https://tools.nexorallc.co/pet-name-generator/): Generate cute, funny and classic names for your dog, cat, bird, rabbit or fish.
+- [Superhero Name Generator](https://tools.nexorallc.co/superhero-name-generator/): Invent an original superhero name and power for games, comics, parties and kids.
+- [Band Name Generator](https://tools.nexorallc.co/band-name-generator/): Generate band, artist and DJ names for rock, pop, indie and electronic music.
+- [WiFi Name Generator](https://tools.nexorallc.co/wifi-name-generator/): Generate funny and clever WiFi network names (SSIDs) for your home or office router.
+- [Fortune Cookie Generator](https://tools.nexorallc.co/fortune-cookie-generator/): Crack open a virtual fortune cookie and get a random, uplifting fortune with lucky numbers.
+- [Compliment Generator](https://tools.nexorallc.co/compliment-generator/): Generate kind, genuine compliments to send to a friend, colleague, partner or yourself.
+- [Random Superpower Generator](https://tools.nexorallc.co/random-superpower-generator/): Get a random superpower — with a catch — for games, stories and “what would you do?” debates.
 - [Username Generator](https://tools.nexorallc.co/username-generator/): Get creative username ideas for social media and games.
 - [Dice Roller](https://tools.nexorallc.co/dice-roller/): Roll one or more dice online — D6, D20 and more.
 - [Lottery Number Generator](https://tools.nexorallc.co/lottery-number-generator/): Generate random lottery and lucky draw numbers.
@@ -1589,8 +1658,10 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Pomodoro Timer](https://tools.nexorallc.co/pomodoro-timer/): Focus timer with 25-minute work sessions and short breaks.
 - [What Is My Screen Resolution](https://tools.nexorallc.co/screen-resolution-checker/): See your screen resolution, browser window size and pixel ratio.
 - [On-Screen Ruler](https://tools.nexorallc.co/on-screen-ruler/): A real-size ruler on your screen in centimetres and inches — calibrated with a card.
+- [Weekly Planner Maker](https://tools.nexorallc.co/weekly-planner-maker/): Design and print a weekly planner with a box for each day, priorities and notes.
 - [Online Notepad](https://tools.nexorallc.co/online-notepad/): A simple notepad that saves automatically in your browser.
 - [Drum Machine](https://tools.nexorallc.co/drum-machine/): Make beats with a 16-step drum sequencer — kick, snare, hi-hat and more.
+- [What Should I Eat Generator](https://tools.nexorallc.co/dinner-idea-generator/): Cannot decide what to cook or order? Get random meal ideas — desi, quick, vegetarian or anything.
 - [What Is My Browser](https://tools.nexorallc.co/my-browser-info/): See your browser, version, operating system and user agent.
 - [Tally Counter](https://tools.nexorallc.co/tally-counter/): Count anything with a tap — people, laps, tasbeeh or stock.
 - [Interval Timer (HIIT)](https://tools.nexorallc.co/interval-timer/): A workout timer for work and rest intervals with sound cues.
@@ -1612,6 +1683,7 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Heat Index Calculator](https://tools.nexorallc.co/heat-index-calculator/): Calculate the feels-like temperature from air temperature and humidity, with a heat-safety warning level.
 - [Dew Point Calculator](https://tools.nexorallc.co/dew-point-calculator/): Calculate the dew point from temperature and relative humidity and see how humid the air feels.
 - [Aquarium Volume Calculator](https://tools.nexorallc.co/aquarium-volume-calculator/): Calculate fish tank volume in litres and gallons, water weight and a safe stocking guide.
+- [Things To Do When Bored Generator](https://tools.nexorallc.co/things-to-do-when-bored-generator/): Bored? Get a random fun, creative or productive activity to do right now.
 - [World Clock](https://tools.nexorallc.co/world-clock/): See the current time in cities around the world.
 - [Breathing Exercise](https://tools.nexorallc.co/breathing-exercise/): A calming guided breathing animation — box breathing and 4-7-8.
 - [Reaction Time Test](https://tools.nexorallc.co/reaction-time-test/): Test how fast you react — click when the screen turns green.
