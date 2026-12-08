@@ -45,6 +45,48 @@ Q = {
    ('Hz','Hertz',1),('kHz','Kilohertz',1e3),('MHz','Megahertz',1e6),('GHz','Gigahertz',1e9),('rpm','Revolutions Per Minute',1/60)],
    'Convert hertz, kHz, MHz, GHz and RPM.'),
 }
+
+# ---- batch 3: more units for existing quantities and nine new quantities (appended so existing defaults keep their order) ----
+def _add(k, units): Q[k] = Q[k][:3] + (Q[k][3] + units,) + Q[k][4:]
+_add('length', [('dm','Decimeters',.1),('nm','Nanometers',1e-9),('ang','Angstroms',1e-10),('mil','Mils (Thou)',2.54e-5),('hand','Hands',.1016),('fathom','Fathoms',1.8288),('furlong','Furlongs',201.168),('league','Leagues',4828.032),('au','Astronomical Units',149597870700.0),('ly','Light Years',9.4607304725808e15)])
+_add('weight', [('mcg','Micrograms',1e-9),('gr','Grains',6.479891e-5),('dr','Drams',.0017718451953125),('ozt','Troy Ounces',.0311034768),('quintal','Quintals',100),('ston','Short Tons (US)',907.18474),('lton','Long Tons (UK)',1016.0469088)])
+_add('temperature', [('R','Rankine',('v=>(v-491.67)*5/9','c=>(c+273.15)*9/5',lambda v:(v-491.67)*5/9,lambda c:(c+273.15)*9/5))])
+_add('volume', [('cc','Cubic Centimeters (cc)',.001),('cl','Centiliters',.01),('dl','Deciliters',.1),('mm3','Cubic Millimeters',1e-6),('yd3','Cubic Yards',764.554857984),('bbl','Oil Barrels',158.987294928),('ptuk','Pints (UK)',.56826125),('flozuk','Fluid Ounces (UK)',.0284130625)])
+_add('speed', [('cms','Centimeters Per Second',.01),('kms','Kilometers Per Second',1000),('c','Speed Of Light',299792458.0)])
+_add('time', [('us','Microseconds',1e-6),('ns','Nanoseconds',1e-9),('fn','Fortnights',1209600),('dec','Decades',315569520),('cen','Centuries',3155695200)])
+_add('data', [('Kbit','Kilobits',125),('Mbit','Megabits',125000),('Gbit','Gigabits',1.25e8),('PB','Petabytes',1e15),('EB','Exabytes',1e18),('PiB','Pebibytes',1125899906842624)])
+_add('pressure', [('MPa','Megapascals',1e6),('hPa','Hectopascals',100),('mbar','Millibars',100),('torr','Torr',133.3223684211),('inHg','Inches Of Mercury',3386.389),('kgcm2','Kg Per Square Cm',98066.5)])
+_add('energy', [('MJ','Megajoules',1e6),('GJ','Gigajoules',1e9),('MWh','Megawatt Hours',3.6e9),('eV','Electronvolts',1.602176634e-19),('ftlb','Foot-Pounds',1.3558179483314),('therm','Therms (US)',105480400.0)])
+_add('power', [('mW','Milliwatts',.001),('GW','Gigawatts',1e9),('PS','Metric Horsepower (PS)',735.49875),('TR','Tons Of Refrigeration',3516.8528420667)])
+_add('angle', [('mrad','Milliradians',180/math.pi/1000)])
+_add('frequency', [('THz','Terahertz',1e12)])
+Q.update({
+ 'rate': ('Data Transfer Rate Converter', 'data-transfer-rate-converter', 'bps', [('bps','Bits Per Second',1),('kbps','Kilobits Per Second',1e3),('Mbps','Megabits Per Second',1e6),('Gbps','Gigabits Per Second',1e9),('KBs','Kilobytes Per Second',8e3),('MBs','Megabytes Per Second',8e6),('GBs','Gigabytes Per Second',8e9),('MiBs','Mebibytes Per Second',8388608)],
+   'Convert internet and transfer speeds: bps, kbps, Mbps, Gbps and kilobytes, megabytes or gigabytes per second.'),
+ 'torque': ('Torque Converter', 'torque-converter', 'Nm', [('Nm','Newton Meters',1),('lbft','Pound-Feet',1.3558179483314),('lbin','Pound-Inches',.1129848290276),('kgfm','Kilogram-Force Meters',9.80665),('kgfcm','Kilogram-Force Centimeters',.0980665),('ozin','Ounce-Inches',.00706155181)],
+   'Convert torque between newton meters, pound-feet, pound-inches and kilogram-force units for engines, bolts and motors.'),
+ 'force': ('Force Converter', 'force-converter', 'N', [('N','Newtons',1),('kN','Kilonewtons',1e3),('lbf','Pounds-Force',4.4482216152605),('kgf','Kilograms-Force',9.80665),('dyn','Dynes',1e-5),('ozf','Ounces-Force',.27801385095378)],
+   'Convert force between newtons, kilonewtons, pounds-force, kilograms-force and dynes.'),
+ 'density': ('Density Converter', 'density-converter', 'kgm3', [('kgm3','Kilograms Per Cubic Meter',1),('gcm3','Grams Per Cubic Centimeter',1000),('gL','Grams Per Liter',1),('lbft3','Pounds Per Cubic Foot',16.01846337396),('lbgal','Pounds Per Gallon (US)',119.8264273169)],
+   'Convert density between kg/m³, g/cm³, grams per liter, pounds per cubic foot and pounds per gallon.'),
+ 'flow': ('Flow Rate Converter', 'flow-rate-converter', 'lmin', [('lmin','Liters Per Minute',1),('ls','Liters Per Second',60),('m3h','Cubic Meters Per Hour',1000/60),('m3s','Cubic Meters Per Second',60000),('gpm','Gallons Per Minute (US)',3.785411784),('gph','Gallons Per Hour (US)',3.785411784/60),('cfm','Cubic Feet Per Minute',28.316846592)],
+   'Convert flow rate between liters per minute, gallons per minute, cubic meters per hour and CFM for pumps, fans and pipes.'),
+ 'accel': ('Acceleration Converter', 'acceleration-converter', 'ms2', [('ms2','Meters Per Second Squared',1),('g','Standard Gravity (g)',9.80665),('fts2','Feet Per Second Squared',.3048),('gal','Gals (cm/s²)',.01)],
+   'Convert acceleration between m/s², g-force, ft/s² and gals.'),
+ 'illum': ('Illuminance Converter', 'illuminance-converter', 'lx', [('lx','Lux',1),('fc','Foot-Candles',10.7639104167),('ph','Phots',10000)],
+   'Convert light levels between lux, foot-candles and phots for photography, offices and grow lights.'),
+ 'charge': ('Electric Charge Converter', 'electric-charge-converter', 'C', [('C','Coulombs',1),('mAh','Milliamp Hours',3.6),('Ah','Amp Hours',3600)],
+   'Convert battery and electric charge between milliamp hours, amp hours and coulombs.'),
+ 'typo': ('Typography Unit Converter', 'typography-unit-converter', 'px', [('px','Pixels',1),('pt','Points',96/72),('pc','Picas',16),('em','Em (16px Base)',16),('in','Inches (96 DPI)',96),('cm','Centimeters (96 DPI)',96/2.54),('mm','Millimeters (96 DPI)',96/25.4)],
+   'Convert CSS and print units: pixels, points, picas, em, inches, centimeters and millimeters at the standard 96 DPI.'),
+})
+def _sg(l):
+    w = l.split(' ')
+    f = w[0]
+    if f in ('Feet', 'feet'): f = 'Foot' if f[0] == 'F' else 'foot'
+    elif f.lower().endswith('ches'): f = f[:-2]
+    elif f.lower().endswith('s') and not f.lower().endswith(('ss', 'us')) and len(f) > 3: f = f[:-1]
+    return ' '.join([f] + w[1:])
 def js_units(units):
     out = []
     for k, label, f in units:
@@ -161,6 +203,62 @@ for _k, _ps in _MORE.items():
         _n = f'{_NM[_k][_a]} To {_NM[_k][_b]}'; _s = _n.lower().replace(' ', '-')
         assert _s not in _slugs, _s
         PAIRS.append((_k, _a, _b, _s, _n, 5)); _have.add((_k, _a, _b)); _slugs.add(_s)
+
+_NM2 = {
+ 'length': {'dm': 'Decimeters', 'nm': 'Nanometers', 'ang': 'Angstroms', 'mil': 'Mils', 'hand': 'Hands', 'fathom': 'Fathoms', 'furlong': 'Furlongs', 'league': 'Leagues', 'au': 'AU', 'ly': 'Light Years'},
+ 'weight': {'mcg': 'Mcg', 'gr': 'Grains', 'dr': 'Drams', 'ozt': 'Troy Ounces', 'quintal': 'Quintals', 'ston': 'Short Tons', 'lton': 'Long Tons'},
+ 'temperature': {'R': 'Rankine'},
+ 'volume': {'cc': 'Cc', 'cl': 'Cl', 'dl': 'Dl', 'mm3': 'Cubic Mm', 'yd3': 'Cubic Yards', 'bbl': 'Barrels', 'ptuk': 'UK Pints', 'flozuk': 'UK Fl Oz'},
+ 'speed': {'cms': 'Cm Per Second', 'kms': 'Km Per Second', 'c': 'Speed Of Light'},
+ 'time': {'us': 'Microseconds', 'ns': 'Nanoseconds', 'fn': 'Fortnights', 'dec': 'Decades', 'cen': 'Centuries'},
+ 'data': {'Kbit': 'Kilobits', 'Mbit': 'Megabits', 'Gbit': 'Gigabits', 'PB': 'PB', 'EB': 'EB', 'PiB': 'PiB'},
+ 'pressure': {'MPa': 'MPa', 'hPa': 'HPa', 'mbar': 'Mbar', 'torr': 'Torr', 'inHg': 'InHg', 'kgcm2': 'Kg Cm2'},
+ 'energy': {'MJ': 'MJ', 'GJ': 'GJ', 'MWh': 'MWh', 'eV': 'EV', 'ftlb': 'Foot Pounds', 'therm': 'Therms'},
+ 'power': {'mW': 'Milliwatts', 'GW': 'Gigawatts', 'PS': 'PS', 'TR': 'Tons Of Refrigeration'},
+ 'angle': {'mrad': 'Milliradians'}, 'frequency': {'THz': 'THz'},
+ 'rate': {'bps': 'Bps', 'kbps': 'Kbps', 'Mbps': 'Mbps', 'Gbps': 'Gbps', 'KBs': 'KB Per Second', 'MBs': 'MB Per Second', 'GBs': 'GB Per Second', 'MiBs': 'MiB Per Second'},
+ 'torque': {'Nm': 'Nm', 'lbft': 'Lb Ft', 'lbin': 'Lb In', 'kgfm': 'Kgf M', 'kgfcm': 'Kgf Cm', 'ozin': 'Oz In'},
+ 'force': {'N': 'Newtons', 'kN': 'Kilonewtons', 'lbf': 'Lbf', 'kgf': 'Kgf', 'dyn': 'Dynes', 'ozf': 'Ounces Force'},
+ 'density': {'kgm3': 'Kg M3', 'gcm3': 'G Cm3', 'gL': 'Grams Per Liter', 'lbft3': 'Lb Ft3', 'lbgal': 'Lb Per Gallon'},
+ 'flow': {'lmin': 'Liters Per Minute', 'ls': 'Liters Per Second', 'm3h': 'M3 Per Hour', 'm3s': 'M3 Per Second', 'gpm': 'GPM', 'gph': 'GPH', 'cfm': 'CFM'},
+ 'accel': {'ms2': 'M S2', 'g': 'G Force', 'fts2': 'Ft S2', 'gal': 'Gal Acceleration'},
+ 'illum': {'lx': 'Lux', 'fc': 'Foot Candles', 'ph': 'Phots'},
+ 'charge': {'C': 'Coulombs', 'mAh': 'MAh', 'Ah': 'Ah'},
+ 'typo': {'px': 'Px', 'pt': 'Pt', 'pc': 'Picas', 'em': 'Em', 'in': 'Inches', 'cm': 'Cm', 'mm': 'Mm'},
+}
+for _k, _v in _NM2.items(): _NM.setdefault(_k, {}).update(_v)
+_MORE2 = {
+ 'length': 'dm>cm cm>dm dm>m m>dm nm>m m>nm nm>um um>nm nm>mm ang>nm nm>ang mil>mm mm>mil mil>in in>mil mil>um um>mil hand>cm cm>hand hand>in hand>ft fathom>ft ft>fathom fathom>m m>fathom furlong>mi mi>furlong furlong>m furlong>km league>mi league>km au>km km>au au>mi ly>km km>ly ly>au ly>mi',
+ 'weight': 'mcg>mg mg>mcg mcg>g g>mcg gr>g g>gr gr>mg mg>gr gr>oz dr>g g>dr dr>oz oz>dr ozt>g g>ozt ozt>oz oz>ozt ozt>kg kg>ozt quintal>kg kg>quintal quintal>t t>quintal quintal>lb ston>kg kg>ston ston>t t>ston ston>lb lb>ston lton>kg kg>lton lton>t t>lton lton>ston ston>lton lton>lb',
+ 'temperature': 'R>C C>R R>F F>R R>K K>R',
+ 'volume': 'cc>ml ml>cc cc>L L>cc cc>floz floz>cc cc>in3 in3>cc cc>tsp cl>ml ml>cl cl>L L>cl cl>floz dl>ml ml>dl dl>L L>dl dl>cup cup>dl mm3>ml mm3>cc yd3>m3 m3>yd3 yd3>ft3 ft3>yd3 yd3>L yd3>gal bbl>L L>bbl bbl>gal gal>bbl bbl>m3 m3>bbl ptuk>ml ml>ptuk ptuk>L L>ptuk ptuk>pt pt>ptuk flozuk>ml ml>flozuk flozuk>floz floz>flozuk',
+ 'speed': 'cms>ms ms>cms cms>kmh kms>kmh kmh>kms kms>mph kms>ms c>kms c>kmh c>mph c>ms',
+ 'time': 'us>ms ms>us us>s s>us ns>us us>ns ns>ms ms>ns ns>s s>ns fn>d d>fn fn>wk dec>yr yr>dec cen>yr yr>cen cen>dec dec>d',
+ 'data': 'Kbit>KB KB>Kbit Mbit>MB MB>Mbit Mbit>Kbit Kbit>Mbit Gbit>GB GB>Gbit Gbit>Mbit Mbit>Gbit Mbit>GB bit>Kbit PB>TB TB>PB PB>GB GB>PB EB>PB PB>EB EB>TB PiB>TiB TiB>PiB PiB>PB PB>PiB',
+ 'pressure': 'MPa>psi psi>MPa MPa>bar bar>MPa MPa>kPa kPa>MPa MPa>Pa Pa>MPa MPa>atm hPa>Pa Pa>hPa hPa>mbar hPa>inHg inHg>hPa hPa>mmHg mmHg>hPa hPa>psi hPa>atm mbar>psi psi>mbar mbar>bar bar>mbar mbar>kPa mbar>inHg inHg>mbar torr>atm atm>torr torr>Pa torr>psi psi>torr torr>mmHg torr>kPa inHg>psi psi>inHg inHg>mmHg mmHg>inHg inHg>kPa kPa>inHg inHg>atm kgcm2>psi psi>kgcm2 kgcm2>bar bar>kgcm2 kgcm2>kPa kgcm2>MPa',
+ 'energy': 'MJ>kWh kWh>MJ MJ>J MJ>kJ kJ>MJ MJ>kcal MJ>BTU GJ>kWh kWh>GJ GJ>MJ MJ>GJ GJ>MWh MWh>GJ MWh>kWh kWh>MWh MWh>MJ eV>J J>eV ftlb>J J>ftlb ftlb>kJ ftlb>BTU therm>kWh kWh>therm therm>BTU BTU>therm therm>MJ',
+ 'power': 'mW>W W>mW GW>MW MW>GW GW>kW PS>hp hp>PS PS>kW kW>PS TR>kW kW>TR TR>BTUh BTUh>TR TR>hp',
+ 'angle': 'mrad>deg deg>mrad mrad>rad rad>mrad',
+ 'frequency': 'THz>GHz GHz>THz THz>Hz',
+ 'rate': 'Mbps>MBs MBs>Mbps kbps>Mbps Mbps>kbps Gbps>Mbps Mbps>Gbps kbps>KBs KBs>kbps Mbps>KBs KBs>Mbps Gbps>MBs MBs>Gbps Gbps>GBs bps>kbps kbps>bps bps>Mbps MBs>KBs KBs>MBs MiBs>Mbps Mbps>MiBs MiBs>MBs',
+ 'torque': 'Nm>lbft lbft>Nm Nm>lbin lbin>Nm lbft>lbin lbin>lbft Nm>kgfm kgfm>Nm Nm>kgfcm kgfcm>Nm kgfcm>lbin lbin>kgfcm kgfm>lbft lbft>kgfm ozin>Nm Nm>ozin ozin>lbin',
+ 'force': 'N>lbf lbf>N N>kgf kgf>N kN>lbf lbf>kN kN>N N>kN kN>kgf kgf>kN kgf>lbf lbf>kgf N>dyn dyn>N ozf>N',
+ 'density': 'kgm3>gcm3 gcm3>kgm3 kgm3>lbft3 lbft3>kgm3 gcm3>lbft3 lbft3>gcm3 lbgal>kgm3 kgm3>lbgal lbgal>gcm3 gL>kgm3 gL>gcm3',
+ 'flow': 'lmin>gpm gpm>lmin lmin>m3h m3h>lmin lmin>ls ls>lmin lmin>cfm cfm>lmin gpm>m3h m3h>gpm cfm>m3h m3h>cfm gpm>cfm cfm>gpm gph>gpm gpm>gph gph>lmin ls>m3h m3h>ls ls>gpm m3s>m3h m3s>cfm',
+ 'accel': 'g>ms2 ms2>g fts2>ms2 ms2>fts2 g>fts2 gal>ms2',
+ 'illum': 'lx>fc fc>lx',
+ 'charge': 'mAh>Ah Ah>mAh mAh>C C>mAh Ah>C C>Ah',
+ 'typo': 'px>pt pt>px px>em em>px px>in in>px px>cm cm>px px>mm mm>px pt>mm mm>pt pt>em em>pt pt>in in>pt pc>px px>pc pc>pt pt>pc',
+}
+_MORE = dict(_MORE2)
+_have = {(p[0], p[1], p[2]) for p in PAIRS}; _slugs = {p[3] for p in PAIRS}
+for _k, _ps in _MORE.items():
+    for _p in _ps.split():
+        _a, _b = _p.split('>')
+        if (_k, _a, _b) in _have: continue
+        _n = f'{_NM[_k][_a]} To {_NM[_k][_b]}'; _s = _n.lower().replace(' ', '-')
+        assert _s not in _slugs, _s
+        PAIRS.append((_k, _a, _b, _s, _n, 3)); _have.add((_k, _a, _b)); _slugs.add(_s)
 _seen = set(); PAIRS = [p for p in PAIRS if not (p[3] in _seen or _seen.add(p[3]))]
 VALS = [0.1, 0.25, 0.5, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 40, 50, 75, 100, 250, 500, 1000]
 for key, a, b, slug, name, pop in PAIRS:
@@ -174,17 +272,17 @@ for key, a, b, slug, name, pop in PAIRS:
     if linear:
         formula = f'{lb_} = {la} × {nice(one)}' if one >= 1 else f'{lb_} = {la} ÷ {nice(1/one)}'
     else:
-        formula = {('C','F'): '°F = °C × 9/5 + 32', ('F','C'): '°C = (°F − 32) × 5/9', ('K','C'): '°C = K − 273.15', ('C','K'): 'K = °C + 273.15', ('mpg','l100'): 'L/100km = 235.215 ÷ mpg (US)', ('l100','mpg'): 'mpg (US) = 235.215 ÷ L/100km', ('kml','l100'): 'L/100km = 100 ÷ km/L'}.get((a, b), '')
+        formula = {('C','F'): '°F = °C × 9/5 + 32', ('F','C'): '°C = (°F − 32) × 5/9', ('K','C'): '°C = K − 273.15', ('C','K'): 'K = °C + 273.15', ('mpg','l100'): 'L/100km = 235.215 ÷ mpg (US)', ('l100','mpg'): 'mpg (US) = 235.215 ÷ L/100km', ('kml','l100'): 'L/100km = 100 ÷ km/L', ('R','C'): '°C = (°R − 491.67) × 5/9', ('C','R'): '°R = (°C + 273.15) × 9/5', ('R','F'): '°F = °R − 459.67', ('F','R'): '°R = °F + 459.67', ('R','K'): 'K = °R × 5/9', ('K','R'): '°R = K × 9/5', ('F','K'): 'K = (°F − 32) × 5/9 + 273.15', ('K','F'): '°F = (K − 273.15) × 9/5 + 32'}.get((a, b), '')
     ex = 10 if key != 'temperature' else 30
     TOOLS.append({'slug': slug, 'name': name.replace(' To ', ' To ') + ' Converter', 'cat': 'units', 'kind': 'unit', 'pop': pop, 'rel': [qslug],
-      'desc': f'Convert {la.lower()} to {lb_.lower()} instantly. 1 {la.rstrip("s") if la.endswith("s") else la} = {nice(one)} {lb_.lower()}.' if linear else f'Convert {la} to {lb_} instantly, with the formula and a ready table.',
+      'desc': f'Convert {la.lower()} to {lb_.lower()} instantly. 1 {_sg(la)} = {nice(one)} {lb_.lower()}.' if linear else f'Convert {la} to {lb_} instantly, with the formula and a ready table.',
       'kw': f'{a} {b} {la} {lb_} {name}',
       'cfg': '{units:' + js_units(units) + f',from:{json.dumps(a)},to:{json.dumps(b)}}}',
       'formula': formula,
       'intro': [f'Use this converter to change {la.lower()} into {lb_.lower()}. Enter any number and the result appears as you type — you can also swap the direction or switch to any other {key} unit.',
                 f'For example, {nice(ex)} {la.lower()} is {nice(conv(units, ex, a, b))} {lb_.lower()}. The table below lists the values people look up most often.'],
       'extra': f'<h2>{la} To {lb_} Table</h2><div class="tbl"><table><thead><tr><th class="n">{la}</th><th class="n">{lb_}</th></tr></thead><tbody>{rows}</tbody></table></div>',
-      'faq': ([(f'How many {lb_.lower()} are in one {la.lower().rstrip("s")}?', f'One {la.lower().rstrip("s")} equals {nice(one)} {lb_.lower()}.'), (f'How do I convert {la.lower()} to {lb_.lower()}?', f'Use the formula {formula}. Or just type the value above and the tool does it for you.')] if linear else [(f'How do I convert {la} to {lb_}?', f'Use the formula {formula}.')]) +
+      'faq': ([(f'How many {lb_.lower()} are in one {_sg(la.lower())}?', f'One {_sg(la.lower())} equals {nice(one)} {lb_.lower()}.'), (f'How do I convert {la.lower()} to {lb_.lower()}?', f'Use the formula {formula}. Or just type the value above and the tool does it for you.')] if linear else [(f'How do I convert {la} to {lb_}?', f'Use the formula {formula}.')]) +
              ([('How big is a marla?', 'This converter uses the standard marla of 272.25 square feet (30.25 square yards). Some areas use 225 square feet — check what your local land record uses.')] if 'marla' in (a, b) or 'kanal' in (a, b) else []) +
              ([('How much is one tola?', 'One tola is 11.6638 grams, the standard used for gold across South Asia.')] if 'tola' in (a, b) else [])})
 

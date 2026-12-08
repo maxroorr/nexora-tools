@@ -14,8 +14,8 @@ if (EMBED) {
 }
 
 /* ---------- theme ---------- */
-const applyTheme = t => { H.dataset.theme = t; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = t === 'dark' ? '#0D0E18' : '#F6F7FB'; $$('.x-theme').forEach(b => { b.setAttribute('aria-pressed', t === 'dark'); b.title = t === 'dark' ? 'Switch To Light Mode' : 'Switch To Dark Mode'; }); };
-let theme = qs.get('theme') || store.get('theme', matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+const applyTheme = t => { H.dataset.theme = t; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = t === 'dark' ? '#0D0E18' : '#FFFFFF'; $$('.x-theme').forEach(b => { b.setAttribute('aria-pressed', t === 'dark'); b.title = t === 'dark' ? 'Switch To Light Mode' : 'Switch To Dark Mode'; }); };
+let theme = qs.get('theme') || store.get('theme', 'light');
 applyTheme(theme);
 
 /* ---------- header controls ---------- */
@@ -30,22 +30,17 @@ if (hd && !EMBED) {
   const k = $('.sbox kbd'); if (k) k.textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘K' : 'Ctrl K';
 }
 
-/* ---------- mega menu + mobile drawer ---------- */
-const hdr = $('.hd');
-if (hdr) {
-  const bg = $('.burger'); if (bg) bg.onclick = () => { const o = hdr.classList.toggle('open'); bg.setAttribute('aria-expanded', o); document.body.style.overflow = o ? 'hidden' : ''; };
-  $$('.mg-b').forEach(b => b.addEventListener('click', e => { const g = b.parentElement, o = !g.classList.contains('open'); $$('.mg.open').forEach(x => { x.classList.remove('open'); x.querySelector('.mg-b').setAttribute('aria-expanded', false); }); if (o) { g.classList.add('open'); b.setAttribute('aria-expanded', true); } }));
-  document.addEventListener('click', e => { if (!e.target.closest('.mg')) $$('.mg.open').forEach(x => x.classList.remove('open')); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') { $$('.mg.open').forEach(x => x.classList.remove('open')); hdr.classList.remove('open'); document.body.style.overflow = ''; } });
-}
+/* ---------- mobile menu ---------- */
+const hdr = $('.hd'), bg = $('.burger');
+if (hdr && bg) bg.onclick = () => bg.setAttribute('aria-expanded', hdr.classList.toggle('open'));
 
 /* ---------- ?q= search (sitelinks search box) ---------- */
 const QQ = qs.get('q');
-if (QQ) addEventListener('load', () => { const i = $('.hero3 .sbox input') || $('.sbox input'); if (i) { i.value = QQ; i.focus(); i.dispatchEvent(new Event('input', { bubbles: true })); } });
+if (QQ) addEventListener('load', () => { const i = $('.hero .sbox input') || $('.sbox input'); if (i) { i.value = QQ; i.focus(); i.dispatchEvent(new Event('input', { bubbles: true })); } });
 
 /* ---------- Ctrl+K quick search ---------- */
 document.addEventListener('keydown', e => {
-  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { const i = $('.sbox input'); if (i) { e.preventDefault(); i.focus(); i.select(); window.scrollTo({ top: 0, behavior: 'smooth' }); } }
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { const i = $('.sbox input'); if (i) { e.preventDefault(); i.focus(); i.select();  } }
 });
 
 /* ---------- install as app (PWA) ---------- */

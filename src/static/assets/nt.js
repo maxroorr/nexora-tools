@@ -227,50 +227,7 @@ window.NT = { zip, lib, snap, toPNG, toPDF, img, canvasOf, $, $$, esc, fmt, mone
 /* ---------- motion + ads (NEXORA Tools FX) ---------- */
 (() => {
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.documentElement.classList.remove('no-js');
-  // ripple
-  document.addEventListener('pointerdown', e => {
-    const b = e.target.closest('.btn'); if (!b || RM) return;
-    const r = b.getBoundingClientRect(), s = Math.max(r.width, r.height), i = document.createElement('span');
-    i.className = 'rip'; i.style.cssText = `width:${s}px;height:${s}px;left:${e.clientX - r.left - s / 2}px;top:${e.clientY - r.top - s / 2}px`;
-    b.appendChild(i); setTimeout(() => i.remove(), 650);
-  });
-  // reveal on scroll
-  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' }) : null;
-  $$('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
-  // tilt cards
-  if (!RM && matchMedia('(hover:hover)').matches) $$('.cat').forEach(c => {
-    c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height; c.style.transform = `perspective(900px) rotateX(${(.5 - y) * 9}deg) rotateY(${(x - .5) * 11}deg) translateY(-4px)`; c.style.setProperty('--mx', x * 100 + '%'); c.style.setProperty('--my', y * 100 + '%'); });
-    c.addEventListener('pointerleave', () => { c.style.transform = ''; });
-  });
-  // hero constellation parallax
-  const stage = document.querySelector('.stage .orbit');
-  if (stage && !RM) {
-    let tx = 0, ty = 0, cx = 0, cy = 0, t0 = performance.now();
-    addEventListener('pointermove', e => { tx = (e.clientX / innerWidth - .5); ty = (e.clientY / innerHeight - .5); }, { passive: true });
-    const loop = t => { cx += (tx - cx) * .06; cy += (ty - cy) * .06; const a = Math.sin((t - t0) / 4000) * 4; stage.style.transform = `rotateX(${8 - cy * 14}deg) rotateY(${cx * 22 + a}deg)`; requestAnimationFrame(loop); };
-    requestAnimationFrame(loop);
-  }
-  // rotating word
-  $$('.rot').forEach(r => {
-    const w = $$('span', r); if (w.length < 2 || RM) return; let i = 0;
-    setInterval(() => { const a = w[i]; a.classList.remove('on'); a.classList.add('out'); setTimeout(() => a.classList.remove('out'), 600); i = (i + 1) % w.length; w[i].classList.add('on'); }, 2300);
-  });
-  // count up
-  $$('[data-count]').forEach(el => {
-    const end = +el.dataset.count, suf = el.dataset.suf || ''; if (RM) { el.textContent = end + suf; return; }
-    const go = () => { const t0 = performance.now(); const f = t => { const k = Math.min(1, (t - t0) / 1400), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(end * e) + suf; if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
-    io ? new IntersectionObserver((es, o) => es.forEach(x => { if (x.isIntersecting) { go(); o.disconnect(); } })).observe(el) : go();
-  });
-  // directory tabs + filter
-  const dir = document.querySelector('.dir');
-  if (dir) {
-    const links = $$('.dir-list a', dir), inp = dir.querySelector('.dir-filter'); let cat = 'all';
-    const apply = () => { const q = (inp.value || '').toLowerCase().trim(); links.forEach(a => a.hidden = !((cat === 'all' || a.dataset.c === cat) && (!q || a.textContent.toLowerCase().includes(q)))); };
-    dir.querySelector('.dir-tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.cat; $$('.dir-tabs button', dir).forEach(x => x.setAttribute('aria-pressed', x === b)); apply(); });
-    inp.addEventListener('input', apply);
-  }
   // Adsterra banners (each in its own frame so units never clash)
   const AD = window.NT_ADS; if (!AD) return;
   const banner = (slot) => {
