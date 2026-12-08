@@ -231,10 +231,11 @@ async function brokenLinks(req, url) {
     const text = tag === 'a' ? (html.slice(m.index + m[0].length, m.index + m[0].length + 200).split(/<\/a>/i)[0].replace(/<[^>]+>/g, '').trim().slice(0, 80)) : tag;
     if (!found.has(u.href)) found.set(u.href, { url: u.href, tag, text, internal: u.host === new URL(base).host });
   }
-  const links = [...found.values()].slice(0, 150);
+  const off = Math.max(0, +url.searchParams.get('offset') || 0), capN = Math.min(found.size, 180);
+  const links = [...found.values()].slice(off, Math.min(off + 44, capN));  // a Worker may make 50 subrequests per call, so the page asks in batches
   const check = async (l) => { const t0 = Date.now(); try { let x = await fetch(l.url, { method: 'HEAD', redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (compatible; NEXORA-Tools-Link-Checker)' }, signal: AbortSignal.timeout(8000) }); if ([403, 405, 501].includes(x.status)) x = await fetch(l.url, { redirect: 'follow', headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36' }, signal: AbortSignal.timeout(8000) }); return { ...l, status: x.status, ms: Date.now() - t0, final: x.url !== l.url ? x.url : '' }; } catch { return { ...l, status: 0, ms: Date.now() - t0 }; } };
   const out = []; for (let i = 0; i < links.length; i += 6) out.push(...await Promise.all(links.slice(i, i + 6).map(check)));
-  return json(req, { page: base, total: found.size, checked: out.length, links: out });
+  return json(req, { page: base, total: found.size, checked: out.length, links: out, next: off + 44 < capN ? off + 44 : null });
 }
 async function suggest(req, url) {
   const q = String(url.searchParams.get('q') || '').trim().slice(0, 120); if (!q) return json(req, { error: 'Type a keyword.' }, 400);
