@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '5.2.2'
+VER = '5.2.3'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -618,6 +618,8 @@ def all_page():
 
 XICONS = {'home': '<path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>', 'grid': '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>', 'new': '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>', 'star': '<path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/>', 'kits': '<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5" opacity=".001"/>', 'news': '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h6M7 12h10M7 16h10"/>', 'dice': '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01"/>', 'bulb': '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>', 'trophy': '<path d="M8 4h8v6a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 14v4M8 20h8"/>', 'book': '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 8h6"/>', 'link': '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>', 'clock': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'}
 
+MOVED = {'salami-register': 'wedding-gift-money-tracker/', 'dihari-hazri-register': 'daily-wage-attendance-register/', 'doodh-bill-register': 'milk-delivery-bill-tracker/', 'bijli-meter-diary': 'electricity-meter-reading-tracker/', 'dawat-deg-planner': 'party-food-quantity-calculator/', 'pakistani-name-spelling-variants': 'name-spelling-variants-generator/', 'screen-recorder': 'screen-webcam-recorder/', 'days-until-calculator': 'date-difference-calculator/', 'installment-calculator': 'loan-emi-calculator/', 'lump-sum-investment-calculator': 'compound-interest-calculator/', 'selling-price-calculator': 'markup-calculator/', 'credit-card-payoff-calculator': 'credit-card-interest-calculator/', 'photo-adjustments-editor': 'photo-filter-editor/', 'html-live-editor': 'code-playground/', 'duplicate-line-finder': 'remove-duplicate-lines/', 'how-many-days-old-calculator': 'age-calculator/', 'decimal-to-fraction-calculator': 'fraction-calculator/', 'fraction-to-decimal-calculator': 'fraction-calculator/', 'debt-to-income-ratio-calculator': 'debt-to-income-calculator/', 'kilometers-to-miles': 'km-to-miles/', 'microns-to-mm': 'micrometers-to-mm/', 'date-add-subtract-calculator': 'date-difference-calculator/', 'steps-to-distance-calculator': 'steps-to-km-calculator/', 'time-to-decimal-calculator': 'time-calculator/', 'budget-planner-50-30-20': 'budget-calculator/', 'gallons-to-oz': 'volume-converter/', 'background-remover': 'image/', 'background-changer': 'image/', 'blur-background': 'image/', 'profile-picture-maker': 'image/', 'text-behind-image': 'image/', 'whatsapp-sticker-maker': 'image/', 'photo-to-cartoon': 'image/', 'ai-photo-colorizer': 'image/', 'ai-3d-photo': 'image/', 'ai-image-caption-generator': 'image/', 'ai-object-detector': 'image/', 'duplicate-photo-finder': 'image/', 'ai-image-upscaler': 'image/', 'auto-face-blur': 'image/', 'auto-subtitle-generator': 'media/', 'audio-video-to-text': 'media/', 'natural-ai-voice-generator': 'media/', 'video-background-changer': 'media/', 'offline-ai-chat': 'text/', 'chat-with-pdf': 'pdf/', 'ai-writing-assistant': 'text/', 'ai-email-writer': 'text/', 'ai-sentiment-analyzer': 'text/', 'ai': ''}
+
 def build():
     if OUT.exists():
         for p in OUT.iterdir():
@@ -631,6 +633,12 @@ def build():
     for k in CATS: w(f'{k}/index.html', cat_page(k))
     for t in TOOLS: w(f'{t["slug"]}/index.html', tool_page(t))
     for s in PAGES: w(f'{s}/index.html', info_page(s))
+    # removed or renamed pages keep working: an instant redirect to the closest live page
+    for old, new in MOVED.items():
+        tgt = new if new in ('', ) or new.rstrip('/') in CATS or new.rstrip('/') in BY else None
+        if tgt is None or old.rstrip('/') in BY or old.rstrip('/') in CATS: continue
+        u = SITE + '/' + tgt
+        w(f'{old}/index.html', f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved | NEXORA Tools</title><link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0;url={u}"><meta name="robots" content="noindex, follow"></head><body><p>This page has moved to <a href="{u}">{u}</a>.</p><script>location.replace("{u}")</script></body></html>')
     w('new/index.html', new_page())
     w('all/index.html', all_page())
     w('favourites/index.html', fav_page()); w('kits/index.html', kits_index())
