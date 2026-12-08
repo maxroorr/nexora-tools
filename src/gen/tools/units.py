@@ -259,6 +259,16 @@ for _k, _ps in _MORE.items():
         _n = f'{_NM[_k][_a]} To {_NM[_k][_b]}'; _s = _n.lower().replace(' ', '-')
         assert _s not in _slugs, _s
         PAIRS.append((_k, _a, _b, _s, _n, 3)); _have.add((_k, _a, _b)); _slugs.add(_s)
+# ---- batch 4: fill in every remaining pair between the everyday units of each quantity ----
+_COMMON = {'length': 'mm cm m km in ft yd mi', 'weight': 'mg g kg t oz lb st', 'volume': 'ml L tsp tbsp floz cup pt qt gal', 'area': 'cm2 m2 km2 in2 ft2 yd2 ac ha', 'time': 's min h d wk mo yr', 'data': 'B KB MB GB TB', 'speed': 'ms kmh mph kn', 'pressure': 'kPa bar psi atm', 'energy': 'J kJ cal kcal kWh'}
+for _k, _us in _COMMON.items():
+    _us = _us.split()
+    for _a in _us:
+        for _b in _us:
+            if _a == _b or (_k, _a, _b) in _have: continue
+            _n = f'{_NM[_k][_a]} To {_NM[_k][_b]}'; _s = _n.lower().replace(' ', '-')
+            if _s in _slugs: continue
+            PAIRS.append((_k, _a, _b, _s, _n, 2)); _have.add((_k, _a, _b)); _slugs.add(_s)
 _seen = set(); PAIRS = [p for p in PAIRS if not (p[3] in _seen or _seen.add(p[3]))]
 VALS = [0.1, 0.25, 0.5, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 15, 20, 25, 30, 40, 50, 75, 100, 250, 500, 1000]
 for key, a, b, slug, name, pop in PAIRS:

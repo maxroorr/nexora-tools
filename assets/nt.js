@@ -236,7 +236,7 @@ window.NT = { zip, lib, snap, toPNG, toPDF, img, canvasOf, $, $$, esc, fmt, mone
     if (!u) return;
     const f = document.createElement('iframe');
     f.width = u.w; f.height = u.h; f.loading = 'lazy'; f.title = 'Advertisement'; f.setAttribute('scrolling', 'no');
-    f.srcdoc = `<!DOCTYPE html><html><body style="margin:0"><script>atOptions={'key':'${u.k}','format':'iframe','height':${u.h},'width':${u.w},'params':{}};<\/script><script src="${AD.base}${u.k}"><\/script></body></html>`;
+    f.srcdoc = `<!DOCTYPE html><html><body style="margin:0"><script>atOptions={'key':'${u.k}','format':'iframe','height':${u.h},'width':${u.w},'params':{}};<\/script><script src="${AD.base}${u.k}" onerror="frameElement.parentNode.remove()"><\/script></body></html>`;
     slot.appendChild(f);
   };
   const slots = $$('.nx-sp[data-sp]');

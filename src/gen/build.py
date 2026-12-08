@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '5.1.0'
+VER = '5.2.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -363,7 +363,7 @@ def cat_page(k):
 <div class="chero3" data-c="{k}">{ic(k, "xl")}<div><h1>{e(v[0])}</h1><p>{e(v[2])} All free, no sign-up, and everything runs in your browser.</p><div class="row" style="margin-top:12px"><span class="pill"><b>{len(ts)}</b>Free Tools</span></div></div></div>
 <div class="cbar"><div class="chips sibs">{sibs}</div><div class="cf"><input class="inp" type="search" id="cfil" placeholder="Filter {len(ts)} {e(v[1])} tools" aria-label="Filter tools"><select class="inp" id="csort" aria-label="Sort tools"><option value="pop">Most Popular</option><option value="az">A To Z</option></select></div></div>
 <div class="grid" id="cgrid">{"".join(card(t, root, i, i < 3) for i, t in enumerate(ts))}</div><p class="mute" id="cnone" hidden>No tools match that filter. Try another word, or <a href="#" data-x-request>request this tool</a>.</p>{ad()}{cseo}</div></div></main>''' + footer(root)
-    js = "<script>(()=>{const g=document.getElementById('cgrid'),f=document.getElementById('cfil'),so=document.getElementById('csort'),orig=[...g.children];const run=()=>{const q=f.value.trim().toLowerCase();let L=orig.slice();if(so.value==='az')L.sort((a,b)=>a.querySelector('b').textContent.localeCompare(b.querySelector('b').textContent));let n=0;L.forEach(c=>{const ok=!q||c.textContent.toLowerCase().includes(q);c.hidden=!ok;n+=ok;g.append(c)});document.getElementById('cnone').hidden=!!n};f.oninput=run;so.onchange=run})()</script>"
+    js = "<script>(()=>{const g=document.getElementById('cgrid'),f=document.getElementById('cfil'),so=document.getElementById('csort'),orig=[...g.children];const run=()=>{const q=f.value.trim().toLowerCase();let L=orig.slice();if(so.value==='az')L.sort((a,b)=>a.querySelector('b').textContent.localeCompare(b.querySelector('b').textContent));let n=0;L.forEach(c=>{const ok=!q||c.textContent.toLowerCase().includes(q);c.hidden=!ok;n+=ok;g.append(c)});document.querySelectorAll('#cmore li').forEach(c=>{const ok=!q||c.textContent.toLowerCase().includes(q);c.hidden=!ok;n+=ok});document.getElementById('cnone').hidden=!!n};f.oninput=run;so.onchange=run})()</script>"
     return head(f'{len(ts)} Free {v[0]} Online | NEXORA Tools', f'{len(ts)} free {v[0].lower()}: {v[2]}', k + '/', root, f'<script type="application/ld+json">{json.dumps(cld)}</script>') + body(root, inner) + js + '</body></html>'
 
 PAGES = {
@@ -423,7 +423,7 @@ def header(root, active=None):
 <div class="sbox" role="search">{ICON_SEARCH}<input type="search" placeholder="Search {len(TOOLS):,} free tools" aria-label="Search tools" autocomplete="off"><kbd>/</kbd><div class="sres" role="listbox"></div></div></div></header>'''
 
 def footer(root):
-    cols = ''.join(f'<div><h3>{e(label)}</h3><ul>' + ''.join(f'<li><a href="{root}{k}/">{e(CATS[k][0])}</a></li>' for k in gc) + '</ul></div>' for gid, label, gdesc, gc in GROUPS)
+    cols = ''.join(f'<div><h3>{e(label)}</h3><ul>' + ''.join(f'<li><a href="{root}{k}/">{e(CATS[k][1])}</a></li>' for k in gc) + '</ul></div>' for gid, label, gdesc, gc in GROUPS)
     return f'''<footer class="ft"><div class="wrap"><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}all/">All Tools A–Z</a></li><li><a href="{root}new/">Newly Added</a></li><li><a href="{root}kits/">Toolkits</a></li><li><a href="{root}blog/">Blog</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="#" data-x-request>Request A Tool</a></li></ul></div></div>
 <div class="bar"><span>© {datetime.date.today().year} NEXORA Tools. Free tools, no sign-up, your files never leave your device.</span><span>Made by <a href="https://www.linkedin.com/company/nexorallc-official" rel="noopener">NEXORA LLC</a></span></div></div></footer><button id="top" type="button" aria-label="Back to top">↑</button></div>'''
 
@@ -442,26 +442,51 @@ for _p in BLOG:
 TAG_EMO = {'Explained': '<svg class=i><use href=/assets/icons.svg#bulb /></svg>', 'Best Tools': '<svg class=i><use href=/assets/icons.svg#trophy /></svg>', 'PDF & Documents': '<svg class=i><use href=/assets/icons.svg#pdf /></svg>', 'Images': '<svg class=i><use href=/assets/icons.svg#image /></svg>', 'Maths & Study': '<svg class=i><use href=/assets/icons.svg#calc /></svg>', 'Money': '<svg class=i><use href=/assets/icons.svg#finance /></svg>', 'Health & Fitness': '<svg class=i><use href=/assets/icons.svg#health /></svg>', 'Everyday': '<svg class=i><use href=/assets/icons.svg#life /></svg>', 'Writing & Text': '<svg class=i><use href=/assets/icons.svg#text /></svg>', 'Developers': '<svg class=i><use href=/assets/icons.svg#dev /></svg>', 'Video & Social': '<svg class=i><use href=/assets/icons.svg#media /></svg>', 'Work & Business': '<svg class=i><use href=/assets/icons.svg#business /></svg>', 'Home & Building': '<svg class=i><use href=/assets/icons.svg#build /></svg>', 'Converters': '<svg class=i><use href=/assets/icons.svg#units /></svg>'}
 def tslug(tg): return re.sub(r'[^a-z0-9]+', '-', tg.lower()).strip('-')
 def pemo(p): return EMO.get(p.get('cat'), TAG_EMO.get(p['tag'], '<svg class=i><use href=/assets/icons.svg#news /></svg>'))
-def post_card(p, root):
-    return f'<a class="post" href="{root}blog/{p["slug"]}/"><span class="cv c{TAGS.index(p["tag"]) % 3 + 1}">{pemo(p)}</span><span class="bd"><small>{e(p["tag"])}</small><b>{e(p["title"])}</b><span>{e(p["desc"])}</span></span></a>'
+def post_card(p, root, row=False):
+    return f'<a class="post{" row" if row else ""}" href="{root}blog/{p["slug"]}/"><span class="cv c{TAGS.index(p["tag"]) % 3 + 1}">{pemo(p)}</span><span class="bd">' + ('' if row else f'<small>{e(p["tag"])}</small>') + f'<b>{e(p["title"])}</b>' + ('' if row else f'<span class="ds">{e(p["desc"])}</span>') + '</span></a>'
 def _crumbs(items): return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
 def _ldj(ld): return ''.join(f'<script type="application/ld+json">{json.dumps(x, separators=(",", ":"))}</script>' for x in ld)
+TORDER = ['PDF & Documents', 'Images', 'Video & Social', 'Writing & Text', 'Money', 'Maths & Study', 'Health & Fitness', 'Work & Business', 'Developers', 'Home & Building', 'Everyday', 'Converters']
+def _tposts(tg): return [p for p in BLOG if p['tag'] == tg]
 def blog_index():
     root = '../'
-    feat = [p for p in BLOG if p.get('hand')]
-    secs = ''.join(f'<section class="sec"><div class="sec-h"><div><h2>{TAG_EMO.get(tg, "<svg class=i><use href=/assets/icons.svg#news /></svg>")} {e(tg)}</h2></div><a class="more" href="topic/{tslug(tg)}/">See All {sum(1 for p in BLOG if p["tag"] == tg):,} Guides</a></div><div class="posts">' + ''.join(post_card(p, root) for p in ([p for p in feat if p['tag'] == tg] + [p for p in BLOG if p['tag'] == tg and not p.get('hand')])[:6]) + '</div></section>' + (ad() if i in (1, 5, 9) else '') for i, tg in enumerate(TAGS))
-    nav = ''.join(f'<a class="chip" href="topic/{tslug(tg)}/"><i>{TAG_EMO.get(tg, "<svg class=i><use href=/assets/icons.svg#news /></svg>")}</i>{e(tg)}</a>' for tg in TAGS)
-    ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "NEXORA Tools Blog", "url": f"{SITE}/blog/", "blogPost": [{"@type": "BlogPosting", "headline": p['title'], "url": f"{SITE}/blog/{p['slug']}/"} for p in feat[:50]]}, _crumbs([("NEXORA Tools", SITE + '/'), ("Blog", f"{SITE}/blog/")])]
-    inner = header(root, 'blog/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Blog</span></nav><div class="phead"><i class="em l"><svg class=i><use href=/assets/icons.svg#news /></svg></i><div><h1>NEXORA Tools Blog</h1><p>{len(BLOG):,} practical guides: one for every tool on the site, plus plain-English explainers of the ideas behind the numbers.</p><div class="chips" style="margin-top:14px">{nav}</div></div></div>{secs}</main>' + footer(root)
-    return head('Blog – How-To Guides For Free Online Tools | NEXORA Tools', f'{len(BLOG):,} practical how-to guides: PDF, images, calculators, unit conversion, money, health, text and developer tools explained in plain English.', 'blog/', root, _ldj(ld)) + body(root, inner) + '</body></html>'
+    ex = [p for p in BLOG if p['tag'] == 'Explained']; best = [p for p in BLOG if p['tag'] == 'Best Tools']
+    topics = [t for t in TORDER if t in TAGS] + [t for t in TAGS if t not in TORDER and t not in ('Explained', 'Best Tools')]
+    boxes = ''.join(f'<div class="catb tbox"><a class="catb-h" href="topic/{tslug(tg)}/"><i class="em{" c2" if i % 2 else ""}">{TAG_EMO.get(tg, "")}</i><span><b>{e(tg)}</b><small>{len(_tposts(tg)):,} guides</small></span></a><ul>' + ''.join(f'<li><a href="{p["slug"]}/">{e(p["title"])}</a></li>' for p in _tposts(tg)[:5]) + f'</ul><a class="all" href="topic/{tslug(tg)}/">See All {len(_tposts(tg)):,} Guides</a></div>' for i, tg in enumerate(topics))
+    ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "NEXORA Tools Blog", "url": f"{SITE}/blog/", "blogPost": [{"@type": "BlogPosting", "headline": p['title'], "url": f"{SITE}/blog/{p['slug']}/"} for p in (ex + best)[:50]]}, _crumbs([("NEXORA Tools", SITE + '/'), ("Blog", f"{SITE}/blog/")])]
+    inner = header(root, 'blog/') + f'''<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Blog</span></nav><div class="phead"><i class="em l">{TAG_EMO["Explained"]}</i><div><h1>NEXORA Tools Blog</h1><p>{len(BLOG):,} practical guides, sorted by topic: a how-to for every tool on the site, plus plain-English explainers of the ideas behind the numbers.</p></div></div>
+<section class="sec" style="padding-top:6px"><div class="sec-h"><div><h2>Start Here</h2><p class="mute">Plain-English explainers of the ideas people ask about most.</p></div><a class="more" href="topic/explained/">See All {len(ex)} Explainers</a></div><div class="feat">{"".join(post_card(p, root) for p in ex[:6])}</div></section>
+<section class="sec"><div class="sec-h"><div><h2>Browse Guides By Topic</h2><p class="mute">{len(topics)} topics. Open one to see every guide in it, grouped and searchable.</p></div></div><div class="cats">{boxes}</div></section>
+{ad()}
+<section class="sec"><div class="sec-h"><div><h2>Best Free Tools, Ranked</h2><p class="mute">The most used tools in each category, with what each one does.</p></div><a class="more" href="topic/best-tools/">See All {len(best)} Lists</a></div><div class="posts">{"".join(post_card(p, root, True) for p in best[:12])}</div></section>
+<section class="sec"><div class="sec-h"><div><h2>Most Read How-To Guides</h2><p class="mute">Step-by-step guides for the jobs people do every day.</p></div></div><div class="posts">{"".join(post_card(p, root, True) for p in [p for p in BLOG if p.get("hand") and p.get("tool")][:18])}</div></section>{ad()}</main>''' + footer(root)
+    return head('Blog – How-To Guides For Free Online Tools | NEXORA Tools', f'{len(BLOG):,} practical how-to guides sorted by topic: PDF, images, calculators, unit conversion, money, health, text and developer tools explained in plain English.', 'blog/', root, _ldj(ld)) + body(root, inner) + '</body></html>'
 def blog_topic(tg):
-    root = '../../../'; ps = [p for p in BLOG if p['tag'] == tg]
-    top = ''.join(post_card(p, root) for p in ps[:24])
-    rest = ''.join(f'<li><a href="{root}blog/{p["slug"]}/">{e(p["title"])}</a></li>' for p in ps[24:])
+    root = '../../../'; ps = _tposts(tg)
+    top = ''.join(post_card(p, root) for p in ps[:6])
+    cats = []
+    for p in ps:
+        c = p.get('cat')
+        if c and c not in cats: cats.append(c)
+    key = lambda p: (BY[p['tool']]['name'] if p.get('tool') in BY else p['title'])
+    groups = {}
+    if len(cats) > 1 and tg != 'Best Tools':
+        for p in ps: groups.setdefault(CATS[p['cat']][0] if p.get('cat') in CATS else 'More', []).append(p)
+    elif len(ps) > 40:
+        for p in sorted(ps, key=lambda p: key(p).lower()):
+            ch = key(p)[0].upper(); groups.setdefault(ch if ch.isalpha() else '0–9', []).append(p)
+    else: groups = {'All Guides': ps}
+    jump = ''.join(f'<a class="chip" href="#g{i}">{e(g)}</a>' for i, g in enumerate(groups)) if len(groups) > 1 else ''
+    secs = ''.join(f'<section class="grp" id="g{i}"><h2>{e(g)}<small>{len(L)} guides</small></h2><ul class="links2">' + ''.join(f'<li><a href="{root}blog/{p["slug"]}/">{e(p["title"])}</a></li>' for p in L) + '</ul></section>' for i, (g, L) in enumerate(groups.items()))
     u = f"{SITE}/blog/topic/{tslug(tg)}/"
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{tg} Guides", "url": u}, _crumbs([("NEXORA Tools", SITE + '/'), ("Blog", f"{SITE}/blog/"), (tg, u)])]
-    inner = header(root, 'blog/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}blog/">Blog</a><span>/</span><span>{e(tg)}</span></nav><div class="phead"><i class="em l">{TAG_EMO.get(tg, "<svg class=i><use href=/assets/icons.svg#news /></svg>")}</i><div><h1>{e(tg)} Guides</h1><p>{len(ps):,} step-by-step guides in this topic. Each one links to a free tool that does the job in your browser.</p></div></div><div class="posts">{top}</div>{ad()}' + (f'<section class="sec"><h2>More {e(tg)} Guides</h2><ul class="links" style="margin-top:12px;columns:2 320px">{rest}</ul></section>' if rest else '') + '</main>' + footer(root)
-    return head(f'{tg} Guides – {len(ps):,} How-To Articles | NEXORA Tools', f'{len(ps):,} free step-by-step {tg.lower()} guides from NEXORA Tools, each with a free online tool that does the job in your browser.', f'blog/topic/{tslug(tg)}/', root, _ldj(ld)) + body(root, inner) + '</body></html>'
+    others = ''.join(f'<a class="chip" href="{root}blog/topic/{tslug(t2)}/"><i>{TAG_EMO.get(t2, "")}</i>{e(t2)}</a>' for t2 in TAGS if t2 != tg)
+    inner = header(root, 'blog/') + f'''<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}blog/">Blog</a><span>/</span><span>{e(tg)}</span></nav><div class="phead"><i class="em l">{TAG_EMO.get(tg, "")}</i><div><h1>{e(tg)} Guides</h1><p>{len(ps):,} step-by-step guides in this topic. Each one links to a free tool that does the job in your browser.</p></div></div>
+<div class="sec-h" style="margin-top:6px"><h2>Popular In This Topic</h2></div><div class="feat">{top}</div>{ad()}
+<section class="sec"><div class="sec-h"><div><h2>All {e(tg)} Guides</h2></div></div><div class="cbar"><input class="inp" type="search" id="tfil" placeholder="Filter {len(ps):,} guides" aria-label="Filter guides"></div><div class="chips">{jump}</div>{secs}<p class="empty" id="tnone" hidden style="margin-top:16px">No guides match that filter.</p></section>
+<section class="sec"><h2>Other Topics</h2><div class="chips" style="margin-top:12px">{others}</div></section></main>''' + footer(root)
+    js = "<script>(()=>{const f=document.getElementById('tfil'),G=[...document.querySelectorAll('.grp')];f.oninput=()=>{const q=f.value.trim().toLowerCase();let n=0;G.forEach(g=>{let k=0;g.querySelectorAll('li').forEach(li=>{const ok=!q||li.textContent.toLowerCase().includes(q);li.hidden=!ok;k+=ok});g.hidden=!k;n+=k});document.getElementById('tnone').hidden=!!n}})()</script>"
+    return head(f'{tg} Guides – {len(ps):,} How-To Articles | NEXORA Tools', f'{len(ps):,} free step-by-step {tg.lower()} guides from NEXORA Tools, each with a free online tool that does the job in your browser.', f'blog/topic/{tslug(tg)}/', root, _ldj(ld)) + body(root, inner) + js + '</body></html>'
 def blog_post(p):
     root = '../../'; u = f"{SITE}/blog/{p['slug']}/"
     rel = [x for x in BLOG if x['tag'] == p['tag'] and x is not p and x.get('cat') == p.get('cat')][:4] or [x for x in BLOG if x['tag'] == p['tag'] and x is not p][:4]
@@ -568,8 +593,8 @@ def cat_page(k):
     inner = header(root, k + '/') + f'''<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>{e(v[0])}</span></nav>
 <div class="phead">{ic(k, "l")}<div><h1>{e(v[0])}</h1><p>{e(v[2])} {len(ts)} free tools, no sign-up, and everything runs in your browser.</p></div></div>
 <div class="cbar"><input class="inp" type="search" id="cfil" placeholder="Filter {len(ts)} {e(v[1])} tools" aria-label="Filter tools"><select class="inp" id="csort" aria-label="Sort tools"><option value="pop">Most Popular</option><option value="az">A To Z</option></select></div>
-<div class="grid" id="cgrid">{"".join(cards)}</div><p class="empty" id="cnone" hidden>No tools match that filter. Try another word, or <a href="#" data-x-request>request this tool</a>.</p>{ad()}{cseo}</main>''' + footer(root)
-    js = "<script>(()=>{const g=document.getElementById('cgrid'),f=document.getElementById('cfil'),so=document.getElementById('csort'),orig=[...g.children];const run=()=>{const q=f.value.trim().toLowerCase();let L=orig.slice();if(so.value==='az')L.sort((a,b)=>a.querySelector('b').textContent.localeCompare(b.querySelector('b').textContent));let n=0;L.forEach(c=>{const ok=!q||c.textContent.toLowerCase().includes(q);c.hidden=!ok;n+=ok;g.append(c)});document.getElementById('cnone').hidden=!!n};f.oninput=run;so.onchange=run})()</script>"
+<div class="grid" id="cgrid">{"".join(cards[:96])}</div>{('<section class="grp"><h2>More ' + e(v[1]) + ' Tools<small>' + str(len(ts) - 96) + ' more, A to Z</small></h2><ul class="links" id="cmore">' + "".join(f'<li><a href="{root}{t["slug"]}/">{e(t["name"])}</a></li>' for t in sorted(ts[96:], key=lambda t: t["name"])) + '</ul></section>') if len(ts) > 96 else ""}<p class="empty" id="cnone" hidden>No tools match that filter. Try another word, or <a href="#" data-x-request>request this tool</a>.</p>{ad()}{cseo}</main>''' + footer(root)
+    js = "<script>(()=>{const g=document.getElementById('cgrid'),f=document.getElementById('cfil'),so=document.getElementById('csort'),orig=[...g.children];const run=()=>{const q=f.value.trim().toLowerCase();let L=orig.slice();if(so.value==='az')L.sort((a,b)=>a.querySelector('b').textContent.localeCompare(b.querySelector('b').textContent));let n=0;L.forEach(c=>{const ok=!q||c.textContent.toLowerCase().includes(q);c.hidden=!ok;n+=ok;g.append(c)});document.querySelectorAll('#cmore li').forEach(c=>{const ok=!q||c.textContent.toLowerCase().includes(q);c.hidden=!ok;n+=ok});document.getElementById('cnone').hidden=!!n};f.oninput=run;so.onchange=run})()</script>"
     return head(f'{len(ts)} Free {v[0]} Online | NEXORA Tools', f'{len(ts)} free {v[0].lower()}: {v[2]}', k + '/', root, _ldj(cld)) + body(root, inner) + js + '</body></html>'
 
 def new_page():

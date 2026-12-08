@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 2181+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 3191+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -590,6 +590,66 @@ Loans, interest, savings, salary, tax and business numbers.
 - [Depreciation Calculator](https://tools.nexorallc.co/depreciation-calculator/): Calculate straight-line and reducing-balance depreciation.
 - [Rule Of 72 Calculator](https://tools.nexorallc.co/rule-of-72-calculator/): Estimate how long it takes money to double.
 - [Emergency Fund Calculator](https://tools.nexorallc.co/emergency-fund-calculator/): Find how big your emergency fund should be.
+- [United Kingdom VAT Calculator](https://tools.nexorallc.co/uk-vat-calculator/): Add or remove VAT at the United Kingdom standard rate of 20% — or any rate you type — and see the net price, the tax and the gross price.
+- [Germany VAT Calculator](https://tools.nexorallc.co/germany-vat-calculator/): Add or remove VAT at the Germany standard rate of 19% — or any rate you type — and see the net price, the tax and the gross price.
+- [France VAT Calculator](https://tools.nexorallc.co/france-vat-calculator/): Add or remove VAT at the France standard rate of 20% — or any rate you type — and see the net price, the tax and the gross price.
+- [Italy VAT Calculator](https://tools.nexorallc.co/italy-vat-calculator/): Add or remove VAT at the Italy standard rate of 22% — or any rate you type — and see the net price, the tax and the gross price.
+- [Spain VAT Calculator](https://tools.nexorallc.co/spain-vat-calculator/): Add or remove VAT at the Spain standard rate of 21% — or any rate you type — and see the net price, the tax and the gross price.
+- [Netherlands VAT Calculator](https://tools.nexorallc.co/netherlands-vat-calculator/): Add or remove VAT at the Netherlands standard rate of 21% — or any rate you type — and see the net price, the tax and the gross price.
+- [Belgium VAT Calculator](https://tools.nexorallc.co/belgium-vat-calculator/): Add or remove VAT at the Belgium standard rate of 21% — or any rate you type — and see the net price, the tax and the gross price.
+- [Ireland VAT Calculator](https://tools.nexorallc.co/ireland-vat-calculator/): Add or remove VAT at the Ireland standard rate of 23% — or any rate you type — and see the net price, the tax and the gross price.
+- [Portugal VAT Calculator](https://tools.nexorallc.co/portugal-vat-calculator/): Add or remove VAT at the Portugal standard rate of 23% — or any rate you type — and see the net price, the tax and the gross price.
+- [Austria VAT Calculator](https://tools.nexorallc.co/austria-vat-calculator/): Add or remove VAT at the Austria standard rate of 20% — or any rate you type — and see the net price, the tax and the gross price.
+- [Sweden VAT Calculator](https://tools.nexorallc.co/sweden-vat-calculator/): Add or remove VAT at the Sweden standard rate of 25% — or any rate you type — and see the net price, the tax and the gross price.
+- [Denmark VAT Calculator](https://tools.nexorallc.co/denmark-vat-calculator/): Add or remove VAT at the Denmark standard rate of 25% — or any rate you type — and see the net price, the tax and the gross price.
+- [Norway VAT Calculator](https://tools.nexorallc.co/norway-vat-calculator/): Add or remove VAT at the Norway standard rate of 25% — or any rate you type — and see the net price, the tax and the gross price.
+- [Finland VAT Calculator](https://tools.nexorallc.co/finland-vat-calculator/): Add or remove VAT at the Finland standard rate of 25.5% — or any rate you type — and see the net price, the tax and the gross price.
+- [Poland VAT Calculator](https://tools.nexorallc.co/poland-vat-calculator/): Add or remove VAT at the Poland standard rate of 23% — or any rate you type — and see the net price, the tax and the gross price.
+- [Czech Republic VAT Calculator](https://tools.nexorallc.co/czech-vat-calculator/): Add or remove VAT at the Czech Republic standard rate of 21% — or any rate you type — and see the net price, the tax and the gross price.
+- [Hungary VAT Calculator](https://tools.nexorallc.co/hungary-vat-calculator/): Add or remove VAT at the Hungary standard rate of 27% — or any rate you type — and see the net price, the tax and the gross price.
+- [Greece VAT Calculator](https://tools.nexorallc.co/greece-vat-calculator/): Add or remove VAT at the Greece standard rate of 24% — or any rate you type — and see the net price, the tax and the gross price.
+- [Bulgaria VAT Calculator](https://tools.nexorallc.co/bulgaria-vat-calculator/): Add or remove VAT at the Bulgaria standard rate of 20% — or any rate you type — and see the net price, the tax and the gross price.
+- [Croatia VAT Calculator](https://tools.nexorallc.co/croatia-vat-calculator/): Add or remove VAT at the Croatia standard rate of 25% — or any rate you type — and see the net price, the tax and the gross price.
+- [Slovenia VAT Calculator](https://tools.nexorallc.co/slovenia-vat-calculator/): Add or remove VAT at the Slovenia standard rate of 22% — or any rate you type — and see the net price, the tax and the gross price.
+- [Latvia VAT Calculator](https://tools.nexorallc.co/latvia-vat-calculator/): Add or remove VAT at the Latvia standard rate of 21% — or any rate you type — and see the net price, the tax and the gross price.
+- [Lithuania VAT Calculator](https://tools.nexorallc.co/lithuania-vat-calculator/): Add or remove VAT at the Lithuania standard rate of 21% — or any rate you type — and see the net price, the tax and the gross price.
+- [Luxembourg VAT Calculator](https://tools.nexorallc.co/luxembourg-vat-calculator/): Add or remove VAT at the Luxembourg standard rate of 17% — or any rate you type — and see the net price, the tax and the gross price.
+- [Malta VAT Calculator](https://tools.nexorallc.co/malta-vat-calculator/): Add or remove VAT at the Malta standard rate of 18% — or any rate you type — and see the net price, the tax and the gross price.
+- [Cyprus VAT Calculator](https://tools.nexorallc.co/cyprus-vat-calculator/): Add or remove VAT at the Cyprus standard rate of 19% — or any rate you type — and see the net price, the tax and the gross price.
+- [Switzerland VAT Calculator](https://tools.nexorallc.co/switzerland-vat-calculator/): Add or remove VAT at the Switzerland standard rate of 8.1% — or any rate you type — and see the net price, the tax and the gross price.
+- [Turkey VAT Calculator](https://tools.nexorallc.co/turkey-vat-calculator/): Add or remove VAT at the Turkey standard rate of 20% — or any rate you type — and see the net price, the tax and the gross price.
+- [UAE VAT Calculator](https://tools.nexorallc.co/uae-vat-calculator/): Add or remove VAT at the UAE standard rate of 5% — or any rate you type — and see the net price, the tax and the gross price.
+- [Saudi Arabia VAT Calculator](https://tools.nexorallc.co/saudi-vat-calculator/): Add or remove VAT at the Saudi Arabia standard rate of 15% — or any rate you type — and see the net price, the tax and the gross price.
+- [Bahrain VAT Calculator](https://tools.nexorallc.co/bahrain-vat-calculator/): Add or remove VAT at the Bahrain standard rate of 10% — or any rate you type — and see the net price, the tax and the gross price.
+- [Oman VAT Calculator](https://tools.nexorallc.co/oman-vat-calculator/): Add or remove VAT at the Oman standard rate of 5% — or any rate you type — and see the net price, the tax and the gross price.
+- [Egypt VAT Calculator](https://tools.nexorallc.co/egypt-vat-calculator/): Add or remove VAT at the Egypt standard rate of 14% — or any rate you type — and see the net price, the tax and the gross price.
+- [South Africa VAT Calculator](https://tools.nexorallc.co/south-africa-vat-calculator/): Add or remove VAT at the South Africa standard rate of 15% — or any rate you type — and see the net price, the tax and the gross price.
+- [Nigeria VAT Calculator](https://tools.nexorallc.co/nigeria-vat-calculator/): Add or remove VAT at the Nigeria standard rate of 7.5% — or any rate you type — and see the net price, the tax and the gross price.
+- [Kenya VAT Calculator](https://tools.nexorallc.co/kenya-vat-calculator/): Add or remove VAT at the Kenya standard rate of 16% — or any rate you type — and see the net price, the tax and the gross price.
+- [Morocco VAT Calculator](https://tools.nexorallc.co/morocco-vat-calculator/): Add or remove VAT at the Morocco standard rate of 20% — or any rate you type — and see the net price, the tax and the gross price.
+- [Bangladesh VAT Calculator](https://tools.nexorallc.co/bangladesh-vat-calculator/): Add or remove VAT at the Bangladesh standard rate of 15% — or any rate you type — and see the net price, the tax and the gross price.
+- [Sri Lanka VAT Calculator](https://tools.nexorallc.co/sri-lanka-vat-calculator/): Add or remove VAT at the Sri Lanka standard rate of 18% — or any rate you type — and see the net price, the tax and the gross price.
+- [Nepal VAT Calculator](https://tools.nexorallc.co/nepal-vat-calculator/): Add or remove VAT at the Nepal standard rate of 13% — or any rate you type — and see the net price, the tax and the gross price.
+- [China VAT Calculator](https://tools.nexorallc.co/china-vat-calculator/): Add or remove VAT at the China standard rate of 13% — or any rate you type — and see the net price, the tax and the gross price.
+- [Thailand VAT Calculator](https://tools.nexorallc.co/thailand-vat-calculator/): Add or remove VAT at the Thailand standard rate of 7% — or any rate you type — and see the net price, the tax and the gross price.
+- [Philippines VAT Calculator](https://tools.nexorallc.co/philippines-vat-calculator/): Add or remove VAT at the Philippines standard rate of 12% — or any rate you type — and see the net price, the tax and the gross price.
+- [Mexico VAT Calculator](https://tools.nexorallc.co/mexico-vat-calculator/): Add or remove VAT at the Mexico standard rate of 16% — or any rate you type — and see the net price, the tax and the gross price.
+- [Argentina VAT Calculator](https://tools.nexorallc.co/argentina-vat-calculator/): Add or remove VAT at the Argentina standard rate of 21% — or any rate you type — and see the net price, the tax and the gross price.
+- [Chile VAT Calculator](https://tools.nexorallc.co/chile-vat-calculator/): Add or remove VAT at the Chile standard rate of 19% — or any rate you type — and see the net price, the tax and the gross price.
+- [Colombia VAT Calculator](https://tools.nexorallc.co/colombia-vat-calculator/): Add or remove VAT at the Colombia standard rate of 19% — or any rate you type — and see the net price, the tax and the gross price.
+- [Peru VAT Calculator](https://tools.nexorallc.co/peru-vat-calculator/): Add or remove VAT at the Peru standard rate of 18% — or any rate you type — and see the net price, the tax and the gross price.
+- [Ukraine VAT Calculator](https://tools.nexorallc.co/ukraine-vat-calculator/): Add or remove VAT at the Ukraine standard rate of 20% — or any rate you type — and see the net price, the tax and the gross price.
+- [Iceland VAT Calculator](https://tools.nexorallc.co/iceland-vat-calculator/): Add or remove VAT at the Iceland standard rate of 24% — or any rate you type — and see the net price, the tax and the gross price.
+- [Israel VAT Calculator](https://tools.nexorallc.co/israel-vat-calculator/): Add or remove VAT at the Israel standard rate of 18% — or any rate you type — and see the net price, the tax and the gross price.
+- [India GST Calculator](https://tools.nexorallc.co/india-gst-calculator/): Add or remove GST at the India standard rate of 18% — or any rate you type — and see the net price, the tax and the gross price.
+- [Australia GST Calculator](https://tools.nexorallc.co/australia-gst-calculator/): Add or remove GST at the Australia standard rate of 10% — or any rate you type — and see the net price, the tax and the gross price.
+- [New Zealand GST Calculator](https://tools.nexorallc.co/new-zealand-gst-calculator/): Add or remove GST at the New Zealand standard rate of 15% — or any rate you type — and see the net price, the tax and the gross price.
+- [Singapore GST Calculator](https://tools.nexorallc.co/singapore-gst-calculator/): Add or remove GST at the Singapore standard rate of 9% — or any rate you type — and see the net price, the tax and the gross price.
+- [Canada GST Calculator](https://tools.nexorallc.co/canada-gst-calculator/): Add or remove GST at the Canada standard rate of 5% — or any rate you type — and see the net price, the tax and the gross price.
+- [Japan Consumption Tax Calculator](https://tools.nexorallc.co/japan-consumption-tax-calculator/): Add or remove Consumption Tax at the Japan standard rate of 10% — or any rate you type — and see the net price, the tax and the gross price.
+- [South Korea VAT Calculator](https://tools.nexorallc.co/south-korea-vat-calculator/): Add or remove VAT at the South Korea standard rate of 10% — or any rate you type — and see the net price, the tax and the gross price.
+- [Indonesia VAT Calculator](https://tools.nexorallc.co/indonesia-vat-calculator/): Add or remove VAT at the Indonesia standard rate of 11% — or any rate you type — and see the net price, the tax and the gross price.
+- [Vietnam VAT Calculator](https://tools.nexorallc.co/vietnam-vat-calculator/): Add or remove VAT at the Vietnam standard rate of 10% — or any rate you type — and see the net price, the tax and the gross price.
 - [USD To PKR Converter](https://tools.nexorallc.co/usd-to-pkr/): Convert US Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
 - [PKR To USD Converter](https://tools.nexorallc.co/pkr-to-usd/): Convert Pakistani Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
 - [AED To PKR Converter](https://tools.nexorallc.co/aed-to-pkr/): Convert UAE Dirhams to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
@@ -622,6 +682,398 @@ Loans, interest, savings, salary, tax and business numbers.
 - [AUD To INR Converter](https://tools.nexorallc.co/aud-to-inr/): Convert Australian Dollars to Indian Rupees at today’s live exchange rate, with a ready conversion table.
 - [SGD To INR Converter](https://tools.nexorallc.co/sgd-to-inr/): Convert Singapore Dollars to Indian Rupees at today’s live exchange rate, with a ready conversion table.
 - [JPY To INR Converter](https://tools.nexorallc.co/jpy-to-inr/): Convert Japanese Yens to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [AED To EUR Converter](https://tools.nexorallc.co/aed-to-eur/): Convert UAE Dirhams to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To SAR Converter](https://tools.nexorallc.co/eur-to-sar/): Convert Euros to Saudi Riyals at today’s live exchange rate, with a ready conversion table.
+- [GBP To SAR Converter](https://tools.nexorallc.co/gbp-to-sar/): Convert British Pounds to Saudi Riyals at today’s live exchange rate, with a ready conversion table.
+- [SAR To EUR Converter](https://tools.nexorallc.co/sar-to-eur/): Convert Saudi Riyals to Euros at today’s live exchange rate, with a ready conversion table.
+- [INR To EUR Converter](https://tools.nexorallc.co/inr-to-eur/): Convert Indian Rupees to Euros at today’s live exchange rate, with a ready conversion table.
+- [QAR To USD Converter](https://tools.nexorallc.co/qar-to-usd/): Convert Qatari Riyals to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To QAR Converter](https://tools.nexorallc.co/eur-to-qar/): Convert Euros to Qatari Riyals at today’s live exchange rate, with a ready conversion table.
+- [GBP To QAR Converter](https://tools.nexorallc.co/gbp-to-qar/): Convert British Pounds to Qatari Riyals at today’s live exchange rate, with a ready conversion table.
+- [QAR To EUR Converter](https://tools.nexorallc.co/qar-to-eur/): Convert Qatari Riyals to Euros at today’s live exchange rate, with a ready conversion table.
+- [KWD To USD Converter](https://tools.nexorallc.co/kwd-to-usd/): Convert Kuwaiti Dinars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To KWD Converter](https://tools.nexorallc.co/eur-to-kwd/): Convert Euros to Kuwaiti Dinars at today’s live exchange rate, with a ready conversion table.
+- [GBP To KWD Converter](https://tools.nexorallc.co/gbp-to-kwd/): Convert British Pounds to Kuwaiti Dinars at today’s live exchange rate, with a ready conversion table.
+- [KWD To EUR Converter](https://tools.nexorallc.co/kwd-to-eur/): Convert Kuwaiti Dinars to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To OMR Converter](https://tools.nexorallc.co/usd-to-omr/): Convert US Dollars to Omani Rials at today’s live exchange rate, with a ready conversion table.
+- [OMR To USD Converter](https://tools.nexorallc.co/omr-to-usd/): Convert Omani Rials to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To OMR Converter](https://tools.nexorallc.co/gbp-to-omr/): Convert British Pounds to Omani Rials at today’s live exchange rate, with a ready conversion table.
+- [USD To BHD Converter](https://tools.nexorallc.co/usd-to-bhd/): Convert US Dollars to Bahraini Dinars at today’s live exchange rate, with a ready conversion table.
+- [BHD To USD Converter](https://tools.nexorallc.co/bhd-to-usd/): Convert Bahraini Dinars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To BHD Converter](https://tools.nexorallc.co/gbp-to-bhd/): Convert British Pounds to Bahraini Dinars at today’s live exchange rate, with a ready conversion table.
+- [MYR To USD Converter](https://tools.nexorallc.co/myr-to-usd/): Convert Malaysian Ringgits to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To MYR Converter](https://tools.nexorallc.co/eur-to-myr/): Convert Euros to Malaysian Ringgits at today’s live exchange rate, with a ready conversion table.
+- [GBP To MYR Converter](https://tools.nexorallc.co/gbp-to-myr/): Convert British Pounds to Malaysian Ringgits at today’s live exchange rate, with a ready conversion table.
+- [MYR To EUR Converter](https://tools.nexorallc.co/myr-to-eur/): Convert Malaysian Ringgits to Euros at today’s live exchange rate, with a ready conversion table.
+- [GBP To CNY Converter](https://tools.nexorallc.co/gbp-to-cny/): Convert British Pounds to Chinese Yuans at today’s live exchange rate, with a ready conversion table.
+- [CNY To EUR Converter](https://tools.nexorallc.co/cny-to-eur/): Convert Chinese Yuans to Euros at today’s live exchange rate, with a ready conversion table.
+- [TRY To EUR Converter](https://tools.nexorallc.co/try-to-eur/): Convert Turkish Liras to Euros at today’s live exchange rate, with a ready conversion table.
+- [BDT To USD Converter](https://tools.nexorallc.co/bdt-to-usd/): Convert Bangladeshi Takas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To BDT Converter](https://tools.nexorallc.co/eur-to-bdt/): Convert Euros to Bangladeshi Takas at today’s live exchange rate, with a ready conversion table.
+- [GBP To BDT Converter](https://tools.nexorallc.co/gbp-to-bdt/): Convert British Pounds to Bangladeshi Takas at today’s live exchange rate, with a ready conversion table.
+- [BDT To EUR Converter](https://tools.nexorallc.co/bdt-to-eur/): Convert Bangladeshi Takas to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To NGN Converter](https://tools.nexorallc.co/eur-to-ngn/): Convert Euros to Nigerian Nairas at today’s live exchange rate, with a ready conversion table.
+- [NGN To EUR Converter](https://tools.nexorallc.co/ngn-to-eur/): Convert Nigerian Nairas to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To PHP Converter](https://tools.nexorallc.co/eur-to-php/): Convert Euros to Philippine Pesos at today’s live exchange rate, with a ready conversion table.
+- [GBP To PHP Converter](https://tools.nexorallc.co/gbp-to-php/): Convert British Pounds to Philippine Pesos at today’s live exchange rate, with a ready conversion table.
+- [PHP To EUR Converter](https://tools.nexorallc.co/php-to-eur/): Convert Philippine Pesos to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To MXN Converter](https://tools.nexorallc.co/eur-to-mxn/): Convert Euros to Mexican Pesos at today’s live exchange rate, with a ready conversion table.
+- [GBP To MXN Converter](https://tools.nexorallc.co/gbp-to-mxn/): Convert British Pounds to Mexican Pesos at today’s live exchange rate, with a ready conversion table.
+- [MXN To EUR Converter](https://tools.nexorallc.co/mxn-to-eur/): Convert Mexican Pesos to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To BRL Converter](https://tools.nexorallc.co/eur-to-brl/): Convert Euros to Brazilian Reals at today’s live exchange rate, with a ready conversion table.
+- [GBP To BRL Converter](https://tools.nexorallc.co/gbp-to-brl/): Convert British Pounds to Brazilian Reals at today’s live exchange rate, with a ready conversion table.
+- [BRL To EUR Converter](https://tools.nexorallc.co/brl-to-eur/): Convert Brazilian Reals to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To IDR Converter](https://tools.nexorallc.co/eur-to-idr/): Convert Euros to Indonesian Rupiahs at today’s live exchange rate, with a ready conversion table.
+- [GBP To IDR Converter](https://tools.nexorallc.co/gbp-to-idr/): Convert British Pounds to Indonesian Rupiahs at today’s live exchange rate, with a ready conversion table.
+- [IDR To EUR Converter](https://tools.nexorallc.co/idr-to-eur/): Convert Indonesian Rupiahs to Euros at today’s live exchange rate, with a ready conversion table.
+- [EGP To USD Converter](https://tools.nexorallc.co/egp-to-usd/): Convert Egyptian Pounds to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To EGP Converter](https://tools.nexorallc.co/eur-to-egp/): Convert Euros to Egyptian Pounds at today’s live exchange rate, with a ready conversion table.
+- [GBP To EGP Converter](https://tools.nexorallc.co/gbp-to-egp/): Convert British Pounds to Egyptian Pounds at today’s live exchange rate, with a ready conversion table.
+- [EGP To EUR Converter](https://tools.nexorallc.co/egp-to-eur/): Convert Egyptian Pounds to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To ZAR Converter](https://tools.nexorallc.co/eur-to-zar/): Convert Euros to South African Rands at today’s live exchange rate, with a ready conversion table.
+- [ZAR To EUR Converter](https://tools.nexorallc.co/zar-to-eur/): Convert South African Rands to Euros at today’s live exchange rate, with a ready conversion table.
+- [KES To USD Converter](https://tools.nexorallc.co/kes-to-usd/): Convert Kenyan Shillings to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To KES Converter](https://tools.nexorallc.co/eur-to-kes/): Convert Euros to Kenyan Shillings at today’s live exchange rate, with a ready conversion table.
+- [GBP To KES Converter](https://tools.nexorallc.co/gbp-to-kes/): Convert British Pounds to Kenyan Shillings at today’s live exchange rate, with a ready conversion table.
+- [KES To EUR Converter](https://tools.nexorallc.co/kes-to-eur/): Convert Kenyan Shillings to Euros at today’s live exchange rate, with a ready conversion table.
+- [NPR To USD Converter](https://tools.nexorallc.co/npr-to-usd/): Convert Nepalese Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To NPR Converter](https://tools.nexorallc.co/eur-to-npr/): Convert Euros to Nepalese Rupees at today’s live exchange rate, with a ready conversion table.
+- [GBP To NPR Converter](https://tools.nexorallc.co/gbp-to-npr/): Convert British Pounds to Nepalese Rupees at today’s live exchange rate, with a ready conversion table.
+- [LKR To USD Converter](https://tools.nexorallc.co/lkr-to-usd/): Convert Sri Lankan Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To LKR Converter](https://tools.nexorallc.co/eur-to-lkr/): Convert Euros to Sri Lankan Rupees at today’s live exchange rate, with a ready conversion table.
+- [GBP To LKR Converter](https://tools.nexorallc.co/gbp-to-lkr/): Convert British Pounds to Sri Lankan Rupees at today’s live exchange rate, with a ready conversion table.
+- [EUR To SGD Converter](https://tools.nexorallc.co/eur-to-sgd/): Convert Euros to Singapore Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To SGD Converter](https://tools.nexorallc.co/gbp-to-sgd/): Convert British Pounds to Singapore Dollars at today’s live exchange rate, with a ready conversion table.
+- [SGD To EUR Converter](https://tools.nexorallc.co/sgd-to-eur/): Convert Singapore Dollars to Euros at today’s live exchange rate, with a ready conversion table.
+- [GBP To CHF Converter](https://tools.nexorallc.co/gbp-to-chf/): Convert British Pounds to Swiss Francs at today’s live exchange rate, with a ready conversion table.
+- [EUR To KRW Converter](https://tools.nexorallc.co/eur-to-krw/): Convert Euros to South Korean Wons at today’s live exchange rate, with a ready conversion table.
+- [GBP To KRW Converter](https://tools.nexorallc.co/gbp-to-krw/): Convert British Pounds to South Korean Wons at today’s live exchange rate, with a ready conversion table.
+- [KRW To EUR Converter](https://tools.nexorallc.co/krw-to-eur/): Convert South Korean Wons to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To THB Converter](https://tools.nexorallc.co/eur-to-thb/): Convert Euros to Thai Bahts at today’s live exchange rate, with a ready conversion table.
+- [GBP To THB Converter](https://tools.nexorallc.co/gbp-to-thb/): Convert British Pounds to Thai Bahts at today’s live exchange rate, with a ready conversion table.
+- [THB To EUR Converter](https://tools.nexorallc.co/thb-to-eur/): Convert Thai Bahts to Euros at today’s live exchange rate, with a ready conversion table.
+- [AFN To USD Converter](https://tools.nexorallc.co/afn-to-usd/): Convert Afghan Afghanis to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To AFN Converter](https://tools.nexorallc.co/gbp-to-afn/): Convert British Pounds to Afghan Afghanis at today’s live exchange rate, with a ready conversion table.
+- [EUR To NZD Converter](https://tools.nexorallc.co/eur-to-nzd/): Convert Euros to New Zealand Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To NZD Converter](https://tools.nexorallc.co/gbp-to-nzd/): Convert British Pounds to New Zealand Dollars at today’s live exchange rate, with a ready conversion table.
+- [NZD To EUR Converter](https://tools.nexorallc.co/nzd-to-eur/): Convert New Zealand Dollars to Euros at today’s live exchange rate, with a ready conversion table.
+- [EUR To HKD Converter](https://tools.nexorallc.co/eur-to-hkd/): Convert Euros to Hong Kong Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To HKD Converter](https://tools.nexorallc.co/gbp-to-hkd/): Convert British Pounds to Hong Kong Dollars at today’s live exchange rate, with a ready conversion table.
+- [HKD To EUR Converter](https://tools.nexorallc.co/hkd-to-eur/): Convert Hong Kong Dollars to Euros at today’s live exchange rate, with a ready conversion table.
+- [PLN To USD Converter](https://tools.nexorallc.co/pln-to-usd/): Convert Polish Zlotys to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [PLN To EUR Converter](https://tools.nexorallc.co/pln-to-eur/): Convert Polish Zlotys to Euros at today’s live exchange rate, with a ready conversion table.
+- [SEK To USD Converter](https://tools.nexorallc.co/sek-to-usd/): Convert Swedish Kronas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To SEK Converter](https://tools.nexorallc.co/gbp-to-sek/): Convert British Pounds to Swedish Kronas at today’s live exchange rate, with a ready conversion table.
+- [SEK To EUR Converter](https://tools.nexorallc.co/sek-to-eur/): Convert Swedish Kronas to Euros at today’s live exchange rate, with a ready conversion table.
+- [NOK To USD Converter](https://tools.nexorallc.co/nok-to-usd/): Convert Norwegian Krones to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To NOK Converter](https://tools.nexorallc.co/gbp-to-nok/): Convert British Pounds to Norwegian Krones at today’s live exchange rate, with a ready conversion table.
+- [NOK To EUR Converter](https://tools.nexorallc.co/nok-to-eur/): Convert Norwegian Krones to Euros at today’s live exchange rate, with a ready conversion table.
+- [DKK To USD Converter](https://tools.nexorallc.co/dkk-to-usd/): Convert Danish Krones to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To DKK Converter](https://tools.nexorallc.co/eur-to-dkk/): Convert Euros to Danish Krones at today’s live exchange rate, with a ready conversion table.
+- [GBP To DKK Converter](https://tools.nexorallc.co/gbp-to-dkk/): Convert British Pounds to Danish Krones at today’s live exchange rate, with a ready conversion table.
+- [DKK To EUR Converter](https://tools.nexorallc.co/dkk-to-eur/): Convert Danish Krones to Euros at today’s live exchange rate, with a ready conversion table.
+- [CZK To USD Converter](https://tools.nexorallc.co/czk-to-usd/): Convert Czech Korunas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To CZK Converter](https://tools.nexorallc.co/gbp-to-czk/): Convert British Pounds to Czech Korunas at today’s live exchange rate, with a ready conversion table.
+- [CZK To EUR Converter](https://tools.nexorallc.co/czk-to-eur/): Convert Czech Korunas to Euros at today’s live exchange rate, with a ready conversion table.
+- [HUF To USD Converter](https://tools.nexorallc.co/huf-to-usd/): Convert Hungarian Forints to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To HUF Converter](https://tools.nexorallc.co/gbp-to-huf/): Convert British Pounds to Hungarian Forints at today’s live exchange rate, with a ready conversion table.
+- [HUF To EUR Converter](https://tools.nexorallc.co/huf-to-eur/): Convert Hungarian Forints to Euros at today’s live exchange rate, with a ready conversion table.
+- [RON To USD Converter](https://tools.nexorallc.co/ron-to-usd/): Convert Romanian Leus to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To RON Converter](https://tools.nexorallc.co/gbp-to-ron/): Convert British Pounds to Romanian Leus at today’s live exchange rate, with a ready conversion table.
+- [RON To EUR Converter](https://tools.nexorallc.co/ron-to-eur/): Convert Romanian Leus to Euros at today’s live exchange rate, with a ready conversion table.
+- [ILS To USD Converter](https://tools.nexorallc.co/ils-to-usd/): Convert Israeli Shekels to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To ILS Converter](https://tools.nexorallc.co/eur-to-ils/): Convert Euros to Israeli Shekels at today’s live exchange rate, with a ready conversion table.
+- [GBP To ILS Converter](https://tools.nexorallc.co/gbp-to-ils/): Convert British Pounds to Israeli Shekels at today’s live exchange rate, with a ready conversion table.
+- [ILS To EUR Converter](https://tools.nexorallc.co/ils-to-eur/): Convert Israeli Shekels to Euros at today’s live exchange rate, with a ready conversion table.
+- [VND To USD Converter](https://tools.nexorallc.co/vnd-to-usd/): Convert Vietnamese Dongs to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To VND Converter](https://tools.nexorallc.co/eur-to-vnd/): Convert Euros to Vietnamese Dongs at today’s live exchange rate, with a ready conversion table.
+- [GBP To VND Converter](https://tools.nexorallc.co/gbp-to-vnd/): Convert British Pounds to Vietnamese Dongs at today’s live exchange rate, with a ready conversion table.
+- [VND To EUR Converter](https://tools.nexorallc.co/vnd-to-eur/): Convert Vietnamese Dongs to Euros at today’s live exchange rate, with a ready conversion table.
+- [TWD To USD Converter](https://tools.nexorallc.co/twd-to-usd/): Convert Taiwan Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To TWD Converter](https://tools.nexorallc.co/eur-to-twd/): Convert Euros to Taiwan Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To TWD Converter](https://tools.nexorallc.co/gbp-to-twd/): Convert British Pounds to Taiwan Dollars at today’s live exchange rate, with a ready conversion table.
+- [COP To USD Converter](https://tools.nexorallc.co/cop-to-usd/): Convert Colombian Pesos to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To COP Converter](https://tools.nexorallc.co/eur-to-cop/): Convert Euros to Colombian Pesos at today’s live exchange rate, with a ready conversion table.
+- [GBP To COP Converter](https://tools.nexorallc.co/gbp-to-cop/): Convert British Pounds to Colombian Pesos at today’s live exchange rate, with a ready conversion table.
+- [ARS To USD Converter](https://tools.nexorallc.co/ars-to-usd/): Convert Argentine Pesos to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To ARS Converter](https://tools.nexorallc.co/eur-to-ars/): Convert Euros to Argentine Pesos at today’s live exchange rate, with a ready conversion table.
+- [GBP To ARS Converter](https://tools.nexorallc.co/gbp-to-ars/): Convert British Pounds to Argentine Pesos at today’s live exchange rate, with a ready conversion table.
+- [CLP To USD Converter](https://tools.nexorallc.co/clp-to-usd/): Convert Chilean Pesos to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To CLP Converter](https://tools.nexorallc.co/eur-to-clp/): Convert Euros to Chilean Pesos at today’s live exchange rate, with a ready conversion table.
+- [GBP To CLP Converter](https://tools.nexorallc.co/gbp-to-clp/): Convert British Pounds to Chilean Pesos at today’s live exchange rate, with a ready conversion table.
+- [PEN To USD Converter](https://tools.nexorallc.co/pen-to-usd/): Convert Peruvian Sols to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To PEN Converter](https://tools.nexorallc.co/eur-to-pen/): Convert Euros to Peruvian Sols at today’s live exchange rate, with a ready conversion table.
+- [GBP To PEN Converter](https://tools.nexorallc.co/gbp-to-pen/): Convert British Pounds to Peruvian Sols at today’s live exchange rate, with a ready conversion table.
+- [UAH To USD Converter](https://tools.nexorallc.co/uah-to-usd/): Convert Ukrainian Hryvnias to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To UAH Converter](https://tools.nexorallc.co/eur-to-uah/): Convert Euros to Ukrainian Hryvnias at today’s live exchange rate, with a ready conversion table.
+- [GBP To UAH Converter](https://tools.nexorallc.co/gbp-to-uah/): Convert British Pounds to Ukrainian Hryvnias at today’s live exchange rate, with a ready conversion table.
+- [UAH To EUR Converter](https://tools.nexorallc.co/uah-to-eur/): Convert Ukrainian Hryvnias to Euros at today’s live exchange rate, with a ready conversion table.
+- [GHS To USD Converter](https://tools.nexorallc.co/ghs-to-usd/): Convert Ghanaian Cedis to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To GHS Converter](https://tools.nexorallc.co/eur-to-ghs/): Convert Euros to Ghanaian Cedis at today’s live exchange rate, with a ready conversion table.
+- [GBP To GHS Converter](https://tools.nexorallc.co/gbp-to-ghs/): Convert British Pounds to Ghanaian Cedis at today’s live exchange rate, with a ready conversion table.
+- [MAD To USD Converter](https://tools.nexorallc.co/mad-to-usd/): Convert Moroccan Dirhams to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MAD Converter](https://tools.nexorallc.co/gbp-to-mad/): Convert British Pounds to Moroccan Dirhams at today’s live exchange rate, with a ready conversion table.
+- [MAD To EUR Converter](https://tools.nexorallc.co/mad-to-eur/): Convert Moroccan Dirhams to Euros at today’s live exchange rate, with a ready conversion table.
+- [RUB To USD Converter](https://tools.nexorallc.co/rub-to-usd/): Convert Russian Rubles to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To RUB Converter](https://tools.nexorallc.co/gbp-to-rub/): Convert British Pounds to Russian Rubles at today’s live exchange rate, with a ready conversion table.
+- [USD To ISK Converter](https://tools.nexorallc.co/usd-to-isk/): Convert US Dollars to Icelandic Kronas at today’s live exchange rate, with a ready conversion table.
+- [ISK To USD Converter](https://tools.nexorallc.co/isk-to-usd/): Convert Icelandic Kronas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To ISK Converter](https://tools.nexorallc.co/eur-to-isk/): Convert Euros to Icelandic Kronas at today’s live exchange rate, with a ready conversion table.
+- [GBP To ISK Converter](https://tools.nexorallc.co/gbp-to-isk/): Convert British Pounds to Icelandic Kronas at today’s live exchange rate, with a ready conversion table.
+- [ISK To EUR Converter](https://tools.nexorallc.co/isk-to-eur/): Convert Icelandic Kronas to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To BGN Converter](https://tools.nexorallc.co/usd-to-bgn/): Convert US Dollars to Bulgarian Levs at today’s live exchange rate, with a ready conversion table.
+- [BGN To USD Converter](https://tools.nexorallc.co/bgn-to-usd/): Convert Bulgarian Levs to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To BGN Converter](https://tools.nexorallc.co/eur-to-bgn/): Convert Euros to Bulgarian Levs at today’s live exchange rate, with a ready conversion table.
+- [GBP To BGN Converter](https://tools.nexorallc.co/gbp-to-bgn/): Convert British Pounds to Bulgarian Levs at today’s live exchange rate, with a ready conversion table.
+- [BGN To EUR Converter](https://tools.nexorallc.co/bgn-to-eur/): Convert Bulgarian Levs to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To RSD Converter](https://tools.nexorallc.co/usd-to-rsd/): Convert US Dollars to Serbian Dinars at today’s live exchange rate, with a ready conversion table.
+- [RSD To USD Converter](https://tools.nexorallc.co/rsd-to-usd/): Convert Serbian Dinars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To RSD Converter](https://tools.nexorallc.co/eur-to-rsd/): Convert Euros to Serbian Dinars at today’s live exchange rate, with a ready conversion table.
+- [GBP To RSD Converter](https://tools.nexorallc.co/gbp-to-rsd/): Convert British Pounds to Serbian Dinars at today’s live exchange rate, with a ready conversion table.
+- [RSD To EUR Converter](https://tools.nexorallc.co/rsd-to-eur/): Convert Serbian Dinars to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To GEL Converter](https://tools.nexorallc.co/usd-to-gel/): Convert US Dollars to Georgian Laris at today’s live exchange rate, with a ready conversion table.
+- [GEL To USD Converter](https://tools.nexorallc.co/gel-to-usd/): Convert Georgian Laris to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To GEL Converter](https://tools.nexorallc.co/eur-to-gel/): Convert Euros to Georgian Laris at today’s live exchange rate, with a ready conversion table.
+- [GBP To GEL Converter](https://tools.nexorallc.co/gbp-to-gel/): Convert British Pounds to Georgian Laris at today’s live exchange rate, with a ready conversion table.
+- [GEL To EUR Converter](https://tools.nexorallc.co/gel-to-eur/): Convert Georgian Laris to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To AMD Converter](https://tools.nexorallc.co/usd-to-amd/): Convert US Dollars to Armenian Drams at today’s live exchange rate, with a ready conversion table.
+- [AMD To USD Converter](https://tools.nexorallc.co/amd-to-usd/): Convert Armenian Drams to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To AMD Converter](https://tools.nexorallc.co/gbp-to-amd/): Convert British Pounds to Armenian Drams at today’s live exchange rate, with a ready conversion table.
+- [USD To AZN Converter](https://tools.nexorallc.co/usd-to-azn/): Convert US Dollars to Azerbaijani Manats at today’s live exchange rate, with a ready conversion table.
+- [AZN To USD Converter](https://tools.nexorallc.co/azn-to-usd/): Convert Azerbaijani Manats to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To AZN Converter](https://tools.nexorallc.co/gbp-to-azn/): Convert British Pounds to Azerbaijani Manats at today’s live exchange rate, with a ready conversion table.
+- [USD To KZT Converter](https://tools.nexorallc.co/usd-to-kzt/): Convert US Dollars to Kazakhstani Tenges at today’s live exchange rate, with a ready conversion table.
+- [KZT To USD Converter](https://tools.nexorallc.co/kzt-to-usd/): Convert Kazakhstani Tenges to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To KZT Converter](https://tools.nexorallc.co/gbp-to-kzt/): Convert British Pounds to Kazakhstani Tenges at today’s live exchange rate, with a ready conversion table.
+- [USD To UZS Converter](https://tools.nexorallc.co/usd-to-uzs/): Convert US Dollars to Uzbekistani Soms at today’s live exchange rate, with a ready conversion table.
+- [UZS To USD Converter](https://tools.nexorallc.co/uzs-to-usd/): Convert Uzbekistani Soms to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To UZS Converter](https://tools.nexorallc.co/gbp-to-uzs/): Convert British Pounds to Uzbekistani Soms at today’s live exchange rate, with a ready conversion table.
+- [USD To BYN Converter](https://tools.nexorallc.co/usd-to-byn/): Convert US Dollars to Belarusian Rubles at today’s live exchange rate, with a ready conversion table.
+- [BYN To USD Converter](https://tools.nexorallc.co/byn-to-usd/): Convert Belarusian Rubles to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To BYN Converter](https://tools.nexorallc.co/gbp-to-byn/): Convert British Pounds to Belarusian Rubles at today’s live exchange rate, with a ready conversion table.
+- [USD To MDL Converter](https://tools.nexorallc.co/usd-to-mdl/): Convert US Dollars to Moldovan Leus at today’s live exchange rate, with a ready conversion table.
+- [MDL To USD Converter](https://tools.nexorallc.co/mdl-to-usd/): Convert Moldovan Leus to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MDL Converter](https://tools.nexorallc.co/gbp-to-mdl/): Convert British Pounds to Moldovan Leus at today’s live exchange rate, with a ready conversion table.
+- [USD To ALL Converter](https://tools.nexorallc.co/usd-to-all/): Convert US Dollars to Albanian Leks at today’s live exchange rate, with a ready conversion table.
+- [ALL To USD Converter](https://tools.nexorallc.co/all-to-usd/): Convert Albanian Leks to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To ALL Converter](https://tools.nexorallc.co/eur-to-all/): Convert Euros to Albanian Leks at today’s live exchange rate, with a ready conversion table.
+- [GBP To ALL Converter](https://tools.nexorallc.co/gbp-to-all/): Convert British Pounds to Albanian Leks at today’s live exchange rate, with a ready conversion table.
+- [ALL To EUR Converter](https://tools.nexorallc.co/all-to-eur/): Convert Albanian Leks to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To MKD Converter](https://tools.nexorallc.co/usd-to-mkd/): Convert US Dollars to Macedonian Denars at today’s live exchange rate, with a ready conversion table.
+- [MKD To USD Converter](https://tools.nexorallc.co/mkd-to-usd/): Convert Macedonian Denars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To MKD Converter](https://tools.nexorallc.co/eur-to-mkd/): Convert Euros to Macedonian Denars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MKD Converter](https://tools.nexorallc.co/gbp-to-mkd/): Convert British Pounds to Macedonian Denars at today’s live exchange rate, with a ready conversion table.
+- [MKD To EUR Converter](https://tools.nexorallc.co/mkd-to-eur/): Convert Macedonian Denars to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To BAM Converter](https://tools.nexorallc.co/usd-to-bam/): Convert US Dollars to Bosnian Convertible Marks at today’s live exchange rate, with a ready conversion table.
+- [BAM To USD Converter](https://tools.nexorallc.co/bam-to-usd/): Convert Bosnian Convertible Marks to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To BAM Converter](https://tools.nexorallc.co/eur-to-bam/): Convert Euros to Bosnian Convertible Marks at today’s live exchange rate, with a ready conversion table.
+- [GBP To BAM Converter](https://tools.nexorallc.co/gbp-to-bam/): Convert British Pounds to Bosnian Convertible Marks at today’s live exchange rate, with a ready conversion table.
+- [BAM To EUR Converter](https://tools.nexorallc.co/bam-to-eur/): Convert Bosnian Convertible Marks to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To JOD Converter](https://tools.nexorallc.co/usd-to-jod/): Convert US Dollars to Jordanian Dinars at today’s live exchange rate, with a ready conversion table.
+- [JOD To USD Converter](https://tools.nexorallc.co/jod-to-usd/): Convert Jordanian Dinars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To JOD Converter](https://tools.nexorallc.co/eur-to-jod/): Convert Euros to Jordanian Dinars at today’s live exchange rate, with a ready conversion table.
+- [GBP To JOD Converter](https://tools.nexorallc.co/gbp-to-jod/): Convert British Pounds to Jordanian Dinars at today’s live exchange rate, with a ready conversion table.
+- [USD To LBP Converter](https://tools.nexorallc.co/usd-to-lbp/): Convert US Dollars to Lebanese Pounds at today’s live exchange rate, with a ready conversion table.
+- [LBP To USD Converter](https://tools.nexorallc.co/lbp-to-usd/): Convert Lebanese Pounds to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To LBP Converter](https://tools.nexorallc.co/eur-to-lbp/): Convert Euros to Lebanese Pounds at today’s live exchange rate, with a ready conversion table.
+- [GBP To LBP Converter](https://tools.nexorallc.co/gbp-to-lbp/): Convert British Pounds to Lebanese Pounds at today’s live exchange rate, with a ready conversion table.
+- [USD To IQD Converter](https://tools.nexorallc.co/usd-to-iqd/): Convert US Dollars to Iraqi Dinars at today’s live exchange rate, with a ready conversion table.
+- [IQD To USD Converter](https://tools.nexorallc.co/iqd-to-usd/): Convert Iraqi Dinars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To IQD Converter](https://tools.nexorallc.co/gbp-to-iqd/): Convert British Pounds to Iraqi Dinars at today’s live exchange rate, with a ready conversion table.
+- [USD To IRR Converter](https://tools.nexorallc.co/usd-to-irr/): Convert US Dollars to Iranian Rials at today’s live exchange rate, with a ready conversion table.
+- [IRR To USD Converter](https://tools.nexorallc.co/irr-to-usd/): Convert Iranian Rials to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To IRR Converter](https://tools.nexorallc.co/gbp-to-irr/): Convert British Pounds to Iranian Rials at today’s live exchange rate, with a ready conversion table.
+- [USD To YER Converter](https://tools.nexorallc.co/usd-to-yer/): Convert US Dollars to Yemeni Rials at today’s live exchange rate, with a ready conversion table.
+- [YER To USD Converter](https://tools.nexorallc.co/yer-to-usd/): Convert Yemeni Rials to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To YER Converter](https://tools.nexorallc.co/gbp-to-yer/): Convert British Pounds to Yemeni Rials at today’s live exchange rate, with a ready conversion table.
+- [USD To SYP Converter](https://tools.nexorallc.co/usd-to-syp/): Convert US Dollars to Syrian Pounds at today’s live exchange rate, with a ready conversion table.
+- [SYP To USD Converter](https://tools.nexorallc.co/syp-to-usd/): Convert Syrian Pounds to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To SYP Converter](https://tools.nexorallc.co/gbp-to-syp/): Convert British Pounds to Syrian Pounds at today’s live exchange rate, with a ready conversion table.
+- [USD To LYD Converter](https://tools.nexorallc.co/usd-to-lyd/): Convert US Dollars to Libyan Dinars at today’s live exchange rate, with a ready conversion table.
+- [LYD To USD Converter](https://tools.nexorallc.co/lyd-to-usd/): Convert Libyan Dinars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To LYD Converter](https://tools.nexorallc.co/gbp-to-lyd/): Convert British Pounds to Libyan Dinars at today’s live exchange rate, with a ready conversion table.
+- [USD To TND Converter](https://tools.nexorallc.co/usd-to-tnd/): Convert US Dollars to Tunisian Dinars at today’s live exchange rate, with a ready conversion table.
+- [TND To USD Converter](https://tools.nexorallc.co/tnd-to-usd/): Convert Tunisian Dinars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To TND Converter](https://tools.nexorallc.co/eur-to-tnd/): Convert Euros to Tunisian Dinars at today’s live exchange rate, with a ready conversion table.
+- [GBP To TND Converter](https://tools.nexorallc.co/gbp-to-tnd/): Convert British Pounds to Tunisian Dinars at today’s live exchange rate, with a ready conversion table.
+- [TND To EUR Converter](https://tools.nexorallc.co/tnd-to-eur/): Convert Tunisian Dinars to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To DZD Converter](https://tools.nexorallc.co/usd-to-dzd/): Convert US Dollars to Algerian Dinars at today’s live exchange rate, with a ready conversion table.
+- [DZD To USD Converter](https://tools.nexorallc.co/dzd-to-usd/): Convert Algerian Dinars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To DZD Converter](https://tools.nexorallc.co/eur-to-dzd/): Convert Euros to Algerian Dinars at today’s live exchange rate, with a ready conversion table.
+- [GBP To DZD Converter](https://tools.nexorallc.co/gbp-to-dzd/): Convert British Pounds to Algerian Dinars at today’s live exchange rate, with a ready conversion table.
+- [DZD To EUR Converter](https://tools.nexorallc.co/dzd-to-eur/): Convert Algerian Dinars to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To SDG Converter](https://tools.nexorallc.co/usd-to-sdg/): Convert US Dollars to Sudanese Pounds at today’s live exchange rate, with a ready conversion table.
+- [SDG To USD Converter](https://tools.nexorallc.co/sdg-to-usd/): Convert Sudanese Pounds to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To SDG Converter](https://tools.nexorallc.co/gbp-to-sdg/): Convert British Pounds to Sudanese Pounds at today’s live exchange rate, with a ready conversion table.
+- [USD To ETB Converter](https://tools.nexorallc.co/usd-to-etb/): Convert US Dollars to Ethiopian Birrs at today’s live exchange rate, with a ready conversion table.
+- [ETB To USD Converter](https://tools.nexorallc.co/etb-to-usd/): Convert Ethiopian Birrs to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To ETB Converter](https://tools.nexorallc.co/gbp-to-etb/): Convert British Pounds to Ethiopian Birrs at today’s live exchange rate, with a ready conversion table.
+- [USD To TZS Converter](https://tools.nexorallc.co/usd-to-tzs/): Convert US Dollars to Tanzanian Shillings at today’s live exchange rate, with a ready conversion table.
+- [TZS To USD Converter](https://tools.nexorallc.co/tzs-to-usd/): Convert Tanzanian Shillings to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To TZS Converter](https://tools.nexorallc.co/gbp-to-tzs/): Convert British Pounds to Tanzanian Shillings at today’s live exchange rate, with a ready conversion table.
+- [USD To UGX Converter](https://tools.nexorallc.co/usd-to-ugx/): Convert US Dollars to Ugandan Shillings at today’s live exchange rate, with a ready conversion table.
+- [UGX To USD Converter](https://tools.nexorallc.co/ugx-to-usd/): Convert Ugandan Shillings to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To UGX Converter](https://tools.nexorallc.co/gbp-to-ugx/): Convert British Pounds to Ugandan Shillings at today’s live exchange rate, with a ready conversion table.
+- [USD To RWF Converter](https://tools.nexorallc.co/usd-to-rwf/): Convert US Dollars to Rwandan Francs at today’s live exchange rate, with a ready conversion table.
+- [RWF To USD Converter](https://tools.nexorallc.co/rwf-to-usd/): Convert Rwandan Francs to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To RWF Converter](https://tools.nexorallc.co/gbp-to-rwf/): Convert British Pounds to Rwandan Francs at today’s live exchange rate, with a ready conversion table.
+- [USD To ZMW Converter](https://tools.nexorallc.co/usd-to-zmw/): Convert US Dollars to Zambian Kwachas at today’s live exchange rate, with a ready conversion table.
+- [ZMW To USD Converter](https://tools.nexorallc.co/zmw-to-usd/): Convert Zambian Kwachas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To ZMW Converter](https://tools.nexorallc.co/gbp-to-zmw/): Convert British Pounds to Zambian Kwachas at today’s live exchange rate, with a ready conversion table.
+- [USD To MWK Converter](https://tools.nexorallc.co/usd-to-mwk/): Convert US Dollars to Malawian Kwachas at today’s live exchange rate, with a ready conversion table.
+- [MWK To USD Converter](https://tools.nexorallc.co/mwk-to-usd/): Convert Malawian Kwachas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MWK Converter](https://tools.nexorallc.co/gbp-to-mwk/): Convert British Pounds to Malawian Kwachas at today’s live exchange rate, with a ready conversion table.
+- [USD To MZN Converter](https://tools.nexorallc.co/usd-to-mzn/): Convert US Dollars to Mozambican Meticals at today’s live exchange rate, with a ready conversion table.
+- [MZN To USD Converter](https://tools.nexorallc.co/mzn-to-usd/): Convert Mozambican Meticals to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MZN Converter](https://tools.nexorallc.co/gbp-to-mzn/): Convert British Pounds to Mozambican Meticals at today’s live exchange rate, with a ready conversion table.
+- [USD To AOA Converter](https://tools.nexorallc.co/usd-to-aoa/): Convert US Dollars to Angolan Kwanzas at today’s live exchange rate, with a ready conversion table.
+- [AOA To USD Converter](https://tools.nexorallc.co/aoa-to-usd/): Convert Angolan Kwanzas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To AOA Converter](https://tools.nexorallc.co/gbp-to-aoa/): Convert British Pounds to Angolan Kwanzas at today’s live exchange rate, with a ready conversion table.
+- [USD To BWP Converter](https://tools.nexorallc.co/usd-to-bwp/): Convert US Dollars to Botswana Pulas at today’s live exchange rate, with a ready conversion table.
+- [BWP To USD Converter](https://tools.nexorallc.co/bwp-to-usd/): Convert Botswana Pulas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To BWP Converter](https://tools.nexorallc.co/gbp-to-bwp/): Convert British Pounds to Botswana Pulas at today’s live exchange rate, with a ready conversion table.
+- [USD To NAD Converter](https://tools.nexorallc.co/usd-to-nad/): Convert US Dollars to Namibian Dollars at today’s live exchange rate, with a ready conversion table.
+- [NAD To USD Converter](https://tools.nexorallc.co/nad-to-usd/): Convert Namibian Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To NAD Converter](https://tools.nexorallc.co/gbp-to-nad/): Convert British Pounds to Namibian Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To MUR Converter](https://tools.nexorallc.co/usd-to-mur/): Convert US Dollars to Mauritian Rupees at today’s live exchange rate, with a ready conversion table.
+- [MUR To USD Converter](https://tools.nexorallc.co/mur-to-usd/): Convert Mauritian Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MUR Converter](https://tools.nexorallc.co/gbp-to-mur/): Convert British Pounds to Mauritian Rupees at today’s live exchange rate, with a ready conversion table.
+- [USD To XOF Converter](https://tools.nexorallc.co/usd-to-xof/): Convert US Dollars to West African CFA Francs at today’s live exchange rate, with a ready conversion table.
+- [XOF To USD Converter](https://tools.nexorallc.co/xof-to-usd/): Convert West African CFA Francs to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To XOF Converter](https://tools.nexorallc.co/eur-to-xof/): Convert Euros to West African CFA Francs at today’s live exchange rate, with a ready conversion table.
+- [GBP To XOF Converter](https://tools.nexorallc.co/gbp-to-xof/): Convert British Pounds to West African CFA Francs at today’s live exchange rate, with a ready conversion table.
+- [XOF To EUR Converter](https://tools.nexorallc.co/xof-to-eur/): Convert West African CFA Francs to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To XAF Converter](https://tools.nexorallc.co/usd-to-xaf/): Convert US Dollars to Central African CFA Francs at today’s live exchange rate, with a ready conversion table.
+- [XAF To USD Converter](https://tools.nexorallc.co/xaf-to-usd/): Convert Central African CFA Francs to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [EUR To XAF Converter](https://tools.nexorallc.co/eur-to-xaf/): Convert Euros to Central African CFA Francs at today’s live exchange rate, with a ready conversion table.
+- [GBP To XAF Converter](https://tools.nexorallc.co/gbp-to-xaf/): Convert British Pounds to Central African CFA Francs at today’s live exchange rate, with a ready conversion table.
+- [XAF To EUR Converter](https://tools.nexorallc.co/xaf-to-eur/): Convert Central African CFA Francs to Euros at today’s live exchange rate, with a ready conversion table.
+- [USD To GMD Converter](https://tools.nexorallc.co/usd-to-gmd/): Convert US Dollars to Gambian Dalasis at today’s live exchange rate, with a ready conversion table.
+- [GMD To USD Converter](https://tools.nexorallc.co/gmd-to-usd/): Convert Gambian Dalasis to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To GMD Converter](https://tools.nexorallc.co/gbp-to-gmd/): Convert British Pounds to Gambian Dalasis at today’s live exchange rate, with a ready conversion table.
+- [USD To SLE Converter](https://tools.nexorallc.co/usd-to-sle/): Convert US Dollars to Sierra Leonean Leones at today’s live exchange rate, with a ready conversion table.
+- [SLE To USD Converter](https://tools.nexorallc.co/sle-to-usd/): Convert Sierra Leonean Leones to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To SLE Converter](https://tools.nexorallc.co/gbp-to-sle/): Convert British Pounds to Sierra Leonean Leones at today’s live exchange rate, with a ready conversion table.
+- [USD To LRD Converter](https://tools.nexorallc.co/usd-to-lrd/): Convert US Dollars to Liberian Dollars at today’s live exchange rate, with a ready conversion table.
+- [LRD To USD Converter](https://tools.nexorallc.co/lrd-to-usd/): Convert Liberian Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To LRD Converter](https://tools.nexorallc.co/gbp-to-lrd/): Convert British Pounds to Liberian Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To CDF Converter](https://tools.nexorallc.co/usd-to-cdf/): Convert US Dollars to Congolese Francs at today’s live exchange rate, with a ready conversion table.
+- [CDF To USD Converter](https://tools.nexorallc.co/cdf-to-usd/): Convert Congolese Francs to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To CDF Converter](https://tools.nexorallc.co/gbp-to-cdf/): Convert British Pounds to Congolese Francs at today’s live exchange rate, with a ready conversion table.
+- [USD To SOS Converter](https://tools.nexorallc.co/usd-to-sos/): Convert US Dollars to Somali Shillings at today’s live exchange rate, with a ready conversion table.
+- [SOS To USD Converter](https://tools.nexorallc.co/sos-to-usd/): Convert Somali Shillings to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To SOS Converter](https://tools.nexorallc.co/gbp-to-sos/): Convert British Pounds to Somali Shillings at today’s live exchange rate, with a ready conversion table.
+- [USD To DJF Converter](https://tools.nexorallc.co/usd-to-djf/): Convert US Dollars to Djiboutian Francs at today’s live exchange rate, with a ready conversion table.
+- [DJF To USD Converter](https://tools.nexorallc.co/djf-to-usd/): Convert Djiboutian Francs to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To DJF Converter](https://tools.nexorallc.co/gbp-to-djf/): Convert British Pounds to Djiboutian Francs at today’s live exchange rate, with a ready conversion table.
+- [USD To MGA Converter](https://tools.nexorallc.co/usd-to-mga/): Convert US Dollars to Malagasy Ariarys at today’s live exchange rate, with a ready conversion table.
+- [MGA To USD Converter](https://tools.nexorallc.co/mga-to-usd/): Convert Malagasy Ariarys to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MGA Converter](https://tools.nexorallc.co/gbp-to-mga/): Convert British Pounds to Malagasy Ariarys at today’s live exchange rate, with a ready conversion table.
+- [USD To SCR Converter](https://tools.nexorallc.co/usd-to-scr/): Convert US Dollars to Seychellois Rupees at today’s live exchange rate, with a ready conversion table.
+- [SCR To USD Converter](https://tools.nexorallc.co/scr-to-usd/): Convert Seychellois Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To SCR Converter](https://tools.nexorallc.co/gbp-to-scr/): Convert British Pounds to Seychellois Rupees at today’s live exchange rate, with a ready conversion table.
+- [USD To MMK Converter](https://tools.nexorallc.co/usd-to-mmk/): Convert US Dollars to Myanmar Kyats at today’s live exchange rate, with a ready conversion table.
+- [MMK To USD Converter](https://tools.nexorallc.co/mmk-to-usd/): Convert Myanmar Kyats to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MMK Converter](https://tools.nexorallc.co/gbp-to-mmk/): Convert British Pounds to Myanmar Kyats at today’s live exchange rate, with a ready conversion table.
+- [USD To KHR Converter](https://tools.nexorallc.co/usd-to-khr/): Convert US Dollars to Cambodian Riels at today’s live exchange rate, with a ready conversion table.
+- [KHR To USD Converter](https://tools.nexorallc.co/khr-to-usd/): Convert Cambodian Riels to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To KHR Converter](https://tools.nexorallc.co/gbp-to-khr/): Convert British Pounds to Cambodian Riels at today’s live exchange rate, with a ready conversion table.
+- [USD To LAK Converter](https://tools.nexorallc.co/usd-to-lak/): Convert US Dollars to Lao Kips at today’s live exchange rate, with a ready conversion table.
+- [LAK To USD Converter](https://tools.nexorallc.co/lak-to-usd/): Convert Lao Kips to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To LAK Converter](https://tools.nexorallc.co/gbp-to-lak/): Convert British Pounds to Lao Kips at today’s live exchange rate, with a ready conversion table.
+- [USD To BND Converter](https://tools.nexorallc.co/usd-to-bnd/): Convert US Dollars to Brunei Dollars at today’s live exchange rate, with a ready conversion table.
+- [BND To USD Converter](https://tools.nexorallc.co/bnd-to-usd/): Convert Brunei Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To BND Converter](https://tools.nexorallc.co/gbp-to-bnd/): Convert British Pounds to Brunei Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To MOP Converter](https://tools.nexorallc.co/usd-to-mop/): Convert US Dollars to Macanese Patacas at today’s live exchange rate, with a ready conversion table.
+- [MOP To USD Converter](https://tools.nexorallc.co/mop-to-usd/): Convert Macanese Patacas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MOP Converter](https://tools.nexorallc.co/gbp-to-mop/): Convert British Pounds to Macanese Patacas at today’s live exchange rate, with a ready conversion table.
+- [USD To MNT Converter](https://tools.nexorallc.co/usd-to-mnt/): Convert US Dollars to Mongolian Tugriks at today’s live exchange rate, with a ready conversion table.
+- [MNT To USD Converter](https://tools.nexorallc.co/mnt-to-usd/): Convert Mongolian Tugriks to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MNT Converter](https://tools.nexorallc.co/gbp-to-mnt/): Convert British Pounds to Mongolian Tugriks at today’s live exchange rate, with a ready conversion table.
+- [USD To MVR Converter](https://tools.nexorallc.co/usd-to-mvr/): Convert US Dollars to Maldivian Rufiyaas at today’s live exchange rate, with a ready conversion table.
+- [MVR To USD Converter](https://tools.nexorallc.co/mvr-to-usd/): Convert Maldivian Rufiyaas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To MVR Converter](https://tools.nexorallc.co/gbp-to-mvr/): Convert British Pounds to Maldivian Rufiyaas at today’s live exchange rate, with a ready conversion table.
+- [USD To BTN Converter](https://tools.nexorallc.co/usd-to-btn/): Convert US Dollars to Bhutanese Ngultrums at today’s live exchange rate, with a ready conversion table.
+- [BTN To USD Converter](https://tools.nexorallc.co/btn-to-usd/): Convert Bhutanese Ngultrums to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To BTN Converter](https://tools.nexorallc.co/gbp-to-btn/): Convert British Pounds to Bhutanese Ngultrums at today’s live exchange rate, with a ready conversion table.
+- [USD To FJD Converter](https://tools.nexorallc.co/usd-to-fjd/): Convert US Dollars to Fijian Dollars at today’s live exchange rate, with a ready conversion table.
+- [FJD To USD Converter](https://tools.nexorallc.co/fjd-to-usd/): Convert Fijian Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To FJD Converter](https://tools.nexorallc.co/gbp-to-fjd/): Convert British Pounds to Fijian Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To PGK Converter](https://tools.nexorallc.co/usd-to-pgk/): Convert US Dollars to Papua New Guinean Kinas at today’s live exchange rate, with a ready conversion table.
+- [PGK To USD Converter](https://tools.nexorallc.co/pgk-to-usd/): Convert Papua New Guinean Kinas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To PGK Converter](https://tools.nexorallc.co/gbp-to-pgk/): Convert British Pounds to Papua New Guinean Kinas at today’s live exchange rate, with a ready conversion table.
+- [USD To XPF Converter](https://tools.nexorallc.co/usd-to-xpf/): Convert US Dollars to CFP Francs at today’s live exchange rate, with a ready conversion table.
+- [XPF To USD Converter](https://tools.nexorallc.co/xpf-to-usd/): Convert CFP Francs to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To XPF Converter](https://tools.nexorallc.co/gbp-to-xpf/): Convert British Pounds to CFP Francs at today’s live exchange rate, with a ready conversion table.
+- [USD To JMD Converter](https://tools.nexorallc.co/usd-to-jmd/): Convert US Dollars to Jamaican Dollars at today’s live exchange rate, with a ready conversion table.
+- [JMD To USD Converter](https://tools.nexorallc.co/jmd-to-usd/): Convert Jamaican Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To JMD Converter](https://tools.nexorallc.co/gbp-to-jmd/): Convert British Pounds to Jamaican Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To TTD Converter](https://tools.nexorallc.co/usd-to-ttd/): Convert US Dollars to Trinidad And Tobago Dollars at today’s live exchange rate, with a ready conversion table.
+- [TTD To USD Converter](https://tools.nexorallc.co/ttd-to-usd/): Convert Trinidad And Tobago Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To TTD Converter](https://tools.nexorallc.co/gbp-to-ttd/): Convert British Pounds to Trinidad And Tobago Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To BBD Converter](https://tools.nexorallc.co/usd-to-bbd/): Convert US Dollars to Barbadian Dollars at today’s live exchange rate, with a ready conversion table.
+- [BBD To USD Converter](https://tools.nexorallc.co/bbd-to-usd/): Convert Barbadian Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To BBD Converter](https://tools.nexorallc.co/gbp-to-bbd/): Convert British Pounds to Barbadian Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To BSD Converter](https://tools.nexorallc.co/usd-to-bsd/): Convert US Dollars to Bahamian Dollars at today’s live exchange rate, with a ready conversion table.
+- [BSD To USD Converter](https://tools.nexorallc.co/bsd-to-usd/): Convert Bahamian Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To BSD Converter](https://tools.nexorallc.co/gbp-to-bsd/): Convert British Pounds to Bahamian Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To DOP Converter](https://tools.nexorallc.co/usd-to-dop/): Convert US Dollars to Dominican Pesos at today’s live exchange rate, with a ready conversion table.
+- [DOP To USD Converter](https://tools.nexorallc.co/dop-to-usd/): Convert Dominican Pesos to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To DOP Converter](https://tools.nexorallc.co/gbp-to-dop/): Convert British Pounds to Dominican Pesos at today’s live exchange rate, with a ready conversion table.
+- [USD To HTG Converter](https://tools.nexorallc.co/usd-to-htg/): Convert US Dollars to Haitian Gourdes at today’s live exchange rate, with a ready conversion table.
+- [HTG To USD Converter](https://tools.nexorallc.co/htg-to-usd/): Convert Haitian Gourdes to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To HTG Converter](https://tools.nexorallc.co/gbp-to-htg/): Convert British Pounds to Haitian Gourdes at today’s live exchange rate, with a ready conversion table.
+- [USD To CUP Converter](https://tools.nexorallc.co/usd-to-cup/): Convert US Dollars to Cuban Pesos at today’s live exchange rate, with a ready conversion table.
+- [CUP To USD Converter](https://tools.nexorallc.co/cup-to-usd/): Convert Cuban Pesos to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To CUP Converter](https://tools.nexorallc.co/gbp-to-cup/): Convert British Pounds to Cuban Pesos at today’s live exchange rate, with a ready conversion table.
+- [USD To GTQ Converter](https://tools.nexorallc.co/usd-to-gtq/): Convert US Dollars to Guatemalan Quetzals at today’s live exchange rate, with a ready conversion table.
+- [GTQ To USD Converter](https://tools.nexorallc.co/gtq-to-usd/): Convert Guatemalan Quetzals to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To GTQ Converter](https://tools.nexorallc.co/gbp-to-gtq/): Convert British Pounds to Guatemalan Quetzals at today’s live exchange rate, with a ready conversion table.
+- [USD To HNL Converter](https://tools.nexorallc.co/usd-to-hnl/): Convert US Dollars to Honduran Lempiras at today’s live exchange rate, with a ready conversion table.
+- [HNL To USD Converter](https://tools.nexorallc.co/hnl-to-usd/): Convert Honduran Lempiras to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To HNL Converter](https://tools.nexorallc.co/gbp-to-hnl/): Convert British Pounds to Honduran Lempiras at today’s live exchange rate, with a ready conversion table.
+- [USD To NIO Converter](https://tools.nexorallc.co/usd-to-nio/): Convert US Dollars to Nicaraguan Cordobas at today’s live exchange rate, with a ready conversion table.
+- [NIO To USD Converter](https://tools.nexorallc.co/nio-to-usd/): Convert Nicaraguan Cordobas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To NIO Converter](https://tools.nexorallc.co/gbp-to-nio/): Convert British Pounds to Nicaraguan Cordobas at today’s live exchange rate, with a ready conversion table.
+- [USD To CRC Converter](https://tools.nexorallc.co/usd-to-crc/): Convert US Dollars to Costa Rican Colons at today’s live exchange rate, with a ready conversion table.
+- [CRC To USD Converter](https://tools.nexorallc.co/crc-to-usd/): Convert Costa Rican Colons to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To CRC Converter](https://tools.nexorallc.co/gbp-to-crc/): Convert British Pounds to Costa Rican Colons at today’s live exchange rate, with a ready conversion table.
+- [USD To PAB Converter](https://tools.nexorallc.co/usd-to-pab/): Convert US Dollars to Panamanian Balboas at today’s live exchange rate, with a ready conversion table.
+- [PAB To USD Converter](https://tools.nexorallc.co/pab-to-usd/): Convert Panamanian Balboas to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To PAB Converter](https://tools.nexorallc.co/gbp-to-pab/): Convert British Pounds to Panamanian Balboas at today’s live exchange rate, with a ready conversion table.
+- [USD To BZD Converter](https://tools.nexorallc.co/usd-to-bzd/): Convert US Dollars to Belize Dollars at today’s live exchange rate, with a ready conversion table.
+- [BZD To USD Converter](https://tools.nexorallc.co/bzd-to-usd/): Convert Belize Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To BZD Converter](https://tools.nexorallc.co/gbp-to-bzd/): Convert British Pounds to Belize Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To XCD Converter](https://tools.nexorallc.co/usd-to-xcd/): Convert US Dollars to East Caribbean Dollars at today’s live exchange rate, with a ready conversion table.
+- [XCD To USD Converter](https://tools.nexorallc.co/xcd-to-usd/): Convert East Caribbean Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To XCD Converter](https://tools.nexorallc.co/gbp-to-xcd/): Convert British Pounds to East Caribbean Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To UYU Converter](https://tools.nexorallc.co/usd-to-uyu/): Convert US Dollars to Uruguayan Pesos at today’s live exchange rate, with a ready conversion table.
+- [UYU To USD Converter](https://tools.nexorallc.co/uyu-to-usd/): Convert Uruguayan Pesos to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To UYU Converter](https://tools.nexorallc.co/gbp-to-uyu/): Convert British Pounds to Uruguayan Pesos at today’s live exchange rate, with a ready conversion table.
+- [USD To PYG Converter](https://tools.nexorallc.co/usd-to-pyg/): Convert US Dollars to Paraguayan Guaranis at today’s live exchange rate, with a ready conversion table.
+- [PYG To USD Converter](https://tools.nexorallc.co/pyg-to-usd/): Convert Paraguayan Guaranis to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To PYG Converter](https://tools.nexorallc.co/gbp-to-pyg/): Convert British Pounds to Paraguayan Guaranis at today’s live exchange rate, with a ready conversion table.
+- [USD To BOB Converter](https://tools.nexorallc.co/usd-to-bob/): Convert US Dollars to Bolivian Bolivianos at today’s live exchange rate, with a ready conversion table.
+- [BOB To USD Converter](https://tools.nexorallc.co/bob-to-usd/): Convert Bolivian Bolivianos to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To BOB Converter](https://tools.nexorallc.co/gbp-to-bob/): Convert British Pounds to Bolivian Bolivianos at today’s live exchange rate, with a ready conversion table.
+- [USD To VES Converter](https://tools.nexorallc.co/usd-to-ves/): Convert US Dollars to Venezuelan Bolivars at today’s live exchange rate, with a ready conversion table.
+- [VES To USD Converter](https://tools.nexorallc.co/ves-to-usd/): Convert Venezuelan Bolivars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To VES Converter](https://tools.nexorallc.co/gbp-to-ves/): Convert British Pounds to Venezuelan Bolivars at today’s live exchange rate, with a ready conversion table.
+- [USD To GYD Converter](https://tools.nexorallc.co/usd-to-gyd/): Convert US Dollars to Guyanese Dollars at today’s live exchange rate, with a ready conversion table.
+- [GYD To USD Converter](https://tools.nexorallc.co/gyd-to-usd/): Convert Guyanese Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To GYD Converter](https://tools.nexorallc.co/gbp-to-gyd/): Convert British Pounds to Guyanese Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To SRD Converter](https://tools.nexorallc.co/usd-to-srd/): Convert US Dollars to Surinamese Dollars at today’s live exchange rate, with a ready conversion table.
+- [SRD To USD Converter](https://tools.nexorallc.co/srd-to-usd/): Convert Surinamese Dollars to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To SRD Converter](https://tools.nexorallc.co/gbp-to-srd/): Convert British Pounds to Surinamese Dollars at today’s live exchange rate, with a ready conversion table.
+- [USD To TJS Converter](https://tools.nexorallc.co/usd-to-tjs/): Convert US Dollars to Tajikistani Somonis at today’s live exchange rate, with a ready conversion table.
+- [TJS To USD Converter](https://tools.nexorallc.co/tjs-to-usd/): Convert Tajikistani Somonis to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To TJS Converter](https://tools.nexorallc.co/gbp-to-tjs/): Convert British Pounds to Tajikistani Somonis at today’s live exchange rate, with a ready conversion table.
+- [USD To KGS Converter](https://tools.nexorallc.co/usd-to-kgs/): Convert US Dollars to Kyrgyzstani Soms at today’s live exchange rate, with a ready conversion table.
+- [KGS To USD Converter](https://tools.nexorallc.co/kgs-to-usd/): Convert Kyrgyzstani Soms to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To KGS Converter](https://tools.nexorallc.co/gbp-to-kgs/): Convert British Pounds to Kyrgyzstani Soms at today’s live exchange rate, with a ready conversion table.
+- [USD To TMT Converter](https://tools.nexorallc.co/usd-to-tmt/): Convert US Dollars to Turkmenistani Manats at today’s live exchange rate, with a ready conversion table.
+- [TMT To USD Converter](https://tools.nexorallc.co/tmt-to-usd/): Convert Turkmenistani Manats to US Dollars at today’s live exchange rate, with a ready conversion table.
+- [GBP To TMT Converter](https://tools.nexorallc.co/gbp-to-tmt/): Convert British Pounds to Turkmenistani Manats at today’s live exchange rate, with a ready conversion table.
 
 ### [Health & Fitness](https://tools.nexorallc.co/health/)
 BMI, calories, water, sleep, pregnancy and fitness numbers.
@@ -695,6 +1147,11 @@ Age, date differences, time zones, countdowns and calendars.
 - [Zodiac Sign Calculator](https://tools.nexorallc.co/zodiac-sign-calculator/): Find your zodiac (star) sign from your birthday.
 - [Hours And Minutes Calculator](https://tools.nexorallc.co/hours-calculator/): Add or subtract hours and minutes.
 - [Birthday Countdown](https://tools.nexorallc.co/birthday-countdown/): See how many days until your next birthday and how old you will be.
+- [Days Until Christmas](https://tools.nexorallc.co/days-until-christmas/): Live countdown to Christmas: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until New Year](https://tools.nexorallc.co/days-until-new-year/): Live countdown to New Year: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Halloween](https://tools.nexorallc.co/days-until-halloween/): Live countdown to Halloween: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Thanksgiving](https://tools.nexorallc.co/days-until-thanksgiving/): Live countdown to Thanksgiving: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Easter](https://tools.nexorallc.co/days-until-easter/): Live countdown to Easter: how many days, weeks, hours and seconds are left, and which weekday it falls on.
 - [PST To EST Converter](https://tools.nexorallc.co/pst-to-est/): Convert Pacific Time (PST/PDT) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
 - [EST To PST Converter](https://tools.nexorallc.co/est-to-pst/): Convert Eastern Time (EST/EDT) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
 - [EST To GMT Converter](https://tools.nexorallc.co/est-to-gmt/): Convert Eastern Time (EST/EDT) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
@@ -839,6 +1296,145 @@ Age, date differences, time zones, countdowns and calendars.
 - [AST To EST Converter](https://tools.nexorallc.co/ast-to-est/): Convert Arabia Standard Time (Riyadh) to Eastern Time (EST/EDT), with daylight saving time handled automatically.
 - [AST To UTC Converter](https://tools.nexorallc.co/ast-to-utc/): Convert Arabia Standard Time (Riyadh) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
 - [AST To GMT Converter](https://tools.nexorallc.co/ast-to-gmt/): Convert Arabia Standard Time (Riyadh) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [PST To GST Converter](https://tools.nexorallc.co/pst-to-gst/): Convert Pacific Time (PST/PDT) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [PST To SGT Converter](https://tools.nexorallc.co/pst-to-sgt/): Convert Pacific Time (PST/PDT) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [PST To HKT Converter](https://tools.nexorallc.co/pst-to-hkt/): Convert Pacific Time (PST/PDT) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [PST To KST Converter](https://tools.nexorallc.co/pst-to-kst/): Convert Pacific Time (PST/PDT) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [PST To EET Converter](https://tools.nexorallc.co/pst-to-eet/): Convert Pacific Time (PST/PDT) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [PST To MSK Converter](https://tools.nexorallc.co/pst-to-msk/): Convert Pacific Time (PST/PDT) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [MST To BST Converter](https://tools.nexorallc.co/mst-to-bst/): Convert Mountain Time (MST/MDT) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [MST To CET Converter](https://tools.nexorallc.co/mst-to-cet/): Convert Mountain Time (MST/MDT) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [MST To GST Converter](https://tools.nexorallc.co/mst-to-gst/): Convert Mountain Time (MST/MDT) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [MST To SGT Converter](https://tools.nexorallc.co/mst-to-sgt/): Convert Mountain Time (MST/MDT) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [MST To JST Converter](https://tools.nexorallc.co/mst-to-jst/): Convert Mountain Time (MST/MDT) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [MST To AEST Converter](https://tools.nexorallc.co/mst-to-aest/): Convert Mountain Time (MST/MDT) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [MST To HKT Converter](https://tools.nexorallc.co/mst-to-hkt/): Convert Mountain Time (MST/MDT) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [MST To KST Converter](https://tools.nexorallc.co/mst-to-kst/): Convert Mountain Time (MST/MDT) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [MST To EET Converter](https://tools.nexorallc.co/mst-to-eet/): Convert Mountain Time (MST/MDT) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [MST To MSK Converter](https://tools.nexorallc.co/mst-to-msk/): Convert Mountain Time (MST/MDT) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [CST To GST Converter](https://tools.nexorallc.co/cst-to-gst/): Convert Central Time (CST/CDT) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [CST To SGT Converter](https://tools.nexorallc.co/cst-to-sgt/): Convert Central Time (CST/CDT) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [CST To JST Converter](https://tools.nexorallc.co/cst-to-jst/): Convert Central Time (CST/CDT) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [CST To AEST Converter](https://tools.nexorallc.co/cst-to-aest/): Convert Central Time (CST/CDT) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [CST To HKT Converter](https://tools.nexorallc.co/cst-to-hkt/): Convert Central Time (CST/CDT) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [CST To KST Converter](https://tools.nexorallc.co/cst-to-kst/): Convert Central Time (CST/CDT) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [CST To EET Converter](https://tools.nexorallc.co/cst-to-eet/): Convert Central Time (CST/CDT) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [CST To MSK Converter](https://tools.nexorallc.co/cst-to-msk/): Convert Central Time (CST/CDT) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [EST To SGT Converter](https://tools.nexorallc.co/est-to-sgt/): Convert Eastern Time (EST/EDT) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [EST To HKT Converter](https://tools.nexorallc.co/est-to-hkt/): Convert Eastern Time (EST/EDT) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [EST To KST Converter](https://tools.nexorallc.co/est-to-kst/): Convert Eastern Time (EST/EDT) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [EST To EET Converter](https://tools.nexorallc.co/est-to-eet/): Convert Eastern Time (EST/EDT) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [EST To MSK Converter](https://tools.nexorallc.co/est-to-msk/): Convert Eastern Time (EST/EDT) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [GMT To BST Converter](https://tools.nexorallc.co/gmt-to-bst/): Convert Greenwich Mean Time (GMT) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [GMT To SGT Converter](https://tools.nexorallc.co/gmt-to-sgt/): Convert Greenwich Mean Time (GMT) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [GMT To HKT Converter](https://tools.nexorallc.co/gmt-to-hkt/): Convert Greenwich Mean Time (GMT) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [GMT To KST Converter](https://tools.nexorallc.co/gmt-to-kst/): Convert Greenwich Mean Time (GMT) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [GMT To EET Converter](https://tools.nexorallc.co/gmt-to-eet/): Convert Greenwich Mean Time (GMT) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [GMT To MSK Converter](https://tools.nexorallc.co/gmt-to-msk/): Convert Greenwich Mean Time (GMT) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [UTC To BST Converter](https://tools.nexorallc.co/utc-to-bst/): Convert Coordinated Universal Time (UTC) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [UTC To HKT Converter](https://tools.nexorallc.co/utc-to-hkt/): Convert Coordinated Universal Time (UTC) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [UTC To MSK Converter](https://tools.nexorallc.co/utc-to-msk/): Convert Coordinated Universal Time (UTC) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [BST To MST Converter](https://tools.nexorallc.co/bst-to-mst/): Convert UK Time (GMT/BST) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [BST To GMT Converter](https://tools.nexorallc.co/bst-to-gmt/): Convert UK Time (GMT/BST) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [BST To UTC Converter](https://tools.nexorallc.co/bst-to-utc/): Convert UK Time (GMT/BST) to Coordinated Universal Time (UTC), with daylight saving time handled automatically.
+- [BST To SGT Converter](https://tools.nexorallc.co/bst-to-sgt/): Convert UK Time (GMT/BST) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [BST To JST Converter](https://tools.nexorallc.co/bst-to-jst/): Convert UK Time (GMT/BST) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [BST To HKT Converter](https://tools.nexorallc.co/bst-to-hkt/): Convert UK Time (GMT/BST) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [BST To KST Converter](https://tools.nexorallc.co/bst-to-kst/): Convert UK Time (GMT/BST) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [BST To EET Converter](https://tools.nexorallc.co/bst-to-eet/): Convert UK Time (GMT/BST) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [BST To MSK Converter](https://tools.nexorallc.co/bst-to-msk/): Convert UK Time (GMT/BST) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [CET To MST Converter](https://tools.nexorallc.co/cet-to-mst/): Convert Central European Time (CET/CEST) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [CET To GST Converter](https://tools.nexorallc.co/cet-to-gst/): Convert Central European Time (CET/CEST) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [CET To SGT Converter](https://tools.nexorallc.co/cet-to-sgt/): Convert Central European Time (CET/CEST) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [CET To AEST Converter](https://tools.nexorallc.co/cet-to-aest/): Convert Central European Time (CET/CEST) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [CET To HKT Converter](https://tools.nexorallc.co/cet-to-hkt/): Convert Central European Time (CET/CEST) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [CET To KST Converter](https://tools.nexorallc.co/cet-to-kst/): Convert Central European Time (CET/CEST) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [CET To MSK Converter](https://tools.nexorallc.co/cet-to-msk/): Convert Central European Time (CET/CEST) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [GST To PST Converter](https://tools.nexorallc.co/gst-to-pst/): Convert Gulf Standard Time (Dubai) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [GST To MST Converter](https://tools.nexorallc.co/gst-to-mst/): Convert Gulf Standard Time (Dubai) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [GST To CST Converter](https://tools.nexorallc.co/gst-to-cst/): Convert Gulf Standard Time (Dubai) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [GST To CET Converter](https://tools.nexorallc.co/gst-to-cet/): Convert Gulf Standard Time (Dubai) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [GST To SGT Converter](https://tools.nexorallc.co/gst-to-sgt/): Convert Gulf Standard Time (Dubai) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [GST To JST Converter](https://tools.nexorallc.co/gst-to-jst/): Convert Gulf Standard Time (Dubai) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [GST To AEST Converter](https://tools.nexorallc.co/gst-to-aest/): Convert Gulf Standard Time (Dubai) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [GST To HKT Converter](https://tools.nexorallc.co/gst-to-hkt/): Convert Gulf Standard Time (Dubai) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [GST To KST Converter](https://tools.nexorallc.co/gst-to-kst/): Convert Gulf Standard Time (Dubai) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [GST To EET Converter](https://tools.nexorallc.co/gst-to-eet/): Convert Gulf Standard Time (Dubai) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [GST To MSK Converter](https://tools.nexorallc.co/gst-to-msk/): Convert Gulf Standard Time (Dubai) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [SGT To MST Converter](https://tools.nexorallc.co/sgt-to-mst/): Convert Singapore Time (SGT) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [SGT To CST Converter](https://tools.nexorallc.co/sgt-to-cst/): Convert Singapore Time (SGT) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [SGT To BST Converter](https://tools.nexorallc.co/sgt-to-bst/): Convert Singapore Time (SGT) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [SGT To CET Converter](https://tools.nexorallc.co/sgt-to-cet/): Convert Singapore Time (SGT) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [SGT To GST Converter](https://tools.nexorallc.co/sgt-to-gst/): Convert Singapore Time (SGT) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [SGT To JST Converter](https://tools.nexorallc.co/sgt-to-jst/): Convert Singapore Time (SGT) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [SGT To HKT Converter](https://tools.nexorallc.co/sgt-to-hkt/): Convert Singapore Time (SGT) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [SGT To KST Converter](https://tools.nexorallc.co/sgt-to-kst/): Convert Singapore Time (SGT) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [SGT To EET Converter](https://tools.nexorallc.co/sgt-to-eet/): Convert Singapore Time (SGT) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [SGT To MSK Converter](https://tools.nexorallc.co/sgt-to-msk/): Convert Singapore Time (SGT) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [JST To MST Converter](https://tools.nexorallc.co/jst-to-mst/): Convert Japan Standard Time (JST) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [JST To CST Converter](https://tools.nexorallc.co/jst-to-cst/): Convert Japan Standard Time (JST) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [JST To BST Converter](https://tools.nexorallc.co/jst-to-bst/): Convert Japan Standard Time (JST) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [JST To GST Converter](https://tools.nexorallc.co/jst-to-gst/): Convert Japan Standard Time (JST) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [JST To SGT Converter](https://tools.nexorallc.co/jst-to-sgt/): Convert Japan Standard Time (JST) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [JST To AEST Converter](https://tools.nexorallc.co/jst-to-aest/): Convert Japan Standard Time (JST) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [JST To HKT Converter](https://tools.nexorallc.co/jst-to-hkt/): Convert Japan Standard Time (JST) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [JST To KST Converter](https://tools.nexorallc.co/jst-to-kst/): Convert Japan Standard Time (JST) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [JST To EET Converter](https://tools.nexorallc.co/jst-to-eet/): Convert Japan Standard Time (JST) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [JST To MSK Converter](https://tools.nexorallc.co/jst-to-msk/): Convert Japan Standard Time (JST) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [AEST To MST Converter](https://tools.nexorallc.co/aest-to-mst/): Convert Australian Eastern Time (AEST/AEDT) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [AEST To CST Converter](https://tools.nexorallc.co/aest-to-cst/): Convert Australian Eastern Time (AEST/AEDT) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [AEST To CET Converter](https://tools.nexorallc.co/aest-to-cet/): Convert Australian Eastern Time (AEST/AEDT) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [AEST To GST Converter](https://tools.nexorallc.co/aest-to-gst/): Convert Australian Eastern Time (AEST/AEDT) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [AEST To JST Converter](https://tools.nexorallc.co/aest-to-jst/): Convert Australian Eastern Time (AEST/AEDT) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [AEST To HKT Converter](https://tools.nexorallc.co/aest-to-hkt/): Convert Australian Eastern Time (AEST/AEDT) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [AEST To KST Converter](https://tools.nexorallc.co/aest-to-kst/): Convert Australian Eastern Time (AEST/AEDT) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [AEST To EET Converter](https://tools.nexorallc.co/aest-to-eet/): Convert Australian Eastern Time (AEST/AEDT) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [AEST To MSK Converter](https://tools.nexorallc.co/aest-to-msk/): Convert Australian Eastern Time (AEST/AEDT) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [HKT To MST Converter](https://tools.nexorallc.co/hkt-to-mst/): Convert Hong Kong Time (HKT) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [HKT To CST Converter](https://tools.nexorallc.co/hkt-to-cst/): Convert Hong Kong Time (HKT) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [HKT To BST Converter](https://tools.nexorallc.co/hkt-to-bst/): Convert Hong Kong Time (HKT) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [HKT To CET Converter](https://tools.nexorallc.co/hkt-to-cet/): Convert Hong Kong Time (HKT) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [HKT To GST Converter](https://tools.nexorallc.co/hkt-to-gst/): Convert Hong Kong Time (HKT) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [HKT To SGT Converter](https://tools.nexorallc.co/hkt-to-sgt/): Convert Hong Kong Time (HKT) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [HKT To JST Converter](https://tools.nexorallc.co/hkt-to-jst/): Convert Hong Kong Time (HKT) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [HKT To AEST Converter](https://tools.nexorallc.co/hkt-to-aest/): Convert Hong Kong Time (HKT) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [HKT To KST Converter](https://tools.nexorallc.co/hkt-to-kst/): Convert Hong Kong Time (HKT) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [HKT To EET Converter](https://tools.nexorallc.co/hkt-to-eet/): Convert Hong Kong Time (HKT) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [HKT To MSK Converter](https://tools.nexorallc.co/hkt-to-msk/): Convert Hong Kong Time (HKT) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [KST To MST Converter](https://tools.nexorallc.co/kst-to-mst/): Convert Korea Standard Time (KST) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [KST To CST Converter](https://tools.nexorallc.co/kst-to-cst/): Convert Korea Standard Time (KST) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [KST To GMT Converter](https://tools.nexorallc.co/kst-to-gmt/): Convert Korea Standard Time (KST) to Greenwich Mean Time (GMT), with daylight saving time handled automatically.
+- [KST To BST Converter](https://tools.nexorallc.co/kst-to-bst/): Convert Korea Standard Time (KST) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [KST To CET Converter](https://tools.nexorallc.co/kst-to-cet/): Convert Korea Standard Time (KST) to Central European Time (CET/CEST), with daylight saving time handled automatically.
+- [KST To GST Converter](https://tools.nexorallc.co/kst-to-gst/): Convert Korea Standard Time (KST) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [KST To SGT Converter](https://tools.nexorallc.co/kst-to-sgt/): Convert Korea Standard Time (KST) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [KST To JST Converter](https://tools.nexorallc.co/kst-to-jst/): Convert Korea Standard Time (KST) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [KST To AEST Converter](https://tools.nexorallc.co/kst-to-aest/): Convert Korea Standard Time (KST) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [KST To HKT Converter](https://tools.nexorallc.co/kst-to-hkt/): Convert Korea Standard Time (KST) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [KST To EET Converter](https://tools.nexorallc.co/kst-to-eet/): Convert Korea Standard Time (KST) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [KST To MSK Converter](https://tools.nexorallc.co/kst-to-msk/): Convert Korea Standard Time (KST) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [EET To PST Converter](https://tools.nexorallc.co/eet-to-pst/): Convert Eastern European Time (EET/EEST) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [EET To MST Converter](https://tools.nexorallc.co/eet-to-mst/): Convert Eastern European Time (EET/EEST) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [EET To CST Converter](https://tools.nexorallc.co/eet-to-cst/): Convert Eastern European Time (EET/EEST) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [EET To BST Converter](https://tools.nexorallc.co/eet-to-bst/): Convert Eastern European Time (EET/EEST) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [EET To GST Converter](https://tools.nexorallc.co/eet-to-gst/): Convert Eastern European Time (EET/EEST) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [EET To SGT Converter](https://tools.nexorallc.co/eet-to-sgt/): Convert Eastern European Time (EET/EEST) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [EET To JST Converter](https://tools.nexorallc.co/eet-to-jst/): Convert Eastern European Time (EET/EEST) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [EET To AEST Converter](https://tools.nexorallc.co/eet-to-aest/): Convert Eastern European Time (EET/EEST) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [EET To HKT Converter](https://tools.nexorallc.co/eet-to-hkt/): Convert Eastern European Time (EET/EEST) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [EET To KST Converter](https://tools.nexorallc.co/eet-to-kst/): Convert Eastern European Time (EET/EEST) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [EET To MSK Converter](https://tools.nexorallc.co/eet-to-msk/): Convert Eastern European Time (EET/EEST) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [MSK To PST Converter](https://tools.nexorallc.co/msk-to-pst/): Convert Moscow Time (MSK) to Pacific Time (PST/PDT), with daylight saving time handled automatically.
+- [MSK To MST Converter](https://tools.nexorallc.co/msk-to-mst/): Convert Moscow Time (MSK) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [MSK To CST Converter](https://tools.nexorallc.co/msk-to-cst/): Convert Moscow Time (MSK) to Central Time (CST/CDT), with daylight saving time handled automatically.
+- [MSK To BST Converter](https://tools.nexorallc.co/msk-to-bst/): Convert Moscow Time (MSK) to UK Time (GMT/BST), with daylight saving time handled automatically.
+- [MSK To GST Converter](https://tools.nexorallc.co/msk-to-gst/): Convert Moscow Time (MSK) to Gulf Standard Time (Dubai), with daylight saving time handled automatically.
+- [MSK To SGT Converter](https://tools.nexorallc.co/msk-to-sgt/): Convert Moscow Time (MSK) to Singapore Time (SGT), with daylight saving time handled automatically.
+- [MSK To JST Converter](https://tools.nexorallc.co/msk-to-jst/): Convert Moscow Time (MSK) to Japan Standard Time (JST), with daylight saving time handled automatically.
+- [MSK To AEST Converter](https://tools.nexorallc.co/msk-to-aest/): Convert Moscow Time (MSK) to Australian Eastern Time (AEST/AEDT), with daylight saving time handled automatically.
+- [MSK To HKT Converter](https://tools.nexorallc.co/msk-to-hkt/): Convert Moscow Time (MSK) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [MSK To KST Converter](https://tools.nexorallc.co/msk-to-kst/): Convert Moscow Time (MSK) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [MSK To EET Converter](https://tools.nexorallc.co/msk-to-eet/): Convert Moscow Time (MSK) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
 - [Week Number Calculator](https://tools.nexorallc.co/week-number-calculator/): Find the ISO week number of any date.
 - [12 Hour To 24 Hour Time Converter](https://tools.nexorallc.co/military-time-converter/): Convert between 12-hour (AM/PM) and 24-hour time.
 - [Weekly Timesheet Calculator](https://tools.nexorallc.co/time-card-calculator/): Add up hours worked across the week and calculate pay.
@@ -846,6 +1442,46 @@ Age, date differences, time zones, countdowns and calendars.
 - [Seconds To Time Converter](https://tools.nexorallc.co/seconds-to-time-converter/): Convert seconds into days, hours, minutes and seconds.
 - [Day Of Year Calculator](https://tools.nexorallc.co/day-of-year-calculator/): Find the day number of any date, and days left in the year.
 - [Days In Month Calculator](https://tools.nexorallc.co/days-in-month-calculator/): How many days, weekdays and weekends are in a month?
+- [Current Time In New York](https://tools.nexorallc.co/time-in-new-york/): See the exact local time and date in New York, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Los Angeles](https://tools.nexorallc.co/time-in-los-angeles/): See the exact local time and date in Los Angeles, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Chicago](https://tools.nexorallc.co/time-in-chicago/): See the exact local time and date in Chicago, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Houston](https://tools.nexorallc.co/time-in-houston/): See the exact local time and date in Houston, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Phoenix](https://tools.nexorallc.co/time-in-phoenix/): See the exact local time and date in Phoenix, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Denver](https://tools.nexorallc.co/time-in-denver/): See the exact local time and date in Denver, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Seattle](https://tools.nexorallc.co/time-in-seattle/): See the exact local time and date in Seattle, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In San Francisco](https://tools.nexorallc.co/time-in-san-francisco/): See the exact local time and date in San Francisco, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Miami](https://tools.nexorallc.co/time-in-miami/): See the exact local time and date in Miami, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Boston](https://tools.nexorallc.co/time-in-boston/): See the exact local time and date in Boston, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Washington DC](https://tools.nexorallc.co/time-in-washington-dc/): See the exact local time and date in Washington DC, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Atlanta](https://tools.nexorallc.co/time-in-atlanta/): See the exact local time and date in Atlanta, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Dallas](https://tools.nexorallc.co/time-in-dallas/): See the exact local time and date in Dallas, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Las Vegas](https://tools.nexorallc.co/time-in-las-vegas/): See the exact local time and date in Las Vegas, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Honolulu](https://tools.nexorallc.co/time-in-honolulu/): See the exact local time and date in Honolulu, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Anchorage](https://tools.nexorallc.co/time-in-anchorage/): See the exact local time and date in Anchorage, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Toronto](https://tools.nexorallc.co/time-in-toronto/): See the exact local time and date in Toronto, Canada right now, with the UTC offset and the difference from your own time.
+- [Current Time In Vancouver](https://tools.nexorallc.co/time-in-vancouver/): See the exact local time and date in Vancouver, Canada right now, with the UTC offset and the difference from your own time.
+- [Current Time In Montreal](https://tools.nexorallc.co/time-in-montreal/): See the exact local time and date in Montreal, Canada right now, with the UTC offset and the difference from your own time.
+- [Current Time In Calgary](https://tools.nexorallc.co/time-in-calgary/): See the exact local time and date in Calgary, Canada right now, with the UTC offset and the difference from your own time.
+- [Current Time In Mexico City](https://tools.nexorallc.co/time-in-mexico-city/): See the exact local time and date in Mexico City, Mexico right now, with the UTC offset and the difference from your own time.
+- [Current Time In Havana](https://tools.nexorallc.co/time-in-havana/): See the exact local time and date in Havana, Cuba right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kingston](https://tools.nexorallc.co/time-in-kingston/): See the exact local time and date in Kingston, Jamaica right now, with the UTC offset and the difference from your own time.
+- [Current Time In Panama City](https://tools.nexorallc.co/time-in-panama-city/): See the exact local time and date in Panama City, Panama right now, with the UTC offset and the difference from your own time.
+- [Current Time In Bogota](https://tools.nexorallc.co/time-in-bogota/): See the exact local time and date in Bogota, Colombia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Lima](https://tools.nexorallc.co/time-in-lima/): See the exact local time and date in Lima, Peru right now, with the UTC offset and the difference from your own time.
+- [Current Time In Quito](https://tools.nexorallc.co/time-in-quito/): See the exact local time and date in Quito, Ecuador right now, with the UTC offset and the difference from your own time.
+- [Current Time In Caracas](https://tools.nexorallc.co/time-in-caracas/): See the exact local time and date in Caracas, Venezuela right now, with the UTC offset and the difference from your own time.
+- [Current Time In Santiago](https://tools.nexorallc.co/time-in-santiago/): See the exact local time and date in Santiago, Chile right now, with the UTC offset and the difference from your own time.
+- [Current Time In Buenos Aires](https://tools.nexorallc.co/time-in-buenos-aires/): See the exact local time and date in Buenos Aires, Argentina right now, with the UTC offset and the difference from your own time.
+- [Current Time In Sao Paulo](https://tools.nexorallc.co/time-in-sao-paulo/): See the exact local time and date in Sao Paulo, Brazil right now, with the UTC offset and the difference from your own time.
+- [Current Time In Rio De Janeiro](https://tools.nexorallc.co/time-in-rio-de-janeiro/): See the exact local time and date in Rio De Janeiro, Brazil right now, with the UTC offset and the difference from your own time.
+- [Current Time In Montevideo](https://tools.nexorallc.co/time-in-montevideo/): See the exact local time and date in Montevideo, Uruguay right now, with the UTC offset and the difference from your own time.
+- [Current Time In London](https://tools.nexorallc.co/time-in-london/): See the exact local time and date in London, United Kingdom right now, with the UTC offset and the difference from your own time.
+- [Current Time In Manchester](https://tools.nexorallc.co/time-in-manchester/): See the exact local time and date in Manchester, United Kingdom right now, with the UTC offset and the difference from your own time.
+- [Current Time In Edinburgh](https://tools.nexorallc.co/time-in-edinburgh/): See the exact local time and date in Edinburgh, United Kingdom right now, with the UTC offset and the difference from your own time.
+- [Current Time In Dublin](https://tools.nexorallc.co/time-in-dublin/): See the exact local time and date in Dublin, Ireland right now, with the UTC offset and the difference from your own time.
+- [Current Time In Paris](https://tools.nexorallc.co/time-in-paris/): See the exact local time and date in Paris, France right now, with the UTC offset and the difference from your own time.
+- [Current Time In Berlin](https://tools.nexorallc.co/time-in-berlin/): See the exact local time and date in Berlin, Germany right now, with the UTC offset and the difference from your own time.
+- [Current Time In Munich](https://tools.nexorallc.co/time-in-munich/): See the exact local time and date in Munich, Germany right now, with the UTC offset and the difference from your own time.
 - [Leap Year Checker](https://tools.nexorallc.co/leap-year-checker/): Check if a year is a leap year and list the next leap years.
 - [Half Birthday Calculator](https://tools.nexorallc.co/half-birthday-calculator/): Find your half birthday — six months from your birthday.
 - [EST To IST Converter](https://tools.nexorallc.co/est-to-ist/): Convert Eastern Time (EST/EDT) to India Standard Time (IST), with daylight saving time handled automatically.
@@ -887,6 +1523,212 @@ Age, date differences, time zones, countdowns and calendars.
 - [AEST To IST Converter](https://tools.nexorallc.co/aest-to-ist/): Convert Australian Eastern Time (AEST/AEDT) to India Standard Time (IST), with daylight saving time handled automatically.
 - [IST To JST Converter](https://tools.nexorallc.co/ist-to-jst/): Convert India Standard Time (IST) to Japan Standard Time (JST), with daylight saving time handled automatically.
 - [AST To IST Converter](https://tools.nexorallc.co/ast-to-ist/): Convert Arabia Standard Time (Riyadh) to India Standard Time (IST), with daylight saving time handled automatically.
+- [MST To IST Converter](https://tools.nexorallc.co/mst-to-ist/): Convert Mountain Time (MST/MDT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [IST To MST Converter](https://tools.nexorallc.co/ist-to-mst/): Convert India Standard Time (IST) to Mountain Time (MST/MDT), with daylight saving time handled automatically.
+- [IST To HKT Converter](https://tools.nexorallc.co/ist-to-hkt/): Convert India Standard Time (IST) to Hong Kong Time (HKT), with daylight saving time handled automatically.
+- [IST To KST Converter](https://tools.nexorallc.co/ist-to-kst/): Convert India Standard Time (IST) to Korea Standard Time (KST), with daylight saving time handled automatically.
+- [IST To EET Converter](https://tools.nexorallc.co/ist-to-eet/): Convert India Standard Time (IST) to Eastern European Time (EET/EEST), with daylight saving time handled automatically.
+- [IST To MSK Converter](https://tools.nexorallc.co/ist-to-msk/): Convert India Standard Time (IST) to Moscow Time (MSK), with daylight saving time handled automatically.
+- [JST To IST Converter](https://tools.nexorallc.co/jst-to-ist/): Convert Japan Standard Time (JST) to India Standard Time (IST), with daylight saving time handled automatically.
+- [HKT To IST Converter](https://tools.nexorallc.co/hkt-to-ist/): Convert Hong Kong Time (HKT) to India Standard Time (IST), with daylight saving time handled automatically.
+- [KST To IST Converter](https://tools.nexorallc.co/kst-to-ist/): Convert Korea Standard Time (KST) to India Standard Time (IST), with daylight saving time handled automatically.
+- [EET To IST Converter](https://tools.nexorallc.co/eet-to-ist/): Convert Eastern European Time (EET/EEST) to India Standard Time (IST), with daylight saving time handled automatically.
+- [MSK To IST Converter](https://tools.nexorallc.co/msk-to-ist/): Convert Moscow Time (MSK) to India Standard Time (IST), with daylight saving time handled automatically.
+- [Current Time In Frankfurt](https://tools.nexorallc.co/time-in-frankfurt/): See the exact local time and date in Frankfurt, Germany right now, with the UTC offset and the difference from your own time.
+- [Current Time In Madrid](https://tools.nexorallc.co/time-in-madrid/): See the exact local time and date in Madrid, Spain right now, with the UTC offset and the difference from your own time.
+- [Current Time In Barcelona](https://tools.nexorallc.co/time-in-barcelona/): See the exact local time and date in Barcelona, Spain right now, with the UTC offset and the difference from your own time.
+- [Current Time In Lisbon](https://tools.nexorallc.co/time-in-lisbon/): See the exact local time and date in Lisbon, Portugal right now, with the UTC offset and the difference from your own time.
+- [Current Time In Rome](https://tools.nexorallc.co/time-in-rome/): See the exact local time and date in Rome, Italy right now, with the UTC offset and the difference from your own time.
+- [Current Time In Milan](https://tools.nexorallc.co/time-in-milan/): See the exact local time and date in Milan, Italy right now, with the UTC offset and the difference from your own time.
+- [Current Time In Amsterdam](https://tools.nexorallc.co/time-in-amsterdam/): See the exact local time and date in Amsterdam, Netherlands right now, with the UTC offset and the difference from your own time.
+- [Current Time In Brussels](https://tools.nexorallc.co/time-in-brussels/): See the exact local time and date in Brussels, Belgium right now, with the UTC offset and the difference from your own time.
+- [Current Time In Zurich](https://tools.nexorallc.co/time-in-zurich/): See the exact local time and date in Zurich, Switzerland right now, with the UTC offset and the difference from your own time.
+- [Current Time In Geneva](https://tools.nexorallc.co/time-in-geneva/): See the exact local time and date in Geneva, Switzerland right now, with the UTC offset and the difference from your own time.
+- [Current Time In Vienna](https://tools.nexorallc.co/time-in-vienna/): See the exact local time and date in Vienna, Austria right now, with the UTC offset and the difference from your own time.
+- [Current Time In Prague](https://tools.nexorallc.co/time-in-prague/): See the exact local time and date in Prague, Czech Republic right now, with the UTC offset and the difference from your own time.
+- [Current Time In Warsaw](https://tools.nexorallc.co/time-in-warsaw/): See the exact local time and date in Warsaw, Poland right now, with the UTC offset and the difference from your own time.
+- [Current Time In Budapest](https://tools.nexorallc.co/time-in-budapest/): See the exact local time and date in Budapest, Hungary right now, with the UTC offset and the difference from your own time.
+- [Current Time In Bucharest](https://tools.nexorallc.co/time-in-bucharest/): See the exact local time and date in Bucharest, Romania right now, with the UTC offset and the difference from your own time.
+- [Current Time In Sofia](https://tools.nexorallc.co/time-in-sofia/): See the exact local time and date in Sofia, Bulgaria right now, with the UTC offset and the difference from your own time.
+- [Current Time In Athens](https://tools.nexorallc.co/time-in-athens/): See the exact local time and date in Athens, Greece right now, with the UTC offset and the difference from your own time.
+- [Current Time In Belgrade](https://tools.nexorallc.co/time-in-belgrade/): See the exact local time and date in Belgrade, Serbia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Zagreb](https://tools.nexorallc.co/time-in-zagreb/): See the exact local time and date in Zagreb, Croatia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Stockholm](https://tools.nexorallc.co/time-in-stockholm/): See the exact local time and date in Stockholm, Sweden right now, with the UTC offset and the difference from your own time.
+- [Current Time In Oslo](https://tools.nexorallc.co/time-in-oslo/): See the exact local time and date in Oslo, Norway right now, with the UTC offset and the difference from your own time.
+- [Current Time In Copenhagen](https://tools.nexorallc.co/time-in-copenhagen/): See the exact local time and date in Copenhagen, Denmark right now, with the UTC offset and the difference from your own time.
+- [Current Time In Helsinki](https://tools.nexorallc.co/time-in-helsinki/): See the exact local time and date in Helsinki, Finland right now, with the UTC offset and the difference from your own time.
+- [Current Time In Reykjavik](https://tools.nexorallc.co/time-in-reykjavik/): See the exact local time and date in Reykjavik, Iceland right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kyiv](https://tools.nexorallc.co/time-in-kyiv/): See the exact local time and date in Kyiv, Ukraine right now, with the UTC offset and the difference from your own time.
+- [Current Time In Moscow](https://tools.nexorallc.co/time-in-moscow/): See the exact local time and date in Moscow, Russia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Istanbul](https://tools.nexorallc.co/time-in-istanbul/): See the exact local time and date in Istanbul, Turkey right now, with the UTC offset and the difference from your own time.
+- [Current Time In Ankara](https://tools.nexorallc.co/time-in-ankara/): See the exact local time and date in Ankara, Turkey right now, with the UTC offset and the difference from your own time.
+- [Current Time In Dubai](https://tools.nexorallc.co/time-in-dubai/): See the exact local time and date in Dubai, UAE right now, with the UTC offset and the difference from your own time.
+- [Current Time In Abu Dhabi](https://tools.nexorallc.co/time-in-abu-dhabi/): See the exact local time and date in Abu Dhabi, UAE right now, with the UTC offset and the difference from your own time.
+- [Current Time In Riyadh](https://tools.nexorallc.co/time-in-riyadh/): See the exact local time and date in Riyadh, Saudi Arabia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Jeddah](https://tools.nexorallc.co/time-in-jeddah/): See the exact local time and date in Jeddah, Saudi Arabia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Doha](https://tools.nexorallc.co/time-in-doha/): See the exact local time and date in Doha, Qatar right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kuwait City](https://tools.nexorallc.co/time-in-kuwait-city/): See the exact local time and date in Kuwait City, Kuwait right now, with the UTC offset and the difference from your own time.
+- [Current Time In Manama](https://tools.nexorallc.co/time-in-manama/): See the exact local time and date in Manama, Bahrain right now, with the UTC offset and the difference from your own time.
+- [Current Time In Muscat](https://tools.nexorallc.co/time-in-muscat/): See the exact local time and date in Muscat, Oman right now, with the UTC offset and the difference from your own time.
+- [Current Time In Tehran](https://tools.nexorallc.co/time-in-tehran/): See the exact local time and date in Tehran, Iran right now, with the UTC offset and the difference from your own time.
+- [Current Time In Baghdad](https://tools.nexorallc.co/time-in-baghdad/): See the exact local time and date in Baghdad, Iraq right now, with the UTC offset and the difference from your own time.
+- [Current Time In Amman](https://tools.nexorallc.co/time-in-amman/): See the exact local time and date in Amman, Jordan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Beirut](https://tools.nexorallc.co/time-in-beirut/): See the exact local time and date in Beirut, Lebanon right now, with the UTC offset and the difference from your own time.
+- [Current Time In Jerusalem](https://tools.nexorallc.co/time-in-jerusalem/): See the exact local time and date in Jerusalem, Israel right now, with the UTC offset and the difference from your own time.
+- [Current Time In Tel Aviv](https://tools.nexorallc.co/time-in-tel-aviv/): See the exact local time and date in Tel Aviv, Israel right now, with the UTC offset and the difference from your own time.
+- [Current Time In Cairo](https://tools.nexorallc.co/time-in-cairo/): See the exact local time and date in Cairo, Egypt right now, with the UTC offset and the difference from your own time.
+- [Current Time In Casablanca](https://tools.nexorallc.co/time-in-casablanca/): See the exact local time and date in Casablanca, Morocco right now, with the UTC offset and the difference from your own time.
+- [Current Time In Tunis](https://tools.nexorallc.co/time-in-tunis/): See the exact local time and date in Tunis, Tunisia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Algiers](https://tools.nexorallc.co/time-in-algiers/): See the exact local time and date in Algiers, Algeria right now, with the UTC offset and the difference from your own time.
+- [Current Time In Lagos](https://tools.nexorallc.co/time-in-lagos/): See the exact local time and date in Lagos, Nigeria right now, with the UTC offset and the difference from your own time.
+- [Current Time In Abuja](https://tools.nexorallc.co/time-in-abuja/): See the exact local time and date in Abuja, Nigeria right now, with the UTC offset and the difference from your own time.
+- [Current Time In Accra](https://tools.nexorallc.co/time-in-accra/): See the exact local time and date in Accra, Ghana right now, with the UTC offset and the difference from your own time.
+- [Current Time In Dakar](https://tools.nexorallc.co/time-in-dakar/): See the exact local time and date in Dakar, Senegal right now, with the UTC offset and the difference from your own time.
+- [Current Time In Nairobi](https://tools.nexorallc.co/time-in-nairobi/): See the exact local time and date in Nairobi, Kenya right now, with the UTC offset and the difference from your own time.
+- [Current Time In Addis Ababa](https://tools.nexorallc.co/time-in-addis-ababa/): See the exact local time and date in Addis Ababa, Ethiopia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kampala](https://tools.nexorallc.co/time-in-kampala/): See the exact local time and date in Kampala, Uganda right now, with the UTC offset and the difference from your own time.
+- [Current Time In Dar Es Salaam](https://tools.nexorallc.co/time-in-dar-es-salaam/): See the exact local time and date in Dar Es Salaam, Tanzania right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kinshasa](https://tools.nexorallc.co/time-in-kinshasa/): See the exact local time and date in Kinshasa, DR Congo right now, with the UTC offset and the difference from your own time.
+- [Current Time In Johannesburg](https://tools.nexorallc.co/time-in-johannesburg/): See the exact local time and date in Johannesburg, South Africa right now, with the UTC offset and the difference from your own time.
+- [Current Time In Cape Town](https://tools.nexorallc.co/time-in-cape-town/): See the exact local time and date in Cape Town, South Africa right now, with the UTC offset and the difference from your own time.
+- [Current Time In Karachi](https://tools.nexorallc.co/time-in-karachi/): See the exact local time and date in Karachi, Pakistan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Lahore](https://tools.nexorallc.co/time-in-lahore/): See the exact local time and date in Lahore, Pakistan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Islamabad](https://tools.nexorallc.co/time-in-islamabad/): See the exact local time and date in Islamabad, Pakistan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Delhi](https://tools.nexorallc.co/time-in-delhi/): See the exact local time and date in Delhi, India right now, with the UTC offset and the difference from your own time.
+- [Current Time In Mumbai](https://tools.nexorallc.co/time-in-mumbai/): See the exact local time and date in Mumbai, India right now, with the UTC offset and the difference from your own time.
+- [Current Time In Bangalore](https://tools.nexorallc.co/time-in-bangalore/): See the exact local time and date in Bangalore, India right now, with the UTC offset and the difference from your own time.
+- [Current Time In Chennai](https://tools.nexorallc.co/time-in-chennai/): See the exact local time and date in Chennai, India right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kolkata](https://tools.nexorallc.co/time-in-kolkata/): See the exact local time and date in Kolkata, India right now, with the UTC offset and the difference from your own time.
+- [Current Time In Hyderabad](https://tools.nexorallc.co/time-in-hyderabad/): See the exact local time and date in Hyderabad, India right now, with the UTC offset and the difference from your own time.
+- [Current Time In Dhaka](https://tools.nexorallc.co/time-in-dhaka/): See the exact local time and date in Dhaka, Bangladesh right now, with the UTC offset and the difference from your own time.
+- [Current Time In Colombo](https://tools.nexorallc.co/time-in-colombo/): See the exact local time and date in Colombo, Sri Lanka right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kathmandu](https://tools.nexorallc.co/time-in-kathmandu/): See the exact local time and date in Kathmandu, Nepal right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kabul](https://tools.nexorallc.co/time-in-kabul/): See the exact local time and date in Kabul, Afghanistan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Tashkent](https://tools.nexorallc.co/time-in-tashkent/): See the exact local time and date in Tashkent, Uzbekistan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Almaty](https://tools.nexorallc.co/time-in-almaty/): See the exact local time and date in Almaty, Kazakhstan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Baku](https://tools.nexorallc.co/time-in-baku/): See the exact local time and date in Baku, Azerbaijan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Tbilisi](https://tools.nexorallc.co/time-in-tbilisi/): See the exact local time and date in Tbilisi, Georgia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Bangkok](https://tools.nexorallc.co/time-in-bangkok/): See the exact local time and date in Bangkok, Thailand right now, with the UTC offset and the difference from your own time.
+- [Current Time In Hanoi](https://tools.nexorallc.co/time-in-hanoi/): See the exact local time and date in Hanoi, Vietnam right now, with the UTC offset and the difference from your own time.
+- [Current Time In Ho Chi Minh City](https://tools.nexorallc.co/time-in-ho-chi-minh-city/): See the exact local time and date in Ho Chi Minh City, Vietnam right now, with the UTC offset and the difference from your own time.
+- [Current Time In Phnom Penh](https://tools.nexorallc.co/time-in-phnom-penh/): See the exact local time and date in Phnom Penh, Cambodia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Yangon](https://tools.nexorallc.co/time-in-yangon/): See the exact local time and date in Yangon, Myanmar right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kuala Lumpur](https://tools.nexorallc.co/time-in-kuala-lumpur/): See the exact local time and date in Kuala Lumpur, Malaysia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Singapore](https://tools.nexorallc.co/time-in-singapore/): See the exact local time and date in Singapore, Singapore right now, with the UTC offset and the difference from your own time.
+- [Current Time In Jakarta](https://tools.nexorallc.co/time-in-jakarta/): See the exact local time and date in Jakarta, Indonesia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Bali](https://tools.nexorallc.co/time-in-bali/): See the exact local time and date in Bali, Indonesia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Manila](https://tools.nexorallc.co/time-in-manila/): See the exact local time and date in Manila, Philippines right now, with the UTC offset and the difference from your own time.
+- [Current Time In Hong Kong](https://tools.nexorallc.co/time-in-hong-kong/): See the exact local time and date in Hong Kong, China right now, with the UTC offset and the difference from your own time.
+- [Current Time In Beijing](https://tools.nexorallc.co/time-in-beijing/): See the exact local time and date in Beijing, China right now, with the UTC offset and the difference from your own time.
+- [Current Time In Shanghai](https://tools.nexorallc.co/time-in-shanghai/): See the exact local time and date in Shanghai, China right now, with the UTC offset and the difference from your own time.
+- [Current Time In Shenzhen](https://tools.nexorallc.co/time-in-shenzhen/): See the exact local time and date in Shenzhen, China right now, with the UTC offset and the difference from your own time.
+- [Current Time In Taipei](https://tools.nexorallc.co/time-in-taipei/): See the exact local time and date in Taipei, Taiwan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Seoul](https://tools.nexorallc.co/time-in-seoul/): See the exact local time and date in Seoul, South Korea right now, with the UTC offset and the difference from your own time.
+- [Current Time In Tokyo](https://tools.nexorallc.co/time-in-tokyo/): See the exact local time and date in Tokyo, Japan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Osaka](https://tools.nexorallc.co/time-in-osaka/): See the exact local time and date in Osaka, Japan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Ulaanbaatar](https://tools.nexorallc.co/time-in-ulaanbaatar/): See the exact local time and date in Ulaanbaatar, Mongolia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Sydney](https://tools.nexorallc.co/time-in-sydney/): See the exact local time and date in Sydney, Australia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Melbourne](https://tools.nexorallc.co/time-in-melbourne/): See the exact local time and date in Melbourne, Australia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Brisbane](https://tools.nexorallc.co/time-in-brisbane/): See the exact local time and date in Brisbane, Australia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Perth](https://tools.nexorallc.co/time-in-perth/): See the exact local time and date in Perth, Australia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Adelaide](https://tools.nexorallc.co/time-in-adelaide/): See the exact local time and date in Adelaide, Australia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Auckland](https://tools.nexorallc.co/time-in-auckland/): See the exact local time and date in Auckland, New Zealand right now, with the UTC offset and the difference from your own time.
+- [Current Time In Wellington](https://tools.nexorallc.co/time-in-wellington/): See the exact local time and date in Wellington, New Zealand right now, with the UTC offset and the difference from your own time.
+- [Current Time In Suva](https://tools.nexorallc.co/time-in-suva/): See the exact local time and date in Suva, Fiji right now, with the UTC offset and the difference from your own time.
+- [Current Time In Male](https://tools.nexorallc.co/time-in-male/): See the exact local time and date in Male, Maldives right now, with the UTC offset and the difference from your own time.
+- [Current Time In Port Louis](https://tools.nexorallc.co/time-in-port-louis/): See the exact local time and date in Port Louis, Mauritius right now, with the UTC offset and the difference from your own time.
+- [Current Time In Philadelphia](https://tools.nexorallc.co/time-in-philadelphia/): See the exact local time and date in Philadelphia, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In San Diego](https://tools.nexorallc.co/time-in-san-diego/): See the exact local time and date in San Diego, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Detroit](https://tools.nexorallc.co/time-in-detroit/): See the exact local time and date in Detroit, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Minneapolis](https://tools.nexorallc.co/time-in-minneapolis/): See the exact local time and date in Minneapolis, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Orlando](https://tools.nexorallc.co/time-in-orlando/): See the exact local time and date in Orlando, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Austin](https://tools.nexorallc.co/time-in-austin/): See the exact local time and date in Austin, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Nashville](https://tools.nexorallc.co/time-in-nashville/): See the exact local time and date in Nashville, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Portland](https://tools.nexorallc.co/time-in-portland/): See the exact local time and date in Portland, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Salt Lake City](https://tools.nexorallc.co/time-in-salt-lake-city/): See the exact local time and date in Salt Lake City, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In New Orleans](https://tools.nexorallc.co/time-in-new-orleans/): See the exact local time and date in New Orleans, USA right now, with the UTC offset and the difference from your own time.
+- [Current Time In Ottawa](https://tools.nexorallc.co/time-in-ottawa/): See the exact local time and date in Ottawa, Canada right now, with the UTC offset and the difference from your own time.
+- [Current Time In Edmonton](https://tools.nexorallc.co/time-in-edmonton/): See the exact local time and date in Edmonton, Canada right now, with the UTC offset and the difference from your own time.
+- [Current Time In Winnipeg](https://tools.nexorallc.co/time-in-winnipeg/): See the exact local time and date in Winnipeg, Canada right now, with the UTC offset and the difference from your own time.
+- [Current Time In Halifax](https://tools.nexorallc.co/time-in-halifax/): See the exact local time and date in Halifax, Canada right now, with the UTC offset and the difference from your own time.
+- [Current Time In Guadalajara](https://tools.nexorallc.co/time-in-guadalajara/): See the exact local time and date in Guadalajara, Mexico right now, with the UTC offset and the difference from your own time.
+- [Current Time In Cancun](https://tools.nexorallc.co/time-in-cancun/): See the exact local time and date in Cancun, Mexico right now, with the UTC offset and the difference from your own time.
+- [Current Time In San Juan](https://tools.nexorallc.co/time-in-san-juan/): See the exact local time and date in San Juan, Puerto Rico right now, with the UTC offset and the difference from your own time.
+- [Current Time In Santo Domingo](https://tools.nexorallc.co/time-in-santo-domingo/): See the exact local time and date in Santo Domingo, Dominican Republic right now, with the UTC offset and the difference from your own time.
+- [Current Time In Guatemala City](https://tools.nexorallc.co/time-in-guatemala-city/): See the exact local time and date in Guatemala City, Guatemala right now, with the UTC offset and the difference from your own time.
+- [Current Time In San Jose](https://tools.nexorallc.co/time-in-san-jose/): See the exact local time and date in San Jose, Costa Rica right now, with the UTC offset and the difference from your own time.
+- [Current Time In Medellin](https://tools.nexorallc.co/time-in-medellin/): See the exact local time and date in Medellin, Colombia right now, with the UTC offset and the difference from your own time.
+- [Current Time In La Paz](https://tools.nexorallc.co/time-in-la-paz/): See the exact local time and date in La Paz, Bolivia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Asuncion](https://tools.nexorallc.co/time-in-asuncion/): See the exact local time and date in Asuncion, Paraguay right now, with the UTC offset and the difference from your own time.
+- [Current Time In Brasilia](https://tools.nexorallc.co/time-in-brasilia/): See the exact local time and date in Brasilia, Brazil right now, with the UTC offset and the difference from your own time.
+- [Current Time In Birmingham](https://tools.nexorallc.co/time-in-birmingham/): See the exact local time and date in Birmingham, United Kingdom right now, with the UTC offset and the difference from your own time.
+- [Current Time In Glasgow](https://tools.nexorallc.co/time-in-glasgow/): See the exact local time and date in Glasgow, United Kingdom right now, with the UTC offset and the difference from your own time.
+- [Current Time In Hamburg](https://tools.nexorallc.co/time-in-hamburg/): See the exact local time and date in Hamburg, Germany right now, with the UTC offset and the difference from your own time.
+- [Current Time In Lyon](https://tools.nexorallc.co/time-in-lyon/): See the exact local time and date in Lyon, France right now, with the UTC offset and the difference from your own time.
+- [Current Time In Naples](https://tools.nexorallc.co/time-in-naples/): See the exact local time and date in Naples, Italy right now, with the UTC offset and the difference from your own time.
+- [Current Time In Porto](https://tools.nexorallc.co/time-in-porto/): See the exact local time and date in Porto, Portugal right now, with the UTC offset and the difference from your own time.
+- [Current Time In Krakow](https://tools.nexorallc.co/time-in-krakow/): See the exact local time and date in Krakow, Poland right now, with the UTC offset and the difference from your own time.
+- [Current Time In Riga](https://tools.nexorallc.co/time-in-riga/): See the exact local time and date in Riga, Latvia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Vilnius](https://tools.nexorallc.co/time-in-vilnius/): See the exact local time and date in Vilnius, Lithuania right now, with the UTC offset and the difference from your own time.
+- [Current Time In Tallinn](https://tools.nexorallc.co/time-in-tallinn/): See the exact local time and date in Tallinn, Estonia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Minsk](https://tools.nexorallc.co/time-in-minsk/): See the exact local time and date in Minsk, Belarus right now, with the UTC offset and the difference from your own time.
+- [Current Time In St Petersburg](https://tools.nexorallc.co/time-in-st-petersburg/): See the exact local time and date in St Petersburg, Russia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Izmir](https://tools.nexorallc.co/time-in-izmir/): See the exact local time and date in Izmir, Turkey right now, with the UTC offset and the difference from your own time.
+- [Current Time In Sharjah](https://tools.nexorallc.co/time-in-sharjah/): See the exact local time and date in Sharjah, UAE right now, with the UTC offset and the difference from your own time.
+- [Current Time In Mecca](https://tools.nexorallc.co/time-in-mecca/): See the exact local time and date in Mecca, Saudi Arabia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Medina](https://tools.nexorallc.co/time-in-medina/): See the exact local time and date in Medina, Saudi Arabia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Damascus](https://tools.nexorallc.co/time-in-damascus/): See the exact local time and date in Damascus, Syria right now, with the UTC offset and the difference from your own time.
+- [Current Time In Alexandria](https://tools.nexorallc.co/time-in-alexandria/): See the exact local time and date in Alexandria, Egypt right now, with the UTC offset and the difference from your own time.
+- [Current Time In Khartoum](https://tools.nexorallc.co/time-in-khartoum/): See the exact local time and date in Khartoum, Sudan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Luanda](https://tools.nexorallc.co/time-in-luanda/): See the exact local time and date in Luanda, Angola right now, with the UTC offset and the difference from your own time.
+- [Current Time In Harare](https://tools.nexorallc.co/time-in-harare/): See the exact local time and date in Harare, Zimbabwe right now, with the UTC offset and the difference from your own time.
+- [Current Time In Lusaka](https://tools.nexorallc.co/time-in-lusaka/): See the exact local time and date in Lusaka, Zambia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Durban](https://tools.nexorallc.co/time-in-durban/): See the exact local time and date in Durban, South Africa right now, with the UTC offset and the difference from your own time.
+- [Current Time In Peshawar](https://tools.nexorallc.co/time-in-peshawar/): See the exact local time and date in Peshawar, Pakistan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Pune](https://tools.nexorallc.co/time-in-pune/): See the exact local time and date in Pune, India right now, with the UTC offset and the difference from your own time.
+- [Current Time In Ahmedabad](https://tools.nexorallc.co/time-in-ahmedabad/): See the exact local time and date in Ahmedabad, India right now, with the UTC offset and the difference from your own time.
+- [Current Time In Chittagong](https://tools.nexorallc.co/time-in-chittagong/): See the exact local time and date in Chittagong, Bangladesh right now, with the UTC offset and the difference from your own time.
+- [Current Time In Chiang Mai](https://tools.nexorallc.co/time-in-chiang-mai/): See the exact local time and date in Chiang Mai, Thailand right now, with the UTC offset and the difference from your own time.
+- [Current Time In Cebu](https://tools.nexorallc.co/time-in-cebu/): See the exact local time and date in Cebu, Philippines right now, with the UTC offset and the difference from your own time.
+- [Current Time In Guangzhou](https://tools.nexorallc.co/time-in-guangzhou/): See the exact local time and date in Guangzhou, China right now, with the UTC offset and the difference from your own time.
+- [Current Time In Busan](https://tools.nexorallc.co/time-in-busan/): See the exact local time and date in Busan, South Korea right now, with the UTC offset and the difference from your own time.
+- [Current Time In Kyoto](https://tools.nexorallc.co/time-in-kyoto/): See the exact local time and date in Kyoto, Japan right now, with the UTC offset and the difference from your own time.
+- [Current Time In Canberra](https://tools.nexorallc.co/time-in-canberra/): See the exact local time and date in Canberra, Australia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Darwin](https://tools.nexorallc.co/time-in-darwin/): See the exact local time and date in Darwin, Australia right now, with the UTC offset and the difference from your own time.
+- [Current Time In Christchurch](https://tools.nexorallc.co/time-in-christchurch/): See the exact local time and date in Christchurch, New Zealand right now, with the UTC offset and the difference from your own time.
+- [Days Until Christmas Eve](https://tools.nexorallc.co/days-until-christmas-eve/): Live countdown to Christmas Eve: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until New Year’s Eve](https://tools.nexorallc.co/days-until-new-years-eve/): Live countdown to New Year’s Eve: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Valentine’s Day](https://tools.nexorallc.co/days-until-valentines-day/): Live countdown to Valentine’s Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until St Patrick’s Day](https://tools.nexorallc.co/days-until-st-patricks-day/): Live countdown to St Patrick’s Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until April Fools’ Day](https://tools.nexorallc.co/days-until-april-fools-day/): Live countdown to April Fools’ Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Earth Day](https://tools.nexorallc.co/days-until-earth-day/): Live countdown to Earth Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until International Women’s Day](https://tools.nexorallc.co/days-until-womens-day/): Live countdown to International Women’s Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until US Independence Day](https://tools.nexorallc.co/days-until-independence-day/): Live countdown to US Independence Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Canada Day](https://tools.nexorallc.co/days-until-canada-day/): Live countdown to Canada Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Australia Day](https://tools.nexorallc.co/days-until-australia-day/): Live countdown to Australia Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Bastille Day](https://tools.nexorallc.co/days-until-bastille-day/): Live countdown to Bastille Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Bonfire Night](https://tools.nexorallc.co/days-until-bonfire-night/): Live countdown to Bonfire Night: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Veterans Day](https://tools.nexorallc.co/days-until-veterans-day/): Live countdown to Veterans Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Juneteenth](https://tools.nexorallc.co/days-until-juneteenth/): Live countdown to Juneteenth: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Boxing Day](https://tools.nexorallc.co/days-until-boxing-day/): Live countdown to Boxing Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Pi Day](https://tools.nexorallc.co/days-until-pi-day/): Live countdown to Pi Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Star Wars Day](https://tools.nexorallc.co/days-until-star-wars-day/): Live countdown to Star Wars Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until World Environment Day](https://tools.nexorallc.co/days-until-world-environment-day/): Live countdown to World Environment Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until World Teachers’ Day](https://tools.nexorallc.co/days-until-world-teachers-day/): Live countdown to World Teachers’ Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Human Rights Day](https://tools.nexorallc.co/days-until-human-rights-day/): Live countdown to Human Rights Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until International Yoga Day](https://tools.nexorallc.co/days-until-yoga-day/): Live countdown to International Yoga Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Black Friday](https://tools.nexorallc.co/days-until-black-friday/): Live countdown to Black Friday: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Cyber Monday](https://tools.nexorallc.co/days-until-cyber-monday/): Live countdown to Cyber Monday: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Mother’s Day (US)](https://tools.nexorallc.co/days-until-mothers-day/): Live countdown to Mother’s Day (US): how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Father’s Day (US)](https://tools.nexorallc.co/days-until-fathers-day/): Live countdown to Father’s Day (US): how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Labor Day (US)](https://tools.nexorallc.co/days-until-labor-day/): Live countdown to Labor Day (US): how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Martin Luther King Jr. Day](https://tools.nexorallc.co/days-until-mlk-day/): Live countdown to Martin Luther King Jr. Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Memorial Day](https://tools.nexorallc.co/days-until-memorial-day/): Live countdown to Memorial Day: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Good Friday](https://tools.nexorallc.co/days-until-good-friday/): Live countdown to Good Friday: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Summer](https://tools.nexorallc.co/days-until-summer/): Live countdown to Summer: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Winter](https://tools.nexorallc.co/days-until-winter/): Live countdown to Winter: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Spring](https://tools.nexorallc.co/days-until-spring/): Live countdown to Spring: how many days, weeks, hours and seconds are left, and which weekday it falls on.
+- [Days Until Autumn](https://tools.nexorallc.co/days-until-autumn/): Live countdown to Autumn: how many days, weeks, hours and seconds are left, and which weekday it falls on.
 
 ### [Unit Converters](https://tools.nexorallc.co/units/)
 Length, weight, temperature, area, volume, speed, data and more.
@@ -1799,6 +2641,74 @@ Length, weight, temperature, area, volume, speed, data and more.
 - [Degrees To Gradians Converter](https://tools.nexorallc.co/degrees-to-gradians/): Convert degrees to gradians instantly. 1 Degree = 1.111111 gradians.
 - [Turns To Degrees Converter](https://tools.nexorallc.co/turns-to-degrees/): Convert turns to degrees instantly. 1 Turn = 360 degrees.
 - [Arcminutes To Degrees Converter](https://tools.nexorallc.co/arcminutes-to-degrees/): Convert arcminutes to degrees instantly. 1 Arcminute = 0.016667 degrees.
+- [Mm To Km Converter](https://tools.nexorallc.co/mm-to-km/): Convert millimeters to kilometers instantly. 1 Millimeter = 1e-06 kilometers.
+- [Mm To Miles Converter](https://tools.nexorallc.co/mm-to-miles/): Convert millimeters to miles instantly. 1 Millimeter = 6.21371e-07 miles.
+- [Cm To Km Converter](https://tools.nexorallc.co/cm-to-km/): Convert centimeters to kilometers instantly. 1 Centimeter = 0.00001 kilometers.
+- [Cm To Miles Converter](https://tools.nexorallc.co/cm-to-miles/): Convert centimeters to miles instantly. 1 Centimeter = 6.21371e-06 miles.
+- [Km To Mm Converter](https://tools.nexorallc.co/km-to-mm/): Convert kilometers to millimeters instantly. 1 Kilometer = 1,000,000 millimeters.
+- [Km To Inches Converter](https://tools.nexorallc.co/km-to-inches/): Convert kilometers to inches instantly. 1 Kilometer = 39,370.07874 inches.
+- [Inches To Km Converter](https://tools.nexorallc.co/inches-to-km/): Convert inches to kilometers instantly. 1 Inch = 0.000025 kilometers.
+- [Inches To Miles Converter](https://tools.nexorallc.co/inches-to-miles/): Convert inches to miles instantly. 1 Inch = 0.000016 miles.
+- [Miles To Mm Converter](https://tools.nexorallc.co/miles-to-mm/): Convert miles to millimeters instantly. 1 Mile = 1,609,344 millimeters.
+- [Miles To Cm Converter](https://tools.nexorallc.co/miles-to-cm/): Convert miles to centimeters instantly. 1 Mile = 160,934.4 centimeters.
+- [Mg To Tons Converter](https://tools.nexorallc.co/mg-to-tons/): Convert milligrams to metric tons instantly. 1 Milligram = 1e-09 metric tons.
+- [Mg To Lbs Converter](https://tools.nexorallc.co/mg-to-lbs/): Convert milligrams to pounds instantly. 1 Milligram = 2.20462e-06 pounds.
+- [Mg To Stones Converter](https://tools.nexorallc.co/mg-to-stones/): Convert milligrams to stones instantly. 1 Milligram = 1.57473e-07 stones.
+- [Tons To Mg Converter](https://tools.nexorallc.co/tons-to-mg/): Convert metric tons to milligrams instantly. 1 Metric Tons = 1e+09 milligrams.
+- [Tons To Ounces Converter](https://tools.nexorallc.co/tons-to-ounces/): Convert metric tons to ounces instantly. 1 Metric Tons = 35,273.96195 ounces.
+- [Ounces To Tons Converter](https://tools.nexorallc.co/ounces-to-tons/): Convert ounces to metric tons instantly. 1 Ounce = 0.000028 metric tons.
+- [Lbs To Mg Converter](https://tools.nexorallc.co/lbs-to-mg/): Convert pounds to milligrams instantly. 1 Pound = 453,592.37 milligrams.
+- [Stones To Mg Converter](https://tools.nexorallc.co/stones-to-mg/): Convert stones to milligrams instantly. 1 Stone = 6,350,293.18 milligrams.
+- [Liters To Teaspoons Converter](https://tools.nexorallc.co/liters-to-teaspoons/): Convert liters to teaspoons (us) instantly. 1 Liter = 202.884136 teaspoons (us).
+- [Liters To Tablespoons Converter](https://tools.nexorallc.co/liters-to-tablespoons/): Convert liters to tablespoons (us) instantly. 1 Liter = 67.628045 tablespoons (us).
+- [Teaspoons To Liters Converter](https://tools.nexorallc.co/teaspoons-to-liters/): Convert teaspoons (us) to liters instantly. 1 Teaspoon (US) = 0.004929 liters.
+- [Teaspoons To Pints Converter](https://tools.nexorallc.co/teaspoons-to-pints/): Convert teaspoons (us) to pints (us) instantly. 1 Teaspoon (US) = 0.010417 pints (us).
+- [Teaspoons To Quarts Converter](https://tools.nexorallc.co/teaspoons-to-quarts/): Convert teaspoons (us) to quarts (us) instantly. 1 Teaspoon (US) = 0.005208 quarts (us).
+- [Teaspoons To Gallons Converter](https://tools.nexorallc.co/teaspoons-to-gallons/): Convert teaspoons (us) to gallons (us) instantly. 1 Teaspoon (US) = 0.001302 gallons (us).
+- [Tablespoons To Liters Converter](https://tools.nexorallc.co/tablespoons-to-liters/): Convert tablespoons (us) to liters instantly. 1 Tablespoon (US) = 0.014787 liters.
+- [Tablespoons To Pints Converter](https://tools.nexorallc.co/tablespoons-to-pints/): Convert tablespoons (us) to pints (us) instantly. 1 Tablespoon (US) = 0.03125 pints (us).
+- [Tablespoons To Quarts Converter](https://tools.nexorallc.co/tablespoons-to-quarts/): Convert tablespoons (us) to quarts (us) instantly. 1 Tablespoon (US) = 0.015625 quarts (us).
+- [Tablespoons To Gallons Converter](https://tools.nexorallc.co/tablespoons-to-gallons/): Convert tablespoons (us) to gallons (us) instantly. 1 Tablespoon (US) = 0.003906 gallons (us).
+- [Pints To Teaspoons Converter](https://tools.nexorallc.co/pints-to-teaspoons/): Convert pints (us) to teaspoons (us) instantly. 1 Pint (US) = 96 teaspoons (us).
+- [Pints To Tablespoons Converter](https://tools.nexorallc.co/pints-to-tablespoons/): Convert pints (us) to tablespoons (us) instantly. 1 Pint (US) = 32 tablespoons (us).
+- [Quarts To Teaspoons Converter](https://tools.nexorallc.co/quarts-to-teaspoons/): Convert quarts (us) to teaspoons (us) instantly. 1 Quart (US) = 192 teaspoons (us).
+- [Quarts To Tablespoons Converter](https://tools.nexorallc.co/quarts-to-tablespoons/): Convert quarts (us) to tablespoons (us) instantly. 1 Quart (US) = 64 tablespoons (us).
+- [Gallons To Teaspoons Converter](https://tools.nexorallc.co/gallons-to-teaspoons/): Convert gallons (us) to teaspoons (us) instantly. 1 Gallon (US) = 768 teaspoons (us).
+- [Gallons To Tablespoons Converter](https://tools.nexorallc.co/gallons-to-tablespoons/): Convert gallons (us) to tablespoons (us) instantly. 1 Gallon (US) = 256 tablespoons (us).
+- [Sq Cm To Sq Km Converter](https://tools.nexorallc.co/sq-cm-to-sq-km/): Convert square centimeters to square kilometers instantly. 1 Square Centimeters = 1e-10 square kilometers.
+- [Sq Cm To Sq Ft Converter](https://tools.nexorallc.co/sq-cm-to-sq-ft/): Convert square centimeters to square feet instantly. 1 Square Centimeters = 0.001076 square feet.
+- [Sq Cm To Sq Yards Converter](https://tools.nexorallc.co/sq-cm-to-sq-yards/): Convert square centimeters to square yards instantly. 1 Square Centimeters = 0.00012 square yards.
+- [Sq Cm To Acres Converter](https://tools.nexorallc.co/sq-cm-to-acres/): Convert square centimeters to acres instantly. 1 Square Centimeters = 2.47105e-08 acres.
+- [Sq Cm To Hectares Converter](https://tools.nexorallc.co/sq-cm-to-hectares/): Convert square centimeters to hectares instantly. 1 Square Centimeters = 1e-08 hectares.
+- [Sq M To Sq Inches Converter](https://tools.nexorallc.co/sq-m-to-sq-inches/): Convert square meters to square inches instantly. 1 Square Meters = 1,550.0031 square inches.
+- [Sq Km To Sq Cm Converter](https://tools.nexorallc.co/sq-km-to-sq-cm/): Convert square kilometers to square centimeters instantly. 1 Square Kilometers = 1e+10 square centimeters.
+- [Sq Km To Sq Inches Converter](https://tools.nexorallc.co/sq-km-to-sq-inches/): Convert square kilometers to square inches instantly. 1 Square Kilometers = 1.55e+09 square inches.
+- [Sq Km To Sq Ft Converter](https://tools.nexorallc.co/sq-km-to-sq-ft/): Convert square kilometers to square feet instantly. 1 Square Kilometers = 10,763,910.41671 square feet.
+- [Sq Km To Sq Yards Converter](https://tools.nexorallc.co/sq-km-to-sq-yards/): Convert square kilometers to square yards instantly. 1 Square Kilometers = 1,195,990.046301 square yards.
+- [Sq Inches To Sq M Converter](https://tools.nexorallc.co/sq-inches-to-sq-m/): Convert square inches to square meters instantly. 1 Square Inches = 0.000645 square meters.
+- [Sq Inches To Sq Km Converter](https://tools.nexorallc.co/sq-inches-to-sq-km/): Convert square inches to square kilometers instantly. 1 Square Inches = 6.4516e-10 square kilometers.
+- [Sq Inches To Sq Yards Converter](https://tools.nexorallc.co/sq-inches-to-sq-yards/): Convert square inches to square yards instantly. 1 Square Inches = 0.000772 square yards.
+- [Sq Inches To Acres Converter](https://tools.nexorallc.co/sq-inches-to-acres/): Convert square inches to acres instantly. 1 Square Inches = 1.59423e-07 acres.
+- [Sq Inches To Hectares Converter](https://tools.nexorallc.co/sq-inches-to-hectares/): Convert square inches to hectares instantly. 1 Square Inches = 6.4516e-08 hectares.
+- [Sq Ft To Sq Cm Converter](https://tools.nexorallc.co/sq-ft-to-sq-cm/): Convert square feet to square centimeters instantly. 1 Square Feet = 929.0304 square centimeters.
+- [Sq Ft To Sq Km Converter](https://tools.nexorallc.co/sq-ft-to-sq-km/): Convert square feet to square kilometers instantly. 1 Square Feet = 9.2903e-08 square kilometers.
+- [Sq Yards To Sq Cm Converter](https://tools.nexorallc.co/sq-yards-to-sq-cm/): Convert square yards to square centimeters instantly. 1 Square Yards = 8,361.2736 square centimeters.
+- [Sq Yards To Sq Km Converter](https://tools.nexorallc.co/sq-yards-to-sq-km/): Convert square yards to square kilometers instantly. 1 Square Yards = 8.36127e-07 square kilometers.
+- [Sq Yards To Sq Inches Converter](https://tools.nexorallc.co/sq-yards-to-sq-inches/): Convert square yards to square inches instantly. 1 Square Yards = 1,296 square inches.
+- [Sq Yards To Hectares Converter](https://tools.nexorallc.co/sq-yards-to-hectares/): Convert square yards to hectares instantly. 1 Square Yards = 0.000084 hectares.
+- [Acres To Sq Cm Converter](https://tools.nexorallc.co/acres-to-sq-cm/): Convert acres to square centimeters instantly. 1 Acre = 40,468,564.224 square centimeters.
+- [Acres To Sq Inches Converter](https://tools.nexorallc.co/acres-to-sq-inches/): Convert acres to square inches instantly. 1 Acre = 6,272,640 square inches.
+- [Hectares To Sq Cm Converter](https://tools.nexorallc.co/hectares-to-sq-cm/): Convert hectares to square centimeters instantly. 1 Hectare = 100,000,000 square centimeters.
+- [Hectares To Sq Inches Converter](https://tools.nexorallc.co/hectares-to-sq-inches/): Convert hectares to square inches instantly. 1 Hectare = 15,500,031.000062 square inches.
+- [Hectares To Sq Yards Converter](https://tools.nexorallc.co/hectares-to-sq-yards/): Convert hectares to square yards instantly. 1 Hectare = 11,959.900463 square yards.
+- [Seconds To Months Converter](https://tools.nexorallc.co/seconds-to-months/): Convert seconds to months (average) instantly. 1 Second = 3.80265e-07 months (average).
+- [Minutes To Months Converter](https://tools.nexorallc.co/minutes-to-months/): Convert minutes to months (average) instantly. 1 Minute = 0.000023 months (average).
+- [Hours To Months Converter](https://tools.nexorallc.co/hours-to-months/): Convert hours to months (average) instantly. 1 Hour = 0.001369 months (average).
+- [Bytes To TB Converter](https://tools.nexorallc.co/bytes-to-tb/): Convert bytes to terabytes (1000) instantly. 1 Byte = 1e-12 terabytes (1000).
+- [KB To TB Converter](https://tools.nexorallc.co/kb-to-tb/): Convert kilobytes (1000) to terabytes (1000) instantly. 1 Kilobyte (1000) = 1e-09 terabytes (1000).
+- [TB To Bytes Converter](https://tools.nexorallc.co/tb-to-bytes/): Convert terabytes (1000) to bytes instantly. 1 Terabyte (1000) = 1e+12 bytes.
+- [Calories To KWh Converter](https://tools.nexorallc.co/calories-to-kwh/): Convert calories to kilowatt hours instantly. 1 Calorie = 1.16222e-06 kilowatt hours.
+- [KWh To Calories Converter](https://tools.nexorallc.co/kwh-to-calories/): Convert kilowatt hours to calories instantly. 1 Kilowatt Hours = 860,420.650096 calories.
 
 ### [Construction & Home Calculators](https://tools.nexorallc.co/build/)
 Paint, tiles, concrete, bricks, steel, solar, UPS, AC tonnage and home energy calculators.
@@ -2277,3 +3187,103 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Tone Generator](https://tools.nexorallc.co/tone-generator/): Play a pure tone at any frequency — test speakers and hearing.
 - [BPM Tapper](https://tools.nexorallc.co/bpm-tapper/): Tap along to any song to find its tempo in beats per minute.
 - [Screen Flashlight](https://tools.nexorallc.co/flashlight/): Turn your screen into a bright light — white or any colour.
+- [Flour Cups To Grams Converter](https://tools.nexorallc.co/flour-cups-to-grams/): Convert cups of flour to grams for baking and cooking. 1 US cup of all-purpose flour, spooned and levelled weighs about 120 g.
+- [Flour Grams To Cups Converter](https://tools.nexorallc.co/flour-grams-to-cups/): Convert grams of flour to cups for baking and cooking. 1 US cup of all-purpose flour, spooned and levelled weighs about 120 g.
+- [Flour Tablespoons To Grams Converter](https://tools.nexorallc.co/flour-tablespoons-to-grams/): Convert tablespoons of flour to grams for baking and cooking. 1 US cup of all-purpose flour, spooned and levelled weighs about 120 g.
+- [Flour Grams To Tablespoons Converter](https://tools.nexorallc.co/flour-grams-to-tablespoons/): Convert grams of flour to tablespoons for baking and cooking. 1 US cup of all-purpose flour, spooned and levelled weighs about 120 g.
+- [Sugar Cups To Grams Converter](https://tools.nexorallc.co/sugar-cups-to-grams/): Convert cups of sugar to grams for baking and cooking. 1 US cup of white granulated sugar weighs about 200 g.
+- [Sugar Grams To Cups Converter](https://tools.nexorallc.co/sugar-grams-to-cups/): Convert grams of sugar to cups for baking and cooking. 1 US cup of white granulated sugar weighs about 200 g.
+- [Sugar Tablespoons To Grams Converter](https://tools.nexorallc.co/sugar-tablespoons-to-grams/): Convert tablespoons of sugar to grams for baking and cooking. 1 US cup of white granulated sugar weighs about 200 g.
+- [Sugar Grams To Tablespoons Converter](https://tools.nexorallc.co/sugar-grams-to-tablespoons/): Convert grams of sugar to tablespoons for baking and cooking. 1 US cup of white granulated sugar weighs about 200 g.
+- [Brown Sugar Cups To Grams Converter](https://tools.nexorallc.co/brown-sugar-cups-to-grams/): Convert cups of brown sugar to grams for baking and cooking. 1 US cup of packed brown sugar weighs about 213 g.
+- [Brown Sugar Grams To Cups Converter](https://tools.nexorallc.co/brown-sugar-grams-to-cups/): Convert grams of brown sugar to cups for baking and cooking. 1 US cup of packed brown sugar weighs about 213 g.
+- [Brown Sugar Tablespoons To Grams Converter](https://tools.nexorallc.co/brown-sugar-tablespoons-to-grams/): Convert tablespoons of brown sugar to grams for baking and cooking. 1 US cup of packed brown sugar weighs about 213 g.
+- [Brown Sugar Grams To Tablespoons Converter](https://tools.nexorallc.co/brown-sugar-grams-to-tablespoons/): Convert grams of brown sugar to tablespoons for baking and cooking. 1 US cup of packed brown sugar weighs about 213 g.
+- [Powdered Sugar Cups To Grams Converter](https://tools.nexorallc.co/powdered-sugar-cups-to-grams/): Convert cups of powdered sugar to grams for baking and cooking. 1 US cup of unsifted icing sugar weighs about 113 g.
+- [Powdered Sugar Grams To Cups Converter](https://tools.nexorallc.co/powdered-sugar-grams-to-cups/): Convert grams of powdered sugar to cups for baking and cooking. 1 US cup of unsifted icing sugar weighs about 113 g.
+- [Powdered Sugar Tablespoons To Grams Converter](https://tools.nexorallc.co/powdered-sugar-tablespoons-to-grams/): Convert tablespoons of powdered sugar to grams for baking and cooking. 1 US cup of unsifted icing sugar weighs about 113 g.
+- [Powdered Sugar Grams To Tablespoons Converter](https://tools.nexorallc.co/powdered-sugar-grams-to-tablespoons/): Convert grams of powdered sugar to tablespoons for baking and cooking. 1 US cup of unsifted icing sugar weighs about 113 g.
+- [Butter Cups To Grams Converter](https://tools.nexorallc.co/butter-cups-to-grams/): Convert cups of butter to grams for baking and cooking. 1 US cup of butter (two US sticks per cup) weighs about 227 g.
+- [Butter Grams To Cups Converter](https://tools.nexorallc.co/butter-grams-to-cups/): Convert grams of butter to cups for baking and cooking. 1 US cup of butter (two US sticks per cup) weighs about 227 g.
+- [Butter Tablespoons To Grams Converter](https://tools.nexorallc.co/butter-tablespoons-to-grams/): Convert tablespoons of butter to grams for baking and cooking. 1 US cup of butter (two US sticks per cup) weighs about 227 g.
+- [Butter Grams To Tablespoons Converter](https://tools.nexorallc.co/butter-grams-to-tablespoons/): Convert grams of butter to tablespoons for baking and cooking. 1 US cup of butter (two US sticks per cup) weighs about 227 g.
+- [Milk Cups To Grams Converter](https://tools.nexorallc.co/milk-cups-to-grams/): Convert cups of milk to grams for baking and cooking. 1 US cup of whole milk weighs about 245 g.
+- [Milk Grams To Cups Converter](https://tools.nexorallc.co/milk-grams-to-cups/): Convert grams of milk to cups for baking and cooking. 1 US cup of whole milk weighs about 245 g.
+- [Milk Tablespoons To Grams Converter](https://tools.nexorallc.co/milk-tablespoons-to-grams/): Convert tablespoons of milk to grams for baking and cooking. 1 US cup of whole milk weighs about 245 g.
+- [Milk Grams To Tablespoons Converter](https://tools.nexorallc.co/milk-grams-to-tablespoons/): Convert grams of milk to tablespoons for baking and cooking. 1 US cup of whole milk weighs about 245 g.
+- [Water Cups To Grams Converter](https://tools.nexorallc.co/water-cups-to-grams/): Convert cups of water to grams for baking and cooking. 1 US cup of water weighs about 237 g.
+- [Water Grams To Cups Converter](https://tools.nexorallc.co/water-grams-to-cups/): Convert grams of water to cups for baking and cooking. 1 US cup of water weighs about 237 g.
+- [Water Tablespoons To Grams Converter](https://tools.nexorallc.co/water-tablespoons-to-grams/): Convert tablespoons of water to grams for baking and cooking. 1 US cup of water weighs about 237 g.
+- [Water Grams To Tablespoons Converter](https://tools.nexorallc.co/water-grams-to-tablespoons/): Convert grams of water to tablespoons for baking and cooking. 1 US cup of water weighs about 237 g.
+- [Honey Cups To Grams Converter](https://tools.nexorallc.co/honey-cups-to-grams/): Convert cups of honey to grams for baking and cooking. 1 US cup of honey weighs about 340 g.
+- [Honey Grams To Cups Converter](https://tools.nexorallc.co/honey-grams-to-cups/): Convert grams of honey to cups for baking and cooking. 1 US cup of honey weighs about 340 g.
+- [Honey Tablespoons To Grams Converter](https://tools.nexorallc.co/honey-tablespoons-to-grams/): Convert tablespoons of honey to grams for baking and cooking. 1 US cup of honey weighs about 340 g.
+- [Honey Grams To Tablespoons Converter](https://tools.nexorallc.co/honey-grams-to-tablespoons/): Convert grams of honey to tablespoons for baking and cooking. 1 US cup of honey weighs about 340 g.
+- [Oil Cups To Grams Converter](https://tools.nexorallc.co/oil-cups-to-grams/): Convert cups of oil to grams for baking and cooking. 1 US cup of vegetable or olive oil weighs about 218 g.
+- [Oil Grams To Cups Converter](https://tools.nexorallc.co/oil-grams-to-cups/): Convert grams of oil to cups for baking and cooking. 1 US cup of vegetable or olive oil weighs about 218 g.
+- [Oil Tablespoons To Grams Converter](https://tools.nexorallc.co/oil-tablespoons-to-grams/): Convert tablespoons of oil to grams for baking and cooking. 1 US cup of vegetable or olive oil weighs about 218 g.
+- [Oil Grams To Tablespoons Converter](https://tools.nexorallc.co/oil-grams-to-tablespoons/): Convert grams of oil to tablespoons for baking and cooking. 1 US cup of vegetable or olive oil weighs about 218 g.
+- [Rice Cups To Grams Converter](https://tools.nexorallc.co/rice-cups-to-grams/): Convert cups of rice to grams for baking and cooking. 1 US cup of uncooked long-grain white rice weighs about 185 g.
+- [Rice Grams To Cups Converter](https://tools.nexorallc.co/rice-grams-to-cups/): Convert grams of rice to cups for baking and cooking. 1 US cup of uncooked long-grain white rice weighs about 185 g.
+- [Rice Tablespoons To Grams Converter](https://tools.nexorallc.co/rice-tablespoons-to-grams/): Convert tablespoons of rice to grams for baking and cooking. 1 US cup of uncooked long-grain white rice weighs about 185 g.
+- [Rice Grams To Tablespoons Converter](https://tools.nexorallc.co/rice-grams-to-tablespoons/): Convert grams of rice to tablespoons for baking and cooking. 1 US cup of uncooked long-grain white rice weighs about 185 g.
+- [Oats Cups To Grams Converter](https://tools.nexorallc.co/oats-cups-to-grams/): Convert cups of oats to grams for baking and cooking. 1 US cup of rolled oats weighs about 90 g.
+- [Oats Grams To Cups Converter](https://tools.nexorallc.co/oats-grams-to-cups/): Convert grams of oats to cups for baking and cooking. 1 US cup of rolled oats weighs about 90 g.
+- [Oats Tablespoons To Grams Converter](https://tools.nexorallc.co/oats-tablespoons-to-grams/): Convert tablespoons of oats to grams for baking and cooking. 1 US cup of rolled oats weighs about 90 g.
+- [Oats Grams To Tablespoons Converter](https://tools.nexorallc.co/oats-grams-to-tablespoons/): Convert grams of oats to tablespoons for baking and cooking. 1 US cup of rolled oats weighs about 90 g.
+- [Cocoa Powder Cups To Grams Converter](https://tools.nexorallc.co/cocoa-powder-cups-to-grams/): Convert cups of cocoa powder to grams for baking and cooking. 1 US cup of unsweetened cocoa powder weighs about 85 g.
+- [Cocoa Powder Grams To Cups Converter](https://tools.nexorallc.co/cocoa-powder-grams-to-cups/): Convert grams of cocoa powder to cups for baking and cooking. 1 US cup of unsweetened cocoa powder weighs about 85 g.
+- [Cocoa Powder Tablespoons To Grams Converter](https://tools.nexorallc.co/cocoa-powder-tablespoons-to-grams/): Convert tablespoons of cocoa powder to grams for baking and cooking. 1 US cup of unsweetened cocoa powder weighs about 85 g.
+- [Cocoa Powder Grams To Tablespoons Converter](https://tools.nexorallc.co/cocoa-powder-grams-to-tablespoons/): Convert grams of cocoa powder to tablespoons for baking and cooking. 1 US cup of unsweetened cocoa powder weighs about 85 g.
+- [Salt Cups To Grams Converter](https://tools.nexorallc.co/salt-cups-to-grams/): Convert cups of salt to grams for baking and cooking. 1 US cup of fine table salt weighs about 288 g.
+- [Salt Grams To Cups Converter](https://tools.nexorallc.co/salt-grams-to-cups/): Convert grams of salt to cups for baking and cooking. 1 US cup of fine table salt weighs about 288 g.
+- [Salt Tablespoons To Grams Converter](https://tools.nexorallc.co/salt-tablespoons-to-grams/): Convert tablespoons of salt to grams for baking and cooking. 1 US cup of fine table salt weighs about 288 g.
+- [Salt Grams To Tablespoons Converter](https://tools.nexorallc.co/salt-grams-to-tablespoons/): Convert grams of salt to tablespoons for baking and cooking. 1 US cup of fine table salt weighs about 288 g.
+- [Yogurt Cups To Grams Converter](https://tools.nexorallc.co/yogurt-cups-to-grams/): Convert cups of yogurt to grams for baking and cooking. 1 US cup of plain yogurt weighs about 245 g.
+- [Yogurt Grams To Cups Converter](https://tools.nexorallc.co/yogurt-grams-to-cups/): Convert grams of yogurt to cups for baking and cooking. 1 US cup of plain yogurt weighs about 245 g.
+- [Yogurt Tablespoons To Grams Converter](https://tools.nexorallc.co/yogurt-tablespoons-to-grams/): Convert tablespoons of yogurt to grams for baking and cooking. 1 US cup of plain yogurt weighs about 245 g.
+- [Yogurt Grams To Tablespoons Converter](https://tools.nexorallc.co/yogurt-grams-to-tablespoons/): Convert grams of yogurt to tablespoons for baking and cooking. 1 US cup of plain yogurt weighs about 245 g.
+- [Cream Cups To Grams Converter](https://tools.nexorallc.co/cream-cups-to-grams/): Convert cups of cream to grams for baking and cooking. 1 US cup of heavy or double cream weighs about 238 g.
+- [Cream Grams To Cups Converter](https://tools.nexorallc.co/cream-grams-to-cups/): Convert grams of cream to cups for baking and cooking. 1 US cup of heavy or double cream weighs about 238 g.
+- [Cream Tablespoons To Grams Converter](https://tools.nexorallc.co/cream-tablespoons-to-grams/): Convert tablespoons of cream to grams for baking and cooking. 1 US cup of heavy or double cream weighs about 238 g.
+- [Cream Grams To Tablespoons Converter](https://tools.nexorallc.co/cream-grams-to-tablespoons/): Convert grams of cream to tablespoons for baking and cooking. 1 US cup of heavy or double cream weighs about 238 g.
+- [Peanut Butter Cups To Grams Converter](https://tools.nexorallc.co/peanut-butter-cups-to-grams/): Convert cups of peanut butter to grams for baking and cooking. 1 US cup of smooth peanut butter weighs about 258 g.
+- [Peanut Butter Grams To Cups Converter](https://tools.nexorallc.co/peanut-butter-grams-to-cups/): Convert grams of peanut butter to cups for baking and cooking. 1 US cup of smooth peanut butter weighs about 258 g.
+- [Peanut Butter Tablespoons To Grams Converter](https://tools.nexorallc.co/peanut-butter-tablespoons-to-grams/): Convert tablespoons of peanut butter to grams for baking and cooking. 1 US cup of smooth peanut butter weighs about 258 g.
+- [Peanut Butter Grams To Tablespoons Converter](https://tools.nexorallc.co/peanut-butter-grams-to-tablespoons/): Convert grams of peanut butter to tablespoons for baking and cooking. 1 US cup of smooth peanut butter weighs about 258 g.
+- [Chocolate Chips Cups To Grams Converter](https://tools.nexorallc.co/chocolate-chips-cups-to-grams/): Convert cups of chocolate chips to grams for baking and cooking. 1 US cup of chocolate chips weighs about 170 g.
+- [Chocolate Chips Grams To Cups Converter](https://tools.nexorallc.co/chocolate-chips-grams-to-cups/): Convert grams of chocolate chips to cups for baking and cooking. 1 US cup of chocolate chips weighs about 170 g.
+- [Chocolate Chips Tablespoons To Grams Converter](https://tools.nexorallc.co/chocolate-chips-tablespoons-to-grams/): Convert tablespoons of chocolate chips to grams for baking and cooking. 1 US cup of chocolate chips weighs about 170 g.
+- [Chocolate Chips Grams To Tablespoons Converter](https://tools.nexorallc.co/chocolate-chips-grams-to-tablespoons/): Convert grams of chocolate chips to tablespoons for baking and cooking. 1 US cup of chocolate chips weighs about 170 g.
+- [Almond Flour Cups To Grams Converter](https://tools.nexorallc.co/almond-flour-cups-to-grams/): Convert cups of almond flour to grams for baking and cooking. 1 US cup of blanched almond flour weighs about 96 g.
+- [Almond Flour Grams To Cups Converter](https://tools.nexorallc.co/almond-flour-grams-to-cups/): Convert grams of almond flour to cups for baking and cooking. 1 US cup of blanched almond flour weighs about 96 g.
+- [Almond Flour Tablespoons To Grams Converter](https://tools.nexorallc.co/almond-flour-tablespoons-to-grams/): Convert tablespoons of almond flour to grams for baking and cooking. 1 US cup of blanched almond flour weighs about 96 g.
+- [Almond Flour Grams To Tablespoons Converter](https://tools.nexorallc.co/almond-flour-grams-to-tablespoons/): Convert grams of almond flour to tablespoons for baking and cooking. 1 US cup of blanched almond flour weighs about 96 g.
+- [Cornstarch Cups To Grams Converter](https://tools.nexorallc.co/cornstarch-cups-to-grams/): Convert cups of cornstarch to grams for baking and cooking. 1 US cup of cornstarch (cornflour) weighs about 128 g.
+- [Cornstarch Grams To Cups Converter](https://tools.nexorallc.co/cornstarch-grams-to-cups/): Convert grams of cornstarch to cups for baking and cooking. 1 US cup of cornstarch (cornflour) weighs about 128 g.
+- [Cornstarch Tablespoons To Grams Converter](https://tools.nexorallc.co/cornstarch-tablespoons-to-grams/): Convert tablespoons of cornstarch to grams for baking and cooking. 1 US cup of cornstarch (cornflour) weighs about 128 g.
+- [Cornstarch Grams To Tablespoons Converter](https://tools.nexorallc.co/cornstarch-grams-to-tablespoons/): Convert grams of cornstarch to tablespoons for baking and cooking. 1 US cup of cornstarch (cornflour) weighs about 128 g.
+- [Bread Flour Cups To Grams Converter](https://tools.nexorallc.co/bread-flour-cups-to-grams/): Convert cups of bread flour to grams for baking and cooking. 1 US cup of bread flour weighs about 127 g.
+- [Bread Flour Grams To Cups Converter](https://tools.nexorallc.co/bread-flour-grams-to-cups/): Convert grams of bread flour to cups for baking and cooking. 1 US cup of bread flour weighs about 127 g.
+- [Bread Flour Tablespoons To Grams Converter](https://tools.nexorallc.co/bread-flour-tablespoons-to-grams/): Convert tablespoons of bread flour to grams for baking and cooking. 1 US cup of bread flour weighs about 127 g.
+- [Bread Flour Grams To Tablespoons Converter](https://tools.nexorallc.co/bread-flour-grams-to-tablespoons/): Convert grams of bread flour to tablespoons for baking and cooking. 1 US cup of bread flour weighs about 127 g.
+- [Cake Flour Cups To Grams Converter](https://tools.nexorallc.co/cake-flour-cups-to-grams/): Convert cups of cake flour to grams for baking and cooking. 1 US cup of cake flour weighs about 114 g.
+- [Cake Flour Grams To Cups Converter](https://tools.nexorallc.co/cake-flour-grams-to-cups/): Convert grams of cake flour to cups for baking and cooking. 1 US cup of cake flour weighs about 114 g.
+- [Cake Flour Tablespoons To Grams Converter](https://tools.nexorallc.co/cake-flour-tablespoons-to-grams/): Convert tablespoons of cake flour to grams for baking and cooking. 1 US cup of cake flour weighs about 114 g.
+- [Cake Flour Grams To Tablespoons Converter](https://tools.nexorallc.co/cake-flour-grams-to-tablespoons/): Convert grams of cake flour to tablespoons for baking and cooking. 1 US cup of cake flour weighs about 114 g.
+- [Maple Syrup Cups To Grams Converter](https://tools.nexorallc.co/maple-syrup-cups-to-grams/): Convert cups of maple syrup to grams for baking and cooking. 1 US cup of maple syrup weighs about 322 g.
+- [Maple Syrup Grams To Cups Converter](https://tools.nexorallc.co/maple-syrup-grams-to-cups/): Convert grams of maple syrup to cups for baking and cooking. 1 US cup of maple syrup weighs about 322 g.
+- [Maple Syrup Tablespoons To Grams Converter](https://tools.nexorallc.co/maple-syrup-tablespoons-to-grams/): Convert tablespoons of maple syrup to grams for baking and cooking. 1 US cup of maple syrup weighs about 322 g.
+- [Maple Syrup Grams To Tablespoons Converter](https://tools.nexorallc.co/maple-syrup-grams-to-tablespoons/): Convert grams of maple syrup to tablespoons for baking and cooking. 1 US cup of maple syrup weighs about 322 g.
+- [Cream Cheese Cups To Grams Converter](https://tools.nexorallc.co/cream-cheese-cups-to-grams/): Convert cups of cream cheese to grams for baking and cooking. 1 US cup of cream cheese weighs about 232 g.
+- [Cream Cheese Grams To Cups Converter](https://tools.nexorallc.co/cream-cheese-grams-to-cups/): Convert grams of cream cheese to cups for baking and cooking. 1 US cup of cream cheese weighs about 232 g.
+- [Cream Cheese Tablespoons To Grams Converter](https://tools.nexorallc.co/cream-cheese-tablespoons-to-grams/): Convert tablespoons of cream cheese to grams for baking and cooking. 1 US cup of cream cheese weighs about 232 g.
+- [Cream Cheese Grams To Tablespoons Converter](https://tools.nexorallc.co/cream-cheese-grams-to-tablespoons/): Convert grams of cream cheese to tablespoons for baking and cooking. 1 US cup of cream cheese weighs about 232 g.
+- [Shredded Cheese Cups To Grams Converter](https://tools.nexorallc.co/shredded-cheese-cups-to-grams/): Convert cups of shredded cheese to grams for baking and cooking. 1 US cup of shredded cheddar or mozzarella weighs about 113 g.
+- [Shredded Cheese Grams To Cups Converter](https://tools.nexorallc.co/shredded-cheese-grams-to-cups/): Convert grams of shredded cheese to cups for baking and cooking. 1 US cup of shredded cheddar or mozzarella weighs about 113 g.
+- [Shredded Cheese Tablespoons To Grams Converter](https://tools.nexorallc.co/shredded-cheese-tablespoons-to-grams/): Convert tablespoons of shredded cheese to grams for baking and cooking. 1 US cup of shredded cheddar or mozzarella weighs about 113 g.
+- [Shredded Cheese Grams To Tablespoons Converter](https://tools.nexorallc.co/shredded-cheese-grams-to-tablespoons/): Convert grams of shredded cheese to tablespoons for baking and cooking. 1 US cup of shredded cheddar or mozzarella weighs about 113 g.
+- [Breadcrumbs Cups To Grams Converter](https://tools.nexorallc.co/breadcrumbs-cups-to-grams/): Convert cups of breadcrumbs to grams for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
+- [Breadcrumbs Grams To Cups Converter](https://tools.nexorallc.co/breadcrumbs-grams-to-cups/): Convert grams of breadcrumbs to cups for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
+- [Breadcrumbs Tablespoons To Grams Converter](https://tools.nexorallc.co/breadcrumbs-tablespoons-to-grams/): Convert tablespoons of breadcrumbs to grams for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
+- [Breadcrumbs Grams To Tablespoons Converter](https://tools.nexorallc.co/breadcrumbs-grams-to-tablespoons/): Convert grams of breadcrumbs to tablespoons for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
