@@ -262,7 +262,7 @@ window.NT = { zip, lib, snap, toPNG, toPDF, img, canvasOf, $, $$, esc, fmt, mone
     $$('[data-live=now]').forEach(e => { e.innerHTML = (d.onlineCountries || []).map(x => `<span class="ctry">${flag(x.c)} ${fmt(x.n)}</span>`).join(''); });
     $$('.live-box').forEach(b => b.hidden = false);
   };
-  const ping = () => { if (document.hidden) return; fetch(API + '/ping', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid, path: location.pathname, tool: !!document.body.dataset.tool }) }).then(r => r.json()).then(paint).catch(() => {}); };
+  const ping = () => { if (document.hidden) return; fetch(API + '/ping', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid, path: location.pathname, tool: !!document.body.dataset.tool, track: 1 }) }).then(r => r.json()).then(paint).catch(() => {}); };
   ping(); setInterval(ping, 60000); document.addEventListener('visibilitychange', () => { if (!document.hidden) ping(); });
   document.addEventListener('submit', async e => {
     const f = e.target.closest('.subscribe'); if (!f) return; e.preventDefault();

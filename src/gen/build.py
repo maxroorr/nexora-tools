@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '4.0.0'
+VER = '5.0.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -394,84 +394,191 @@ self.addEventListener('fetch', e => {
 });
 """
 
-# ======================= v4 theme: plain, fast, search-first =======================
+# ======================= v5 theme: workspace shell (sidebar + boxes), five colours =======================
+EMO = {'pdf': '📄', 'image': '🖼️', 'calc': '🧮', 'finance': '💰', 'units': '📏', 'text': '✍️', 'media': '🎬', 'dev': '💻', 'health': '❤️', 'date': '📅', 'business': '💼', 'career': '🎯', 'edu': '🎓', 'gen': '✨', 'seo': '🔎',
+       'youtube': '▶️', 'social': '📣', 'build': '🏗️', 'office': '📊', 'pro': '⭐', 'net': '🌐', 'life': '🧰', 'games': '🎮', 'pk': '🌙'}
+HOME_ORDER = ['pdf', 'image', 'calc', 'finance', 'units', 'text', 'media', 'dev', 'health', 'date', 'business', 'career', 'edu', 'gen', 'seo', 'youtube', 'social', 'build', 'office', 'pro', 'net', 'life', 'games', 'pk']
+CORD = [c for c in HOME_ORDER if c in CATS] + [c for c in CATS if c not in HOME_ORDER]
+def ic(cat, cls=''):
+    return f'<i class="em {cls}{" c2" if CORD.index(cat) % 2 else ""}" aria-hidden="true">{EMO.get(cat, "🧩")}</i>'
+def _n(k): return sum(1 for t in TOOLS if t['cat'] == k)
+
 _head_old = head
+SPEC = '<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>'
 def head(title, desc, path, root, extra='', noindex=False):
     h = _head_old(title, desc, path, root, extra, noindex)
     h = re.sub(r'<link rel="preconnect" href="https://fonts\.googleapis\.com">.*?onload="this\.media=\'all\'">\n?', '', h, flags=re.S)
     h = h.replace("||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')", "||'light'").replace('content="#F6F7FB"', 'content="#FFFFFF"')
-    return h
+    return h.replace('</head>', SPEC + '</head>')
 
-def _n(k): return sum(1 for t in TOOLS if t['cat'] == k)
-NAVL = [('all/', 'All Tools'), ('new/', 'New'), ('blog/', 'Blog')]
 def header(root, active=None):
-    nav = ''.join(f'<a href="{root}{u}"{" aria-current=page" if active == u else ""}>{l}</a>' for u, l in NAVL)
-    return f'''<header class="hd"><div class="wrap hd-top"><a class="brand" href="{root}" aria-label="NEXORA Tools home">{LOGO.format(r=root)}<span>NEXORA <em>Tools</em></span></a>
-<div class="sbox" role="search">{ICON_SEARCH}<input type="search" placeholder="Search {len(TOOLS):,} free tools" aria-label="Search tools" autocomplete="off"><kbd>/</kbd><div class="sres" role="listbox"></div></div><button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button><nav class="nav" aria-label="Main">{nav}</nav></div></header>'''
+    if active and active != 'home' and not active.endswith('/'): active += '/'
+    L = lambda u, em, l, x='': f'<a class="sb-l" href="{root}{u}"{" aria-current=page" if active == (u or "home") else ""}><i class="em s">{em}</i><span>{l}</span>{x}</a>'
+    cats = ''.join(L(k + '/', EMO.get(k, '🧩'), e(CATS[k][1]), f'<small>{_n(k)}</small>') for k in CORD)
+    return f'''<aside class="sb" id="sb" aria-label="Site navigation"><a class="brand" href="{root}" aria-label="NEXORA Tools home">{LOGO.format(r=root)}<span>NEXORA <em>Tools</em></span></a>
+{L('', '🏠', 'Home')}{L('all/', '🗂️', 'All Tools', f'<small>{len(TOOLS):,}</small>')}{L('new/', '🆕', 'Newly Added')}{L('favourites/', '⭐', 'My Favourites')}{L('kits/', '🎒', 'Toolkits')}{L('blog/', '📰', 'Blog')}<button class="sb-l" type="button" id="lucky"><i class="em s">🎲</i><span>Surprise Me</span></button>
+<div id="sb-recent" hidden><p class="sb-h">Recently Used</p><div id="sb-recent-l"></div></div>
+<p class="sb-h">Categories</p>{cats}</aside><div class="scrim" id="scrim"></div>
+<div class="pg"><header class="hd"><div class="hd-top"><button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sb"><i></i><i></i><i></i></button><a class="brand" href="{root}" aria-label="NEXORA Tools home">{LOGO.format(r=root)}</a>
+<div class="sbox" role="search">{ICON_SEARCH}<input type="search" placeholder="Search {len(TOOLS):,} free tools" aria-label="Search tools" autocomplete="off"><kbd>/</kbd><div class="sres" role="listbox"></div></div></div></header>'''
 
 def footer(root):
     cols = ''.join(f'<div><h3>{e(label)}</h3><ul>' + ''.join(f'<li><a href="{root}{k}/">{e(CATS[k][0])}</a></li>' for k in gc) + '</ul></div>' for gid, label, gdesc, gc in GROUPS)
-    return f'''<footer class="ft"><div class="wrap"><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}all/">All Tools A–Z</a></li><li><a href="{root}new/">Newly Added</a></li><li><a href="{root}blog/">Blog</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="#" data-x-request>Request A Tool</a></li></ul></div></div>
-<div class="bar"><span>© {datetime.date.today().year} NEXORA Tools. Free tools, no sign-up, your files never leave your device.</span><span>Made by <a href="https://www.linkedin.com/company/nexorallc-official" rel="noopener">NEXORA LLC</a></span></div></div></footer>'''
+    return f'''<footer class="ft"><div class="wrap"><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}all/">All Tools A–Z</a></li><li><a href="{root}new/">Newly Added</a></li><li><a href="{root}kits/">Toolkits</a></li><li><a href="{root}blog/">Blog</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="#" data-x-request>Request A Tool</a></li></ul></div></div>
+<div class="bar"><span>© {datetime.date.today().year} NEXORA Tools. Free tools, no sign-up, your files never leave your device.</span><span>Made by <a href="https://www.linkedin.com/company/nexorallc-official" rel="noopener">NEXORA LLC</a></span></div></div></footer><button id="top" type="button" aria-label="Back to top">↑</button></div>'''
 
 def card(t, root, i=0, hot=False):
-    return f'<a class="card" href="{root}{t["slug"]}/"><b>{e(t["name"])}</b><span class="d">{e(t["desc"])}</span>{"<span class=hot>Popular</span>" if hot else ""}</a>'
+    return f'<a class="card" href="{root}{t["slug"]}/">{ic(t["cat"])}<span><b>{e(t["name"])}</b><span class="d">{e(t["desc"])}</span></span>{"<span class=hot>Popular</span>" if hot else ""}</a>'
 def new_card(t, root, i=0):
-    return f'<a class="card" href="{root}{t["slug"]}/"><b>{e(t["name"])}</b><span class="d">{e(t["desc"])}</span><span class="nmeta"><i>{e(CATS[t["cat"]][1])}</i>{when(t)}</span></a>'
+    return f'<a class="card" href="{root}{t["slug"]}/">{ic(t["cat"])}<span><b>{e(t["name"])}</b><span class="d">{e(t["desc"])}</span></span><span class="nmeta"><i>{e(CATS[t["cat"]][1])}</i>{when(t)}</span></a>'
 
-HOME_ORDER = ['pdf', 'image', 'calc', 'finance', 'units', 'text', 'media', 'dev', 'health', 'date', 'business', 'career', 'edu', 'gen', 'seo', 'youtube', 'social', 'build', 'office', 'pro', 'net', 'life', 'games', 'pk']
+# ---------------- blog ----------------
+import blog as _blog
+BLOG = _blog.make(TOOLS, BY, CATS, e)
+POST_OF = {p['tool']: p for p in BLOG if p.get('tool')}
+TAGS = []
+for _p in BLOG:
+    if _p['tag'] not in TAGS: TAGS.append(_p['tag'])
+TAG_EMO = {'Explained': '💡', 'Best Tools': '🏆', 'PDF & Documents': '📄', 'Images': '🖼️', 'Maths & Study': '🧮', 'Money': '💰', 'Health & Fitness': '❤️', 'Everyday': '🧰', 'Writing & Text': '✍️', 'Developers': '💻', 'Video & Social': '🎬', 'Work & Business': '💼', 'Home & Building': '🏗️', 'Converters': '📏'}
+def tslug(tg): return re.sub(r'[^a-z0-9]+', '-', tg.lower()).strip('-')
+def pemo(p): return EMO.get(p.get('cat'), TAG_EMO.get(p['tag'], '📰'))
+def post_card(p, root):
+    return f'<a class="post" href="{root}blog/{p["slug"]}/"><span class="cv c{TAGS.index(p["tag"]) % 3 + 1}">{pemo(p)}</span><span class="bd"><small>{e(p["tag"])}</small><b>{e(p["title"])}</b><span>{e(p["desc"])}</span></span></a>'
+def _crumbs(items): return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
+def _ldj(ld): return ''.join(f'<script type="application/ld+json">{json.dumps(x, separators=(",", ":"))}</script>' for x in ld)
+def blog_index():
+    root = '../'
+    feat = [p for p in BLOG if p.get('hand')]
+    secs = ''.join(f'<section class="sec"><div class="sec-h"><div><h2>{TAG_EMO.get(tg, "📰")} {e(tg)}</h2></div><a class="more" href="topic/{tslug(tg)}/">See All {sum(1 for p in BLOG if p["tag"] == tg):,} Guides</a></div><div class="posts">' + ''.join(post_card(p, root) for p in ([p for p in feat if p['tag'] == tg] + [p for p in BLOG if p['tag'] == tg and not p.get('hand')])[:6]) + '</div></section>' + (ad() if i in (1, 5, 9) else '') for i, tg in enumerate(TAGS))
+    nav = ''.join(f'<a class="chip" href="topic/{tslug(tg)}/"><i>{TAG_EMO.get(tg, "📰")}</i>{e(tg)}</a>' for tg in TAGS)
+    ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "NEXORA Tools Blog", "url": f"{SITE}/blog/", "blogPost": [{"@type": "BlogPosting", "headline": p['title'], "url": f"{SITE}/blog/{p['slug']}/"} for p in feat[:50]]}, _crumbs([("NEXORA Tools", SITE + '/'), ("Blog", f"{SITE}/blog/")])]
+    inner = header(root, 'blog/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Blog</span></nav><div class="phead"><i class="em l">📰</i><div><h1>NEXORA Tools Blog</h1><p>{len(BLOG):,} practical guides: one for every tool on the site, plus plain-English explainers of the ideas behind the numbers.</p><div class="chips" style="margin-top:14px">{nav}</div></div></div>{secs}</main>' + footer(root)
+    return head('Blog – How-To Guides For Free Online Tools | NEXORA Tools', f'{len(BLOG):,} practical how-to guides: PDF, images, calculators, unit conversion, money, health, text and developer tools explained in plain English.', 'blog/', root, _ldj(ld)) + body(root, inner) + '</body></html>'
+def blog_topic(tg):
+    root = '../../../'; ps = [p for p in BLOG if p['tag'] == tg]
+    top = ''.join(post_card(p, root) for p in ps[:24])
+    rest = ''.join(f'<li><a href="{root}blog/{p["slug"]}/">{e(p["title"])}</a></li>' for p in ps[24:])
+    u = f"{SITE}/blog/topic/{tslug(tg)}/"
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{tg} Guides", "url": u}, _crumbs([("NEXORA Tools", SITE + '/'), ("Blog", f"{SITE}/blog/"), (tg, u)])]
+    inner = header(root, 'blog/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}blog/">Blog</a><span>/</span><span>{e(tg)}</span></nav><div class="phead"><i class="em l">{TAG_EMO.get(tg, "📰")}</i><div><h1>{e(tg)} Guides</h1><p>{len(ps):,} step-by-step guides in this topic. Each one links to a free tool that does the job in your browser.</p></div></div><div class="posts">{top}</div>{ad()}' + (f'<section class="sec"><h2>More {e(tg)} Guides</h2><ul class="links" style="margin-top:12px;columns:2 320px">{rest}</ul></section>' if rest else '') + '</main>' + footer(root)
+    return head(f'{tg} Guides – {len(ps):,} How-To Articles | NEXORA Tools', f'{len(ps):,} free step-by-step {tg.lower()} guides from NEXORA Tools, each with a free online tool that does the job in your browser.', f'blog/topic/{tslug(tg)}/', root, _ldj(ld)) + body(root, inner) + '</body></html>'
+def blog_post(p):
+    root = '../../'; u = f"{SITE}/blog/{p['slug']}/"
+    rel = [x for x in BLOG if x['tag'] == p['tag'] and x is not p and x.get('cat') == p.get('cat')][:4] or [x for x in BLOG if x['tag'] == p['tag'] and x is not p][:4]
+    tools = [BY[s] for s in p.get('tools', []) if s in BY][:5]
+    ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": p['title'], "description": p['desc'], "url": u, "mainEntityOfPage": u, "datePublished": p['date'], "dateModified": p['date'], "inLanguage": "en", "author": {"@type": "Organization", "name": "NEXORA Tools", "url": SITE + '/'}, "publisher": {"@type": "Organization", "name": "NEXORA LLC", "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon-512.png"}}, "image": SITE + "/assets/og.png"},
+          _crumbs([("NEXORA Tools", SITE + '/'), ("Blog", f"{SITE}/blog/"), (p['tag'], f"{SITE}/blog/topic/{tslug(p['tag'])}/"), (p['title'], u)])]
+    if p.get('faq'): ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p['faq']]})
+    d = datetime.date.fromisoformat(p['date'])
+    hs = []
+    def _h(m):
+        hs.append(m.group(1)); return f'<h2 id="s{len(hs)}">{m.group(1)}</h2>'
+    body_html = re.sub(r'<h2>(.*?)</h2>', _h, p['html'])
+    toc = '<nav class="toc" aria-label="Contents"><b>On This Page</b><ol>' + ''.join(f'<li><a href="#s{i + 1}">{h}</a></li>' for i, h in enumerate(hs)) + '</ol></nav>' if len(hs) > 2 else ''
+    k = body_html.find('<h2 id="s1">')
+    if k > 0: body_html = body_html[:k] + toc + body_html[k:]
+    k3 = body_html.find('<h2 id="s4">')
+    if k3 > 0: body_html = body_html[:k3] + ad() + body_html[k3:]
+    share = f'<div class="shr"><b class="small">Share This Guide:</b><button class="chip" type="button" data-share="copy">🔗 Copy Link</button><a class="chip" target="_blank" rel="noopener" href="https://wa.me/?text={quote(p["title"] + " " + u)}">WhatsApp</a><a class="chip" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text={quote(p["title"])}&url={quote(u)}">X</a><a class="chip" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url={quote(u)}">LinkedIn</a><a class="chip" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={quote(u)}">Facebook</a></div>'
+    side = ('<h3>Tools In This Guide</h3>' + ''.join(card(t, root) for t in tools) if tools else '') + ad('box') + ('<h3 style="margin-top:10px">Related Guides</h3>' + ''.join(post_card(x, root) for x in rel) if rel else '')
+    words = len(re.sub(r"<[^>]+>", " ", p["html"]).split())
+    inner = header(root, 'blog/') + f'''<div id="rp"></div><main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}blog/">Blog</a><span>/</span><a href="{root}blog/topic/{tslug(p["tag"])}/">{e(p["tag"])}</a></nav>
+<div class="guide" style="padding-top:8px"><article class="art"><div class="cover">{pemo(p)}</div><h1>{e(p["title"])}</h1><p class="meta">{e(p["tag"])} · Updated {d.day} {d:%B %Y} · {max(1, round(words / 200))} min read</p>{body_html}{share}{NATIVE}{ad()}</article><aside class="side">{side}</aside></div></main>''' + footer(root)
+    doc = head(p['title'] + ' | NEXORA Tools', p['desc'], f"blog/{p['slug']}/", root, _ldj(ld)) + body(root, inner) + '</body></html>'
+    return doc.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">')
+from urllib.parse import quote
+
+# ---------------- toolkits (curated sets) ----------------
+KITS = [
+ ('student', '🎓', 'Student Toolkit', 'Everything for assignments, revision and exams in one place.', ['word-counter', 'citation-generator', 'gpa-calculator', 'grade-calculator', 'percentage-calculator', 'scientific-calculator', 'flashcard-maker', 'study-plan-generator', 'pomodoro-timer', 'grammar-checker', 'text-summarizer', 'merge-pdf', 'compress-pdf', 'assignment-cover-page-maker', 'graphing-calculator', 'periodic-table']),
+ ('freelancer', '💼', 'Freelancer Toolkit', 'Quote, invoice, track time and get paid without paying for software.', ['invoice-generator', 'quotation-generator', 'freelance-rate-calculator', 'receipt-maker', 'time-card-calculator', 'currency-converter', 'sign-pdf', 'business-card-maker', 'email-signature-generator', 'expense-tracker', 'profit-margin-calculator', 'meeting-planner', 'word-to-pdf', 'logo-maker']),
+ ('job-seeker', '🎯', 'Job Seeker Toolkit', 'From the first resume draft to the salary conversation.', ['resume-builder', 'ats-resume-checker', 'cover-letter-generator', 'resume-bullet-improver', 'linkedin-headline-generator', 'mock-interview-practice', 'aptitude-test-practice', 'job-application-tracker', 'salary-negotiation-email-generator', 'take-home-salary-calculator', 'salary-to-hourly-calculator', 'typing-speed-test', 'passport-photo-maker', 'compress-pdf']),
+ ('creator', '🎬', 'Content Creator Toolkit', 'Plan, make and publish videos and posts faster.', ['youtube-title-analyzer', 'youtube-tag-generator', 'youtube-thumbnail-maker', 'youtube-description-generator', 'instagram-caption-generator', 'hashtag-counter-analyzer', 'content-calendar-planner', 'trim-video', 'compress-video', 'video-to-gif', 'teleprompter', 'screen-webcam-recorder', 'social-media-image-resizer', 'reel-cover-maker', 'youtube-money-calculator']),
+ ('developer', '💻', 'Developer Toolkit', 'The small utilities you reach for every day, with nothing sent to a server.', ['json-formatter', 'regex-tester', 'base64-encode-decode', 'url-encode-decode', 'jwt-decoder', 'hash-generator', 'uuid-generator', 'unix-timestamp-converter', 'cron-expression-builder', 'sql-formatter', 'code-playground', 'color-converter', 'css-gradient-generator', 'text-diff-checker', 'api-tester', 'subnet-calculator']),
+ ('small-business', '🏪', 'Small Business Toolkit', 'Paperwork, pricing and planning for shops and startups.', ['invoice-generator', 'receipt-maker', 'quotation-generator', 'purchase-order-generator', 'salary-slip-generator', 'profit-and-loss-statement', 'break-even-calculator', 'markup-calculator', 'vat-calculator', 'price-tag-label-maker', 'qr-code-generator', 'barcode-generator', 'business-card-maker', 'letterhead-maker', 'cash-flow-forecast', 'swot-analysis-maker']),
+ ('home-and-diy', '🏗️', 'Home And DIY Toolkit', 'Measure, estimate and order the right amount for any home project.', ['paint-calculator', 'tile-calculator', 'flooring-calculator', 'concrete-calculator', 'brick-calculator', 'wallpaper-calculator', 'room-area-calculator', 'stair-calculator', 'fence-calculator', 'electricity-bill-calculator', 'appliance-energy-cost-calculator', 'solar-system-size-calculator', 'on-screen-ruler', 'length-converter']),
+ ('health-and-fitness', '❤️', 'Health And Fitness Toolkit', 'Track the numbers behind weight, food, sleep and training.', ['bmi-calculator', 'calorie-calculator', 'tdee-calculator', 'macro-calculator', 'body-fat-calculator', 'water-intake-calculator', 'sleep-calculator', 'heart-rate-zone-calculator', 'pace-calculator', 'one-rep-max-calculator', 'protein-intake-calculator', 'ideal-weight-calculator', 'interval-timer', 'habit-tracker']),
+ ('money', '💰', 'Personal Finance Toolkit', 'Borrow, save and invest with the numbers in front of you.', ['budget-calculator', 'expense-tracker', 'loan-emi-calculator', 'mortgage-calculator', 'compound-interest-calculator', 'savings-goal-calculator', 'retirement-calculator', 'net-worth-calculator', 'debt-payoff-planner', 'credit-card-interest-calculator', 'inflation-calculator', 'emergency-fund-calculator', 'currency-converter', 'rent-vs-buy-calculator']),
+ ('pdf', '📄', 'PDF Toolkit', 'Every common PDF job, done in the browser without uploading your files.', ['merge-pdf', 'split-pdf', 'compress-pdf', 'pdf-to-jpg', 'jpg-to-pdf', 'pdf-to-word', 'word-to-pdf', 'sign-pdf', 'rotate-pdf', 'delete-pdf-pages', 'organize-pdf-pages', 'watermark-pdf', 'add-page-numbers-to-pdf', 'redact-pdf', 'pdf-to-text', 'pdf-password-protect-unlock']),
+]
+def kits_index():
+    root = '../'
+    cards = ''.join(f'<a class="catb" href="{k}/" style="text-decoration:none;color:inherit"><span class="catb-h"><i class="em">{em}</i><span><b>{e(n)}</b><small>{sum(1 for s in ts if s in BY)} tools</small></span></span><p style="padding:12px 14px;font-size:14.5px;color:var(--mute)">{e(d)}</p></a>' for k, em, n, d, ts in KITS)
+    inner = header(root, 'kits/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Toolkits</span></nav><div class="phead"><i class="em l">🎒</i><div><h1>Toolkits</h1><p>Hand-picked sets of free tools for a job, a role or a project. Open a kit and everything you need is on one page.</p></div></div><div class="cats">{cards}</div></main>' + footer(root)
+    return head('Toolkits – Curated Sets Of Free Online Tools | NEXORA Tools', 'Hand-picked toolkits of free online tools for students, freelancers, job seekers, creators, developers, small businesses and home projects.', 'kits/', root) + body(root, inner) + '</body></html>'
+def kit_page(k, em, n, d, ts):
+    root = '../../'; tl = [BY[s] for s in ts if s in BY]; u = f'{SITE}/kits/{k}/'
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": n, "url": u, "description": d, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{t['slug']}/", "name": t['name']} for i, t in enumerate(tl)]}}, _crumbs([("NEXORA Tools", SITE + '/'), ("Toolkits", f"{SITE}/kits/"), (n, u)])]
+    others = ''.join(f'<a class="chip" href="{root}kits/{k2}/"><i>{e2}</i>{e(n2)}</a>' for k2, e2, n2, d2, t2 in KITS if k2 != k)
+    inner = header(root, 'kits/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}kits/">Toolkits</a><span>/</span><span>{e(n)}</span></nav><div class="phead"><i class="em l">{em}</i><div><h1>{e(n)}</h1><p>{e(d)} {len(tl)} free tools, no sign-up.</p></div></div><div class="grid">{"".join(card(t, root) for t in tl)}</div>{ad()}<section class="sec"><h2>More Toolkits</h2><div class="chips" style="margin-top:12px">{others}</div></section></main>' + footer(root)
+    return head(f'{n} – {len(tl)} Free Online Tools In One Place | NEXORA Tools', f'{n}: {d} {len(tl)} free online tools in one place, no sign-up.', f'kits/{k}/', root, _ldj(ld)) + body(root, inner) + '</body></html>'
+
+def fav_page():
+    root = '../'
+    inner = header(root, 'favourites/') + f'<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>My Favourites</span></nav><div class="phead"><i class="em l">⭐</i><div><h1>My Favourites</h1><p>Tools you starred and tools you used recently. Saved on this device only — no account needed.</p></div></div><section class="sec" style="padding-top:8px"><h2>Favourites</h2><div class="grid" id="fav-grid" style="margin-top:12px"></div><p class="empty" id="fav-none">No favourites yet. Open any tool and press the star at the top to save it here.</p></section><section class="sec"><h2>Recently Used</h2><div class="grid" id="rec-grid" style="margin-top:12px"></div><p class="empty" id="rec-none">Tools you open will appear here.</p></section>{ad()}</main>' + footer(root)
+    return head('My Favourites – Saved And Recent Tools | NEXORA Tools', 'Your starred and recently used NEXORA Tools, saved privately on this device.', 'favourites/', root, noindex=True) + body(root, inner) + '</body></html>'
+
+_tool_old = tool_page
+def tool_page(t):
+    doc = _tool_old(t)
+    p = POST_OF.get(t['slug'])
+    if p: doc = doc.replace('<h2>Frequently Asked Questions</h2>', f'<a class="glink" href="../blog/{p["slug"]}/"><i class="em">📘</i><span><b>Read The Full Guide</b><small>{e(p["title"])}</small></span></a><h2>Frequently Asked Questions</h2>', 1)
+    return doc.replace('<main class="wrap"><nav class="crumb"', f'<main class="wrap">{ad()}<nav class="crumb"', 1)
+
 def home():
     root = './'
     pop = sorted(TOOLS, key=lambda t: -t.get('pop', 0))
-    quick = ''.join(f'<a href="{s}/">{e(BY[s]["name"])}</a>' for s in ['merge-pdf', 'image-compressor', 'bmi-calculator', 'qr-code-generator', 'word-counter', 'age-calculator', 'kg-to-lbs', 'loan-emi-calculator'] if s in BY)
-    cats = ''
-    for k in [c for c in HOME_ORDER if c in CATS] + [c for c in CATS if c not in HOME_ORDER]:
-        cats += f'<div class="catb" data-c="{k}"><h3><a href="{k}/">{e(CATS[k][0])}</a><small>{_n(k)}</small></h3><ul>{"".join(f"""<li><a href="{t['slug']}/">{e(t['name'])}</a></li>""" for t in _top(k, 5))}</ul><a class="all" href="{k}/">See All {_n(k)} {e(CATS[k][1])} Tools</a></div>'
-    posts = ''.join(post_card(p, root) for p in BLOG[:6])
-    inner = header(root) + f'''<main><section class="hero"><div class="wrap"><h1>{len(TOOLS):,} Free Online Tools That Open Instantly</h1>
-<p class="lead">PDF, image, video, text and developer tools, plus calculators and converters for every job. No sign-up, no downloads, no waiting.</p>
+    quick = ''.join(f'<a class="chip" href="{s}/">{e(BY[s]["name"])}</a>' for s in ['merge-pdf', 'image-compressor', 'bmi-calculator', 'qr-code-generator', 'word-counter', 'age-calculator', 'kg-to-lbs', 'loan-emi-calculator'] if s in BY)
+    cats = ''.join(f'<div class="catb"><a class="catb-h" href="{k}/">{ic(k)}<span><b>{e(CATS[k][0])}</b><small>{_n(k)} tools</small></span></a><ul>{"".join(f"""<li><a href="{t['slug']}/">{e(t['name'])}</a></li>""" for t in _top(k, 4))}</ul></div>' for k in CORD)
+    tod = [{'u': t['slug'] + '/', 'n': t['name'], 'd': t['desc'], 'e': EMO.get(t['cat'], '🧩')} for t in pop[:60]]
+    t0 = pop[0]
+    kits = ''.join(f'<a class="chip" href="kits/{k}/"><i>{em}</i>{e(n)}</a>' for k, em, n, d, ts in KITS)
+    inner = header(root, 'home') + f'''<main><section class="hero"><div class="wrap"><h1>{len(TOOLS):,} Free Tools, <em>One Workspace</em></h1>
+<p class="lead">PDF, image, video and text tools, plus calculators and converters for every job. No sign-up, no downloads, no waiting.</p>
 <div class="sbox" role="search">{ICON_SEARCH}<input type="search" placeholder="What do you need? Try merge pdf, bmi or kg to lbs" aria-label="Search tools" autocomplete="off"><div class="sres" role="listbox"></div></div>
-<div class="quick"><span>Popular:</span>{quick}</div>
+<div class="quick">{quick}</div>
 <ul class="facts"><li>Free Forever</li><li>No Account Needed</li><li>Files Stay On Your Device</li><li>Works On Phone And Computer</li></ul></div></section>
-<div class="wrap">
-<section class="sec" id="mine" hidden><div class="sec-h"><div><h2>Your Tools</h2><p class="mute">Your favourites and recently used tools, saved on this device.</p></div></div><div class="chips" id="mine-list"></div></section>
+<div class="wrap">{ad()}
+<section class="sec" id="mine" hidden><div class="sec-h"><div><h2>Your Tools</h2><p class="mute">Your favourites and recently used tools, saved on this device.</p></div><a class="more" href="favourites/">Open My Favourites</a></div><div class="chips" id="mine-list"></div></section>
+<section class="sec"><a class="tod" id="tod" href="{t0["slug"]}/" style="text-decoration:none;color:inherit"><i class="em l" id="tod-e">{EMO.get(t0["cat"], "🧩")}</i><span><small>Tool Of The Day</small><b id="tod-n">{e(t0["name"])}</b><p id="tod-d">{e(t0["desc"])}</p></span><span class="btn">Open Tool</span></a><script>(()=>{{const L={json.dumps(tod, separators=(",", ":"))},t=L[Math.floor(Date.now()/864e5)%L.length],a=document.getElementById('tod');a.href=t.u;document.getElementById('tod-e').textContent=t.e;document.getElementById('tod-n').textContent=t.n;document.getElementById('tod-d').textContent=t.d}})()</script></section>
 <section class="sec" id="categories"><div class="sec-h"><div><h2>Browse By Category</h2><p class="mute">{len(CATS)} categories, {len(TOOLS):,} tools.</p></div><a class="more" href="all/">See All Tools A–Z</a></div><div class="cats">{cats}</div></section>
 {ad()}
-<section class="sec"><div class="sec-h"><div><h2>Most Popular Tools</h2><p class="mute">The tools people open the most.</p></div></div><div class="grid">{"".join(card(t, root, i, i < 4) for i, t in enumerate(pop[:20]))}</div></section>
+<section class="sec"><div class="sec-h"><div><h2>Most Popular Tools</h2><p class="mute">The tools people open the most.</p></div></div><div class="grid">{"".join(card(t, root, i, i < 4) for i, t in enumerate(pop[:16]))}</div></section>
 <section class="sec" id="trend" hidden><div class="sec-h"><div><h2>Trending This Week</h2><p class="mute">Opened most in the last 7 days.</p></div></div><div id="trend-list"></div></section>
+<section class="sec"><div class="sec-h"><div><h2>Toolkits</h2><p class="mute">Hand-picked sets for a job or a role.</p></div><a class="more" href="kits/">See All Toolkits</a></div><div class="chips">{kits}</div></section>
 <section class="sec" id="new"><div class="sec-h"><div><h2>Newly Added</h2><p class="mute">Fresh tools that just went live.</p></div><a class="more" href="new/">See All New Tools</a></div><div class="grid">{"".join(new_card(t, root) for t in NEWEST[:8])}</div></section>
-<section class="sec"{"" if BLOG else " hidden"}><div class="sec-h"><div><h2>From The Blog</h2><p class="mute">Short, practical guides that show you how to get a job done.</p></div><a class="more" href="blog/">Read All {len(BLOG)} Guides</a></div><div class="posts">{posts}</div></section>
-<section class="sec"><div class="band"><div><h2>Get New Tools First</h2><p class="mute" style="margin-top:6px">One short email when something useful launches. No spam, unsubscribe any time.</p></div>{SUB.replace("{{id}}","home")}</div></section>
 {NATIVE}
+<section class="sec"><div class="sec-h"><div><h2>From The Blog</h2><p class="mute">Short, practical guides that show you how to get a job done.</p></div><a class="more" href="blog/">Read All {len(BLOG):,} Guides</a></div><div class="posts">{"".join(post_card(p, root) for p in BLOG[:6])}</div></section>
+<section class="sec"><div class="band"><div><h2>Get New Tools First</h2><p class="mute" style="margin-top:6px">One short email when something useful launches. No spam, unsubscribe any time.</p></div>{SUB.replace("{{id}}","home")}</div></section>
 <section class="sec"><div class="band"><div><h2>Need A Tool We Do Not Have?</h2><p class="mute" style="margin-top:6px">Tell us what you need. We build the most requested tools first — free for everyone.</p></div><form class="x-req" id="req-home"><label class="fld"><span>Which Tool Do You Need?</span><textarea class="inp" name="tool" required minlength="3" maxlength="500" placeholder="For example: Convert HEIC photos to PDF in one go" style="min-height:80px"></textarea></label><label class="fld"><span>Your Email (Optional)</span><input class="inp" type="email" name="email" placeholder="you@example.com" autocomplete="email"></label><button class="btn" type="submit">Send Request</button><p class="small x-msg" aria-live="polite" style="margin-top:8px"></p></form></div></section>
-</div></main>''' + footer(root)
+{ad()}</div></main>''' + footer(root)
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "NEXORA Tools", "alternateName": "NEXORA Free Online Tools", "url": SITE + '/', "inLanguage": "en", "publisher": {"@id": SITE + "/#org"}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE + "/?q={q}"}, "query-input": "required name=q"}},
           {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#org", "name": "NEXORA LLC", "url": "https://www.nexorallc.co", "logo": SITE + "/assets/icon-512.png", "sameAs": ["https://www.linkedin.com/company/nexorallc-official", "https://www.instagram.com/nexorallcofficial", "https://github.com/maxroorr"]},
           {"@context": "https://schema.org", "@type": "ItemList", "name": "Most Popular Free Tools", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{t['slug']}/", "name": t['name']} for i, t in enumerate(pop[:20])]}]
-    return head(f'NEXORA Tools – {len(TOOLS):,} Free Online Tools, No Sign-Up', f'{len(TOOLS):,} free online tools in one place: PDF converter, image editor, calculators, unit converters, video, text and SEO tools. Fast, private, no sign-up.', '', root, f'<script type="application/ld+json">{json.dumps(ld, separators=(",", ":"))}</script>') + body(root, inner) + '</body></html>'
+    return head(f'NEXORA Tools – {len(TOOLS):,} Free Online Tools, No Sign-Up', f'{len(TOOLS):,} free online tools in one place: PDF converter, image editor, calculators, unit converters, video, text and SEO tools. Fast, private, no sign-up.', '', root, _ldj(ld)) + body(root, inner) + '</body></html>'
 
 def cat_page(k):
     root = '../'; v = CATS[k]; ts = sorted([t for t in TOOLS if t['cat'] == k], key=lambda t: -t.get('pop', 0))
     paras, cfaq = CAT_SEO.get(k, ([v[2]], []))
-    cseo = f'<section class="guide cseo" data-c="{k}"><article><h2>About Our Free {e(v[0])}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in paras) + f'<h2>Most Popular {e(v[1])} Tools</h2><ul class="cpop">' + ''.join(f'<li><a href="{root}{t["slug"]}/">{e(t["name"])}</a> — {e(t["desc"])}</li>' for t in ts[:8]) + '</ul>' + (('<h2>Frequently Asked Questions</h2>' + ''.join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in cfaq)) if cfaq else '') + '</article><aside class="side"><h3>Other Categories</h3><div class="chips">' + ''.join(f'<a class="chip" href="{root}{c}/" data-c="{c}"><i></i>{e(CATS[c][1])}</a>' for c in CATS if c != k) + '</div>' + ad('box') + '</aside></section>'
-    cld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": v[0], "url": f"{SITE}/{k}/", "description": v[2], "mainEntity": {"@type": "ItemList", "numberOfItems": len(ts), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{t['slug']}/", "name": t['name']} for i, t in enumerate(ts[:100])]}},
-           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "NEXORA Tools", "item": SITE + '/'}, {"@type": "ListItem", "position": 2, "name": v[0], "item": f"{SITE}/{k}/"}]}]
+    rp = next((p for p in BLOG if p['tag'] == 'Best Tools' and p.get('cat') == k), None)
+    cseo = f'<section class="guide cseo"><article><h2>About Our Free {e(v[0])}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in paras) + f'<h2>Most Popular {e(v[1])} Tools</h2><ul class="cpop">' + ''.join(f'<li><a href="{root}{t["slug"]}/">{e(t["name"])}</a> — {e(t["desc"])}</li>' for t in ts[:8]) + '</ul>' + (f'<a class="glink" href="{root}blog/{rp["slug"]}/"><i class="em">📘</i><span><b>Read The Guide</b><small>{e(rp["title"])}</small></span></a>' if rp else '') + (('<h2>Frequently Asked Questions</h2>' + ''.join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in cfaq)) if cfaq else '') + '</article><aside class="side">' + ad('box') + '</aside></section>'
+    cld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": v[0], "url": f"{SITE}/{k}/", "description": v[2], "mainEntity": {"@type": "ItemList", "numberOfItems": len(ts), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{t['slug']}/", "name": t['name']} for i, t in enumerate(ts[:100])]}}, _crumbs([("NEXORA Tools", SITE + '/'), (v[0], f"{SITE}/{k}/")])]
     if cfaq: cld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in cfaq]})
-    inner = header(root) + f'''<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>{e(v[0])}</span></nav>
-<div class="phead" data-c="{k}"><h1>{e(v[0])}</h1><p>{e(v[2])} {len(ts)} free tools, no sign-up, and everything runs in your browser.</p></div>
+    cards = [card(t, root, i, i < 3) for i, t in enumerate(ts)]
+    inner = header(root, k + '/') + f'''<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>{e(v[0])}</span></nav>
+<div class="phead">{ic(k, "l")}<div><h1>{e(v[0])}</h1><p>{e(v[2])} {len(ts)} free tools, no sign-up, and everything runs in your browser.</p></div></div>
 <div class="cbar"><input class="inp" type="search" id="cfil" placeholder="Filter {len(ts)} {e(v[1])} tools" aria-label="Filter tools"><select class="inp" id="csort" aria-label="Sort tools"><option value="pop">Most Popular</option><option value="az">A To Z</option></select></div>
-<div class="grid" id="cgrid">{"".join(card(t, root, i, i < 3) for i, t in enumerate(ts))}</div><p class="mute" id="cnone" hidden>No tools match that filter. Try another word, or <a href="#" data-x-request>request this tool</a>.</p>{ad()}{cseo}</main>''' + footer(root)
+<div class="grid" id="cgrid">{"".join(cards)}</div><p class="empty" id="cnone" hidden>No tools match that filter. Try another word, or <a href="#" data-x-request>request this tool</a>.</p>{ad()}{cseo}</main>''' + footer(root)
     js = "<script>(()=>{const g=document.getElementById('cgrid'),f=document.getElementById('cfil'),so=document.getElementById('csort'),orig=[...g.children];const run=()=>{const q=f.value.trim().toLowerCase();let L=orig.slice();if(so.value==='az')L.sort((a,b)=>a.querySelector('b').textContent.localeCompare(b.querySelector('b').textContent));let n=0;L.forEach(c=>{const ok=!q||c.textContent.toLowerCase().includes(q);c.hidden=!ok;n+=ok;g.append(c)});document.getElementById('cnone').hidden=!!n};f.oninput=run;so.onchange=run})()</script>"
-    return head(f'{len(ts)} Free {v[0]} Online | NEXORA Tools', f'{len(ts)} free {v[0].lower()}: {v[2]}', k + '/', root, f'<script type="application/ld+json">{json.dumps(cld, separators=(",", ":"))}</script>') + body(root, inner) + js + '</body></html>'
+    return head(f'{len(ts)} Free {v[0]} Online | NEXORA Tools', f'{len(ts)} free {v[0].lower()}: {v[2]}', k + '/', root, _ldj(cld)) + body(root, inner) + js + '</body></html>'
 
 def new_page():
     root = '../'; ts = NEWEST[:200]; groups = {}
     for t in ts: groups.setdefault(added_dt(t).date(), []).append(t)
     secs = ''.join(f'<section class="sec"><div class="sec-h"><div><h2>Added On {d.day} {d:%B %Y}</h2></div><span class="mute small">{len(g)} tools</span></div><div class="grid">' + ''.join(new_card(t, root) for t in g) + '</div></section>' for d, g in groups.items())
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Newly Added Tools", "url": f"{SITE}/new/"},
-          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "NEXORA Tools", "item": SITE + '/'}, {"@type": "ListItem", "position": 2, "name": "Newly Added Tools", "item": f"{SITE}/new/"}]}]
-    inner = header(root, 'new/') + f'<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Newly Added</span></nav><div class="phead"><h1>Newly Added Tools</h1><p>The latest free tools to go live on NEXORA Tools, newest first. {len(TOOLS):,} tools and counting.</p></div>{secs}<p class="mute" style="margin-top:26px">Looking for something older? <a href="{root}all/">Browse All {len(TOOLS):,} Tools</a>.</p></main>' + footer(root)
-    return head('New Tools – Latest Free Online Tools Added | NEXORA Tools', 'See the newest free online tools added to NEXORA Tools: calculators, converters, PDF, image and text tools, listed by the date they went live.', 'new/', root, ''.join(f'<script type="application/ld+json">{json.dumps(x, separators=(",", ":"))}</script>' for x in ld)) + body(root, inner) + '</body></html>'
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Newly Added Tools", "url": f"{SITE}/new/"}, _crumbs([("NEXORA Tools", SITE + '/'), ("Newly Added Tools", f"{SITE}/new/")])]
+    inner = header(root, 'new/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Newly Added</span></nav><div class="phead"><i class="em l">🆕</i><div><h1>Newly Added Tools</h1><p>The latest free tools to go live on NEXORA Tools, newest first. {len(TOOLS):,} tools and counting.</p></div></div>{secs}<p class="mute" style="margin-top:26px">Looking for something older? <a href="{root}all/">Browse All {len(TOOLS):,} Tools</a>.</p></main>' + footer(root)
+    return head('New Tools – Latest Free Online Tools Added | NEXORA Tools', 'See the newest free online tools added to NEXORA Tools: calculators, converters, PDF, image and text tools, listed by the date they went live.', 'new/', root, _ldj(ld)) + body(root, inner) + '</body></html>'
 
 def all_page():
     root = '../'; by = {}
@@ -480,37 +587,8 @@ def all_page():
     keys = sorted(by, key=lambda c: (c != '0–9', c))
     nav = ''.join(f'<a href="#az-{i}">{c}</a>' for i, c in enumerate(keys))
     secs = ''.join(f'<section class="az" id="az-{i}"><h2>{c}</h2><ul class="links">' + ''.join(f'<li><a href="{root}{t["slug"]}/">{e(t["name"])}</a></li>' for t in by[c]) + '</ul></section>' for i, c in enumerate(keys))
-    inner = header(root, 'all/') + f'<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>All Tools</span></nav><div class="phead"><h1>All {len(TOOLS):,} Free Tools, A To Z</h1><p>Every tool on NEXORA Tools in one alphabetical list. Use the search box above to jump straight to the one you need.</p><div class="azn">{nav}</div></div>{secs}</main>' + footer(root)
+    inner = header(root, 'all/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>All Tools</span></nav><div class="phead"><i class="em l">🗂️</i><div><h1>All {len(TOOLS):,} Free Tools, A To Z</h1><p>Every tool on NEXORA Tools in one alphabetical list. Use the search box above to jump straight to the one you need.</p><div class="azn">{nav}</div></div></div>{secs}{ad()}</main>' + footer(root)
     return head(f'All {len(TOOLS):,} Free Online Tools A–Z | NEXORA Tools', f'The full A to Z list of {len(TOOLS):,} free online tools on NEXORA Tools: calculators, converters, PDF, image, video, text and developer tools.', 'all/', root) + body(root, inner) + '</body></html>'
-
-# ---------------- blog ----------------
-import blog as _blog
-BLOG = _blog.make(TOOLS, BY, CATS, e)
-def post_card(p, root):
-    return f'<a class="post" href="{root}blog/{p["slug"]}/"><small>{e(p["tag"])}</small><b>{e(p["title"])}</b><span>{e(p["desc"])}</span></a>'
-def blog_index():
-    root = '../'; tags = []
-    for p in BLOG:
-        if p['tag'] not in tags: tags.append(p['tag'])
-    secs = ''.join(f'<section class="sec" id="t-{i}"><div class="sec-h"><div><h2>{e(tg)}</h2></div></div><div class="posts">' + ''.join(post_card(p, root) for p in BLOG if p['tag'] == tg) + '</div></section>' for i, tg in enumerate(tags))
-    nav = ''.join(f'<a class="chip" href="#t-{i}">{e(tg)}</a>' for i, tg in enumerate(tags))
-    ld = [{"@context": "https://schema.org", "@type": "Blog", "name": "NEXORA Tools Blog", "url": f"{SITE}/blog/", "blogPost": [{"@type": "BlogPosting", "headline": p['title'], "url": f"{SITE}/blog/{p['slug']}/"} for p in BLOG[:50]]},
-          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "NEXORA Tools", "item": SITE + '/'}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog/"}]}]
-    inner = header(root, 'blog/') + f'<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Blog</span></nav><div class="phead"><h1>NEXORA Tools Blog</h1><p>{len(BLOG)} short, practical guides: how to do everyday jobs with free online tools, and the ideas behind the numbers.</p><div class="chips" style="margin-top:14px">{nav}</div></div>{secs}</main>' + footer(root)
-    return head('Blog – How-To Guides For Free Online Tools | NEXORA Tools', f'{len(BLOG)} practical how-to guides: PDF, images, calculators, unit conversion, money, health, text and developer tools explained in plain English.', 'blog/', root, ''.join(f'<script type="application/ld+json">{json.dumps(x, separators=(",", ":"))}</script>' for x in ld)) + body(root, inner) + '</body></html>'
-def blog_post(p):
-    root = '../../'; u = f"{SITE}/blog/{p['slug']}/"
-    rel = [x for x in BLOG if x['tag'] == p['tag'] and x is not p][:4]
-    tools = [BY[s] for s in p.get('tools', []) if s in BY][:6]
-    ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": p['title'], "description": p['desc'], "url": u, "mainEntityOfPage": u, "datePublished": p['date'], "dateModified": p['date'], "inLanguage": "en", "author": {"@type": "Organization", "name": "NEXORA Tools", "url": SITE + '/'}, "publisher": {"@type": "Organization", "name": "NEXORA LLC", "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon-512.png"}}, "image": SITE + "/assets/og.png"},
-          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "NEXORA Tools", "item": SITE + '/'}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog/"}, {"@type": "ListItem", "position": 3, "name": p['title'], "item": u}]}]
-    if p.get('faq'): ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p['faq']]})
-    d = datetime.date.fromisoformat(p['date'])
-    side = ('<h3>Tools In This Guide</h3>' + ''.join(card(t, root) for t in tools) if tools else '') + ('<h3 style="margin-top:10px">Related Guides</h3>' + ''.join(post_card(x, root) for x in rel) if rel else '') + ad('box')
-    inner = header(root, 'blog/') + f'''<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}blog/">Blog</a><span>/</span><span>{e(p["tag"])}</span></nav>
-<div class="guide" style="padding-top:8px"><article class="art"><h1>{e(p["title"])}</h1><p class="meta">{e(p["tag"])} · Updated {d.day} {d:%B %Y} · {max(1, round(len(re.sub(r"<[^>]+>", " ", p["html"]).split()) / 200))} min read</p>{p["html"]}{ad()}</article><aside class="side">{side}</aside></div></main>''' + footer(root)
-    doc = head(p.get('mt') or (p['title'] + ' | NEXORA Tools'), p['desc'], f"blog/{p['slug']}/", root, ''.join(f'<script type="application/ld+json">{json.dumps(x, separators=(",", ":"))}</script>' for x in ld)) + body(root, inner) + '</body></html>'
-    return doc.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">')
 
 
 def build():
@@ -527,13 +605,16 @@ def build():
     for s in PAGES: w(f'{s}/index.html', info_page(s))
     w('new/index.html', new_page())
     w('all/index.html', all_page())
+    w('favourites/index.html', fav_page()); w('kits/index.html', kits_index())
+    for kk in KITS: w(f'kits/{kk[0]}/index.html', kit_page(*kk))
     if BLOG:
         w('blog/index.html', blog_index())
+        for tg in TAGS: w(f'blog/topic/{tslug(tg)}/index.html', blog_topic(tg))
         for p in BLOG: w(f'blog/{p["slug"]}/index.html', blog_post(p))
     w('404.html', head('Page Not Found | NEXORA Tools', 'This page does not exist.', '404', '/', noindex=True) .replace('href="/assets', 'href="/assets') + body('/', header('/') + '<main class="wrap"><div class="prose-page"><h1>We Could Not Find That Page</h1><p class="mute" style="margin-top:10px">Search above or go back to the <a href="/">home page</a> to see every tool.</p></div></main>' + footer('/')) + '</body></html>')
     w('search.json', json.dumps([{'n': t['name'], 'u': t['slug'] + '/', 'c': t['cat'], 'cn': CATS[t['cat']][1], 'k': t.get('kw', '') + ' ' + t['desc'], 'p': t.get('pop', 0)} for t in TOOLS], separators=(',', ':')))
     today = datetime.date.today().isoformat()
-    urls = ['', 'new/', 'all/'] + (['blog/'] + [f'blog/{p["slug"]}/' for p in BLOG] if BLOG else []) + [k + '/' for k in CATS] + [t['slug'] + '/' for t in TOOLS] + [s + '/' for s in PAGES]
+    urls = ['', 'new/', 'all/', 'kits/'] + [f'kits/{kk[0]}/' for kk in KITS] + ([f'blog/topic/{tslug(tg)}/' for tg in TAGS] if BLOG else []) + (['blog/'] + [f'blog/{p["slug"]}/' for p in BLOG] if BLOG else []) + [k + '/' for k in CATS] + [t['slug'] + '/' for t in TOOLS] + [s + '/' for s in PAGES]
     import hashlib
     LMF = ROOTDIR / 'gen' / 'lastmod.json'
     LM = json.loads(LMF.read_text()) if LMF.exists() else {}
@@ -548,7 +629,7 @@ def build():
         h = hashlib.sha1(sig.get(u, u).encode()).hexdigest()[:12]
         if LM.get(u, [None])[0] != h: LM[u] = [h, today]
     LMF.write_text(json.dumps(LM, indent=0, sort_keys=True))
-    pri = lambda u: '1.0' if u == '' else '0.8' if u.rstrip('/') in CATS or u in ('new/', 'blog/', 'all/') else '0.6' if u.startswith('blog/') else '0.4' if u.rstrip('/') in PAGES else '0.7'
+    pri = lambda u: '1.0' if u == '' else '0.8' if u.rstrip('/') in CATS or u in ('new/', 'blog/', 'all/', 'kits/') or u.startswith('kits/') else '0.5' if u.startswith('blog/') else '0.4' if u.rstrip('/') in PAGES else '0.7'
     w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}/{u}</loc><lastmod>{LM[u][1]}</lastmod><priority>{pri(u)}</priority></url>' for u in urls) + '</urlset>')
     w(INDEXNOW + '.txt', INDEXNOW)
     llms = [f'# NEXORA Tools', '', f'> {len(TOOLS)}+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.', '', 'Site: ' + SITE + '/', '']

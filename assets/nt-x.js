@@ -30,9 +30,35 @@ if (hd && !EMBED) {
   const k = $('.sbox kbd'); if (k) k.textContent = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘K' : 'Ctrl K';
 }
 
-/* ---------- mobile menu ---------- */
-const hdr = $('.hd'), bg = $('.burger');
-if (hdr && bg) bg.onclick = () => bg.setAttribute('aria-expanded', hdr.classList.toggle('open'));
+/* ---------- sidebar (drawer on small screens) ---------- */
+const bg = $('.burger');
+const sbOpen = o => { document.body.classList.toggle('open-sb', o); bg && bg.setAttribute('aria-expanded', o); };
+if (bg) bg.onclick = () => sbOpen(!document.body.classList.contains('open-sb'));
+$('#scrim') && ($('#scrim').onclick = () => sbOpen(false));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') sbOpen(false); });
+{ const cur = $('.sb [aria-current=page]'); if (cur && cur.offsetTop > innerHeight - 120) $('.sb').scrollTop = cur.offsetTop - 200; }
+
+/* ---------- recently used (sidebar) ---------- */
+{ const r = store.get('recent', []).slice(0, 5), box = $('#sb-recent');
+  if (box && r.length) { box.hidden = false; $('#sb-recent-l').innerHTML = r.map(t => `<a class="sb-l" href="${ROOT}${t.u}"><i class="em s">🕘</i><span>${esc(t.n)}</span></a>`).join(''); } }
+
+/* ---------- surprise me ---------- */
+$('#lucky') && ($('#lucky').onclick = async () => { try { const L = await fetch(ROOT + 'search.json').then(r => r.json()); const t = L[Math.floor(Math.random() * L.length)]; location.href = ROOT + t.u; } catch { location.href = ROOT + 'all/'; } });
+
+/* ---------- favourites page ---------- */
+if ($('#fav-grid')) {
+  const cardH = t => `<a class="card" href="${ROOT}${t.u}"><span><b>${esc(t.n)}</b></span></a>`;
+  const f = store.get('fav', []), r = store.get('recent', []);
+  $('#fav-grid').innerHTML = f.map(cardH).join(''); $('#fav-none').hidden = !!f.length;
+  $('#rec-grid').innerHTML = r.map(cardH).join(''); $('#rec-none').hidden = !!r.length;
+}
+
+/* ---------- back to top + reading progress + share ---------- */
+{ const top = $('#top'), rp = $('#rp'); let tick = 0;
+  const on = () => { tick = 0; const y = scrollY; top && top.classList.toggle('on', y > 700); if (rp) { const h = document.documentElement.scrollHeight - innerHeight; rp.style.width = (h > 0 ? Math.min(100, y / h * 100) : 0) + '%'; } };
+  addEventListener('scroll', () => { if (!tick) tick = requestAnimationFrame(on); }, { passive: true });
+  top && (top.onclick = () => scrollTo({ top: 0, behavior: 'smooth' })); }
+document.addEventListener('click', e => { const b = e.target.closest('[data-share=copy]'); if (b) N.copy(location.href.split('#')[0], 'Link Copied'); });
 
 /* ---------- ?q= search (sitelinks search box) ---------- */
 const QQ = qs.get('q');
