@@ -357,3 +357,10 @@ details.faq summary{font-weight:650;padding:13px 0}details.faq summary::after{fo
 @media(max-width:560px){.thead .em{display:none}.x-btn span{display:none}}
 .x-ctl{order:9}.hd-top .sbox{order:1}.burger,.hd .brand{order:0}
 .side .card{flex-direction:row;align-items:flex-start;padding:11px 12px;gap:10px}.side .card .em{width:34px;height:34px;font-size:18px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+.em{color:var(--pri-d)}.em.c2{color:#B93A20}.em.s{color:var(--mute)}.em.s .i{width:17px;height:17px}.em.l .i{width:28px;height:28px}
+.sb-l[aria-current=page] .em.s,.sb-l:hover .em.s{color:var(--ink)}
+.chip i .i{width:15px;height:15px}.chip>.i{width:15px;height:15px}
+.post .cv{color:var(--pri-d)}.post .cv.c2{color:#B93A20}.post .cv.c3{color:var(--ink)}.post .cv .i{width:28px;height:28px}
+.art .cover{color:var(--pri-d);padding-bottom:16px}.art .cover .i{width:48px;height:48px}
+h2 .i{display:inline-block;vertical-align:-3px;margin-right:6px;color:var(--pri-d)}
