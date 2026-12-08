@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '5.2.1'
+VER = '5.2.2'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -659,6 +659,16 @@ def build():
     LMF.write_text(json.dumps(LM, indent=0, sort_keys=True))
     pri = lambda u: '1.0' if u == '' else '0.8' if u.rstrip('/') in CATS or u in ('new/', 'blog/', 'all/', 'kits/') or u.startswith('kits/') else '0.5' if u.startswith('blog/') else '0.4' if u.rstrip('/') in PAGES else '0.7'
     w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}/{u}</loc><lastmod>{LM[u][1]}</lastmod><priority>{pri(u)}</priority></url>' for u in urls) + '</urlset>')
+    # smaller sitemap files + an index (the single big file stays for anything already pointing at it)
+    _ent = lambda u: f'<url><loc>{SITE}/{u}</loc><lastmod>{LM[u][1]}</lastmod><priority>{pri(u)}</priority></url>'
+    _tool = {t['slug'] + '/' for t in TOOLS}
+    parts = {'pages': [u for u in urls if u not in _tool and not (u.startswith('blog/') and u.count('/') == 2 and not u.startswith('blog/topic/'))]}
+    _tl = [u for u in urls if u in _tool]; _bl = [u for u in urls if u not in _tool and u not in parts['pages']]
+    for i in range(0, len(_tl), 1500): parts[f'tools-{i // 1500 + 1}'] = _tl[i:i + 1500]
+    for i in range(0, len(_bl), 1500): parts[f'blog-{i // 1500 + 1}'] = _bl[i:i + 1500]
+    for k2, L in parts.items(): w(f'sitemap-{k2}.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemaps/0.9">'.replace('schemas/sitemaps/', 'schemas/sitemap/') + ''.join(_ent(u) for u in L) + '</urlset>')
+    w('sitemap-index.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<sitemap><loc>{SITE}/sitemap-{k2}.xml</loc><lastmod>{today}</lastmod></sitemap>' for k2 in parts) + '</sitemapindex>')
+    assert sum(len(L) for L in parts.values()) == len(urls)
     w(INDEXNOW + '.txt', INDEXNOW)
     llms = [f'# NEXORA Tools', '', f'> {len(TOOLS)}+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.', '', 'Site: ' + SITE + '/', '']
     for gid, label, gdesc, gc in GROUPS:
@@ -670,7 +680,7 @@ def build():
     w('llms.txt', '\n'.join(llms))
     w('manifest.webmanifest', json.dumps({'name': 'NEXORA Tools — Free Online Tools', 'short_name': 'NEXORA Tools', 'description': f'{len(TOOLS)}+ free online tools. No sign-up.', 'start_url': '/?source=pwa', 'scope': '/', 'display': 'standalone', 'background_color': '#FFFFFF', 'theme_color': '#0A58F5', 'icons': [{'src': '/assets/icon-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any maskable'}, {'src': '/assets/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}], 'shortcuts': [{'name': BY[s2]['name'], 'url': f'/{s2}/'} for s2 in ['merge-pdf', 'image-compressor', 'photo-editor-pro', 'bmi-calculator'] if s2 in BY]}))
     w('sw.js', SW.replace('__VER__', VER))
-    w('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
+    w('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap-index.xml\nSitemap: {SITE}/sitemap.xml\n')
     w('CNAME', 'tools.nexorallc.co\n')
     w('.nojekyll', '')
     print(f'Built {len(TOOLS)} tools into {OUT}')
