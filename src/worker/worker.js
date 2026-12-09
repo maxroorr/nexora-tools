@@ -90,8 +90,14 @@ const UX = [
   `CREATE TABLE IF NOT EXISTS reviews (id INTEGER PRIMARY KEY AUTOINCREMENT, path TEXT, uid INTEGER, name TEXT, stars INTEGER, body TEXT, ts INTEGER, country TEXT, status INTEGER DEFAULT 1, UNIQUE(path, uid))`,
   `CREATE INDEX IF NOT EXISTS reviews_path ON reviews (path, status, ts)`,
   `CREATE TABLE IF NOT EXISTS authlog (ip TEXT, kind TEXT, ts INTEGER)`,
-  `CREATE TABLE IF NOT EXISTS agg (day TEXT, k TEXT, v TEXT, n INTEGER, PRIMARY KEY(day, k, v))`,
+  `CREATE TABLE IF NOT EXISTS agg (day TEXT, k TEXT, v TEXT, n INTEGER, PRIMARY KEY(day, k, v))`,  `CREATE INDEX IF NOT EXISTS toolhits_path ON toolhits (path, day)`,
+  `CREATE INDEX IF NOT EXISTS presence_ts ON presence (ts)`,
 ];
+// the free database plan allows a fixed number of row reads a day, so anything shown to every visitor is worked out at most once a minute
+let statsMemo = null, statsAt = 0;
+const statsCached = async env => { if (statsMemo && Date.now() - statsAt < 60000) return statsMemo; statsMemo = await stats(env); statsAt = Date.now(); return statsMemo; };
+const EMPTY_STATS = { online: 1, today: 0, total: 0, onlineCountries: [], countries: [] };
+const edge = async (req, key, ttl, make) => { const c = caches.default, k = new Request('https://cache.nexora/' + key), hit = await c.match(k); let body = hit ? await hit.text() : null; if (body == null) { body = JSON.stringify(await make()); await c.put(k, new Response(body, { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=' + ttl } })); } return new Response(body, { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=60', ...cors(req) } }); };
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 const sha = async s => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)));
 const pbk = async (pw, salt) => { const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveBits']); return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: new TextEncoder().encode(salt), iterations: 100000 }, k, 256)); };
@@ -197,14 +203,17 @@ async function reviews(req, env, url, country) {
   const path = String(url.searchParams.get('path') || '').slice(0, 120);
   if (req.method === 'GET') {
     if (!/^\/[a-z0-9-]+\/$/.test(path)) return json(req, { error: 'Bad tool' }, 400);
-    const me = await userOf(req, env);
+    const read = async me => {
     const [d, it, op, fbk] = await env.DB.batch([env.DB.prepare('SELECT stars s, COUNT(*) n FROM reviews WHERE path = ? AND status = 1 GROUP BY stars').bind(path), env.DB.prepare('SELECT id, uid, name, stars, body, ts, country FROM reviews WHERE path = ? AND status = 1 ORDER BY ts DESC LIMIT 40').bind(path), env.DB.prepare('SELECT COALESCE(SUM(n), 0) n FROM toolhits WHERE path = ? AND day >= ?').bind(path, new Date(Date.now() - 29 * 864e5).toISOString().slice(0, 10)), env.DB.prepare('SELECT up, down FROM feedback WHERE path = ?').bind(path)]);
     const dist = [0, 0, 0, 0, 0]; let count = 0, sum = 0; d.results.forEach(x => { dist[x.s - 1] = x.n; count += x.n; sum += x.n * x.s; });
-    return json(req, { opens: op.results[0].n, up: fbk.results[0] ? fbk.results[0].up : 0, down: fbk.results[0] ? fbk.results[0].down : 0, count, avg: count ? Math.round(sum / count * 10) / 10 : 0, dist, items: it.results.map(r => ({ name: r.name, stars: r.stars, body: r.body, ts: r.ts, country: r.country, me: !!me && me.id === r.uid })) });
+      return { opens: op.results[0].n, up: fbk.results[0] ? fbk.results[0].up : 0, down: fbk.results[0] ? fbk.results[0].down : 0, count, avg: count ? Math.round(sum / count * 10) / 10 : 0, dist, items: it.results.map(r => ({ name: r.name, stars: r.stars, body: r.body, ts: r.ts, country: r.country, me: !!me && me.id === r.uid })) };
+    };
+    if (!bearer(req)) return edge(req, 'reviews' + path, 300, () => read(null));
+    await ensure(env); return json(req, await read(await userOf(req, env)));
   }
   const u = await userOf(req, env); if (!u) return json(req, { error: 'Please sign in to write a review.' }, 401);
   if (u.banned) return json(req, { error: 'This account has been suspended.' }, 403);
-  if (req.method === 'DELETE') { if (/^\/[a-z0-9-]+\/$/.test(path)) await env.DB.prepare('DELETE FROM reviews WHERE path = ? AND uid = ?').bind(path, u.id).run(); return json(req, { ok: true }); }
+  if (req.method === 'DELETE') { if (/^\/[a-z0-9-]+\/$/.test(path)) { await env.DB.prepare('DELETE FROM reviews WHERE path = ? AND uid = ?').bind(path, u.id).run(); await caches.default.delete(new Request('https://cache.nexora/reviews' + path)); } return json(req, { ok: true }); }
   if (req.method !== 'POST') return json(req, { error: 'Not found' }, 404);
   const b = await req.json().catch(() => ({})), pth = String(b.path || '').slice(0, 120), stars = Math.round(+b.stars), body = String(b.body || '').replace(/[\u0000-\u0008\u000b-\u001f<>]/g, '').trim().slice(0, 800);
   if (!/^\/[a-z0-9-]+\/$/.test(pth)) return json(req, { error: 'Bad tool' }, 400);
@@ -213,6 +222,7 @@ async function reviews(req, env, url, country) {
   const ip = req.headers.get('CF-Connecting-IP') || '0';
   if (await limited(env, ip, 'review', 12, 36e5)) return json(req, { error: 'You are posting reviews too quickly. Please try again later.' }, 429);
   await env.DB.batch([env.DB.prepare('INSERT INTO reviews (path, uid, name, stars, body, ts, country, status) VALUES (?, ?, ?, ?, ?, ?, ?, 1) ON CONFLICT(path, uid) DO UPDATE SET stars = excluded.stars, body = excluded.body, ts = excluded.ts, name = excluded.name, status = 1').bind(pth, u.id, u.name, stars, body, Date.now(), country), env.DB.prepare("INSERT INTO authlog (ip, kind, ts) VALUES (?, 'review', ?)").bind(ip, Date.now())]);
+  await caches.default.delete(new Request('https://cache.nexora/reviews' + pth));
   return json(req, { ok: true });
 }
 
@@ -259,6 +269,7 @@ async function dashboard(req, env, p, url) {
     if ((req.headers.get('Origin') || url.origin) !== url.origin) return new Response('Forbidden', { status: 403 });
     const f = await req.formData(), kind = String(f.get('kind') || ''), id = String(f.get('id') || '').slice(0, 200), n = parseInt(id, 10) || 0, back = String(f.get('back') || 'overview').replace(/[^a-z]/g, '');
     const run = { 'rv-hide': () => [P('UPDATE reviews SET status = 0 WHERE id = ?', n)], 'rv-show': () => [P('UPDATE reviews SET status = 1 WHERE id = ?', n)], 'rv-del': () => [P('DELETE FROM reviews WHERE id = ?', n)], 'u-ban': () => [P('UPDATE users SET banned = 1 WHERE id = ?', n), P('DELETE FROM sessions WHERE uid = ?', n), P('UPDATE reviews SET status = 0 WHERE uid = ?', n)], 'u-unban': () => [P('UPDATE users SET banned = 0 WHERE id = ?', n)], 'u-del': () => [P('DELETE FROM sessions WHERE uid = ?', n), P('DELETE FROM workspace WHERE uid = ?', n), P('DELETE FROM reviews WHERE uid = ?', n), P('DELETE FROM users WHERE id = ?', n)], 'rq-del': () => [P('DELETE FROM requests WHERE rowid = ?', n)], 'fn-del': () => [P('DELETE FROM feedback_notes WHERE rowid = ?', n)], 'sub-del': () => [P('DELETE FROM subscribers WHERE email = ?', id)] }[kind];
+    if (kind.startsWith('rv-')) { const r = await P('SELECT path FROM reviews WHERE id = ?', n).first(); if (r) await caches.default.delete(new Request('https://cache.nexora/reviews' + r.path)); }
     if (run) await env.DB.batch(run());
     return new Response(null, { status: 303, headers: { Location: `/admin?d=${D}#${back}` } });
   }
@@ -530,7 +541,7 @@ export default {
         const b = await req.json().catch(() => ({}));
         const sid = String(b.sid || '').slice(0, 40); if (!/^[a-z0-9]{8,40}$/i.test(sid)) return json(req, { error: 'bad sid' }, 400);
         const now = Date.now(), day = new Date().toISOString().slice(0, 10);
-        if (BOT_UA.test(req.headers.get('User-Agent') || '') || BOT_NET.test(cf.asOrganization || '')) { await ensure(env); if (b.first) await bump(env, day, 'bot', cf.asOrganization || 'Unknown Network').run(); return json(req, await stats(env)); }
+        if (BOT_UA.test(req.headers.get('User-Agent') || '') || BOT_NET.test(cf.asOrganization || '')) { if (b.first) { await ensure(env); await bump(env, day, 'bot', cf.asOrganization || 'Unknown Network').run(); } return json(req, statsMemo || EMPTY_STATS); }
         const ins = await env.DB.prepare('INSERT OR IGNORE INTO seen (sid, day) VALUES (?, ?)').bind(sid, day).run();
         const q = [env.DB.prepare('INSERT INTO presence (sid, ts, country, path) VALUES (?, ?, ?, ?) ON CONFLICT(sid) DO UPDATE SET ts = excluded.ts, path = excluded.path').bind(sid, now, country, String(b.path || '/').slice(0, 120))];
         const tp = String(b.path || '/').slice(0, 120);
@@ -540,14 +551,13 @@ export default {
         if (Math.random() < 0.01) { q.push(env.DB.prepare('DELETE FROM authlog WHERE ts < ?').bind(now - 2 * 864e5)); q.push(env.DB.prepare('DELETE FROM sessions WHERE exp < ?').bind(now)); }
         if (Math.random() < 0.02) { q.push(env.DB.prepare('DELETE FROM presence WHERE ts < ?').bind(now - 3600000)); q.push(env.DB.prepare('DELETE FROM seen WHERE day < ?').bind(day)); }
         await env.DB.batch(q);
-        return json(req, await stats(env));
+        return json(req, await statsCached(env));
       }
-      if (p === '/trending') {
+      if (p === '/trending') return edge(req, 'trending', 900, async () => {
         await ensure(env);
         const since = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
-        const r = (await env.DB.prepare('SELECT path p, SUM(n) n FROM toolhits WHERE day >= ? GROUP BY path ORDER BY n DESC LIMIT 12').bind(since).all()).results;
-        return new Response(JSON.stringify({ tools: r }), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=600', ...cors(req) } });
-      }
+        return { tools: (await env.DB.prepare('SELECT path p, SUM(n) n FROM toolhits WHERE day >= ? GROUP BY path ORDER BY n DESC LIMIT 12').bind(since).all()).results };
+      });
       if (p === '/feedback' && req.method === 'POST') {
         await ensure(env);
         const b = await req.json().catch(() => ({}));
@@ -575,7 +585,7 @@ export default {
       if (p === '/status' && req.method === 'POST') return bulkStatus(req);
       if (p === '/links') return brokenLinks(req, url);
       if (p === '/suggest') return suggest(req, url);
-      if (p === '/stats') return json(req, await stats(env));
+      if (p === '/stats') return json(req, await statsCached(env));
       if (p === '/subscribe' && req.method === 'POST') {
         const b = await req.json().catch(() => ({}));
         const email = String(b.email || '').trim().toLowerCase();
