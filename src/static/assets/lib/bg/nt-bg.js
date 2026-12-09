@@ -3,7 +3,7 @@ window.NTBG = (() => {
   const base = new URL('.', document.currentScript.src).href;
   let sess, loading;
   const script = u => new Promise((ok, no) => { const s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = () => no(Error('load')); document.head.append(s); });
-  async function get(u, on) {
+  async function net(u, on) {
     const r = await fetch(u); if (!r.ok) throw Error('fetch');
     const total = +r.headers.get('content-length') || 0;
     if (!r.body || !total) return new Uint8Array(await r.arrayBuffer());
@@ -11,18 +11,33 @@ window.NTBG = (() => {
     for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); n += value.length; on && on(Math.min(1, n / total)); }
     const out = new Uint8Array(n); let o = 0; for (const p of parts) { out.set(p, o); o += p.length; } return out;
   }
+  /* kept in the browser's Cache Storage, so the files are fetched once and then open instantly, even offline */
+  async function get(u, on) {
+    let c = null; try { c = await caches.open('nt-bg-v1'); const hit = await c.match(u); if (hit) { on && on(1); return new Uint8Array(await hit.arrayBuffer()); } } catch {}
+    const buf = await net(u, on);
+    try { c && await c.put(u, new Response(buf, { headers: { 'Content-Type': 'application/octet-stream' } })); } catch {}
+    return buf;
+  }
+  let say = null;
   function load(st) {
+    if (st) say = st;
     if (sess) return Promise.resolve(sess);
     return loading = loading || (async () => {
-      st && st('Getting Ready…', .05);
-      if (!window.ort) await script(base + 'ort.wasm.min.js');
-      ort.env.wasm.wasmPaths = base; ort.env.wasm.numThreads = 1;
-      const buf = await get(base + 'u2netp.onnx', p => st && st('Getting Ready… ' + Math.round(p * 100) + '%', .05 + p * .45));
-      st && st('Starting…', .55);
-      sess = await ort.InferenceSession.create(buf, { executionProviders: ['wasm'], graphOptimizationLevel: 'all' });
+      const pr = [0, 0], tell = () => say && say('Getting Ready… ' + Math.round((pr[0] * .3 + pr[1] * .7) * 100) + '%', .05 + (pr[0] * .3 + pr[1] * .7) * .5);
+      tell();
+      const [model, wasm] = await Promise.all([
+        get(base + 'u2netp.onnx', p => { pr[0] = p; tell(); }),
+        get(base + 'ort-wasm-simd.wasm', p => { pr[1] = p; tell(); }),
+        window.ort ? 0 : script(base + 'ort.wasm.min.js')]);
+      say && say('Starting…', .58);
+      ort.env.wasm.wasmPaths = base; ort.env.wasm.numThreads = 1; ort.env.wasm.wasmBinary = wasm;
+      sess = await ort.InferenceSession.create(model, { executionProviders: ['wasm'], graphOptimizationLevel: 'all' });
       return sess;
     })().catch(e => { loading = null; throw e; });
   }
+  /* start fetching as soon as the page is open, so it is usually ready by the time a photo is chosen */
+  const warm = () => { const c = navigator.connection; if (c && c.saveData) return; load().catch(() => {}); };
+  if (document.readyState === 'complete') setTimeout(warm, 300); else addEventListener('load', () => setTimeout(warm, 300));
   const S = 320, MEAN = [.485, .456, .406], STD = [.229, .224, .225];
   async function mask(img, st) {
     const s = await load(st);

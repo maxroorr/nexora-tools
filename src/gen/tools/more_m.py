@@ -3,7 +3,7 @@ from tools._h import X
 from tools.image import IM, STEPS
 ONE = '<div class="pane" style="grid-column:1/-1" id="box"></div>'
 FMT = "{id:'fmt',label:'Save As',type:'select',value:'keep',options:[['keep','Same as original'],['image/jpeg','JPG'],['image/png','PNG'],['image/webp','WebP']]}"
-BGR = "const BGR=async(f,st)=>{if(!window.NTBG)await new Promise((ok,no)=>{const s=document.createElement('script');s.src='/assets/lib/bg/nt-bg.js?v=1';s.onload=ok;s.onerror=no;document.head.append(s)});return NTBG.blob(f,(t,p)=>st&&st(t,p))};"
+BGR = "const _bgs=new Promise((ok,no)=>{const s=document.createElement('script');s.src='/assets/lib/bg/nt-bg.js?v=2';s.onload=ok;s.onerror=no;document.head.append(s)});const BGR=async(f,st)=>{await _bgs;return NTBG.blob(f,(t,p)=>st&&st(t,p))};"
 TOOLS = [
 IM('blur-sharpen-image', 'Blur & Sharpen Image', 'Blur or sharpen a photo — soften backgrounds or make details crisp.',
  "NT.img({controls:[{id:'m',label:'Effect',type:'select',value:'sharpen',options:[['sharpen','Sharpen'],['blur','Blur'],['motion','Motion Blur']]},{id:'a',label:'Strength',type:'range',min:1,max:20,value:5},"+FMT+"],suffix:'-edited',process:(i,o)=>{const c=NT.canvasOf(i.width,i.height),x=c.getContext('2d');if(o.m==='blur'){x.filter=`blur(${o.a*Math.max(i.width,i.height)/1500}px)`;x.drawImage(i,0,0);return c}if(o.m==='motion'){const n=o.a*2;x.globalAlpha=1/n;for(let k=0;k<n;k++)x.drawImage(i,k-n/2,0);return c}x.drawImage(i,0,0);const d=x.getImageData(0,0,c.width,c.height),s=new Uint8ClampedArray(d.data),w=c.width,h=c.height,k=o.a/10;for(let y=1;y<h-1;y++)for(let X=1;X<w-1;X++){const p=(y*w+X)*4;for(let ch=0;ch<3;ch++){const v=s[p+ch]*(1+4*k)-k*(s[p-4+ch]+s[p+4+ch]+s[p-w*4+ch]+s[p+w*4+ch]);d.data[p+ch]=v}}x.putImageData(d,0,0);return c}})",
