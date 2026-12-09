@@ -25,7 +25,7 @@ const EXTRA = [
   `CREATE TABLE IF NOT EXISTS requests (ts INTEGER, tool TEXT, email TEXT, country TEXT)`,
 ];
 let extraReady = false;
-const ensure = async (env) => { if (!extraReady) { await env.DB.batch([...EXTRA, ...UX].map(s => env.DB.prepare(s))); extraReady = true; } };
+const ensure = async (env) => { if (!extraReady) { await env.DB.batch([...EXTRA, ...UX].map(s => env.DB.prepare(s))); extraReady = true; try { await env.DB.batch(INDEXES.map(s => env.DB.prepare(s))); } catch (e) {} } };
 const cors = (req) => {
   const o = req.headers.get('Origin') || '';
   return { 'Access-Control-Allow-Origin': ALLOW.includes(o) ? o : ALLOW[0], 'Access-Control-Allow-Methods': 'GET,POST,PUT,DELETE,OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, Authorization', 'Access-Control-Max-Age': '86400', 'Vary': 'Origin' };
@@ -90,9 +90,8 @@ const UX = [
   `CREATE TABLE IF NOT EXISTS reviews (id INTEGER PRIMARY KEY AUTOINCREMENT, path TEXT, uid INTEGER, name TEXT, stars INTEGER, body TEXT, ts INTEGER, country TEXT, status INTEGER DEFAULT 1, UNIQUE(path, uid))`,
   `CREATE INDEX IF NOT EXISTS reviews_path ON reviews (path, status, ts)`,
   `CREATE TABLE IF NOT EXISTS authlog (ip TEXT, kind TEXT, ts INTEGER)`,
-  `CREATE TABLE IF NOT EXISTS agg (day TEXT, k TEXT, v TEXT, n INTEGER, PRIMARY KEY(day, k, v))`,  `CREATE INDEX IF NOT EXISTS toolhits_path ON toolhits (path, day)`,
-  `CREATE INDEX IF NOT EXISTS presence_ts ON presence (ts)`,
-];
+  `CREATE TABLE IF NOT EXISTS agg (day TEXT, k TEXT, v TEXT, n INTEGER, PRIMARY KEY(day, k, v))`,];
+const INDEXES = [`CREATE INDEX IF NOT EXISTS toolhits_path ON toolhits (path, day)`, `CREATE INDEX IF NOT EXISTS presence_ts ON presence (ts)`];
 // the free database plan allows a fixed number of row reads a day, so anything shown to every visitor is worked out at most once a minute
 let statsMemo = null, statsAt = 0;
 const statsCached = async env => { if (statsMemo && Date.now() - statsAt < 60000) return statsMemo; statsMemo = await stats(env); statsAt = Date.now(); return statsMemo; };
@@ -523,12 +522,12 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors(req) });
     const cf = req.cf || {}, country = cf.country || 'XX';
     try {
-      if (p === '/admin' || p.startsWith('/admin/')) return admin(req, env, p, url);
+      if (p === '/admin' || p.startsWith('/admin/')) return await admin(req, env, p, url);
       if (p === '/setup' && url.hostname.endsWith('.workers.dev')) { await env.DB.batch(SCHEMA.map(s => env.DB.prepare(s))); return json(req, { ok: true }); }
-      if (p === '/yt') return yt(req, url);
-      if (p.startsWith('/auth/')) return auth(req, env, p, country);
-      if (p === '/workspace') return workspace(req, env);
-      if (p === '/reviews') return reviews(req, env, url, country);
+      if (p === '/yt') return await yt(req, url);
+      if (p.startsWith('/auth/')) return await auth(req, env, p, country);
+      if (p === '/workspace') return await workspace(req, env);
+      if (p === '/reviews') return await reviews(req, env, url, country);
       if (p === '/q' && req.method === 'POST') {
         const b = await req.json().catch(() => ({})), q = String(b.q || '').toLowerCase().replace(/\s+/g, ' ').trim();
         if (/^[\p{L}\p{N} %$.+#&'-]{3,60}$/u.test(q)) { await ensure(env); await bump(env, new Date().toISOString().slice(0, 10), b.n > 0 ? 'q' : 'q0', q).run(); }
@@ -553,7 +552,7 @@ export default {
         await env.DB.batch(q);
         return json(req, await statsCached(env));
       }
-      if (p === '/trending') return edge(req, 'trending', 900, async () => {
+      if (p === '/trending') return await edge(req, 'trending', 900, async () => {
         await ensure(env);
         const since = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
         return { tools: (await env.DB.prepare('SELECT path p, SUM(n) n FROM toolhits WHERE day >= ? GROUP BY path ORDER BY n DESC LIMIT 12').bind(since).all()).results };
@@ -578,13 +577,13 @@ export default {
         await env.DB.prepare('INSERT INTO requests (ts, tool, email, country) VALUES (?, ?, ?, ?)').bind(Date.now(), tool, email, country).run();
         return json(req, { ok: true });
       }
-      if (p === '/og') return og(req, url);
-      if (p === '/fetch') return fetchPage(req, url);
-      if (p === '/ssl') return sslInfo(req, url);
-      if (p === '/redirects') return redirects(req, url);
-      if (p === '/status' && req.method === 'POST') return bulkStatus(req);
-      if (p === '/links') return brokenLinks(req, url);
-      if (p === '/suggest') return suggest(req, url);
+      if (p === '/og') return await og(req, url);
+      if (p === '/fetch') return await fetchPage(req, url);
+      if (p === '/ssl') return await sslInfo(req, url);
+      if (p === '/redirects') return await redirects(req, url);
+      if (p === '/status' && req.method === 'POST') return await bulkStatus(req);
+      if (p === '/links') return await brokenLinks(req, url);
+      if (p === '/suggest') return await suggest(req, url);
       if (p === '/stats') return json(req, await statsCached(env));
       if (p === '/subscribe' && req.method === 'POST') {
         const b = await req.json().catch(() => ({}));
@@ -595,7 +594,8 @@ export default {
       }
       return json(req, { name: 'NEXORA Tools API', ok: true });
     } catch (e) {
-      return json(req, { error: 'Server error' }, 500);
+      const m = String(e && e.message || '');
+      return json(req, { error: /exceed|limit|quota/i.test(m) ? 'The service is very busy right now. Please try again in a few hours.' : 'Server error', code: /exceed|limit|quota/i.test(m) ? 'db_limit' : /D1|SQLITE/i.test(m) ? 'db' : 'other' }, 500);
     }
   },
 };
