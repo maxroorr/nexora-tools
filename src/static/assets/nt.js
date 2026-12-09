@@ -36,6 +36,7 @@ function bindSearch(box) {
     const idx = await index(); items = idx.map(t => [score(t, q), t]).filter(x => x[0] > 0).sort((a, b) => b[0] - a[0]).slice(0, 9).map(x => x[1]);
     res.innerHTML = items.length ? items.map((t, i) => `<a href="${ROOT}${t.u}" role="option" aria-selected="${i === sel}"><b>${esc(t.n)}</b><span class="tag" data-c="${t.c}" style="background:var(--c);color:var(--k)">${esc(t.cn)}</span></a>`).join('') : `<div class="none">No tool matches “${esc(inp.value)}”. Try a shorter word.</div>`;
     res.classList.add('on');
+    clearTimeout(box._lt); if (q.length >= 3 && window.NT_API) box._lt = setTimeout(() => { fetch(window.NT_API + '/q', { method: 'POST', body: JSON.stringify({ q, n: items.length }) }).catch(() => {}); }, 1800);
   };
   inp.addEventListener('input', () => { sel = -1; paint(); });
   inp.addEventListener('focus', () => { index(); if (inp.value) paint(); });
@@ -53,17 +54,23 @@ document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTARE
 /* ---------- recents + favourites ---------- */
 const page = document.body.dataset.tool ? { u: document.body.dataset.tool, n: document.body.dataset.name, c: document.body.dataset.cat } : null;
 if (page) { const r = store.get('recent', []).filter(x => x.u !== page.u); r.unshift(page); store.set('recent', r.slice(0, 12)); }
+/* the personal workspace: collections of saved tools, kept on this device and synced when signed in (nt-u.js) */
+const ws = {
+  get() { let w = store.get('ws', null); if (!w || !Array.isArray(w.lists) || !w.lists.length) w = { lists: [{ id: 'main', name: 'My Tools', items: store.get('fav', []) }], ts: 0 }; return w; },
+  save(w, quiet) { w.ts = Date.now(); store.set('ws', w); store.set('fav', w.lists.flatMap(l => l.items).filter((t, i, a) => a.findIndex(x => x.u === t.u) === i)); if (!quiet) document.dispatchEvent(new CustomEvent('nt:ws')); },
+  has(u) { return this.get().lists.some(l => l.items.some(t => t.u === u)); },
+  toggle(t) { const w = this.get(); if (this.has(t.u)) w.lists.forEach(l => { l.items = l.items.filter(x => x.u !== t.u); }); else w.lists[0].items.unshift(t); this.save(w); return this.has(t.u); },
+};
 const fav = $('.fav');
 if (fav && page) {
-  const on = () => store.get('fav', []).some(x => x.u === page.u);
-  fav.setAttribute('aria-pressed', on());
-  fav.onclick = () => { let f = store.get('fav', []); if (on()) f = f.filter(x => x.u !== page.u); else f.unshift(page); store.set('fav', f); fav.setAttribute('aria-pressed', on()); toast(on() ? 'Saved to your favourites' : 'Removed from favourites'); };
+  fav.setAttribute('aria-pressed', ws.has(page.u));
+  fav.onclick = () => { const on = ws.toggle(page); fav.setAttribute('aria-pressed', on); toast(on ? 'Added To My Workspace' : 'Removed From My Workspace'); };
 }
 const mine = $('#mine');
 if (mine) {
   const f = store.get('fav', []), r = store.get('recent', []);
   const list = (a) => a.map(t => `<a class="chip" href="${ROOT}${t.u}"><i style="background:var(--k-${t.c})"></i>${esc(t.n)}</a>`).join('');
-  if (f.length || r.length) { mine.hidden = false; $('#mine-list').innerHTML = (f.length ? `<p class="small mute" style="width:100%">Favourites</p>${list(f)}` : '') + (r.length ? `<p class="small mute" style="width:100%;margin-top:6px">Recently Used</p>${list(r.slice(0, 8))}` : ''); }
+  if (f.length || r.length) { mine.hidden = false; $('#mine-list').innerHTML = (f.length ? `<p class="small mute" style="width:100%">Saved Tools</p>${list(f)}` : '') + (r.length ? `<p class="small mute" style="width:100%;margin-top:6px">Recently Used</p>${list(r.slice(0, 8))}` : ''); }
 }
 
 /* ---------- shared bits for tools ---------- */
@@ -221,7 +228,7 @@ async function toPDF(el, name = 'document.pdf', opt = {}) {
   pdf.save(name); toast('PDF downloaded');
 }
 async function zip(files, name = 'files.zip') { await lib('fflate.js'); const o = {}; for (const f of files) o[f.name] = [new Uint8Array(await f.blob.arrayBuffer()), { level: 0 }]; download(name, new Blob([fflate.zipSync(o)], { type: 'application/zip' })); toast('ZIP downloaded'); }
-window.NT = { zip, lib, snap, toPNG, toPDF, img, canvasOf, $, $$, esc, fmt, money, toast, copy, download, calc, text, unit, fileDrop, loadImg, canvasBlob, kb, store, ICON, flash };
+window.NT = { zip, lib, snap, toPNG, toPDF, img, canvasOf, $, $$, esc, fmt, money, toast, copy, download, calc, text, unit, fileDrop, loadImg, canvasBlob, kb, store, ICON, flash, ws };
 })();
 
 /* ---------- motion + ads (NEXORA Tools FX) ---------- */
@@ -262,7 +269,8 @@ window.NT = { zip, lib, snap, toPNG, toPDF, img, canvasOf, $, $$, esc, fmt, mone
     $$('[data-live=now]').forEach(e => { e.innerHTML = (d.onlineCountries || []).map(x => `<span class="ctry">${flag(x.c)} ${fmt(x.n)}</span>`).join(''); });
     $$('.live-box').forEach(b => b.hidden = false);
   };
-  const ping = () => { if (document.hidden) return; fetch(API + '/ping', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid, path: location.pathname, tool: !!document.body.dataset.tool, track: 1 }) }).then(r => r.json()).then(paint).catch(() => {}); };
+  let first = 1, ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
+  const ping = () => { if (document.hidden) return; fetch(API + '/ping', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid, path: location.pathname, tool: !!document.body.dataset.tool, track: 1, first, ref }) }).then(r => r.json()).then(paint).catch(() => {}); first = 0; };
   ping(); setInterval(ping, 60000); document.addEventListener('visibilitychange', () => { if (!document.hidden) ping(); });
   document.addEventListener('submit', async e => {
     const f = e.target.closest('.subscribe'); if (!f) return; e.preventDefault();

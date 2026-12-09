@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '5.4.0'
+VER = '6.0.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -233,7 +233,7 @@ def ad(kind='banner'):
     return '<div class="nx-sp" data-sp="box"></div>' if kind == 'box' else '<div class="nx-sp" data-sp="banner"></div>'
 
 def body(root, inner, attrs=''):
-    return f'<body data-root="{root}" {attrs}>{inner}<script src="{root}assets/nt.js?v={VER}"></script><script src="{root}assets/nt-x.js?v={VER}"></script>{SOCIALBAR}'
+    return f'<body data-root="{root}" {attrs}>{inner}<script src="{root}assets/nt.js?v={VER}"></script><script src="{root}assets/nt-x.js?v={VER}"></script><script src="{root}assets/nt-u.js?v={VER}" defer></script>{SOCIALBAR}'
 
 def card(t, root, i=0, hot=False):
     return f'<a class="card rv" style="--i:{i % 8}" href="{root}{t["slug"]}/">{ic(t["cat"])}<span><b>{e(t["name"])}</b><span class="d">{e(t["desc"])}</span></span>{"<em class=hot>Popular</em>".replace("em class","span class").replace("</em>","</span>") if hot else ""}</a>'
@@ -265,13 +265,13 @@ def tool_page(t):
     title = t.get('title') or f"{t['name']} – Free Online {('Calculator' if 'Calculator' not in t['name'] and cat in ('calc','finance','health') else 'Tool')} | NEXORA Tools"
     if 'Calculator' in t['name'] or 'Converter' in t['name'] or 'Generator' in t['name']: title = f"{t['name']} – Free & Instant | NEXORA Tools"
     inner = header(root, cat) + f'''<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}{cat}/">{e(cn[0])}</a><span>/</span><span>{e(t["name"])}</span></nav>
-<div class="thead">{ic(cat)}<div><h1>{e(t["name"])}</h1><p class="mute">{e(t["desc"])}</p></div><button class="fav" aria-label="Save to favourites" aria-pressed="false">{STAR}</button></div>
+<div class="thead">{ic(cat)}<div><h1>{e(t["name"])}</h1><p class="mute">{e(t["desc"])}</p></div><button class="fav" aria-label="Add to my workspace" title="Add To My Workspace" aria-pressed="false">{STAR}</button></div>
 {tray}{ad()}
 <div class="guide" data-c="{cat}"><article><h2>How To Use The {e(t["name"])}</h2><ol class="steps">{"".join(f"<li>{e(s)}</li>" for s in steps)}</ol>
 <h2>About This Tool</h2>{"".join(f"<p>{e(p)}</p>" for p in intro)}
 {f'<h2>Formula</h2><div class="formula">{e(t["formula"])}</div>' if t.get("formula") else ""}{t.get("extra","")}
 {NATIVE}
-<h2>Frequently Asked Questions</h2>{"".join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faq)}</article>
+<h2>Frequently Asked Questions</h2>{"".join(f'<details class="faq"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faq)}<section class="rev" id="reviews"><h2>Ratings And Reviews</h2><div class="rv-box"><p class="mute small">Loading reviews…</p></div></section></article>
 <aside class="side"><h3>Related Tools</h3>{"".join(card(x, root, i) for i, x in enumerate(rel[:6]))}{ad("box")}</aside></div></main>''' + footer(root)
     doc = head(title, t['desc'], t['slug'] + '/', root, f'<script type="application/ld+json">{json.dumps(ld)}</script>') + body(root, inner, f'data-tool="{t["slug"]}/" data-name="{e(t["name"])}" data-cat="{cat}"') + libs + f'<script>{script}</script></body></html>'
     return doc
@@ -368,7 +368,7 @@ def cat_page(k):
 
 PAGES = {
  'about': ('About NEXORA Tools', 'What NEXORA Tools is and who makes it.', [('Free Tools For Everyday Life', 'NEXORA Tools is a free collection of calculators, converters and utilities for school, work, money, health and home. Every tool opens instantly, works on phones and computers, and needs no account.'), ('Private By Design', 'Our tools run inside your browser. Text you type, numbers you enter and files you choose — images, PDFs, documents — are processed on your own device and are never uploaded to our servers.'), ('Who Makes It', 'NEXORA Tools is built and maintained by NEXORA LLC, a small software studio that builds websites, apps and business software. We add new tools every week based on what people search for.'), ('Accuracy', 'We test every tool, but results are for general information. For medical, legal, tax or financial decisions, please confirm with a qualified professional.')]),
- 'privacy': ('Privacy Policy', 'How NEXORA Tools handles your data.', [('Summary', 'We do not ask you to sign up and we do not collect what you type into our tools. Files you open in our image, PDF and text tools are processed in your browser and never leave your device.'), ('Information Stored On Your Device', 'To make the site easier to use, your browser stores your favourite tools, recently used tools and the last values you typed into a tool (local storage). You can clear this at any time by clearing your browser data. It is never sent to us.'), ('Advertising', 'We show ads from our advertising partner Adsterra to keep the tools free. Adsterra and its advertisers may use cookies or similar technologies to show and measure ads. You can block or delete cookies in your browser settings at any time. The Adsterra privacy policy is at https://adsterra.com/privacy-policy/.'), ('Analytics And Logs', 'Our hosting provider may keep standard server logs (such as IP address, browser type and pages visited) for security and to keep the site running. We do not sell personal data.'), ('Children', 'Our tools are general-audience utilities and are not directed at children under 13.'), ('Contact', 'Questions about this policy: support@nexorallc.co.')]),
+ 'privacy': ('Privacy Policy', 'How NEXORA Tools handles your data.', [('Summary', 'You never need an account to use a tool, and we do not collect what you type into our tools. Files you open in our image, PDF and text tools are processed in your browser and never leave your device.'), ('Information Stored On Your Device', 'To make the site easier to use, your browser stores your favourite tools, recently used tools and the last values you typed into a tool (local storage). You can clear this at any time by clearing your browser data. It is never sent to us.'), ('Optional Accounts', 'You can create a free account to keep your workspace of saved tools on every device and to write reviews. If you do, we store your name, your email address, a salted hash of your password (never the password itself), the list of tools in your workspace, the reviews you write and the country you signed up from. We use this only to run those features and we do not sell it. You can change your name or password, delete any review, or delete the whole account with everything attached to it at any time from the Account page.'), ('Reviews', 'Reviews you post are public and are shown with your name and country flag. Please do not put personal information in a review. We may hide reviews that are abusive, misleading or spam.'), ('Advertising', 'We show ads from our advertising partner Adsterra to keep the tools free. Adsterra and its advertisers may use cookies or similar technologies to show and measure ads. You can block or delete cookies in your browser settings at any time. The Adsterra privacy policy is at https://adsterra.com/privacy-policy/.'), ('Analytics And Logs', 'Our hosting provider may keep standard server logs (such as IP address, browser type and pages visited) for security and to keep the site running. We do not sell personal data.'), ('Children', 'Our tools are general-audience utilities and are not directed at children under 13.'), ('Contact', 'Questions about this policy: support@nexorallc.co.')]),
  'terms': ('Terms Of Use', 'The rules for using NEXORA Tools.', [('Use Of The Tools', 'You may use NEXORA Tools for free for personal and commercial work. Please do not attempt to disrupt the site or use it for anything unlawful.'), ('No Warranty', 'The tools are provided as they are. We work hard to keep them accurate, but we do not guarantee that every result is correct for your situation. Check important results independently, especially for health, legal, tax and financial matters.'), ('Your Files', 'Files you process stay on your device. You are responsible for having the right to use any file you open with our tools.'), ('Changes', 'We may update these terms and the tools at any time. Continued use means you accept the current version.'), ('Contact', 'support@nexorallc.co')]),
  'contact': ('Contact Us', 'Get in touch with the NEXORA Tools team.', [('Email', 'For feedback, bug reports or a tool you would like us to build, email support@nexorallc.co. We usually reply within two working days.'), ('Business', 'Need a custom calculator, website or app for your business? NEXORA LLC builds them. Visit https://www.nexorallc.co.')]),
 }
@@ -379,7 +379,7 @@ def info_page(slug):
 
 SW = """// NEXORA Tools service worker: works offline for pages and tools you have opened before.
 const C = 'nt-__VER__';
-self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['/', '/assets/nt.css?v=__VER__', '/assets/nt.js?v=__VER__', '/assets/nt-x.js?v=__VER__', '/assets/nexora-logo.png', '/search.json'])).then(() => self.skipWaiting())); });
+self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['/', '/assets/nt.css?v=__VER__', '/assets/nt.js?v=__VER__', '/assets/nt-x.js?v=__VER__', '/assets/nt-u.js?v=__VER__', '/assets/nexora-logo.png', '/search.json'])).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
@@ -416,15 +416,15 @@ def header(root, active=None):
     L = lambda u, em, l, x='': f'<a class="sb-l" href="{root}{u}"{" aria-current=page" if active == (u or "home") else ""}><i class="em s">{em}</i><span>{l}</span>{x}</a>'
     cats = ''.join(L(k + '/', EMO.get(k, '<svg class=i><use href=/assets/icons.svg#gen /></svg>'), e(CATS[k][1]), f'<small>{_n(k)}</small>') for k in CORD)
     return f'''<aside class="sb" id="sb" aria-label="Site navigation"><a class="brand" href="{root}" aria-label="NEXORA Tools home">{LOGO.format(r=root)}<span>NEXORA <em>Tools</em></span></a>
-{L('', '<svg class=i><use href=/assets/icons.svg#home /></svg>', 'Home')}{L('all/', '<svg class=i><use href=/assets/icons.svg#grid /></svg>', 'All Tools', f'<small>{len(TOOLS):,}</small>')}{L('new/', '<svg class=i><use href=/assets/icons.svg#new /></svg>', 'Newly Added')}{L('favourites/', '<svg class=i><use href=/assets/icons.svg#star /></svg>', 'My Favourites')}{L('kits/', '<svg class=i><use href=/assets/icons.svg#kits /></svg>', 'Toolkits')}{L('blog/', '<svg class=i><use href=/assets/icons.svg#news /></svg>', 'Blog')}<button class="sb-l" type="button" id="lucky"><i class="em s"><svg class=i><use href=/assets/icons.svg#dice /></svg></i><span>Surprise Me</span></button>
+{L('', '<svg class=i><use href=/assets/icons.svg#home /></svg>', 'Home')}{L('all/', '<svg class=i><use href=/assets/icons.svg#grid /></svg>', 'All Tools', f'<small>{len(TOOLS):,}</small>')}{L('new/', '<svg class=i><use href=/assets/icons.svg#new /></svg>', 'Newly Added')}{L('workspace/', '<svg class=i><use href=/assets/icons.svg#board /></svg>', 'My Workspace')}{L('kits/', '<svg class=i><use href=/assets/icons.svg#kits /></svg>', 'Toolkits')}{L('blog/', '<svg class=i><use href=/assets/icons.svg#news /></svg>', 'Blog')}<button class="sb-l" type="button" id="lucky"><i class="em s"><svg class=i><use href=/assets/icons.svg#dice /></svg></i><span>Surprise Me</span></button>
 <div id="sb-recent" hidden><p class="sb-h">Recently Used</p><div id="sb-recent-l"></div></div>
 <p class="sb-h">Categories</p>{cats}</aside><div class="scrim" id="scrim"></div>
 <div class="pg"><header class="hd"><div class="hd-top"><button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sb"><i></i><i></i><i></i></button><a class="brand" href="{root}" aria-label="NEXORA Tools home">{LOGO.format(r=root)}</a>
-<div class="sbox" role="search">{ICON_SEARCH}<input type="search" placeholder="Search {len(TOOLS):,} free tools" aria-label="Search tools" autocomplete="off"><kbd>/</kbd><div class="sres" role="listbox"></div></div></div></header>'''
+<div class="sbox" role="search">{ICON_SEARCH}<input type="search" placeholder="Search {len(TOOLS):,} free tools" aria-label="Search tools" autocomplete="off"><kbd>/</kbd><div class="sres" role="listbox"></div></div><a class="acct" id="acct" href="{root}account/"><svg class=i><use href=/assets/icons.svg#user /></svg><span class="al">Sign In</span></a></div></header>'''
 
 def footer(root):
     cols = ''.join(f'<div><h3>{e(label)}</h3><ul>' + ''.join(f'<li><a href="{root}{k}/">{e(CATS[k][1])}</a></li>' for k in gc) + '</ul></div>' for gid, label, gdesc, gc in GROUPS)
-    return f'''<footer class="ft"><div class="wrap"><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}all/">All Tools A–Z</a></li><li><a href="{root}new/">Newly Added</a></li><li><a href="{root}kits/">Toolkits</a></li><li><a href="{root}blog/">Blog</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="#" data-x-request>Request A Tool</a></li></ul></div></div>
+    return f'''<footer class="ft"><div class="wrap"><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}all/">All Tools A–Z</a></li><li><a href="{root}new/">Newly Added</a></li><li><a href="{root}kits/">Toolkits</a></li><li><a href="{root}workspace/">My Workspace</a></li><li><a href="{root}account/">Sign In</a></li><li><a href="{root}blog/">Blog</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="#" data-x-request>Request A Tool</a></li></ul></div></div>
 <div class="bar"><span>© {datetime.date.today().year} NEXORA Tools. Free tools, no sign-up, your files never leave your device.</span><span>Made by <a href="https://www.linkedin.com/company/nexorallc-official" rel="noopener">NEXORA LLC</a></span></div></div></footer><button id="top" type="button" aria-label="Back to top">↑</button></div>'''
 
 def card(t, root, i=0, hot=False):
@@ -538,6 +538,16 @@ def kit_page(k, em, n, d, ts):
     inner = header(root, 'kits/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><a href="{root}kits/">Toolkits</a><span>/</span><span>{e(n)}</span></nav><div class="phead"><i class="em l">{em}</i><div><h1>{e(n)}</h1><p>{e(d)} {len(tl)} free tools, no sign-up.</p></div></div><div class="grid">{"".join(card(t, root) for t in tl)}</div>{ad()}<section class="sec"><h2>More Toolkits</h2><div class="chips" style="margin-top:12px">{others}</div></section></main>' + footer(root)
     return head(f'{n} – {len(tl)} Free Online Tools In One Place | NEXORA Tools', f'{n}: {d} {len(tl)} free online tools in one place, no sign-up.', f'kits/{k}/', root, _ldj(ld)) + body(root, inner) + '</body></html>'
 
+UICONS = {'user': '<circle cx="12" cy="8" r="4"/><path d="M4 20.5c1.2-3.6 4.2-5.5 8-5.5s6.8 1.9 8 5.5"/>', 'board': '<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/>'}
+def workspace_page():
+    root = '../'
+    inner = header(root, 'workspace/') + f'<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>My Workspace</span></nav><div class="phead"><i class="em l"><svg class=i><use href=/assets/icons.svg#board /></svg></i><div><h1>My Workspace</h1><p>Your own dashboard of tools. Add the ones you use every day, group them into collections and open any of them in one click.</p></div></div><div id="ws-app"><p class="mute">Loading your workspace…</p></div><noscript><p class="empty">Your workspace needs JavaScript to be turned on.</p></noscript></main>' + footer(root)
+    return head('My Workspace – Your Own Dashboard Of Tools | NEXORA Tools', 'Build your own dashboard of NEXORA Tools: save the tools you use every day, group them into collections and sync them to every device.', 'workspace/', root, noindex=True) + body(root, inner) + '</body></html>'
+def account_page():
+    root = '../'
+    inner = header(root, 'account/') + f'<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>Account</span></nav><div class="phead"><i class="em l"><svg class=i><use href=/assets/icons.svg#user /></svg></i><div><h1>Your Account</h1><p>A free account keeps your workspace on every device and lets you review tools. Every tool still works without one.</p></div></div><div id="acct-app"><p class="mute">Loading…</p></div><noscript><p class="empty">Signing in needs JavaScript to be turned on.</p></noscript></main>' + footer(root)
+    return head('Sign In Or Create A Free Account | NEXORA Tools', 'Sign in to NEXORA Tools or create a free account to sync your personal workspace of tools and write reviews.', 'account/', root, noindex=True) + body(root, inner) + '</body></html>'
+
 def fav_page():
     root = '../'
     inner = header(root, 'favourites/') + f'<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>My Favourites</span></nav><div class="phead"><i class="em l"><svg class=i><use href=/assets/icons.svg#star /></svg></i><div><h1>My Favourites</h1><p>Tools you starred and tools you used recently. Saved on this device only — no account needed.</p></div></div><section class="sec" style="padding-top:8px"><h2>Favourites</h2><div class="grid" id="fav-grid" style="margin-top:12px"></div><p class="empty" id="fav-none">No favourites yet. Open any tool and press the star at the top to save it here.</p></section><section class="sec"><h2>Recently Used</h2><div class="grid" id="rec-grid" style="margin-top:12px"></div><p class="empty" id="rec-none">Tools you open will appear here.</p></section>{ad()}</main>' + footer(root)
@@ -564,7 +574,7 @@ def home():
 <div class="quick">{quick}</div>
 <ul class="facts"><li>Free Forever</li><li>No Account Needed</li><li>Files Stay On Your Device</li><li>Works On Phone And Computer</li></ul></div></section>
 <div class="wrap">{ad()}
-<section class="sec" id="mine" hidden><div class="sec-h"><div><h2>Your Tools</h2><p class="mute">Your favourites and recently used tools, saved on this device.</p></div><a class="more" href="favourites/">Open My Favourites</a></div><div class="chips" id="mine-list"></div></section>
+<section class="sec" id="mine" hidden><div class="sec-h"><div><h2>Your Workspace</h2><p class="mute">The tools you saved and the ones you used recently.</p></div><a class="more" href="workspace/">Open My Workspace</a></div><div class="chips" id="mine-list"></div></section>
 <section class="sec"><a class="tod" id="tod" href="{t0["slug"]}/" style="text-decoration:none;color:inherit"><i class="em l" id="tod-e">{EMO.get(t0["cat"], "<svg class=i><use href=/assets/icons.svg#gen /></svg>")}</i><span><small>Tool Of The Day</small><b id="tod-n">{e(t0["name"])}</b><p id="tod-d">{e(t0["desc"])}</p></span><span class="btn">Open Tool</span></a><script>(()=>{{const L={json.dumps(tod, separators=(",", ":"))},t=L[Math.floor(Date.now()/864e5)%L.length],a=document.getElementById('tod');a.href=t.u;document.getElementById('tod-e').innerHTML=t.e;document.getElementById('tod-n').textContent=t.n;document.getElementById('tod-d').textContent=t.d}})()</script></section>
 <section class="sec" id="categories"><div class="sec-h"><div><h2>Browse By Category</h2><p class="mute">{len(CATS)} categories, {len(TOOLS):,} tools.</p></div><a class="more" href="all/">See All Tools A–Z</a></div><div class="cats">{cats}</div></section>
 {ad()}
@@ -628,7 +638,7 @@ def build():
     OUT.mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOTDIR / 'static', OUT, dirs_exist_ok=True)
     w = lambda p, s: ((OUT / p).parent.mkdir(parents=True, exist_ok=True), (OUT / p).write_text(s))
-    w('assets/icons.svg', '<svg xmlns="http://www.w3.org/2000/svg">' + ''.join(f'<symbol id="{k}" viewBox="0 0 24 24">{v}</symbol>' for k, v in {**G, **XICONS}.items()) + '</svg>')
+    w('assets/icons.svg', '<svg xmlns="http://www.w3.org/2000/svg">' + ''.join(f'<symbol id="{k}" viewBox="0 0 24 24">{v}</symbol>' for k, v in {**G, **XICONS, **UICONS}.items()) + '</svg>')
     w('index.html', home())
     for k in CATS: w(f'{k}/index.html', cat_page(k))
     for t in TOOLS: w(f'{t["slug"]}/index.html', tool_page(t))
@@ -641,7 +651,8 @@ def build():
         w(f'{old}/index.html', f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved | NEXORA Tools</title><link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0;url={u}"><meta name="robots" content="noindex, follow"></head><body><p>This page has moved to <a href="{u}">{u}</a>.</p><script>location.replace("{u}")</script></body></html>')
     w('new/index.html', new_page())
     w('all/index.html', all_page())
-    w('favourites/index.html', fav_page()); w('kits/index.html', kits_index())
+    w('workspace/index.html', workspace_page()); w('account/index.html', account_page())
+    w('favourites/index.html', f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved | NEXORA Tools</title><link rel="canonical" href="{SITE}/workspace/"><meta http-equiv="refresh" content="0;url={SITE}/workspace/"><meta name="robots" content="noindex, follow"></head><body><p>Your favourites now live in <a href="{SITE}/workspace/">My Workspace</a>.</p></body></html>'); w('kits/index.html', kits_index())
     for kk in KITS: w(f'kits/{kk[0]}/index.html', kit_page(*kk))
     if BLOG:
         w('blog/index.html', blog_index())

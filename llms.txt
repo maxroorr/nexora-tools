@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 5381+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 5417+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -333,6 +333,7 @@ Instagram, TikTok, LinkedIn and X tools: captions, bios, grid splitters, engagem
 - [Hashtag Counter & Analyzer](https://tools.nexorallc.co/hashtag-counter-analyzer/): Count, clean and check the hashtags in any caption.
 - [Clap Text Generator](https://tools.nexorallc.co/clap-text-generator/): Put 👏 (or any emoji) between every word to make your point loud and clear.
 - [Extract Hashtags From Text](https://tools.nexorallc.co/extract-hashtags/): Pull all #hashtags or @mentions out of a caption or post into a list.
+- [Social Media Content Calendar](https://tools.nexorallc.co/content-calendar/): Plan posts by date and platform, and track each one from idea to published. Free content calendar for creators.
 
 ## Calculators
 Maths, money, health, dates, units and construction.
@@ -1473,6 +1474,7 @@ Loans, interest, savings, salary, tax and business numbers.
 - [South Korea VAT Calculator](https://tools.nexorallc.co/south-korea-vat-calculator/): Add or remove VAT at the South Korea standard rate of 10% — or any rate you type — and see the net price, the tax and the gross price.
 - [Indonesia VAT Calculator](https://tools.nexorallc.co/indonesia-vat-calculator/): Add or remove VAT at the Indonesia standard rate of 11% — or any rate you type — and see the net price, the tax and the gross price.
 - [Vietnam VAT Calculator](https://tools.nexorallc.co/vietnam-vat-calculator/): Add or remove VAT at the Vietnam standard rate of 10% — or any rate you type — and see the net price, the tax and the gross price.
+- [Monthly Budget Planner](https://tools.nexorallc.co/budget-planner/): Plan your monthly budget by category and compare what you planned with what you actually spent. Free budget planner.
 - [USD To PKR Converter](https://tools.nexorallc.co/usd-to-pkr/): Convert US Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
 - [PKR To USD Converter](https://tools.nexorallc.co/pkr-to-usd/): Convert Pakistani Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
 - [AED To PKR Converter](https://tools.nexorallc.co/aed-to-pkr/): Convert UAE Dirhams to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
@@ -1505,6 +1507,12 @@ Loans, interest, savings, salary, tax and business numbers.
 - [AUD To INR Converter](https://tools.nexorallc.co/aud-to-inr/): Convert Australian Dollars to Indian Rupees at today’s live exchange rate, with a ready conversion table.
 - [SGD To INR Converter](https://tools.nexorallc.co/sgd-to-inr/): Convert Singapore Dollars to Indian Rupees at today’s live exchange rate, with a ready conversion table.
 - [JPY To INR Converter](https://tools.nexorallc.co/jpy-to-inr/): Convert Japanese Yens to Indian Rupees at today’s live exchange rate, with a ready conversion table.
+- [Subscription Tracker](https://tools.nexorallc.co/subscription-tracker/): List every subscription you pay for and see the real monthly and yearly cost and the next renewal date. Free and private.
+- [Bill Tracker And Due Date List](https://tools.nexorallc.co/bill-reminder/): Keep every bill, its amount and its due date in one list, tick what is paid and see what is still owed. Free bill tracker.
+- [Savings Goal Tracker](https://tools.nexorallc.co/savings-goal-tracker/): Track several savings goals at once and see how far along each one is. Free savings tracker saved privately on your device.
+- [Travel Budget Planner](https://tools.nexorallc.co/travel-budget-planner/): Add up flights, hotels, food and activities for a trip and see what is paid and what is still to pay. Free trip budget planner.
+- [Wedding Budget Planner](https://tools.nexorallc.co/wedding-budget-planner/): Plan a wedding budget line by line, compare estimates with real costs and track what has been paid. Free wedding planner.
+- [Price Comparison List](https://tools.nexorallc.co/price-comparison-calculator/): Compare prices of the same product in different sizes or shops and see which one is cheapest per unit. Free price comparison.
 - [AED To EUR Converter](https://tools.nexorallc.co/aed-to-eur/): Convert UAE Dirhams to Euros at today’s live exchange rate, with a ready conversion table.
 - [EUR To SAR Converter](https://tools.nexorallc.co/eur-to-sar/): Convert Euros to Saudi Riyals at today’s live exchange rate, with a ready conversion table.
 - [GBP To SAR Converter](https://tools.nexorallc.co/gbp-to-sar/): Convert British Pounds to Saudi Riyals at today’s live exchange rate, with a ready conversion table.
@@ -2032,6 +2040,8 @@ BMI, calories, water, sleep, pregnancy and fitness numbers.
 - [Dog Age Calculator](https://tools.nexorallc.co/dog-age-calculator/): Convert your dog’s age into human years.
 - [Lean Body Mass Calculator](https://tools.nexorallc.co/lean-body-mass-calculator/): Estimate your lean body mass with the Boer formula.
 - [Body Surface Area Calculator](https://tools.nexorallc.co/bsa-calculator/): Calculate body surface area with the Mosteller formula.
+- [Workout Log](https://tools.nexorallc.co/workout-log/): Log every exercise with sets, reps and weight, and see your total training volume. Free workout tracker, no app needed.
+- [Water Intake Tracker](https://tools.nexorallc.co/water-intake-tracker/): Log each glass or bottle of water through the day and see your running total. Free water tracker.
 
 ### [Date & Time](https://tools.nexorallc.co/date/)
 Age, date differences, time zones, countdowns and calendars.
@@ -4928,6 +4938,7 @@ Paint, tiles, concrete, bricks, steel, solar, UPS, AC tonnage and home energy ca
 - [Excavation Volume Calculator](https://tools.nexorallc.co/excavation-volume-calculator/): Calculate the volume of earth to dig for a foundation, trench or basement, plus truck loads.
 - [Board Foot Calculator](https://tools.nexorallc.co/board-foot-calculator/): Calculate board feet, cubic feet and cost of lumber from thickness, width and length.
 - [Roofing Calculator](https://tools.nexorallc.co/roofing-shingle-calculator/): Estimate roof area, roofing squares and bundles of shingles or sheets from the building footprint and pitch.
+- [Renovation Budget Planner](https://tools.nexorallc.co/renovation-budget-planner/): Plan a home renovation room by room: estimated and actual cost for every job, with the difference. Free.
 
 ## Business & Dev
 Business documents, career tools, developer utilities, SEO and live data.
@@ -4972,6 +4983,11 @@ Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce
 - [Inventory Reorder Point Calculator](https://tools.nexorallc.co/inventory-reorder-point-calculator/): Know exactly when to reorder stock and how much safety stock to keep.
 - [Lean Canvas Maker](https://tools.nexorallc.co/lean-canvas-maker/): Fill in a one-page Lean Canvas business plan and download it.
 - [Meeting Cost Calculator](https://tools.nexorallc.co/meeting-cost-calculator/): See what a meeting really costs — with a live running cost ticker.
+- [Kanban Board](https://tools.nexorallc.co/kanban-board/): A free Kanban board with To Do, Doing and Done columns. Drag cards between columns; everything saves in your browser.
+- [Time Tracker And Timesheet](https://tools.nexorallc.co/time-tracker/): Log the hours you work on each task, set a rate and see total hours and earnings. Free timesheet for freelancers.
+- [Inventory Tracker](https://tools.nexorallc.co/inventory-tracker/): Track stock for a small shop or online store: item, SKU, quantity and unit cost, with the total stock value. Free.
+- [Invoice Tracker](https://tools.nexorallc.co/invoice-tracker/): Track the invoices you send: client, amount, due date and whether it is paid. See what is outstanding. Free invoice tracker.
+- [Sales Lead Tracker](https://tools.nexorallc.co/lead-tracker/): A simple free CRM list: track leads, their stage and deal value, and see the value of your pipeline.
 
 ### [Career & Employment Tools](https://tools.nexorallc.co/career/)
 ATS resume checker, mock interviews, aptitude and personality tests, job tracker and HR letters.
@@ -5225,6 +5241,10 @@ Graphing, matrices, calculus, chemistry, physics, worksheets, flashcards and qui
 - [Grams To Moles Calculator](https://tools.nexorallc.co/grams-to-moles-calculator/): Convert grams to moles and number of particles (or moles back to grams) using molar mass.
 - [PPM Calculator](https://tools.nexorallc.co/ppm-calculator/): Convert between ppm, percent, mg/L and ppb, or work out ppm from the mass of solute and solution.
 - [Writing Prompt Generator](https://tools.nexorallc.co/writing-prompt-generator/): Generate creative writing prompts and story ideas by mixing characters, settings and problems.
+- [Reading List Tracker](https://tools.nexorallc.co/reading-list-tracker/): Keep a list of books to read, books you are reading and books you have finished, with your own rating. Free reading tracker.
+- [Study Timetable Maker](https://tools.nexorallc.co/study-timetable-maker/): Build a study timetable by day, time and subject for school, university or exam revision. Free and printable.
+- [Homework And Assignment Planner](https://tools.nexorallc.co/homework-planner/): List homework and assignments by subject and due date, and tick them off when handed in. Free homework planner.
+- [Exam Schedule Tracker](https://tools.nexorallc.co/exam-schedule-tracker/): List your exams with the date, time and room, and see which one is next and how many days are left. Free.
 
 ### [Islamic & Regional Tools](https://tools.nexorallc.co/pk/)
 Qibla direction, fasting timetable, Islamic calendar, inheritance shares and country-specific calculators.
@@ -5377,6 +5397,7 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Tone Generator](https://tools.nexorallc.co/tone-generator/): Play a pure tone at any frequency — test speakers and hearing.
 - [BPM Tapper](https://tools.nexorallc.co/bpm-tapper/): Tap along to any song to find its tempo in beats per minute.
 - [Screen Flashlight](https://tools.nexorallc.co/flashlight/): Turn your screen into a bright light — white or any colour.
+- [Online Sticky Notes](https://tools.nexorallc.co/sticky-notes/): Free online sticky notes: jot quick notes on coloured cards that save automatically in your browser. No sign-up.
 - [Flour Cups To Grams Converter](https://tools.nexorallc.co/flour-cups-to-grams/): Convert cups of flour to grams for baking and cooking. 1 US cup of all-purpose flour, spooned and levelled weighs about 120 g.
 - [Flour Grams To Cups Converter](https://tools.nexorallc.co/flour-grams-to-cups/): Convert grams of flour to cups for baking and cooking. 1 US cup of all-purpose flour, spooned and levelled weighs about 120 g.
 - [Flour Tablespoons To Grams Converter](https://tools.nexorallc.co/flour-tablespoons-to-grams/): Convert tablespoons of flour to grams for baking and cooking. 1 US cup of all-purpose flour, spooned and levelled weighs about 120 g.
@@ -5477,3 +5498,18 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Breadcrumbs Grams To Cups Converter](https://tools.nexorallc.co/breadcrumbs-grams-to-cups/): Convert grams of breadcrumbs to cups for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
 - [Breadcrumbs Tablespoons To Grams Converter](https://tools.nexorallc.co/breadcrumbs-tablespoons-to-grams/): Convert tablespoons of breadcrumbs to grams for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
 - [Breadcrumbs Grams To Tablespoons Converter](https://tools.nexorallc.co/breadcrumbs-grams-to-tablespoons/): Convert grams of breadcrumbs to tablespoons for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
+- [Grocery List Maker](https://tools.nexorallc.co/grocery-list-maker/): Make a grocery list by aisle, tick items off in the shop and see the estimated total. Free, saved on your phone, no app to install.
+- [Packing List Maker](https://tools.nexorallc.co/packing-list-maker/): Build a packing list for any trip, group it by bag or category and tick things off as you pack. Free and printable.
+- [Weekly Meal Planner](https://tools.nexorallc.co/meal-planner/): Plan breakfast, lunch and dinner for the week, then print the plan for the fridge. Free weekly meal planner with no sign-up.
+- [Daily Planner](https://tools.nexorallc.co/daily-planner/): Plan your day hour by hour, set a priority for each task and tick it off when it is done. Free online daily planner.
+- [Goal Tracker](https://tools.nexorallc.co/goal-tracker/): Write down your goals, give each a deadline and a progress figure, and tick them off when they are done. Free goal tracker.
+- [Gift List Planner](https://tools.nexorallc.co/gift-list-planner/): Plan gifts for Eid, Christmas, birthdays or a wedding: who, what, the budget and whether it is bought. Free gift planner.
+- [Chore Chart Maker](https://tools.nexorallc.co/chore-chart-maker/): Share out household chores by person and day, then print the chart or tick jobs off. Free chore chart for families and flatmates.
+- [Bookmark List Manager](https://tools.nexorallc.co/bookmark-manager/): Keep a tidy list of links with a title and tag, then export it. A free private bookmark list in your browser.
+- [Car Maintenance Log](https://tools.nexorallc.co/car-maintenance-log/): Record every service, repair and oil change with the date, mileage and cost. Free vehicle maintenance log.
+- [Fuel Log](https://tools.nexorallc.co/fuel-log/): Log each fill-up with litres, cost and odometer reading, and see your total fuel spend. Free fuel tracker.
+- [Home Inventory List](https://tools.nexorallc.co/home-inventory-list/): List your belongings room by room with their value and serial number, for insurance or moving. Free home inventory.
+- [Birthday List And Reminder](https://tools.nexorallc.co/birthday-list/): Keep everyone’s birthday in one list and see whose is coming up next. Free birthday tracker.
+- [Warranty Tracker](https://tools.nexorallc.co/warranty-tracker/): Record what you bought, when, and when its warranty runs out, so you can claim in time. Free warranty tracker.
+- [Guest List Maker](https://tools.nexorallc.co/event-guest-list/): Build a guest list for a wedding or party, track RSVPs and count how many people are coming. Free guest list maker.
+- [Cleaning Schedule Maker](https://tools.nexorallc.co/cleaning-schedule-maker/): Set up a cleaning routine by room and how often each job is done, then tick jobs off. Free printable cleaning schedule.
