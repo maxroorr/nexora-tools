@@ -198,9 +198,9 @@ async function reviews(req, env, url, country) {
   if (req.method === 'GET') {
     if (!/^\/[a-z0-9-]+\/$/.test(path)) return json(req, { error: 'Bad tool' }, 400);
     const me = await userOf(req, env);
-    const [d, it] = await env.DB.batch([env.DB.prepare('SELECT stars s, COUNT(*) n FROM reviews WHERE path = ? AND status = 1 GROUP BY stars').bind(path), env.DB.prepare('SELECT id, uid, name, stars, body, ts, country FROM reviews WHERE path = ? AND status = 1 ORDER BY ts DESC LIMIT 40').bind(path)]);
+    const [d, it, op, fbk] = await env.DB.batch([env.DB.prepare('SELECT stars s, COUNT(*) n FROM reviews WHERE path = ? AND status = 1 GROUP BY stars').bind(path), env.DB.prepare('SELECT id, uid, name, stars, body, ts, country FROM reviews WHERE path = ? AND status = 1 ORDER BY ts DESC LIMIT 40').bind(path), env.DB.prepare('SELECT COALESCE(SUM(n), 0) n FROM toolhits WHERE path = ? AND day >= ?').bind(path, new Date(Date.now() - 29 * 864e5).toISOString().slice(0, 10)), env.DB.prepare('SELECT up, down FROM feedback WHERE path = ?').bind(path)]);
     const dist = [0, 0, 0, 0, 0]; let count = 0, sum = 0; d.results.forEach(x => { dist[x.s - 1] = x.n; count += x.n; sum += x.n * x.s; });
-    return json(req, { count, avg: count ? Math.round(sum / count * 10) / 10 : 0, dist, items: it.results.map(r => ({ name: r.name, stars: r.stars, body: r.body, ts: r.ts, country: r.country, me: !!me && me.id === r.uid })) });
+    return json(req, { opens: op.results[0].n, up: fbk.results[0] ? fbk.results[0].up : 0, down: fbk.results[0] ? fbk.results[0].down : 0, count, avg: count ? Math.round(sum / count * 10) / 10 : 0, dist, items: it.results.map(r => ({ name: r.name, stars: r.stars, body: r.body, ts: r.ts, country: r.country, me: !!me && me.id === r.uid })) });
   }
   const u = await userOf(req, env); if (!u) return json(req, { error: 'Please sign in to write a review.' }, 401);
   if (u.banned) return json(req, { error: 'This account has been suspended.' }, 403);
