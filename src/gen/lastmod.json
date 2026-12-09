@@ -1,7 +1,7 @@
 {
 "": [
-"9e16ba7162c4",
-"2026-12-09"
+"2f95478f0b5a",
+"2026-12-10"
 ],
 "52-week-savings-challenge/": [
 "d05e12307471",
@@ -92,8 +92,8 @@
 "2026-12-04"
 ],
 "add-music-to-video/": [
-"2210023b148a",
-"2026-12-04"
+"9b75f427d017",
+"2026-12-10"
 ],
 "add-page-numbers-to-pdf/": [
 "c40c565eaedb",
@@ -112,8 +112,8 @@
 "2026-12-04"
 ],
 "add-text-watermark-to-video/": [
-"e3794236ad2a",
-"2026-12-04"
+"9e839e2fbf89",
+"2026-12-10"
 ],
 "add-watermark-to-image/": [
 "4ac566dcdeb9",
@@ -308,8 +308,8 @@
 "2026-12-09"
 ],
 "all/": [
-"9e16ba7162c4",
-"2026-12-09"
+"2f95478f0b5a",
+"2026-12-10"
 ],
 "almond-flour-cups-to-grams/": [
 "044f1421c45f",
@@ -524,20 +524,20 @@
 "2026-12-04"
 ],
 "audio-converter/": [
-"0e1f69eccd35",
-"2026-12-04"
+"94c3e87f914f",
+"2026-12-10"
 ],
 "audio-cutter/": [
-"0d32378fe3eb",
-"2026-12-04"
+"2c32dc568a9f",
+"2026-12-10"
 ],
 "audio-noise-remover/": [
-"7894e0dda441",
-"2026-12-04"
+"c50a5caeee52",
+"2026-12-10"
 ],
 "audio-speed-pitch-changer/": [
-"c512f225d41d",
-"2026-12-04"
+"d1cd9f458e00",
+"2026-12-10"
 ],
 "audio-video-to-text/": [
 "c361a94a1495",
@@ -600,12 +600,12 @@
 "2026-12-04"
 ],
 "background-changer/": [
-"239cd0d0048d",
-"2026-12-04"
+"cc3d9b4782e8",
+"2026-12-10"
 ],
 "background-remover/": [
-"bb1c49a907ba",
-"2026-12-04"
+"77fbff29eb63",
+"2026-12-10"
 ],
 "bacon-cipher/": [
 "879b9af96b46",
@@ -796,8 +796,8 @@
 "2026-12-04"
 ],
 "blog/": [
-"93a780c0e288",
-"2026-12-09"
+"fb4649e00b13",
+"2026-12-10"
 ],
 "blog/52-week-savings-challenge-guide/": [
 "69885a1ff33e",
@@ -868,8 +868,8 @@
 "2026-12-09"
 ],
 "blog/add-border-to-image-guide/": [
-"30f88be2febb",
-"2026-12-09"
+"8056571a3ac6",
+"2026-12-10"
 ],
 "blog/add-commas-to-numbers-guide/": [
 "2700e8655fd6",
@@ -884,28 +884,28 @@
 "2026-12-09"
 ],
 "blog/add-music-to-video-guide/": [
-"4b5d806fd49c",
-"2026-12-09"
+"96e8224fb06b",
+"2026-12-10"
 ],
 "blog/add-prefix-suffix-guide/": [
 "55ad77c21b8d",
 "2026-12-09"
 ],
 "blog/add-text-to-image-guide/": [
-"e75df3d26795",
-"2026-12-09"
+"ce99b3a84855",
+"2026-12-10"
 ],
 "blog/add-text-to-pdf-guide/": [
 "07a8099a57f5",
 "2026-12-09"
 ],
 "blog/add-text-watermark-to-video-guide/": [
-"d73290eac419",
-"2026-12-09"
+"c0d078578253",
+"2026-12-10"
 ],
 "blog/add-watermark-to-image-guide/": [
-"559e8226476b",
-"2026-12-09"
+"389cbcd12b8e",
+"2026-12-10"
 ],
 "blog/aed-to-bdt-guide/": [
 "47fcf4866236",
@@ -1028,8 +1028,8 @@
 "2026-12-09"
 ],
 "blog/ai-image-generator-guide/": [
-"605ccb5ea651",
-"2026-12-09"
+"a3009329f236",
+"2026-12-10"
 ],
 "blog/akst-to-est-guide/": [
 "1b73d9e3e94b",
@@ -1268,20 +1268,20 @@
 "2026-12-09"
 ],
 "blog/audio-converter-guide/": [
-"d64e9f92f281",
-"2026-12-09"
+"b17e8b586aa9",
+"2026-12-10"
 ],
 "blog/audio-noise-remover-guide/": [
-"818ebe5a7069",
-"2026-12-09"
+"f732bbd8b4f0",
+"2026-12-10"
 ],
 "blog/audio-speed-pitch-changer-guide/": [
-"0ab948aa7281",
-"2026-12-09"
+"59106746d195",
+"2026-12-10"
 ],
 "blog/audiogram-maker-guide/": [
-"0eef2454c103",
-"2026-12-09"
+"e73346c0823c",
+"2026-12-10"
 ],
 "blog/australia-gst-calculator-guide/": [
 "e9cc64d5ac9e",
@@ -1292,20 +1292,20 @@
 "2026-12-09"
 ],
 "blog/avif-converter-guide/": [
-"3790be54409d",
-"2026-12-09"
+"7b5c026f0edf",
+"2026-12-10"
 ],
 "blog/avif-to-jpg-guide/": [
-"ede4be99867b",
-"2026-12-09"
+"97e472188002",
+"2026-12-10"
 ],
 "blog/avif-to-png-guide/": [
-"5fa89b094ae0",
-"2026-12-09"
+"9230da9cc6ed",
+"2026-12-10"
 ],
 "blog/avif-to-webp-guide/": [
-"13693e884c2f",
-"2026-12-09"
+"66ad5764251b",
+"2026-12-10"
 ],
 "blog/awst-to-aest-guide/": [
 "297571a587ef",
@@ -1322,6 +1322,14 @@
 "blog/baby-name-generator-guide/": [
 "352b6726f554",
 "2026-12-09"
+],
+"blog/background-changer-guide/": [
+"c94d84d6de65",
+"2026-12-10"
+],
+"blog/background-remover-guide/": [
+"363b7768e8d3",
+"2026-12-10"
 ],
 "blog/bacon-cipher-guide/": [
 "10607d4d3cdd",
@@ -1424,8 +1432,8 @@
 "2026-12-09"
 ],
 "blog/best-free-audio-video-tools-online/": [
-"7e7b6371edc6",
-"2026-12-09"
+"f6e438ce00ff",
+"2026-12-10"
 ],
 "blog/best-free-business-tools-online/": [
 "994c87c5fe77",
@@ -1476,8 +1484,8 @@
 "2026-12-09"
 ],
 "blog/best-free-image-tools-online/": [
-"01955d190310",
-"2026-12-09"
+"2626ef0b274e",
+"2026-12-10"
 ],
 "blog/best-free-islamic-regional-tools-online/": [
 "eb05c9956ae4",
@@ -1500,8 +1508,8 @@
 "2026-12-09"
 ],
 "blog/best-free-pro-studio-tools-online/": [
-"370e61759200",
-"2026-12-09"
+"50802fbf2f15",
+"2026-12-10"
 ],
 "blog/best-free-seo-tools-online/": [
 "5fd6c0c6e3a3",
@@ -1592,8 +1600,8 @@
 "2026-12-09"
 ],
 "blog/black-and-white-image-guide/": [
-"830ba1e37939",
-"2026-12-09"
+"0d484960b2c9",
+"2026-12-10"
 ],
 "blog/blood-pressure-checker-guide/": [
 "e46a88f6e0f6",
@@ -1603,21 +1611,25 @@
 "5c8d713861b0",
 "2026-12-09"
 ],
+"blog/blur-background-guide/": [
+"94952aa35f14",
+"2026-12-10"
+],
 "blog/blur-sharpen-image-guide/": [
-"476e545c2b2d",
-"2026-12-09"
+"9f8c918b7d7a",
+"2026-12-10"
 ],
 "blog/bmp-to-jpg-guide/": [
-"f128efa86e5a",
-"2026-12-09"
+"7c55941d63a4",
+"2026-12-10"
 ],
 "blog/bmp-to-png-guide/": [
-"b7e626da3701",
-"2026-12-09"
+"67ecb1be2f69",
+"2026-12-10"
 ],
 "blog/bmp-to-webp-guide/": [
-"e5c8788ed654",
-"2026-12-09"
+"0c13f48dba6e",
+"2026-12-10"
 ],
 "blog/bnd-to-usd-guide/": [
 "7c48f6ecd890",
@@ -1648,8 +1660,8 @@
 "2026-12-09"
 ],
 "blog/bpm-key-detector-guide/": [
-"dcccc21af789",
-"2026-12-09"
+"82578c2f6efb",
+"2026-12-10"
 ],
 "blog/bpm-tapper-guide/": [
 "c2ea8e6f867e",
@@ -2204,8 +2216,8 @@
 "2026-12-09"
 ],
 "blog/change-video-speed-guide/": [
-"3bc646de186b",
-"2026-12-09"
+"4a6976a2c696",
+"2026-12-10"
 ],
 "blog/character-limits-for-social-posts-and-how-to-check/": [
 "4dcbfcc14250",
@@ -2280,8 +2292,8 @@
 "2026-12-09"
 ],
 "blog/circle-crop-image-guide/": [
-"2dbe59f434f3",
-"2026-12-09"
+"9db558005b6b",
+"2026-12-10"
 ],
 "blog/cl-to-fl-oz-guide/": [
 "8ad42ff84ff7",
@@ -2404,8 +2416,8 @@
 "2026-12-09"
 ],
 "blog/code-to-image-guide/": [
-"dbc959e7fe3c",
-"2026-12-09"
+"0556cc44431b",
+"2026-12-10"
 ],
 "blog/coefficient-of-variation-calculator-guide/": [
 "92c813274251",
@@ -2584,8 +2596,8 @@
 "2026-12-09"
 ],
 "blog/crop-video-guide/": [
-"dc79dedd6b66",
-"2026-12-09"
+"4405a07d773e",
+"2026-12-10"
 ],
 "blog/cross-multiplication-calculator-guide/": [
 "5529a0a20850",
@@ -3184,8 +3196,8 @@
 "2026-12-09"
 ],
 "blog/device-mockup-generator-guide/": [
-"ff86877c6f76",
-"2026-12-09"
+"e83a946ee5a9",
+"2026-12-10"
 ],
 "blog/dew-point-calculator-guide/": [
 "e60f9e04ef56",
@@ -4012,8 +4024,8 @@
 "2026-12-09"
 ],
 "blog/flip-image-guide/": [
-"e3b9745e48be",
-"2026-12-09"
+"3e265c570790",
+"2026-12-10"
 ],
 "blog/flooring-calculator-guide/": [
 "9402e84bee29",
@@ -4840,20 +4852,20 @@
 "2026-12-09"
 ],
 "blog/gif-frame-extractor-guide/": [
-"e0721a06903d",
-"2026-12-09"
+"6ec75311284e",
+"2026-12-10"
 ],
 "blog/gif-to-jpg-guide/": [
-"f619f8ea5418",
-"2026-12-09"
+"8c05a560e7d7",
+"2026-12-10"
 ],
 "blog/gif-to-png-guide/": [
-"319418ef6de3",
-"2026-12-09"
+"fc1bfa3dd7d3",
+"2026-12-10"
 ],
 "blog/gif-to-webp-guide/": [
-"9181a09d2ff4",
-"2026-12-09"
+"97aece0fdc55",
+"2026-12-10"
 ],
 "blog/gigabits-to-gb-guide/": [
 "c2b9d3603e4b",
@@ -5256,8 +5268,8 @@
 "2026-12-09"
 ],
 "blog/heic-to-jpg-guide/": [
-"5485fc4a3519",
-"2026-12-09"
+"b43769517b88",
+"2026-12-10"
 ],
 "blog/hex-to-binary-guide/": [
 "7631f7a8b59e",
@@ -5628,16 +5640,16 @@
 "2026-12-09"
 ],
 "blog/how-to-compress-a-video-for-email-or-whatsapp/": [
-"b9b8f7698c8b",
-"2026-12-09"
+"60f73138b87b",
+"2026-12-10"
 ],
 "blog/how-to-compress-an-image-to-100-kb-50-kb-or-20-kb/": [
-"ed4abd361ad5",
-"2026-12-09"
+"0e4e53705fb6",
+"2026-12-10"
 ],
 "blog/how-to-compress-an-image-without-losing-quality/": [
-"e36e527ad678",
-"2026-12-09"
+"55d7334eb18d",
+"2026-12-10"
 ],
 "blog/how-to-convert-a-pdf-to-an-editable-word-document/": [
 "3ba78de697a7",
@@ -5664,16 +5676,16 @@
 "2026-12-09"
 ],
 "blog/how-to-convert-images-between-jpg-png-and-webp/": [
-"b8eac59ca89f",
-"2026-12-09"
+"c35d8bbc1fce",
+"2026-12-10"
 ],
 "blog/how-to-convert-time-zones-without-mistakes/": [
 "6bd3c5ab50ab",
 "2026-12-09"
 ],
 "blog/how-to-copy-text-from-an-image-ocr/": [
-"a9b230b83b84",
-"2026-12-09"
+"8787fccf5fec",
+"2026-12-10"
 ],
 "blog/how-to-count-the-days-between-two-dates/": [
 "02772b23c4ea",
@@ -5688,8 +5700,8 @@
 "2026-12-09"
 ],
 "blog/how-to-create-a-favicon-for-your-website/": [
-"e04d95ff1457",
-"2026-12-09"
+"e236a9122e3b",
+"2026-12-10"
 ],
 "blog/how-to-create-a-qr-code-for-a-link-wi-fi-or-contact/": [
 "ed3746b21db4",
@@ -5704,12 +5716,12 @@
 "2026-12-09"
 ],
 "blog/how-to-crop-a-photo-to-any-size-or-ratio/": [
-"e2d4786caa70",
-"2026-12-09"
+"c98196a1a1b8",
+"2026-12-10"
 ],
 "blog/how-to-cut-an-audio-file-or-make-a-ringtone/": [
-"69390e5a9aed",
-"2026-12-09"
+"7424838316fa",
+"2026-12-10"
 ],
 "blog/how-to-decode-a-jwt-token/": [
 "ebc2e7d72037",
@@ -5748,8 +5760,8 @@
 "2026-12-09"
 ],
 "blog/how-to-extract-audio-from-a-video-as-mp3/": [
-"c52ea6291aba",
-"2026-12-09"
+"97841c1dd19a",
+"2026-12-10"
 ],
 "blog/how-to-extract-text-from-a-pdf/": [
 "51e261c5bffa",
@@ -5788,8 +5800,8 @@
 "2026-12-09"
 ],
 "blog/how-to-join-several-videos-into-one/": [
-"2a203b1ae89b",
-"2026-12-09"
+"37165cb59d90",
+"2026-12-10"
 ],
 "blog/how-to-keep-a-to-do-list-you-actually-finish/": [
 "db875bdf6737",
@@ -5804,24 +5816,24 @@
 "2026-12-09"
 ],
 "blog/how-to-make-a-gif-from-photos/": [
-"fbbdca32d1a9",
-"2026-12-09"
+"2ca69cd80adb",
+"2026-12-10"
 ],
 "blog/how-to-make-a-meme-with-your-own-picture/": [
-"4dbd3ab03196",
-"2026-12-09"
+"55ea08b482dd",
+"2026-12-10"
 ],
 "blog/how-to-make-a-monthly-budget-that-works/": [
 "53070f25bf00",
 "2026-12-09"
 ],
 "blog/how-to-make-a-passport-size-photo-at-home/": [
-"7d5a498d7378",
-"2026-12-09"
+"7edb6001b193",
+"2026-12-10"
 ],
 "blog/how-to-make-a-photo-collage-for-free/": [
-"deb6bf388406",
-"2026-12-09"
+"58f4a713105b",
+"2026-12-10"
 ],
 "blog/how-to-make-a-quiz-for-your-class/": [
 "614d19ed50d1",
@@ -5856,8 +5868,8 @@
 "2026-12-09"
 ],
 "blog/how-to-pick-a-colour-from-any-image/": [
-"2ac44c34bf16",
-"2026-12-09"
+"45b0dc2c8ad2",
+"2026-12-10"
 ],
 "blog/how-to-pick-a-random-number-fairly/": [
 "bf930b21516e",
@@ -5872,8 +5884,8 @@
 "2026-12-09"
 ],
 "blog/how-to-record-your-voice-online/": [
-"97d4425df6a7",
-"2026-12-09"
+"4f10597572aa",
+"2026-12-10"
 ],
 "blog/how-to-redact-sensitive-information-in-a-pdf/": [
 "f88c8a0be249",
@@ -5888,24 +5900,24 @@
 "2026-12-09"
 ],
 "blog/how-to-remove-location-data-from-a-photo/": [
-"715d1b6ed876",
-"2026-12-09"
+"f6d3b031cbc9",
+"2026-12-10"
 ],
 "blog/how-to-reorder-pages-in-a-pdf/": [
 "9c478f39f426",
 "2026-12-09"
 ],
 "blog/how-to-resize-an-image-to-exact-pixels/": [
-"58a080f36980",
-"2026-12-09"
+"2a0949e06dfe",
+"2026-12-10"
 ],
 "blog/how-to-rotate-pdf-pages-and-save-them/": [
 "0be92f103577",
 "2026-12-09"
 ],
 "blog/how-to-scan-a-qr-code-from-a-picture-or-screenshot/": [
-"86db7b1de512",
-"2026-12-09"
+"fafd971cc0ec",
+"2026-12-10"
 ],
 "blog/how-to-see-what-inflation-does-to-your-money/": [
 "9f737d232736",
@@ -5968,12 +5980,12 @@
 "2026-12-09"
 ],
 "blog/how-to-trim-a-video-online/": [
-"0143de6f33a9",
-"2026-12-09"
+"03767955bd6b",
+"2026-12-10"
 ],
 "blog/how-to-turn-a-video-clip-into-a-gif/": [
-"4999af703844",
-"2026-12-09"
+"164e66a3701a",
+"2026-12-10"
 ],
 "blog/how-to-turn-jpg-photos-into-a-single-pdf/": [
 "0a63d0f1a97c",
@@ -6172,8 +6184,8 @@
 "2026-12-09"
 ],
 "blog/ico-to-png-guide/": [
-"5bb1094d9e20",
-"2026-12-09"
+"667ae1aec0b5",
+"2026-12-10"
 ],
 "blog/ict-to-est-guide/": [
 "535a48de82a3",
@@ -6220,24 +6232,28 @@
 "2026-12-09"
 ],
 "blog/image-annotator-guide/": [
-"defa325fb424",
-"2026-12-09"
+"32eadd6e5e87",
+"2026-12-10"
 ],
 "blog/image-dimensions-checker-guide/": [
-"26f7497c2b65",
-"2026-12-09"
+"faac81dea2d6",
+"2026-12-10"
 ],
 "blog/image-splitter-guide/": [
-"42d7fc03b33d",
-"2026-12-09"
+"1d2abe03e00d",
+"2026-12-10"
 ],
 "blog/image-to-base64-guide/": [
-"9017892b0c3d",
-"2026-12-09"
+"4ba62eeed2b4",
+"2026-12-10"
 ],
 "blog/image-to-svg-guide/": [
-"91b9f2e23887",
-"2026-12-09"
+"8dfe688798aa",
+"2026-12-10"
+],
+"blog/image-upscaler-guide/": [
+"b3475c3ac4c1",
+"2026-12-10"
 ],
 "blog/inches-to-cm-guide/": [
 "21090a53dea1",
@@ -6368,8 +6384,8 @@
 "2026-12-09"
 ],
 "blog/invert-image-colors-guide/": [
-"09baa09bf97d",
-"2026-12-09"
+"dbe89892a8f3",
+"2026-12-10"
 ],
 "blog/invigilation-duty-roster-generator-guide/": [
 "bd7b563a5793",
@@ -6508,12 +6524,12 @@
 "2026-12-09"
 ],
 "blog/jfif-to-jpg-guide/": [
-"2b26d1b46142",
-"2026-12-09"
+"2d0d5ce97dd1",
+"2026-12-10"
 ],
 "blog/jfif-to-png-guide/": [
-"0a4f9932a389",
-"2026-12-09"
+"18104ecf4d2c",
+"2026-12-10"
 ],
 "blog/jmd-to-usd-guide/": [
 "070eb1ec2c49",
@@ -6568,12 +6584,12 @@
 "2026-12-09"
 ],
 "blog/jpg-to-png-guide/": [
-"fae32ca4eabf",
-"2026-12-09"
+"78e0e99f6bb8",
+"2026-12-10"
 ],
 "blog/jpg-to-webp-guide/": [
-"e0485ca61c71",
-"2026-12-09"
+"7b33777bc5f2",
+"2026-12-10"
 ],
 "blog/jpg-vs-png-vs-webp-which-image-format-should-you-use/": [
 "1699c34e0141",
@@ -7652,8 +7668,8 @@
 "2026-12-09"
 ],
 "blog/loop-video-guide/": [
-"a076b0710ed3",
-"2026-12-09"
+"2e6041fd8253",
+"2026-12-10"
 ],
 "blog/lottery-number-generator-guide/": [
 "94411c3eac0e",
@@ -7992,12 +8008,12 @@
 "2026-12-09"
 ],
 "blog/merge-audio-guide/": [
-"9ced7280ae27",
-"2026-12-09"
+"3250b8c4bdaa",
+"2026-12-10"
 ],
 "blog/merge-images-guide/": [
-"0fb3c9e4afaf",
-"2026-12-09"
+"42ab7e0ecfd4",
+"2026-12-10"
 ],
 "blog/meta-tag-generator-guide/": [
 "1644807f3863",
@@ -8756,16 +8772,16 @@
 "2026-12-09"
 ],
 "blog/multitrack-audio-editor-guide/": [
-"9543a00b77f8",
-"2026-12-09"
+"19ce0643b71e",
+"2026-12-10"
 ],
 "blog/mur-to-usd-guide/": [
 "5193ad3f2319",
 "2026-12-09"
 ],
 "blog/mute-video-guide/": [
-"f521932f8298",
-"2026-12-09"
+"49743e0bcd5f",
+"2026-12-10"
 ],
 "blog/mvr-to-usd-guide/": [
 "6b8454676e14",
@@ -9044,8 +9060,8 @@
 "2026-12-09"
 ],
 "blog/og-image-maker-guide/": [
-"c213e0a52c1e",
-"2026-12-09"
+"e02ca6cf2836",
+"2026-12-10"
 ],
 "blog/ohms-law-calculator-guide/": [
 "b51a8e0b29eb",
@@ -9387,17 +9403,25 @@
 "6c9322cc11cc",
 "2026-12-09"
 ],
+"blog/photo-enhancer-guide/": [
+"15cf9949c7b4",
+"2026-12-10"
+],
 "blog/photo-filter-editor-guide/": [
-"c67ed2ddc4ec",
-"2026-12-09"
+"5c52939601f1",
+"2026-12-10"
 ],
 "blog/photo-frames-guide/": [
-"c2493e5d7da8",
-"2026-12-09"
+"26fe89926d9b",
+"2026-12-10"
+],
+"blog/photo-to-cartoon-guide/": [
+"03ebfb2be499",
+"2026-12-10"
 ],
 "blog/photo-to-sketch-guide/": [
-"30c29188b86c",
-"2026-12-09"
+"94ab56c9805e",
+"2026-12-10"
 ],
 "blog/php-to-eur-guide/": [
 "2d7804657e9a",
@@ -9484,12 +9508,12 @@
 "2026-12-09"
 ],
 "blog/pixel-art-maker-guide/": [
-"c29358f869ef",
-"2026-12-09"
+"c70ea3911c42",
+"2026-12-10"
 ],
 "blog/pixelate-image-guide/": [
-"223985423e0d",
-"2026-12-09"
+"0319cbc5e057",
+"2026-12-10"
 ],
 "blog/pizza-calculator-guide/": [
 "da27b4690fd7",
@@ -9580,16 +9604,16 @@
 "2026-12-09"
 ],
 "blog/png-to-jpg-guide/": [
-"f07c1b35f2be",
-"2026-12-09"
+"75dd57652e04",
+"2026-12-10"
 ],
 "blog/png-to-pdf-guide/": [
 "59e27af25288",
 "2026-12-09"
 ],
 "blog/png-to-webp-guide/": [
-"6dc028567262",
-"2026-12-09"
+"bd9ae64564e5",
+"2026-12-10"
 ],
 "blog/poland-vat-calculator-guide/": [
 "4d963746f522",
@@ -9690,6 +9714,14 @@
 "blog/probability-distribution-calculator-guide/": [
 "5058db4ddb2e",
 "2026-12-09"
+],
+"blog/product-photo-maker-guide/": [
+"9ccfa59a8cc2",
+"2026-12-10"
+],
+"blog/profile-picture-maker-guide/": [
+"3459279242d1",
+"2026-12-10"
 ],
 "blog/profit-and-loss-statement-guide/": [
 "fa767ccaf3a6",
@@ -10164,8 +10196,8 @@
 "2026-12-09"
 ],
 "blog/replace-image-color-guide/": [
-"6ecf84b2569e",
-"2026-12-09"
+"abc86c4bf41a",
+"2026-12-10"
 ],
 "blog/report-card-maker-guide/": [
 "82a0039f3f60",
@@ -10196,8 +10228,8 @@
 "2026-12-09"
 ],
 "blog/reverse-video-guide/": [
-"c0e3ee5848de",
-"2026-12-09"
+"b7ef4c1bda7f",
+"2026-12-10"
 ],
 "blog/reverse-words-guide/": [
 "f65ca2a1e04f",
@@ -10288,16 +10320,16 @@
 "2026-12-09"
 ],
 "blog/rotate-image-guide/": [
-"348d3cca624f",
-"2026-12-09"
+"db319551d0e0",
+"2026-12-10"
 ],
 "blog/rotate-video-guide/": [
-"da5f812732d9",
-"2026-12-09"
+"92a52ee2b45c",
+"2026-12-10"
 ],
 "blog/round-corners-image-guide/": [
-"d9c5ae792518",
-"2026-12-09"
+"a3c68508b52e",
+"2026-12-10"
 ],
 "blog/rounding-calculator-guide/": [
 "ad59a11173e3",
@@ -10628,8 +10660,8 @@
 "2026-12-09"
 ],
 "blog/signature-cleaner-guide/": [
-"9460b7132f7f",
-"2026-12-09"
+"1d97caf78184",
+"2026-12-10"
 ],
 "blog/signature-generator-guide/": [
 "a2656ec6b1f3",
@@ -10668,8 +10700,8 @@
 "2026-12-09"
 ],
 "blog/slideshow-video-maker-guide/": [
-"5a3e8030f9da",
-"2026-12-09"
+"31600c669941",
+"2026-12-10"
 ],
 "blog/sliding-puzzle-guide/": [
 "df85b8e988eb",
@@ -10700,8 +10732,8 @@
 "2026-12-09"
 ],
 "blog/social-media-image-sizes-and-how-to-resize-for-each/": [
-"1068e75d6bf4",
-"2026-12-09"
+"cd1906905e5d",
+"2026-12-10"
 ],
 "blog/sort-lines-guide/": [
 "655a530841e2",
@@ -11080,8 +11112,8 @@
 "2026-12-09"
 ],
 "blog/subtitle-converter-guide/": [
-"4b1a7e5315b3",
-"2026-12-09"
+"5d08c744b41e",
+"2026-12-10"
 ],
 "blog/sudoku-guide/": [
 "388d026e31a5",
@@ -11120,16 +11152,16 @@
 "2026-12-09"
 ],
 "blog/svg-to-jpg-guide/": [
-"48e569d53650",
-"2026-12-09"
+"a6acbac66f07",
+"2026-12-10"
 ],
 "blog/svg-to-png-guide/": [
-"cd371f463bb1",
-"2026-12-09"
+"3af0da4cd0be",
+"2026-12-10"
 ],
 "blog/svg-to-webp-guide/": [
-"d7b39dad3aa6",
-"2026-12-09"
+"8e8511fa07a1",
+"2026-12-10"
 ],
 "blog/svg-wave-blob-generator-guide/": [
 "aced163afbc2",
@@ -11270,6 +11302,10 @@
 "blog/terms-and-conditions-generator-guide/": [
 "4c3ec242c298",
 "2026-12-09"
+],
+"blog/text-behind-image-guide/": [
+"1f1310b2b4b0",
+"2026-12-10"
 ],
 "blog/text-box-generator-guide/": [
 "fea63c26909b",
@@ -13200,20 +13236,20 @@
 "2026-12-09"
 ],
 "blog/video-converter-guide/": [
-"46dddf557672",
-"2026-12-09"
+"80fd0fe67ca9",
+"2026-12-10"
 ],
 "blog/video-file-size-calculator-guide/": [
 "a52d51249dca",
 "2026-12-09"
 ],
 "blog/video-resolution-changer-guide/": [
-"16dfa1988145",
-"2026-12-09"
+"bc0605187cc0",
+"2026-12-10"
 ],
 "blog/video-to-frames-guide/": [
-"d4072783d9ae",
-"2026-12-09"
+"21dfe4a91223",
+"2026-12-10"
 ],
 "blog/vietnam-vat-calculator-guide/": [
 "cdd7c9a2d4a5",
@@ -13236,20 +13272,20 @@
 "2026-12-09"
 ],
 "blog/vocal-remover-guide/": [
-"6513755f1d49",
-"2026-12-09"
+"659f41760c14",
+"2026-12-10"
 ],
 "blog/voice-changer-guide/": [
-"c22b475dbeb5",
-"2026-12-09"
+"323543af2ed9",
+"2026-12-10"
 ],
 "blog/voltage-divider-calculator-guide/": [
 "79652cfd76f0",
 "2026-12-09"
 ],
 "blog/volume-booster-guide/": [
-"98f1783fa9f3",
-"2026-12-09"
+"6759488f7a2b",
+"2026-12-10"
 ],
 "blog/volume-calculator-guide/": [
 "2f2c5b3bb467",
@@ -13368,12 +13404,12 @@
 "2026-12-09"
 ],
 "blog/webp-to-jpg-guide/": [
-"c0e58691ee9a",
-"2026-12-09"
+"0258567e71f5",
+"2026-12-10"
 ],
 "blog/webp-to-png-guide/": [
-"6ed13c1fd48e",
-"2026-12-09"
+"fb107c49b2b3",
+"2026-12-10"
 ],
 "blog/website-seo-analyzer-guide/": [
 "dc1c3528df66",
@@ -13492,8 +13528,12 @@
 "2026-12-09"
 ],
 "blog/whatsapp-status-splitter-guide/": [
-"50ad882183b7",
-"2026-12-09"
+"c7476421549a",
+"2026-12-10"
+],
+"blog/whatsapp-sticker-maker-guide/": [
+"2e4bed602891",
+"2026-12-10"
 ],
 "blog/white-noise-generator-guide/": [
 "c5adf37320bc",
@@ -13740,8 +13780,8 @@
 "2026-12-09"
 ],
 "blog/youtube-thumbnail-maker-guide/": [
-"84d46c5a48bc",
-"2026-12-09"
+"ebf1f595386c",
+"2026-12-10"
 ],
 "blog/youtube-thumbnail-preview-guide/": [
 "9c887640bf4a",
@@ -13796,8 +13836,8 @@
 "2026-12-04"
 ],
 "blur-background/": [
-"984619a889ea",
-"2026-12-04"
+"a5b7ae776344",
+"2026-12-10"
 ],
 "blur-sharpen-image/": [
 "506f5d56a32c",
@@ -14452,8 +14492,8 @@
 "2026-12-04"
 ],
 "change-video-speed/": [
-"715d9f6da1cd",
-"2026-12-04"
+"57cc674602d6",
+"2026-12-10"
 ],
 "character-counter/": [
 "abe7d16e19d1",
@@ -14736,8 +14776,8 @@
 "2026-12-04"
 ],
 "compress-video/": [
-"7ec71c0f2f71",
-"2026-12-04"
+"ad9c7328c489",
+"2026-12-10"
 ],
 "conception-date-calculator/": [
 "53d8f2477d9d",
@@ -14900,8 +14940,8 @@
 "2026-12-04"
 ],
 "crop-video/": [
-"88f8d8c1c269",
-"2026-12-04"
+"43aa60100933",
+"2026-12-10"
 ],
 "cross-multiplication-calculator/": [
 "d7276697ba5c",
@@ -18124,12 +18164,16 @@
 "2026-12-04"
 ],
 "image-to-text/": [
-"b4043be8ea67",
-"2026-12-04"
+"365d970f1d89",
+"2026-12-10"
+],
+"image-upscaler/": [
+"324229f9bdbc",
+"2026-12-10"
 ],
 "image/": [
-"a29fcd041e5e",
-"2026-12-09"
+"389e09db650a",
+"2026-12-10"
 ],
 "inches-to-cm/": [
 "6d5ddf2bffbb",
@@ -19636,8 +19680,8 @@
 "2026-12-04"
 ],
 "loop-video/": [
-"07fe165d22ae",
-"2026-12-04"
+"9542c0fc42cb",
+"2026-12-10"
 ],
 "lorem-ipsum-generator/": [
 "709876a3dffd",
@@ -19936,8 +19980,8 @@
 "2026-12-04"
 ],
 "media/": [
-"9ae5273c70d7",
-"2026-12-09"
+"e63e07e7c531",
+"2026-12-10"
 ],
 "meeting-cost-calculator/": [
 "bb9165223146",
@@ -19992,8 +20036,8 @@
 "2026-12-04"
 ],
 "merge-audio/": [
-"96267fcbc071",
-"2026-12-04"
+"58fc3dd1a3e8",
+"2026-12-10"
 ],
 "merge-images/": [
 "8a371b6d09bf",
@@ -20004,8 +20048,8 @@
 "2026-12-04"
 ],
 "merge-videos/": [
-"dc1f4ed78515",
-"2026-12-04"
+"3f3e99a19119",
+"2026-12-10"
 ],
 "meta-tag-generator/": [
 "28f36e0e9f0c",
@@ -20780,8 +20824,8 @@
 "2026-12-09"
 ],
 "mute-video/": [
-"973d788402a1",
-"2026-12-04"
+"cd6e0e5fb068",
+"2026-12-10"
 ],
 "mvr-to-usd/": [
 "f8388371fdb3",
@@ -20928,8 +20972,8 @@
 "2026-12-09"
 ],
 "new/": [
-"fa44daafffe8",
-"2026-12-09"
+"3d9f3cdd65f5",
+"2026-12-10"
 ],
 "newtons-to-dynes/": [
 "97e3b09c7839",
@@ -21156,8 +21200,8 @@
 "2026-12-04"
 ],
 "online-video-editor/": [
-"b085f2d3c317",
-"2026-12-04"
+"f3cf597b5c8d",
+"2026-12-10"
 ],
 "online-whiteboard/": [
 "8644fcb145f3",
@@ -21495,6 +21539,10 @@
 "e5f3054b0a2d",
 "2026-12-04"
 ],
+"photo-enhancer/": [
+"fd80fabcb6d7",
+"2026-12-10"
+],
 "photo-filter-editor/": [
 "188d605eed63",
 "2026-12-04"
@@ -21504,8 +21552,8 @@
 "2026-12-04"
 ],
 "photo-to-cartoon/": [
-"6998a56e1607",
-"2026-12-04"
+"b81430ebeca8",
+"2026-12-10"
 ],
 "photo-to-sketch/": [
 "ff324783c856",
@@ -21812,8 +21860,8 @@
 "2026-12-04"
 ],
 "pro/": [
-"d45b0ef7ccbc",
-"2026-12-09"
+"46b8aefaa758",
+"2026-12-10"
 ],
 "probability-calculator/": [
 "5c781e9c8e62",
@@ -21823,9 +21871,13 @@
 "bb798cc3861f",
 "2026-12-04"
 ],
+"product-photo-maker/": [
+"5a607d84c0ad",
+"2026-12-10"
+],
 "profile-picture-maker/": [
-"f0f12dbd3db2",
-"2026-12-04"
+"1fca6eb3b684",
+"2026-12-10"
 ],
 "profit-and-loss-statement/": [
 "44ad68026791",
@@ -22400,8 +22452,8 @@
 "2026-12-04"
 ],
 "reverse-video/": [
-"0341778a0288",
-"2026-12-04"
+"93433c02029b",
+"2026-12-10"
 ],
 "reverse-words/": [
 "d819747cf6c1",
@@ -22504,8 +22556,8 @@
 "2026-12-04"
 ],
 "rotate-video/": [
-"baba3bd0ae52",
-"2026-12-04"
+"04ffed70a929",
+"2026-12-10"
 ],
 "round-corners-image/": [
 "d92b6e46ff07",
@@ -23584,8 +23636,8 @@
 "2026-12-04"
 ],
 "text-behind-image/": [
-"b91618ee0a5b",
-"2026-12-04"
+"61f57fd0c443",
+"2026-12-10"
 ],
 "text-box-generator/": [
 "75ad84e95a55",
@@ -24692,8 +24744,8 @@
 "2026-12-04"
 ],
 "trim-video/": [
-"d300da3fd92c",
-"2026-12-04"
+"c804467de551",
+"2026-12-10"
 ],
 "troy-ounces-to-grams/": [
 "4d301b55a984",
@@ -25524,28 +25576,28 @@
 "2026-12-04"
 ],
 "video-converter/": [
-"23d293a5f8c5",
-"2026-12-04"
+"dffb93c3f0d4",
+"2026-12-10"
 ],
 "video-file-size-calculator/": [
 "596500384794",
 "2026-12-04"
 ],
 "video-resolution-changer/": [
-"cc9c4cb25443",
-"2026-12-04"
+"fd8e9308820c",
+"2026-12-10"
 ],
 "video-to-frames/": [
 "30ed33d3219a",
 "2026-12-04"
 ],
 "video-to-gif/": [
-"3ee4fa67b180",
-"2026-12-04"
+"bdd6acf71299",
+"2026-12-10"
 ],
 "video-to-mp3/": [
-"83e4933b8a43",
-"2026-12-04"
+"014d9e51ee6d",
+"2026-12-10"
 ],
 "vietnam-vat-calculator/": [
 "739dc274c317",
@@ -25584,8 +25636,8 @@
 "2026-12-04"
 ],
 "volume-booster/": [
-"906a1d05c65c",
-"2026-12-04"
+"2c639ed3fce1",
+"2026-12-10"
 ],
 "volume-calculator/": [
 "a4ced5e7f56d",
@@ -25788,12 +25840,12 @@
 "2026-12-04"
 ],
 "whatsapp-status-splitter/": [
-"766884d8ec23",
-"2026-12-04"
+"a0a2b09de9cd",
+"2026-12-10"
 ],
 "whatsapp-sticker-maker/": [
-"66343de9bd20",
-"2026-12-04"
+"22b922a2b962",
+"2026-12-10"
 ],
 "white-noise-generator/": [
 "033e4c450b6c",

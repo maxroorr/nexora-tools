@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 3191+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 3201+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -15,6 +15,7 @@ Premium-grade editors that others charge for: photo editor, magic eraser, video 
 - [Magic Eraser (Object Remover)](https://tools.nexorallc.co/magic-eraser/): Paint over people, text or objects to remove them from a photo.
 - [Screen + Webcam Recorder](https://tools.nexorallc.co/screen-webcam-recorder/): Record your screen with a webcam bubble, mic and system sound — no install, no watermark.
 - [Word To PDF](https://tools.nexorallc.co/word-to-pdf/): Convert Word documents (.docx) to PDF in your browser.
+- [Text Behind Image](https://tools.nexorallc.co/text-behind-image/): Place big text behind the person or object in your photo — the viral effect.
 - [Rich Text Editor (Word-Style)](https://tools.nexorallc.co/rich-text-editor/): Write and format documents online — export to Word (.docx), PDF or HTML.
 - [Excel To PDF](https://tools.nexorallc.co/excel-to-pdf/): Convert Excel (.xlsx, .xls) and CSV sheets to clean, printable PDF tables.
 - [Online Whiteboard](https://tools.nexorallc.co/online-whiteboard/): An infinite whiteboard for sketching, brainstorming and teaching — pens, shapes, sticky notes and text.
@@ -171,20 +172,27 @@ Photo, video and audio editing in your browser.
 
 ### [Image Tools](https://tools.nexorallc.co/image/)
 Resize, compress, crop and convert images in your browser.
+- [Background Remover](https://tools.nexorallc.co/background-remover/): Remove the background from any photo in seconds — free, full size, no watermark, no upload.
 - [AI Image Generator](https://tools.nexorallc.co/ai-image-generator/): Turn a text description into images — free, no sign-up, no watermark.
 - [Image To Text (OCR)](https://tools.nexorallc.co/image-to-text/): Extract text from photos, screenshots and scanned documents.
 - [Image Compressor](https://tools.nexorallc.co/image-compressor/): Shrink JPG, PNG and WebP file sizes while keeping good quality.
 - [Image Resizer](https://tools.nexorallc.co/image-resizer/): Resize images to exact pixels or a percentage, keeping the aspect ratio.
 - [Compress Image To Exact KB](https://tools.nexorallc.co/compress-image-to-kb/): Reduce a photo to an exact size like 20 KB, 50 KB or 100 KB for online forms.
+- [Photo Enhancer](https://tools.nexorallc.co/photo-enhancer/): Fix dull, dark or soft photos in one click: better light, richer colour and sharper detail.
 - [Open Graph Image Maker (Social Share Image)](https://tools.nexorallc.co/og-image-maker/): Design 1200×630 social share images for links on Facebook, LinkedIn, X and WhatsApp.
+- [Image Upscaler (2×, 3×, 4×)](https://tools.nexorallc.co/image-upscaler/): Enlarge a small image to 2, 3 or 4 times its size with smooth edges and added sharpness.
 - [QR Code Scanner](https://tools.nexorallc.co/qr-code-scanner/): Scan QR codes with your camera or from an image.
 - [AVIF Converter (JPG / PNG ↔ AVIF)](https://tools.nexorallc.co/avif-converter/): Convert images to the modern AVIF format for smaller files — or convert AVIF back to JPG/PNG.
+- [Product Photo Maker](https://tools.nexorallc.co/product-photo-maker/): Turn a phone photo of a product into a clean, centred shot on white for Amazon, eBay, Etsy or your own shop.
 - [Social Media Image Resizer](https://tools.nexorallc.co/social-media-image-resizer/): Resize any photo for Instagram, Facebook, YouTube, TikTok, LinkedIn and WhatsApp.
+- [Background Changer](https://tools.nexorallc.co/background-changer/): Replace a photo’s background with a colour, gradient, blur or your own image.
 - [Image Converter](https://tools.nexorallc.co/image-converter/): Convert images between JPG, PNG and WebP.
 - [PNG To JPG Converter](https://tools.nexorallc.co/png-to-jpg/): Convert PNG images to JPG in your browser — free, fast and private.
 - [Crop Image](https://tools.nexorallc.co/crop-image/): Crop images to any aspect ratio — square, 16:9, 4:5 and more.
 - [HEIC To JPG Converter](https://tools.nexorallc.co/heic-to-jpg/): Convert iPhone HEIC photos to JPG or PNG.
 - [Photo To Sketch & Cartoon](https://tools.nexorallc.co/photo-to-sketch/): Turn a photo into a pencil sketch, colour sketch or cartoon.
+- [Profile Picture Maker](https://tools.nexorallc.co/profile-picture-maker/): Make a polished circular profile photo with a coloured background and ring with an automatic cut-out.
+- [Photo To Cartoon](https://tools.nexorallc.co/photo-to-cartoon/): Turn a photo into a cartoon-style picture with flat colours and bold outlines.
 - [JPG To PNG Converter](https://tools.nexorallc.co/jpg-to-png/): Convert JPG images to PNG in your browser — free, fast and private.
 - [Merge Images](https://tools.nexorallc.co/merge-images/): Join two or more images side by side or on top of each other.
 - [Image Annotator](https://tools.nexorallc.co/image-annotator/): Add arrows, boxes, text, highlights and blur to screenshots and photos.
@@ -193,6 +201,7 @@ Resize, compress, crop and convert images in your browser.
 - [GIF Maker](https://tools.nexorallc.co/gif-maker/): Make an animated GIF from photos — set speed, size and loop.
 - [Signature Cleaner (Transparent PNG)](https://tools.nexorallc.co/signature-cleaner/): Turn a photo of your signature into a clean, transparent PNG.
 - [Image To SVG (Vectorize)](https://tools.nexorallc.co/image-to-svg/): Convert PNG or JPG logos and drawings into scalable SVG vectors.
+- [Blur Background (Portrait Effect)](https://tools.nexorallc.co/blur-background/): Blur the background of a photo like a DSLR portrait while the subject stays sharp.
 - [WebP To PNG Converter](https://tools.nexorallc.co/webp-to-png/): Convert WebP images to PNG in your browser — free, fast and private.
 - [WebP To JPG Converter](https://tools.nexorallc.co/webp-to-jpg/): Convert WebP images to JPG in your browser — free, fast and private.
 - [Flip Image (Mirror)](https://tools.nexorallc.co/flip-image/): Flip a photo horizontally or vertically — mirror selfies and text.
@@ -240,6 +249,7 @@ Resize, compress, crop and convert images in your browser.
 
 ### [Audio & Video Tools](https://tools.nexorallc.co/media/)
 Convert, compress, trim and record video and audio right in your browser.
+- [WhatsApp Sticker Maker](https://tools.nexorallc.co/whatsapp-sticker-maker/): Turn photos into cut-out stickers with a white border and text — 512×512 WebP, ready for WhatsApp.
 - [Vocal Remover & Karaoke Maker](https://tools.nexorallc.co/vocal-remover/): Remove vocals from songs to make karaoke tracks, or isolate the vocals — in your browser.
 - [Slideshow Video Maker](https://tools.nexorallc.co/slideshow-video-maker/): Turn photos and music into a smooth slideshow video with transitions and zoom effects.
 - [Video Compressor](https://tools.nexorallc.co/compress-video/): Make videos smaller for WhatsApp, email and uploads.
