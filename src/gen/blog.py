@@ -76,7 +76,7 @@ def make(TOOLS, BY, CATS, e):
         p = guide(t, title, lead, slugify(title)); p['desc'] = first_sentence(lead); p['hand'] = 1; posts.append(p); done.add(slug)
     auto = []
     for t in sorted(TOOLS, key=lambda t: -t.get('pop', 0)):
-        if t['slug'] in done: continue
+        if t['slug'] in done or t.get('nog'): continue
         tag = D.TAG_OF.get(t['cat'], 'Everyday'); L = LEADS[tag]
         lead = L[int(hashlib.md5(t['slug'].encode()).hexdigest(), 16) % len(L)].format(name=t['name'])
         p = guide(t, auto_title(t), lead, t['slug'] + '-guide')
