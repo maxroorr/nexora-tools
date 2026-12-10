@@ -12,14 +12,14 @@ const api = async (path, opt = {}) => {
   return d;
 };
 const flag = c => /^[A-Z]{2}$/.test(c || '') && c !== 'XX' && c !== 'T1' ? `<img class="fl" src="https://flagcdn.com/24x18/${c.toLowerCase()}.png" srcset="https://flagcdn.com/48x36/${c.toLowerCase()}.png 2x" width="24" height="18" alt="" loading="lazy">` : '';
-const icon = c => `<i class="em" aria-hidden="true"><svg class="i"><use href="/assets/icons.svg#${/^[a-z]{2,12}$/.test(c || '') ? c : 'gen'}"/></svg></i>`;
+const icon = c => `<i class="em" aria-hidden="true"><svg class="i"><use href="/assets/icons.svg?v=6.1.1#${/^[a-z]{2,12}$/.test(c || '') ? c : 'gen'}"/></svg></i>`;
 const stars = n => `<span class="stars" role="img" aria-label="${n} out of 5 stars">${'★'.repeat(Math.round(n))}<i>${'★'.repeat(5 - Math.round(n))}</i></span>`;
 
 /* ---------- header button ---------- */
 function head() {
   const b = $('#acct'); if (!b) return; const a = acct();
   b.href = ROOT + (a ? 'workspace/' : 'account/');
-  b.innerHTML = a ? `<span class="ava">${esc((a.user.name || '?')[0].toUpperCase())}</span><span class="al">My Workspace</span>` : '<svg class="i"><use href="/assets/icons.svg#user"/></svg><span class="al">Sign In</span>';
+  b.innerHTML = a ? `<span class="ava">${esc((a.user.name || '?')[0].toUpperCase())}</span><span class="al">My Workspace</span>` : '<svg class="i"><use href="/assets/icons.svg?v=6.1.1#user"/></svg><span class="al">Sign In</span>';
   b.classList.toggle('in', !!a);
   const x = $('.x-ctl'); if (x && b.parentNode !== x) x.prepend(b);
 }
@@ -52,7 +52,7 @@ if (app) {
   const W = () => N.ws.get(), L = w => w.lists.find(l => l.id === cur) || w.lists[0];
   const idx = async () => index || (index = await fetch(ROOT + 'search.json').then(r => r.json()).catch(() => []));
   app.innerHTML = `<div class="ws-acct" id="ws-acct"></div>
-<div class="ws-add"><label class="sbox ws-s" for="ws-q"><svg class="i"><use href="/assets/icons.svg#grid"/></svg><input id="ws-q" type="search" placeholder="Add A Tool: Start Typing Its Name" autocomplete="off" aria-label="Add a tool to your workspace"><div class="sres" id="ws-r" role="listbox"></div></label></div>
+<div class="ws-add"><label class="sbox ws-s" for="ws-q"><svg class="i"><use href="/assets/icons.svg?v=6.1.1#grid"/></svg><input id="ws-q" type="search" placeholder="Add A Tool: Start Typing Its Name" autocomplete="off" aria-label="Add a tool to your workspace"><div class="sres" id="ws-r" role="listbox"></div></label></div>
 <div class="ws-tabs" id="ws-tabs"></div>
 <div class="ws-bar"><input class="inp" id="ws-f" type="search" placeholder="Filter This Collection" aria-label="Filter this collection"><span class="ws-sp"></span><button class="btn ghost sm" type="button" id="ws-edit">Arrange</button><button class="btn ghost sm" type="button" id="ws-ren">Rename</button><button class="btn ghost sm" type="button" id="ws-del">Delete Collection</button></div>
 <form class="ws-ask" id="ws-ask" hidden><input class="inp" name="v" maxlength="40" required><button class="btn sm">Save</button><button class="btn ghost sm" type="button" id="ws-no">Cancel</button></form>
@@ -61,7 +61,7 @@ if (app) {
 <section class="sec"><h2>Backup</h2><p class="mute small" style="margin-top:4px">Download your whole workspace as a file, or load one you saved earlier.</p><div class="row" style="margin-top:12px"><button class="btn ghost sm" type="button" id="ws-exp">Download Backup</button><label class="btn ghost sm" style="cursor:pointer">Load Backup<input type="file" id="ws-imp" accept="application/json,.json" hidden></label></div></section>`;
   const paint = () => {
     const w = W(), l = L(w), a = acct(); cur = l.id; store.set('ws_cur', cur);
-    $('#ws-acct').innerHTML = a ? `<span class="ava">${esc((a.user.name || '?')[0].toUpperCase())}</span><span class="ws-who"><b>${esc(a.user.name)}’s Workspace</b><small data-sync>Saved To Your Account</small></span><a class="btn ghost sm" href="${ROOT}account/">Account</a>` : `<span class="ava"><svg class="i"><use href="/assets/icons.svg#user"/></svg></span><span class="ws-who"><b>Saved On This Device</b><small>Sign in free to open the same workspace on any phone or computer.</small></span><a class="btn sm" href="${ROOT}account/?next=workspace">Sign In Or Sign Up</a>`;
+    $('#ws-acct').innerHTML = a ? `<span class="ava">${esc((a.user.name || '?')[0].toUpperCase())}</span><span class="ws-who"><b>${esc(a.user.name)}’s Workspace</b><small data-sync>Saved To Your Account</small></span><a class="btn ghost sm" href="${ROOT}account/">Account</a>` : `<span class="ava"><svg class="i"><use href="/assets/icons.svg?v=6.1.1#user"/></svg></span><span class="ws-who"><b>Saved On This Device</b><small>Sign in free to open the same workspace on any phone or computer.</small></span><a class="btn sm" href="${ROOT}account/?next=workspace">Sign In Or Sign Up</a>`;
     $('#ws-tabs').innerHTML = w.lists.map(x => `<button type="button" class="chip${x.id === cur ? ' on' : ''}" data-l="${esc(x.id)}">${esc(x.name)}<small>${x.items.length}</small></button>`).join('') + '<button type="button" class="chip add" id="ws-new">+ New Collection</button>';
     const f = $('#ws-f').value.trim().toLowerCase(), items = l.items.map((t, i) => [t, i]).filter(x => !f || x[0].n.toLowerCase().includes(f));
     $('#ws-edit').textContent = edit ? 'Done' : 'Arrange'; $('#ws-edit').classList.toggle('on', edit); $('#ws-del').hidden = w.lists.length < 2; if (!armed) $('#ws-del').textContent = 'Delete Collection';
@@ -154,7 +154,7 @@ if (rv && API && document.body.dataset.tool) {
     let d; try { d = await api('/reviews?path=' + encodeURIComponent(path)); } catch (e) { box.innerHTML = '<p class="mute small">Reviews could not be loaded right now.</p>'; return; }
     const a = acct(), mine = d.items.find(x => x.me), mx = Math.max(1, ...d.dist); pick = mine ? mine.stars : 0;
     const votes = (d.up || 0) + (d.down || 0), facts = [d.opens >= 20 ? `<span><b>${d.opens.toLocaleString('en-US')}</b> Opens In The Last 30 Days</span>` : '', votes >= 3 ? `<span><b>${Math.round(d.up / votes * 100)}%</b> Of ${votes.toLocaleString('en-US')} Visitors Found It Helpful</span>` : ''].join('');
-    const th = $('.thead p'); if (th && d.opens >= 20 && !$('.used')) th.insertAdjacentHTML('afterend', `<p class="used"><svg class="i"><use href="/assets/icons.svg#trophy"/></svg>Opened ${d.opens.toLocaleString('en-US')} Times In The Last 30 Days</p>`);
+    const th = $('.thead p'); if (th && d.opens >= 20 && !$('.used')) th.insertAdjacentHTML('afterend', `<p class="used"><svg class="i"><use href="/assets/icons.svg?v=6.1.1#trophy"/></svg>Opened ${d.opens.toLocaleString('en-US')} Times In The Last 30 Days</p>`);
     box.innerHTML = `<div class="rv-sum"><div class="rv-avg"><b>${d.count ? d.avg.toFixed(1) : '–'}</b>${stars(d.avg)}<small>${d.count ? d.count.toLocaleString('en-US') + (d.count === 1 ? ' Review' : ' Reviews') : 'No Reviews Yet'}</small></div><div class="rv-dist">${[5, 4, 3, 2, 1].map(s => `<div><span>${s} ★</span><i><u style="width:${d.dist[s - 1] / mx * 100}%"></u></i><span>${d.dist[s - 1]}</span></div>`).join('')}</div></div>${facts ? `<div class="rv-facts">${facts}</div>` : ''}
 ${a ? `<form class="rv-form" id="rv-f"><b>${mine ? 'Edit Your Review' : 'Rate This Tool'}</b><div class="rv-pick" role="radiogroup" aria-label="Your rating">${[1, 2, 3, 4, 5].map(s => `<button type="button" data-s="${s}" role="radio" aria-checked="${s === pick}" aria-label="${s} star${s > 1 ? 's' : ''}">★</button>`).join('')}</div><textarea class="inp" name="body" maxlength="800" placeholder="What did you use it for, and did it work well? (Optional)">${mine ? esc(mine.body) : ''}</textarea><p class="msg" role="alert"></p><div class="row"><button class="btn sm">${mine ? 'Update Review' : 'Post Review'}</button>${mine ? '<button class="btn ghost sm" type="button" id="rv-x">Delete My Review</button>' : ''}<span class="small mute">Posting as ${esc(a.user.name)}</span></div></form>` : `<div class="rv-form rv-out"><b>Used This Tool?</b><span class="mute">Sign in free to rate it and leave a review.</span><a class="btn sm" href="${ROOT}account/?next=${esc(document.body.dataset.tool.slice(0, -1))}">Sign In To Review</a></div>`}
 <div class="rv-list">${d.items.map(x => `<article class="rv-it"><span class="ava">${esc((x.name || '?')[0].toUpperCase())}</span><div><p class="rv-h"><b>${esc(x.name)}</b>${flag(x.country)}${stars(x.stars)}<small>${when(x.ts)}</small>${x.me ? '<small class="tag">Your Review</small>' : ''}</p>${x.body ? `<p>${esc(x.body)}</p>` : ''}</div></article>`).join('') || '<p class="mute small">Be the first to review this tool.</p>'}</div>`;

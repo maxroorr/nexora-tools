@@ -40,7 +40,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') sbOpen(false
 
 /* ---------- recently used (sidebar) ---------- */
 { const r = store.get('recent', []).slice(0, 5), box = $('#sb-recent');
-  if (box && r.length) { box.hidden = false; $('#sb-recent-l').innerHTML = r.map(t => `<a class="sb-l" href="${ROOT}${t.u}"><i class="em s"><svg class="i"><use href="/assets/icons.svg#clock"/></svg></i><span>${esc(t.n)}</span></a>`).join(''); } }
+  if (box && r.length) { box.hidden = false; $('#sb-recent-l').innerHTML = r.map(t => `<a class="sb-l" href="${ROOT}${t.u}"><i class="em s"><svg class="i"><use href="/assets/icons.svg?v=6.1.1#clock"/></svg></i><span>${esc(t.n)}</span></a>`).join(''); } }
 
 /* ---------- surprise me ---------- */
 $('#lucky') && ($('#lucky').onclick = async () => { try { const L = await fetch(ROOT + 'search.json').then(r => r.json()); const t = L[Math.floor(Math.random() * L.length)]; location.href = ROOT + t.u; } catch { location.href = ROOT + 'all/'; } });

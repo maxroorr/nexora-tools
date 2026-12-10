@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '6.1.0'
+VER = '6.1.1'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -379,7 +379,7 @@ def info_page(slug):
 
 SW = """// NEXORA Tools service worker: works offline for pages and tools you have opened before.
 const C = 'nt-__VER__';
-self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['/', '/assets/nt.css?v=__VER__', '/assets/nt.js?v=__VER__', '/assets/nt-x.js?v=__VER__', '/assets/nt-u.js?v=__VER__', '/assets/nexora-logo.png', '/search.json'])).then(() => self.skipWaiting())); });
+self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(['/', '/assets/nt.css?v=__VER__', '/assets/nt.js?v=__VER__', '/assets/nt-x.js?v=__VER__', '/assets/nt-u.js?v=__VER__', '/assets/icons.svg?v=__VER__', '/assets/nexora-logo.png', '/search.json'])).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
@@ -639,7 +639,10 @@ def build():
             shutil.rmtree(p) if p.is_dir() else p.unlink()
     OUT.mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOTDIR / 'static', OUT, dirs_exist_ok=True)
-    w = lambda p, s: ((OUT / p).parent.mkdir(parents=True, exist_ok=True), (OUT / p).write_text(s))
+    # the icon sprite is cached hard by browsers and the service worker, so its address carries the version
+    w = lambda p, s: ((OUT / p).parent.mkdir(parents=True, exist_ok=True), (OUT / p).write_text(s.replace('/assets/icons.svg#', f'/assets/icons.svg?v={VER}#') if p.endswith('.html') else s))
+    for jf in ('nt.js', 'nt-x.js', 'nt-u.js'):
+        jp = OUT / 'assets' / jf; jp.write_text(jp.read_text().replace('/assets/icons.svg#', f'/assets/icons.svg?v={VER}#'))
     w('assets/icons.svg', '<svg xmlns="http://www.w3.org/2000/svg">' + ''.join(f'<symbol id="{k}" viewBox="0 0 24 24">{v}</symbol>' for k, v in {**G, **XICONS, **UICONS, **{'t-' + k: v for k, v in _ti.T.items()}}.items()) + '</svg>')
     w('index.html', home())
     for k in CATS: w(f'{k}/index.html', cat_page(k))
