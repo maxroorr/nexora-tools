@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 5417+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 5433+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -31,6 +31,13 @@ Spreadsheets, slides, flowcharts, poster designer, document scanner, data analys
 - [PDF To Excel](https://tools.nexorallc.co/pdf-to-excel/): Extract tables from PDF files into an editable Excel spreadsheet.
 - [Data Analyzer & Chart Builder](https://tools.nexorallc.co/data-analyzer/): Upload a CSV or Excel file to get instant statistics, pivot summaries and charts.
 - [Flowchart & Diagram Maker](https://tools.nexorallc.co/flowchart-maker/): Draw flowcharts, process maps and diagrams with drag-and-drop shapes and arrows — or type them as text.
+- [Chart Maker](https://tools.nexorallc.co/chart-maker/): Make bar, line, pie and donut charts from your own numbers in seconds and download a sharp PNG. Free chart maker, no sign-up, no watermark.
+- [Pie Chart Maker](https://tools.nexorallc.co/pie-chart-maker/): Make a pie chart with percentages from your own numbers in seconds and download a sharp PNG. Free pie chart maker, no sign-up, no watermark.
+- [Bar Chart Maker](https://tools.nexorallc.co/bar-chart-maker/): Make a bar chart with value labels from your own numbers in seconds and download a sharp PNG. Free bar chart maker, no sign-up, no watermark.
+- [Line Graph Maker](https://tools.nexorallc.co/line-chart-maker/): Make a line graph from your own numbers in seconds and download a sharp PNG. Free line graph maker, no sign-up, no watermark.
+- [Timeline Maker](https://tools.nexorallc.co/timeline-maker/): Turn a list of dates and events into a clean timeline you can print or save as PDF. Free timeline maker, no sign-up.
+- [Org Chart Maker](https://tools.nexorallc.co/org-chart-maker/): Type names in an indented list and get a clean organisation chart you can print or save as PDF. Free org chart maker.
+- [Donut Chart Maker](https://tools.nexorallc.co/donut-chart-maker/): Make a donut chart with the total in the middle from your own numbers in seconds and download a sharp PNG. Free donut chart maker, no sign-up, no watermark.
 
 ## PDF & Text
 Edit, convert and clean documents and text.
@@ -1474,6 +1481,7 @@ Loans, interest, savings, salary, tax and business numbers.
 - [South Korea VAT Calculator](https://tools.nexorallc.co/south-korea-vat-calculator/): Add or remove VAT at the South Korea standard rate of 10% — or any rate you type — and see the net price, the tax and the gross price.
 - [Indonesia VAT Calculator](https://tools.nexorallc.co/indonesia-vat-calculator/): Add or remove VAT at the Indonesia standard rate of 11% — or any rate you type — and see the net price, the tax and the gross price.
 - [Vietnam VAT Calculator](https://tools.nexorallc.co/vietnam-vat-calculator/): Add or remove VAT at the Vietnam standard rate of 10% — or any rate you type — and see the net price, the tax and the gross price.
+- [Group Expense Splitter](https://tools.nexorallc.co/trip-expense-splitter/): Add what each person paid on a trip or in a shared flat and see exactly who owes whom, with the fewest payments. Free and private.
 - [Monthly Budget Planner](https://tools.nexorallc.co/budget-planner/): Plan your monthly budget by category and compare what you planned with what you actually spent. Free budget planner.
 - [USD To PKR Converter](https://tools.nexorallc.co/usd-to-pkr/): Convert US Dollars to Pakistani Rupees at today’s live exchange rate, with a ready conversion table.
 - [PKR To USD Converter](https://tools.nexorallc.co/pkr-to-usd/): Convert Pakistani Rupees to US Dollars at today’s live exchange rate, with a ready conversion table.
@@ -4984,8 +4992,10 @@ Quotations, receipts, salary slips, business cards, P&L, planners and e-commerce
 - [Lean Canvas Maker](https://tools.nexorallc.co/lean-canvas-maker/): Fill in a one-page Lean Canvas business plan and download it.
 - [Meeting Cost Calculator](https://tools.nexorallc.co/meeting-cost-calculator/): See what a meeting really costs — with a live running cost ticker.
 - [Kanban Board](https://tools.nexorallc.co/kanban-board/): A free Kanban board with To Do, Doing and Done columns. Drag cards between columns; everything saves in your browser.
+- [Timesheet Calculator](https://tools.nexorallc.co/timesheet-calculator/): Enter start time, end time and break for each day and get total hours, overtime and pay for the week. Free timesheet calculator.
 - [Time Tracker And Timesheet](https://tools.nexorallc.co/time-tracker/): Log the hours you work on each task, set a rate and see total hours and earnings. Free timesheet for freelancers.
 - [Inventory Tracker](https://tools.nexorallc.co/inventory-tracker/): Track stock for a small shop or online store: item, SKU, quantity and unit cost, with the total stock value. Free.
+- [Eisenhower Matrix](https://tools.nexorallc.co/eisenhower-matrix/): Sort your tasks into four boxes by urgent and important, and see what to do first, schedule, delegate or drop. Free priority matrix.
 - [Invoice Tracker](https://tools.nexorallc.co/invoice-tracker/): Track the invoices you send: client, amount, due date and whether it is paid. See what is outstanding. Free invoice tracker.
 - [Sales Lead Tracker](https://tools.nexorallc.co/lead-tracker/): A simple free CRM list: track leads, their stage and deal value, and see the value of your pipeline.
 
@@ -5125,6 +5135,7 @@ Format, encode, decode, hash and test code and data.
 - [HTML Table Generator](https://tools.nexorallc.co/html-table-generator/): Turn CSV or spreadsheet data into a clean HTML table.
 - [Text To Unicode Converter](https://tools.nexorallc.co/text-to-unicode/): See the Unicode code points of any text, and convert back.
 - [Keycode Finder](https://tools.nexorallc.co/keycode-finder/): Press any key to see its JavaScript key, code and keyCode.
+- [Mouse Tester](https://tools.nexorallc.co/mouse-tester/): Test every mouse button, the scroll wheel and double-click speed in your browser. Find a faulty or double-clicking mouse in seconds.
 
 ### [SEO & Marketing Tools](https://tools.nexorallc.co/seo/)
 Page speed, broken links, redirects, keyword ideas, SERP preview and schema markup.
@@ -5286,6 +5297,10 @@ Chess against the computer, Sudoku, typing lessons and memory games.
 - [Lights Out Puzzle](https://tools.nexorallc.co/lights-out-game/): Turn off every light on the grid — each tap flips a light and its neighbours.
 - [Never Have I Ever Generator](https://tools.nexorallc.co/never-have-i-ever-generator/): Clean “Never have I ever…” statements for parties, family gatherings and team games.
 - [Charades Word Generator](https://tools.nexorallc.co/charades-word-generator/): Random words to act out in charades or draw in Pictionary — actions, animals, jobs and objects.
+- [Bingo Card Generator](https://tools.nexorallc.co/bingo-card-generator/): Make printable bingo cards with numbers or your own words. Choose how many cards and print them free, with no sign-up.
+- [Tournament Bracket Generator](https://tools.nexorallc.co/tournament-bracket-generator/): Type the teams or players and get a single-elimination bracket. Click a name to send the winner forward. Free and printable.
+- [Online Scoreboard](https://tools.nexorallc.co/scoreboard/): A free online scoreboard for any game: add teams or players, tap to add points and show it full screen. Scores save automatically.
+- [Chess Clock](https://tools.nexorallc.co/chess-clock/): A free two-player chess clock with increment. Set the time, tap your side after each move and play on one phone or laptop.
 
 ### [Generators](https://tools.nexorallc.co/gen/)
 Passwords, QR codes, barcodes, names, colours and random picks.
@@ -5498,6 +5513,7 @@ Timers, stopwatch, typing test, dice, coin flip and more.
 - [Breadcrumbs Grams To Cups Converter](https://tools.nexorallc.co/breadcrumbs-grams-to-cups/): Convert grams of breadcrumbs to cups for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
 - [Breadcrumbs Tablespoons To Grams Converter](https://tools.nexorallc.co/breadcrumbs-tablespoons-to-grams/): Convert tablespoons of breadcrumbs to grams for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
 - [Breadcrumbs Grams To Tablespoons Converter](https://tools.nexorallc.co/breadcrumbs-grams-to-tablespoons/): Convert grams of breadcrumbs to tablespoons for baking and cooking. 1 US cup of dry breadcrumbs weighs about 108 g.
+- [Pros And Cons List Maker](https://tools.nexorallc.co/pros-and-cons-list/): Weigh a decision properly: list the pros and cons, give each a weight from 1 to 5 and see which way it leans. Free decision helper.
 - [Grocery List Maker](https://tools.nexorallc.co/grocery-list-maker/): Make a grocery list by aisle, tick items off in the shop and see the estimated total. Free, saved on your phone, no app to install.
 - [Packing List Maker](https://tools.nexorallc.co/packing-list-maker/): Build a packing list for any trip, group it by bag or category and tick things off as you pack. Free and printable.
 - [Weekly Meal Planner](https://tools.nexorallc.co/meal-planner/): Plan breakfast, lunch and dinner for the week, then print the plan for the fridge. Free weekly meal planner with no sign-up.

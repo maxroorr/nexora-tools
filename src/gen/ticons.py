@@ -73,12 +73,15 @@ T = {
  'check': '<rect x="4" y="4" width="16" height="16" rx="3.500"/><path d="M8 12.200l3 3 5-6"/>',
  'pen': '<path d="M4 20l1-4.500L16 4.500l3.500 3.500L8.500 19z"/><path d="M13.500 7l3.500 3.500"/>',
  'print': '<path d="M7 8V3.500h10V8"/><rect x="3" y="8" width="18" height="9" rx="2"/><path d="M7 14h10v6.500H7z"/>',
+ 'chart': '<path d="M4 20.5V4"/><path d="M4 20.5h16.5"/><path d="M8.5 16.5v-5M12.5 16.5V7.5M16.5 16.5v-7"/>',
+ 'trophy': '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4"/><path d="M12 13v4M8.5 20.5h7M10 17h4v3.5h-4z"/>',
+ 'mouse': '<rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v4"/>',
  'spark': '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.500 2.500M15.500 15.500 18 18M18 6l-2.500 2.500M8.500 15.500 6 18"/>',
 }
 T = {k: re.sub(r'(\.\d)00', r'\1', v) for k, v in T.items()}
 W = lambda alts: re.compile(r'(?:^|-)(?:' + alts + r')[a-z]*(?:-|$)')
 RULES = [(re.compile(p[1:]) if p.startswith('~') else W(p), i) for p, i in [
- ('~^time-in-', 'pin'), ('~-c-to-f$|-f-to-c$', 'thermo'), ('qr', 'qr'), ('barcode', 'barcode'), ('password|passphrase|pin', 'lock'), ('hash|md5|sha|checksum|uuid', 'hash'),
+ ('~^time-in-', 'pin'), ('chart|graph|pie|timeline', 'chart'), ('bracket|scoreboard|score|tournament|chess|bingo', 'trophy'), ('mouse|click|cps', 'mouse'), ('~-c-to-f$|-f-to-c$', 'thermo'), ('qr', 'qr'), ('barcode', 'barcode'), ('password|passphrase|pin', 'lock'), ('hash|md5|sha|checksum|uuid', 'hash'),
  ('encrypt|decrypt|cipher|security|ssl|privacy', 'shield'), ('json|yaml|xml|csv', 'braces'), ('html|css|javascript|code|regex|minif|beautif|sql|markdown|api|cron', 'code'), ('binary|hex|octal|base64|ascii|unicode', 'cpu'),
  ('merge|combine|join', 'merge'), ('split|scissor|remov|eraser|cutter|trim', 'split'), ('compress|reduce|optimi', 'compress'), ('crop', 'crop'), ('resize|resizer|enlarge', 'resize'), ('ocr|scan|scanner|extract', 'search'), ('enhanc|upscal|sharpen|ai|cartoon|filter|effect', 'spark'), ('handwrit|signature|sign|draw|sketch|whiteboard', 'pen'), ('counter|count', 'hash'), ('logo|background|photo|image|picture|jpg|jpeg|png|webp|heic|svg|gif|meme|sticker|collage|watermark|blur|favicon|icon', 'image'), ('color|colour|palette|gradient|rgb', 'palette'),
  ('youtube|thumbnail', 'play'), ('video|mp4|screen|subtitle', 'video'), ('audio|mp3|music|song|sound|bpm|metronome|ringtone', 'music'), ('voice|speech|mic|dictation', 'mic'),
