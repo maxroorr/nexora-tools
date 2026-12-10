@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '6.0.1'
+VER = '6.1.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -427,10 +427,13 @@ def footer(root):
     return f'''<footer class="ft"><div class="wrap"><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}all/">All Tools A–Z</a></li><li><a href="{root}new/">Newly Added</a></li><li><a href="{root}kits/">Toolkits</a></li><li><a href="{root}workspace/">My Workspace</a></li><li><a href="{root}account/">Sign In</a></li><li><a href="{root}blog/">Blog</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="#" data-x-request>Request A Tool</a></li></ul></div></div>
 <div class="bar"><span>© {datetime.date.today().year} NEXORA Tools. Free tools, no sign-up, your files never leave your device.</span><span>Made by <a href="https://www.linkedin.com/company/nexorallc-official" rel="noopener">NEXORA LLC</a></span></div></div></footer><button id="top" type="button" aria-label="Back to top">↑</button></div>'''
 
-def card(t, root, i=0, hot=False):
-    return f'<a class="card" href="{root}{t["slug"]}/">{ic(t["cat"])}<span><b>{e(t["name"])}</b><span class="d">{e(t["desc"])}</span></span>{"<span class=hot>Popular</span>" if hot else ""}</a>'
-def new_card(t, root, i=0):
-    return f'<a class="card" href="{root}{t["slug"]}/">{ic(t["cat"])}<span><b>{e(t["name"])}</b><span class="d">{e(t["desc"])}</span></span><span class="nmeta"><i>{e(CATS[t["cat"]][1])}</i>{when(t)}</span></a>'
+import ticons as _ti
+def tile(t, root, hot=False):
+    return f'<a class="tl" href="{root}{t["slug"]}/" title="{e(t["desc"])}"><i class="em{" c2" if CORD.index(t["cat"]) % 2 else ""}{" hot" if hot else ""}" aria-hidden="true"><svg class=i><use href=/assets/icons.svg#{_ti.icon_of(t["slug"], t["cat"])} /></svg></i><b>{e(t["name"])}</b></a>'
+def card(t, root, i=0, hot=False): return tile(t, root, hot)
+def new_card(t, root, i=0): return tile(t, root)
+def panel(n, title, href, count, tiles, more='', wide=False):
+    return f'<div class="pn{" w" if wide else ""}"><div class="pn-h"><span class="pn-n">{n:02d}</span>' + (f'<a href="{href}">{e(title)}</a>' if href else f'<b>{e(title)}</b>') + f'<small>{count}</small></div><div class="tls">{tiles}</div>' + (f'<a class="pn-m" href="{href}">{e(more)}</a>' if more else '') + '</div>'
 
 # ---------------- blog ----------------
 import blog as _blog
@@ -576,12 +579,11 @@ def home():
 <div class="wrap">{ad()}
 <section class="sec" id="mine" hidden><div class="sec-h"><div><h2>Your Workspace</h2><p class="mute">The tools you saved and the ones you used recently.</p></div><a class="more" href="workspace/">Open My Workspace</a></div><div class="chips" id="mine-list"></div></section>
 <section class="sec"><a class="tod" id="tod" href="{t0["slug"]}/" style="text-decoration:none;color:inherit"><i class="em l" id="tod-e">{EMO.get(t0["cat"], "<svg class=i><use href=/assets/icons.svg#gen /></svg>")}</i><span><small>Tool Of The Day</small><b id="tod-n">{e(t0["name"])}</b><p id="tod-d">{e(t0["desc"])}</p></span><span class="btn">Open Tool</span></a><script>(()=>{{const L={json.dumps(tod, separators=(",", ":"))},t=L[Math.floor(Date.now()/864e5)%L.length],a=document.getElementById('tod');a.href=t.u;document.getElementById('tod-e').innerHTML=t.e;document.getElementById('tod-n').textContent=t.n;document.getElementById('tod-d').textContent=t.d}})()</script></section>
-<section class="sec" id="categories"><div class="sec-h"><div><h2>Browse By Category</h2><p class="mute">{len(CATS)} categories, {len(TOOLS):,} tools.</p></div><a class="more" href="all/">See All Tools A–Z</a></div><div class="cats">{cats}</div></section>
+<section class="sec" id="categories"><div class="sec-h"><div><h2>Every Tool, By Category</h2><p class="mute">{len(CATS)} categories, {len(TOOLS):,} tools. Pick one and it opens straight away.</p></div><a class="more" href="all/">See All Tools A–Z</a></div><div class="pns">{panel(1, "Most Popular", "", "Opened The Most", "".join(tile(t, root, i < 4) for i, t in enumerate(pop[:26])), wide=True)}{"".join(panel(n + 2, CATS[k][0], k + "/", f"{_n(k):,}", "".join(tile(t, root) for t in _top(k, 8)), f"See All {_n(k):,} {CATS[k][1]} Tools") for n, k in enumerate(CORD))}</div></section>
 {ad()}
-<section class="sec"><div class="sec-h"><div><h2>Most Popular Tools</h2><p class="mute">The tools people open the most.</p></div></div><div class="grid">{"".join(card(t, root, i, i < 4) for i, t in enumerate(pop[:16]))}</div></section>
 <section class="sec" id="trend" hidden><div class="sec-h"><div><h2>Trending This Week</h2><p class="mute">Opened most in the last 7 days.</p></div></div><div id="trend-list"></div></section>
 <section class="sec"><div class="sec-h"><div><h2>Toolkits</h2><p class="mute">Hand-picked sets for a job or a role.</p></div><a class="more" href="kits/">See All Toolkits</a></div><div class="chips">{kits}</div></section>
-<section class="sec" id="new"><div class="sec-h"><div><h2>Newly Added</h2><p class="mute">Fresh tools that just went live.</p></div><a class="more" href="new/">See All New Tools</a></div><div class="grid">{"".join(new_card(t, root) for t in NEWEST[:8])}</div></section>
+<section class="sec" id="new"><div class="sec-h"><div><h2>Newly Added</h2><p class="mute">Fresh tools that just went live.</p></div><a class="more" href="new/">See All New Tools</a></div><div class="grid">{"".join(new_card(t, root) for t in NEWEST[:16])}</div></section>
 {NATIVE}
 <section class="sec"><div class="sec-h"><div><h2>From The Blog</h2><p class="mute">Short, practical guides that show you how to get a job done.</p></div><a class="more" href="blog/">Read All {len(BLOG):,} Guides</a></div><div class="posts">{"".join(post_card(p, root) for p in BLOG[:6])}</div></section>
 <section class="sec"><div class="band"><div><h2>Get New Tools First</h2><p class="mute" style="margin-top:6px">One short email when something useful launches. No spam, unsubscribe any time.</p></div>{SUB.replace("{{id}}","home")}</div></section>
@@ -638,7 +640,7 @@ def build():
     OUT.mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOTDIR / 'static', OUT, dirs_exist_ok=True)
     w = lambda p, s: ((OUT / p).parent.mkdir(parents=True, exist_ok=True), (OUT / p).write_text(s))
-    w('assets/icons.svg', '<svg xmlns="http://www.w3.org/2000/svg">' + ''.join(f'<symbol id="{k}" viewBox="0 0 24 24">{v}</symbol>' for k, v in {**G, **XICONS, **UICONS}.items()) + '</svg>')
+    w('assets/icons.svg', '<svg xmlns="http://www.w3.org/2000/svg">' + ''.join(f'<symbol id="{k}" viewBox="0 0 24 24">{v}</symbol>' for k, v in {**G, **XICONS, **UICONS, **{'t-' + k: v for k, v in _ti.T.items()}}.items()) + '</svg>')
     w('index.html', home())
     for k in CATS: w(f'{k}/index.html', cat_page(k))
     for t in TOOLS: w(f'{t["slug"]}/index.html', tool_page(t))
