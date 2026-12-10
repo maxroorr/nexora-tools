@@ -1,0 +1,2277 @@
+{
+ "generated_for": "https://tools.nexorallc.co",
+ "tools": [
+  {
+   "name": "DNS Lookup",
+   "category": "ISP & Internet Diagnostic Tools",
+   "section": 1,
+   "url": "https://tools.nexorallc.co/dns-lookup/",
+   "description": "Check A, AAAA, MX, TXT, CNAME and NS records of any domain.",
+   "seo_title": "DNS Lookup – Free Online Tool | NEXORA Tools",
+   "keywords": "dns lookup mx record txt spf check dns propagation",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Data Cap Calculator",
+   "category": "ISP & Internet Diagnostic Tools",
+   "section": 1,
+   "url": "https://tools.nexorallc.co/data-cap-calculator/",
+   "description": "See how long a monthly data cap lasts at a given speed and how much data you can use per day.",
+   "seo_title": "Data Cap Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "data cap calculator how long will my data last gb mbps fair usage calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Hours At Full Speed",
+     11.11
+    ],
+    [
+     "Daily Allowance",
+     3.33
+    ]
+   ]
+  },
+  {
+   "name": "IP Address Lookup",
+   "category": "ISP & Internet Diagnostic Tools",
+   "section": 1,
+   "url": "https://tools.nexorallc.co/ip-address-lookup/",
+   "description": "Find the location, ISP and details of any IP address or domain.",
+   "seo_title": "IP Address Lookup – Free Online Tool | NEXORA Tools",
+   "keywords": "ip lookup ip location finder whois ip tracker",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "ISP Contention Ratio Calculator",
+   "category": "ISP & Internet Diagnostic Tools",
+   "section": 1,
+   "url": "https://tools.nexorallc.co/isp-contention-ratio-calculator/",
+   "description": "Work out the contention (oversubscription) ratio of an ISP link from subscribers, plan speed and uplink capacity.",
+   "seo_title": "ISP Contention Ratio Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "contention ratio oversubscription isp bandwidth planning calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Contention Ratio",
+     10
+    ],
+    [
+     "Guaranteed Share Per Subscriber",
+     2
+    ],
+    [
+     "Uplink Needed At Peak",
+     1000
+    ]
+   ]
+  },
+  {
+   "name": "Internet Speed Requirement Calculator",
+   "category": "ISP & Internet Diagnostic Tools",
+   "section": 1,
+   "url": "https://tools.nexorallc.co/internet-speed-requirement-calculator/",
+   "description": "Estimate the internet speed a home or office needs from the number of streams, calls, gamers and devices used at the same time.",
+   "seo_title": "Internet Speed Requirement Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "how much internet speed do i need mbps household bandwidth calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Download Speed Needed",
+     60
+    ],
+    [
+     "Upload Speed Needed",
+     13
+    ],
+    [
+     "Download Before Headroom",
+     50
+    ]
+   ]
+  },
+  {
+   "name": "Internet Speed Test",
+   "category": "ISP & Internet Diagnostic Tools",
+   "section": 1,
+   "url": "https://tools.nexorallc.co/internet-speed-test/",
+   "description": "Test your internet download speed, upload speed and ping — free, no app.",
+   "seo_title": "Internet Speed Test – Free Online Tool | NEXORA Tools",
+   "keywords": "internet speed test wifi speed check mbps ping ptcl stormfiber",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Internet Speed Vs Plan Calculator",
+   "category": "ISP & Internet Diagnostic Tools",
+   "section": 1,
+   "url": "https://tools.nexorallc.co/internet-speed-percentage-calculator/",
+   "description": "Compare a measured speed test result with the speed you pay for and see what percentage of your plan you are getting.",
+   "seo_title": "Internet Speed Vs Plan Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "speed test result percentage of plan advertised vs actual internet speed calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Share Of Plan Delivered",
+     72
+    ],
+    [
+     "Shortfall",
+     28
+    ]
+   ]
+  },
+  {
+   "name": "Ping, Jitter And MOS Calculator",
+   "category": "ISP & Internet Diagnostic Tools",
+   "section": 1,
+   "url": "https://tools.nexorallc.co/ping-jitter-calculator/",
+   "description": "Paste ping times to get minimum, average and maximum latency, jitter, and an estimated voice quality (MOS) score.",
+   "seo_title": "Ping, Jitter And MOS Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "jitter calculator ping statistics mos score voip quality latency calculator online free",
+   "result_type": "Analysis Of Your Own Measurements",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Average Latency",
+     21.4
+    ],
+    [
+     "Jitter",
+     3.75
+    ],
+    [
+     "Maximum",
+     25
+    ],
+    [
+     "Samples",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "Website Speed Test (Core Web Vitals)",
+   "category": "ISP & Internet Diagnostic Tools",
+   "section": 1,
+   "url": "https://tools.nexorallc.co/website-speed-test/",
+   "description": "Test any page’s loading speed and Core Web Vitals on mobile and desktop, with clear fixes.",
+   "seo_title": "Website Speed Test (Core Web Vitals) – Free Online Tool | NEXORA Tools",
+   "keywords": "website speed test core web vitals checker page speed test lighthouse free",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "EPON Splitter Calculator",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/epon-splitter-calculator/",
+   "description": "Plan a EPON split: total split ratio, splitter loss, remaining optical budget and the nominal bandwidth per subscriber.",
+   "seo_title": "EPON Splitter Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "epon splitter calculator split ratio loss pon budget ftth olt onu calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Total Split Ratio",
+     "1 : 32"
+    ],
+    [
+     "Typical Splitter Loss",
+     17.7
+    ],
+    [
+     "Margin After Other Losses",
+     1.3
+    ],
+    [
+     "Nominal Downstream Per Subscriber",
+     31.25
+    ]
+   ]
+  },
+  {
+   "name": "FTTH Link Loss Calculator",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/ftth-link-loss-calculator/",
+   "description": "Calculate downstream and upstream loss of an FTTH PON link and check it against the GPON or EPON class limits.",
+   "seo_title": "FTTH Link Loss Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "ftth link loss pon loss budget gpon class b+ c+ epon px20 calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Downstream Loss (1490 nm)",
+     22
+    ],
+    [
+     "Upstream Loss (1310 nm)",
+     23
+    ],
+    [
+     "Margin To The Maximum",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "FTTH PON Port Calculator",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/ftth-pon-port-calculator/",
+   "description": "Estimate how many PON ports and OLT line cards an FTTH area needs from homes passed, take rate and split ratio.",
+   "seo_title": "FTTH PON Port Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "ftth planning pon ports olt sizing homes passed take rate calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Expected Subscribers",
+     800
+    ],
+    [
+     "Subscribers Per Port At Your Fill Limit",
+     51
+    ],
+    [
+     "PON Ports Needed",
+     16
+    ],
+    [
+     "Line Cards Needed",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "GPON Splitter Calculator",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/gpon-splitter-calculator/",
+   "description": "Plan a GPON split: total split ratio, splitter loss, remaining optical budget and the nominal bandwidth per subscriber.",
+   "seo_title": "GPON Splitter Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "gpon splitter calculator split ratio loss pon budget ftth olt onu calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Total Split Ratio",
+     "1 : 32"
+    ],
+    [
+     "Theoretical Splitter Loss",
+     15.05
+    ],
+    [
+     "Typical Splitter Loss",
+     17.7
+    ],
+    [
+     "Margin After Other Losses",
+     5.3
+    ],
+    [
+     "Nominal Downstream Per Subscriber",
+     77.76
+    ]
+   ]
+  },
+  {
+   "name": "ONU Optical Power Checker",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/onu-rx-power-checker/",
+   "description": "Enter the receive power shown on an ONU or ONT and see whether it is within the working range for GPON or EPON.",
+   "seo_title": "ONU Optical Power Checker – Free Online Tool | NEXORA Tools",
+   "keywords": "onu rx power range ont optical power dbm good signal level gpon epon calculator online free",
+   "result_type": "Check Of Your Own Reading",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Margin Above Sensitivity",
+     7
+    ],
+    [
+     "Margin Below Overload",
+     12
+    ],
+    [
+     "Power In Microwatts",
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Optical Power Budget Calculator",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/optical-power-budget-calculator/",
+   "description": "Calculate the optical power budget, total link loss, received power and remaining margin of a fiber link.",
+   "seo_title": "Optical Power Budget Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "optical power budget link budget fiber loss dbm margin calculation calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Power Budget",
+     30
+    ],
+    [
+     "Total Link Loss",
+     23
+    ],
+    [
+     "Received Power",
+     -20
+    ],
+    [
+     "Margin Remaining",
+     7
+    ],
+    [
+     "Fiber Loss",
+     3.5
+    ]
+   ]
+  },
+  {
+   "name": "PON Bandwidth Per User Calculator",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/pon-bandwidth-calculator/",
+   "description": "Work out the bandwidth each subscriber gets on a PON port and the oversubscription ratio for the plans you sell.",
+   "seo_title": "PON Bandwidth Per User Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "pon bandwidth per user gpon oversubscription olt port capacity calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Even Share Per Subscriber",
+     38.88
+    ],
+    [
+     "Oversubscription Ratio",
+     2.57
+    ],
+    [
+     "Subscribers At Full Speed Together",
+     24
+    ]
+   ]
+  },
+  {
+   "name": "PON Maximum Distance Calculator",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/pon-max-distance-calculator/",
+   "description": "Find the longest fiber run a PON link can support from its optical budget, splitter, connectors, splices and safety margin.",
+   "seo_title": "PON Maximum Distance Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "pon maximum distance gpon reach olt to onu distance fiber length budget calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Maximum Fiber Length",
+     15.14
+    ],
+    [
+     "Budget Left For Fiber",
+     5.3
+    ]
+   ]
+  },
+  {
+   "name": "XGS-PON Splitter Calculator",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/xgs-pon-splitter-calculator/",
+   "description": "Plan a XGS-PON split: total split ratio, splitter loss, remaining optical budget and the nominal bandwidth per subscriber.",
+   "seo_title": "XGS-PON Splitter Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "xgs-pon splitter calculator split ratio loss pon budget ftth olt onu calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Total Split Ratio",
+     "1 : 32"
+    ],
+    [
+     "Margin After Other Losses",
+     6.3
+    ],
+    [
+     "Nominal Downstream Per Subscriber",
+     311.04
+    ]
+   ]
+  },
+  {
+   "name": "dBm To mW Converter",
+   "category": "EPON, GPON & FTTH Tools",
+   "section": 2,
+   "url": "https://tools.nexorallc.co/dbm-to-mw-converter/",
+   "description": "Convert optical or radio power between dBm, milliwatts and watts in both directions.",
+   "seo_title": "dBm To mW Converter – Free Online Tool | NEXORA Tools",
+   "keywords": "dbm to mw milliwatt watt converter optical power rf power calculator online free",
+   "result_type": "Unit Conversion",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Power",
+     1.9953
+    ],
+    [
+     "In dBW",
+     -27
+    ]
+   ]
+  },
+  {
+   "name": "Chromatic Dispersion Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/chromatic-dispersion-calculator/",
+   "description": "Calculate pulse spreading from chromatic dispersion and the distance limit it sets for a given bit rate.",
+   "seo_title": "Chromatic Dispersion Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "chromatic dispersion calculator ps/nm/km dispersion limit 10g distance calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Pulse Spreading",
+     136
+    ],
+    [
+     "Bit Period",
+     100
+    ],
+    [
+     "Dispersion-Limited Distance",
+     61.2
+    ]
+   ]
+  },
+  {
+   "name": "DWDM Channel Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/dwdm-channel-calculator/",
+   "description": "Convert an ITU-T C-band DWDM channel number into its exact frequency and wavelength on the 100 GHz grid.",
+   "seo_title": "DWDM Channel Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "dwdm channel frequency wavelength itu grid c band 100ghz calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Frequency",
+     193.4
+    ],
+    [
+     "Wavelength",
+     1550.12
+    ]
+   ]
+  },
+  {
+   "name": "Fiber Bend Radius Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/fiber-bend-radius-calculator/",
+   "description": "Find the minimum bend radius of a fiber cable during and after installation from its outside diameter and fiber type.",
+   "seo_title": "Fiber Bend Radius Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "fiber bend radius minimum cable diameter g657 installation rule calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Minimum Radius While Pulling (20 × Diameter)",
+     240
+    ],
+    [
+     "Minimum Radius Once Installed (10 × Diameter)",
+     120
+    ],
+    [
+     "Bare Fiber Minimum Radius",
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Fiber Cable Length Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/fiber-cable-length-calculator/",
+   "description": "Work out how much fiber cable to order for a route, including slack at splice points, service loops, sag and wastage.",
+   "seo_title": "Fiber Cable Length Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "fiber cable length slack splice closure service loop drum calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Cable To Order",
+     3555
+    ],
+    [
+     "Drums Needed",
+     2
+    ],
+    [
+     "Slack For Splicing",
+     90
+    ]
+   ]
+  },
+  {
+   "name": "Fiber Latency Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/fiber-latency-calculator/",
+   "description": "Calculate how long light takes to travel through a length of optical fiber, one way and round trip.",
+   "seo_title": "Fiber Latency Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "fiber latency calculator propagation delay speed of light in fiber ms per km calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "One-Way Delay",
+     4.897
+    ],
+    [
+     "Round-Trip Delay",
+     9.795
+    ],
+    [
+     "Delay Per Kilometre",
+     4.897
+    ]
+   ]
+  },
+  {
+   "name": "Fiber Numerical Aperture Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/numerical-aperture-calculator/",
+   "description": "Calculate numerical aperture, acceptance angle, V-number and cutoff wavelength of an optical fiber.",
+   "seo_title": "Fiber Numerical Aperture Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "numerical aperture v number cutoff wavelength fiber acceptance angle calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Numerical Aperture",
+     0.1246
+    ],
+    [
+     "V-Number",
+     2.451
+    ]
+   ]
+  },
+  {
+   "name": "Fiber Optic Loss Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/fiber-optic-loss-calculator/",
+   "description": "Calculate the expected loss of a fiber link, with both typical values and the TIA-568 worst-case limits used for acceptance testing.",
+   "seo_title": "Fiber Optic Loss Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "fiber loss calculator attenuation db link loss tia 568 acceptance test calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Typical Loss",
+     1.5
+    ],
+    [
+     "TIA-568 Maximum Loss",
+     3.1
+    ]
+   ]
+  },
+  {
+   "name": "OTDR Attenuation Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/otdr-attenuation-calculator/",
+   "description": "Work out fiber attenuation in dB per km from two points on an OTDR trace.",
+   "seo_title": "OTDR Attenuation Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "otdr attenuation db per km two point loss trace analysis calculator online free",
+   "result_type": "Analysis Of Your Own Measurements",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Attenuation",
+     0.35
+    ],
+    [
+     "Loss Between Markers",
+     2.8
+    ],
+    [
+     "Section Length",
+     8
+    ]
+   ]
+  },
+  {
+   "name": "OTDR Pulse Width Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/otdr-pulse-width-calculator/",
+   "description": "Convert an OTDR pulse width into the length of fiber it covers and the closest two events it can separate.",
+   "seo_title": "OTDR Pulse Width Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "otdr pulse width resolution dead zone event distance calculator calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Two-Point Resolution",
+     10.21
+    ],
+    [
+     "Pulse Length In The Fiber",
+     20.42
+    ]
+   ]
+  },
+  {
+   "name": "Splice Loss Calculator (MFD Mismatch)",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/splice-loss-calculator/",
+   "description": "Estimate the loss of a fusion splice between two single-mode fibers with different mode field diameters.",
+   "seo_title": "Splice Loss Calculator (MFD Mismatch) – Free Online Tool | NEXORA Tools",
+   "keywords": "splice loss mode field diameter mismatch fusion splice g652 g657 calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Loss From The Mismatch",
+     0.0651
+    ]
+   ]
+  },
+  {
+   "name": "Wavelength To Frequency Converter",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/wavelength-frequency-converter/",
+   "description": "Convert optical wavelength in nanometres to frequency in terahertz, or frequency back to wavelength.",
+   "seo_title": "Wavelength To Frequency Converter – Free Online Tool | NEXORA Tools",
+   "keywords": "wavelength to frequency nm thz optical converter calculator online free",
+   "result_type": "Unit Conversion",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Frequency",
+     193.414
+    ]
+   ]
+  },
+  {
+   "name": "dB Loss To Percentage Calculator",
+   "category": "Fiber Optic Engineering Tools",
+   "section": 3,
+   "url": "https://tools.nexorallc.co/db-loss-percentage-calculator/",
+   "description": "Convert a loss or gain in decibels into the percentage of power that remains, and back again.",
+   "seo_title": "dB Loss To Percentage Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "db to percent loss power ratio decibel converter calculator online free",
+   "result_type": "Unit Conversion",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Power Remaining",
+     50.12
+    ],
+    [
+     "Power Lost",
+     49.88
+    ]
+   ]
+  },
+  {
+   "name": "Bandwidth Utilization Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/bandwidth-utilization-calculator/",
+   "description": "Turn two interface byte-counter readings into average throughput and link utilisation.",
+   "seo_title": "Bandwidth Utilization Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "bandwidth utilization calculator snmp octets mbps interface usage calculator online free",
+   "result_type": "Analysis Of Your Own Measurements",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Average Throughput",
+     100
+    ],
+    [
+     "Link Utilisation",
+     10
+    ]
+   ]
+  },
+  {
+   "name": "EIRP Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/eirp-calculator/",
+   "description": "Calculate effective isotropic radiated power from transmitter power, antenna gain and cable loss.",
+   "seo_title": "EIRP Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "eirp calculator dbm watts antenna gain regulatory limit calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "EIRP",
+     42
+    ],
+    [
+     "EIRP In Watts",
+     15.849
+    ]
+   ]
+  },
+  {
+   "name": "Electrical Wire Size Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/wire-size-calculator/",
+   "description": "Find the right copper cable size (mm²) for a load, with voltage-drop check.",
+   "seo_title": "Electrical Wire Size Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "wire size calculator cable size for load mm2 electrical cable calculator",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Erlang B Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/erlang-b-calculator/",
+   "description": "Find how many lines or trunks are needed to carry a given voice traffic at a target blocking probability.",
+   "seo_title": "Erlang B Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "erlang b calculator trunks lines blocking sip channels call center calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Lines Needed",
+     18
+    ],
+    [
+     "Offered Traffic",
+     10
+    ]
+   ]
+  },
+  {
+   "name": "Free Space Path Loss Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/free-space-path-loss-calculator/",
+   "description": "Calculate the free-space path loss of a radio link from distance and frequency.",
+   "seo_title": "Free Space Path Loss Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "free space path loss fspl calculator wireless link rf db calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Free Space Path Loss",
+     121.69
+    ]
+   ]
+  },
+  {
+   "name": "Fresnel Zone Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/fresnel-zone-calculator/",
+   "description": "Calculate the first Fresnel zone radius, the 60% clearance needed and the earth bulge at the middle of a wireless link.",
+   "seo_title": "Fresnel Zone Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "fresnel zone calculator clearance wireless link line of sight antenna height calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "First Fresnel Zone Radius",
+     8.04
+    ],
+    [
+     "60% Clearance Needed",
+     4.82
+    ],
+    [
+     "Earth Bulge At The Midpoint",
+     0.49
+    ]
+   ]
+  },
+  {
+   "name": "IP Subnet Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/subnet-calculator/",
+   "description": "Calculate network, broadcast, host range and mask from an IPv4 CIDR.",
+   "seo_title": "IP Subnet Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cidr subnet mask network ip",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "MTU And MSS Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/mtu-mss-calculator/",
+   "description": "Calculate the usable MTU and TCP MSS for PPPoE, GRE, VXLAN, WireGuard and other tunnels.",
+   "seo_title": "MTU And MSS Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "mtu mss calculator pppoe mss clamp tunnel overhead gre vxlan wireguard calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Tunnel Or Interface MTU",
+     1492
+    ],
+    [
+     "TCP MSS To Clamp",
+     1452
+    ],
+    [
+     "Ping Size To Test (IPv4, Do Not Fragment)",
+     1464
+    ]
+   ]
+  },
+  {
+   "name": "Rack Unit Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/rack-unit-calculator/",
+   "description": "Convert rack units to millimetres and inches, and check how much space is left in a rack.",
+   "seo_title": "Rack Unit Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "rack unit calculator 42u height mm inches server rack space calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Usable Height",
+     1866.9
+    ],
+    [
+     "Units Free",
+     15
+    ]
+   ]
+  },
+  {
+   "name": "Random MAC Address Generator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/random-mac-address-generator/",
+   "description": "Generate random MAC addresses in colon, hyphen or dot format for testing and virtual machines.",
+   "seo_title": "Random MAC Address Generator – Free Online Tool | NEXORA Tools",
+   "keywords": "random mac address generator mac generator for vm testing",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Server Room BTU Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/server-room-btu-calculator/",
+   "description": "Estimate the cooling a server room or network cabinet needs from equipment power and the number of people.",
+   "seo_title": "Server Room BTU Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "server room cooling btu calculator data center air conditioning tons calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Heat Load",
+     17060
+    ],
+    [
+     "Cooling To Install",
+     20472
+    ],
+    [
+     "In Tons Of Refrigeration",
+     1.71
+    ]
+   ]
+  },
+  {
+   "name": "Subnet Size Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/subnet-size-calculator/",
+   "description": "Find the smallest subnet that fits a number of hosts, with its prefix, mask and spare addresses.",
+   "seo_title": "Subnet Size Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "subnet size hosts to prefix cidr vlsm planning calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Smallest Prefix",
+     "/23"
+    ],
+    [
+     "Subnet Mask",
+     "255.255.254.0"
+    ],
+    [
+     "Usable Hosts",
+     510
+    ]
+   ]
+  },
+  {
+   "name": "TCP Throughput Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/tcp-throughput-calculator/",
+   "description": "Estimate the maximum TCP throughput of a path from round-trip time, packet loss and window size.",
+   "seo_title": "TCP Throughput Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "tcp throughput calculator mathis equation rtt packet loss window size calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Expected Maximum Throughput",
+     10.49
+    ],
+    [
+     "Limit From Packet Loss (Mathis)",
+     28.5
+    ],
+    [
+     "Limit From The Window",
+     10.49
+    ]
+   ]
+  },
+  {
+   "name": "VoIP Bandwidth Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/voip-bandwidth-calculator/",
+   "description": "Calculate the bandwidth a VoIP call needs for each codec, including IP, UDP, RTP and Ethernet overhead.",
+   "seo_title": "VoIP Bandwidth Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "voip bandwidth calculator g711 g729 kbps per call sip trunk calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Bandwidth Per Call (One Direction)",
+     87.2
+    ],
+    [
+     "Total For All Calls",
+     872
+    ],
+    [
+     "Packet Size",
+     218
+    ]
+   ]
+  },
+  {
+   "name": "Wildcard Mask Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/wildcard-mask-calculator/",
+   "description": "Convert a CIDR prefix into its subnet mask, wildcard mask and host count for access lists and OSPF.",
+   "seo_title": "Wildcard Mask Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "wildcard mask calculator acl ospf inverse mask cidr calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Subnet Mask",
+     "255.255.255.192"
+    ],
+    [
+     "Wildcard Mask",
+     "0.0.0.63"
+    ],
+    [
+     "Usable Hosts",
+     62
+    ]
+   ]
+  },
+  {
+   "name": "Wireless Link Budget Calculator",
+   "category": "Network Engineering Tools",
+   "section": 4,
+   "url": "https://tools.nexorallc.co/wireless-link-budget-calculator/",
+   "description": "Calculate received signal level and fade margin of a point-to-point wireless link.",
+   "seo_title": "Wireless Link Budget Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "wireless link budget calculator rsl fade margin point to point 5ghz calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Received Signal Level",
+     -57.69
+    ],
+    [
+     "Fade Margin",
+     22.31
+    ],
+    [
+     "Free Space Path Loss",
+     121.69
+    ]
+   ]
+  },
+  {
+   "name": "95th Percentile Billing Calculator",
+   "category": "ISP Business Calculators",
+   "section": 5,
+   "url": "https://tools.nexorallc.co/ninety-fifth-percentile-calculator/",
+   "description": "Paste bandwidth samples to find the 95th percentile value that burstable bandwidth is billed on.",
+   "seo_title": "95th Percentile Billing Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "95th percentile billing calculator burstable bandwidth ip transit calculator online free",
+   "result_type": "Analysis Of Your Own Measurements",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "95th Percentile (Billable)",
+     95
+    ],
+    [
+     "Peak",
+     100
+    ],
+    [
+     "Average",
+     52.5
+    ],
+    [
+     "Bill At Your Price",
+     190
+    ]
+   ]
+  },
+  {
+   "name": "ARPU Calculator",
+   "category": "ISP Business Calculators",
+   "section": 5,
+   "url": "https://tools.nexorallc.co/arpu-calculator/",
+   "description": "Calculate average revenue per user for an ISP or any subscription business.",
+   "seo_title": "ARPU Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "arpu calculator average revenue per user isp subscription telecom calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "ARPU",
+     500
+    ],
+    [
+     "Average Subscribers",
+     1000
+    ]
+   ]
+  },
+  {
+   "name": "Churn Rate Calculator",
+   "category": "ISP Business Calculators",
+   "section": 5,
+   "url": "https://tools.nexorallc.co/churn-rate-calculator/",
+   "description": "Calculate customer churn rate, retention rate and average customer lifetime for a subscription business.",
+   "seo_title": "Churn Rate Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "churn rate calculator customer retention rate saas churn",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Customer Lifetime Value Calculator",
+   "category": "ISP Business Calculators",
+   "section": 5,
+   "url": "https://tools.nexorallc.co/customer-lifetime-value-calculator/",
+   "description": "Calculate customer lifetime value (CLV / LTV) and the most you can spend to win a customer.",
+   "seo_title": "Customer Lifetime Value Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "customer lifetime value calculator ltv cac ratio",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "FTTH ROI Calculator",
+   "category": "ISP Business Calculators",
+   "section": 5,
+   "url": "https://tools.nexorallc.co/ftth-roi-calculator/",
+   "description": "Estimate the build cost, monthly margin and payback period of an FTTH network area.",
+   "seo_title": "FTTH ROI Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "ftth roi calculator payback period fiber network business case calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Payback Period",
+     39.6
+    ],
+    [
+     "Total Investment",
+     380000
+    ],
+    [
+     "Subscribers",
+     800
+    ],
+    [
+     "Monthly Margin",
+     9600
+    ]
+   ]
+  },
+  {
+   "name": "ISP Bandwidth Cost Calculator",
+   "category": "ISP Business Calculators",
+   "section": 5,
+   "url": "https://tools.nexorallc.co/isp-bandwidth-cost-calculator/",
+   "description": "Work out the monthly cost of upstream bandwidth, the cost per subscriber and its share of your ARPU.",
+   "seo_title": "ISP Bandwidth Cost Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "isp bandwidth cost per mbps ip transit cost per subscriber calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Monthly Bandwidth Cost",
+     2000
+    ],
+    [
+     "Cost Per Subscriber",
+     2.5
+    ],
+    [
+     "Bandwidth As A Share Of ARPU",
+     16.67
+    ]
+   ]
+  },
+  {
+   "name": "ISP Plan Pricing Calculator",
+   "category": "ISP Business Calculators",
+   "section": 5,
+   "url": "https://tools.nexorallc.co/isp-plan-pricing-calculator/",
+   "description": "Work out the cost of serving a broadband plan and the price needed to reach your target margin.",
+   "seo_title": "ISP Plan Pricing Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "isp plan pricing broadband package price margin cost per subscriber calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Price To Charge",
+     18.33
+    ],
+    [
+     "Cost To Serve",
+     11
+    ],
+    [
+     "Bandwidth Cost Per Subscriber",
+     5
+    ]
+   ]
+  },
+  {
+   "name": "ISP Subscriber Growth Calculator",
+   "category": "ISP Business Calculators",
+   "section": 5,
+   "url": "https://tools.nexorallc.co/isp-subscriber-growth-calculator/",
+   "description": "Project your subscriber base month by month from new connections and churn.",
+   "seo_title": "ISP Subscriber Growth Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "subscriber growth forecast churn net adds isp projection calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Subscribers At The End",
+     1646
+    ],
+    [
+     "Long-Run Ceiling At These Rates",
+     4000
+    ]
+   ]
+  },
+  {
+   "name": "Take Rate Calculator",
+   "category": "ISP Business Calculators",
+   "section": 5,
+   "url": "https://tools.nexorallc.co/take-rate-calculator/",
+   "description": "Calculate the take rate (penetration) of a network from homes passed and connected subscribers.",
+   "seo_title": "Take Rate Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "take rate penetration rate homes passed ftth subscribers calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Take Rate",
+     40
+    ],
+    [
+     "Homes Not Yet Connected",
+     1200
+    ],
+    [
+     "Subscribers Needed For Your Target",
+     200
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Bandwidth Calculator",
+   "category": "CCTV Storage & Recording Calculators",
+   "section": 6,
+   "url": "https://tools.nexorallc.co/cctv-bandwidth-calculator/",
+   "description": "Calculate the network bandwidth an IP camera system uses for recording and for remote viewing.",
+   "seo_title": "CCTV Bandwidth Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv bandwidth calculator ip camera network mbps upload remote viewing calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Recording Bandwidth On The LAN",
+     72.09
+    ],
+    [
+     "Upload Needed For Remote Viewing",
+     2.25
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Bitrate Calculator",
+   "category": "CCTV Storage & Recording Calculators",
+   "section": 6,
+   "url": "https://tools.nexorallc.co/cctv-bitrate-calculator/",
+   "description": "Estimate a sensible bitrate for an IP camera from its resolution, frame rate, codec and how busy the scene is.",
+   "seo_title": "CCTV Bitrate Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv bitrate calculator ip camera kbps h264 h265 resolution fps calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Estimated Bitrate",
+     4147
+    ],
+    [
+     "Megapixels",
+     2.07
+    ],
+    [
+     "Storage Per Day",
+     44.79
+    ]
+   ]
+  },
+  {
+   "name": "CCTV HDD Storage Calculator",
+   "category": "CCTV Storage & Recording Calculators",
+   "section": 6,
+   "url": "https://tools.nexorallc.co/cctv-hdd-storage-calculator/",
+   "description": "Calculate the hard drive space a CCTV system needs from the number of cameras, bitrate, recording hours and days kept.",
+   "seo_title": "CCTV HDD Storage Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv storage calculator hdd nvr dvr hard disk size days recording calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Storage Needed",
+     10.62
+    ],
+    [
+     "With 10% Reserve",
+     11.68
+    ],
+    [
+     "Per Camera Per Day",
+     44.24
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Recording Days Calculator",
+   "category": "CCTV Storage & Recording Calculators",
+   "section": 6,
+   "url": "https://tools.nexorallc.co/cctv-recording-days-calculator/",
+   "description": "Find out how many days of footage a hard drive will hold for your cameras and bitrate.",
+   "seo_title": "CCTV Recording Days Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv recording days calculator how long will nvr record hard drive calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Recording Time",
+     45.2
+    ],
+    [
+     "Used Per Day",
+     88.47
+    ]
+   ]
+  },
+  {
+   "name": "H.264 Vs H.265 Storage Calculator",
+   "category": "CCTV Storage & Recording Calculators",
+   "section": 6,
+   "url": "https://tools.nexorallc.co/h264-vs-h265-storage-calculator/",
+   "description": "Compare the storage a CCTV system needs with H.264 and H.265 and see how much drive space H.265 saves.",
+   "seo_title": "H.264 Vs H.265 Storage Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "h264 vs h265 storage comparison cctv hevc saving calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "H.264 Storage",
+     10.62
+    ],
+    [
+     "H.265 Storage",
+     5.31
+    ],
+    [
+     "Space Saved",
+     5.31
+    ]
+   ]
+  },
+  {
+   "name": "RAID Calculator",
+   "category": "CCTV Storage & Recording Calculators",
+   "section": 6,
+   "url": "https://tools.nexorallc.co/raid-calculator/",
+   "description": "Calculate usable capacity and fault tolerance of RAID 0, 1, 5, 6 and 10 arrays for an NVR, NAS or server.",
+   "seo_title": "RAID Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "raid calculator usable capacity raid 5 raid 6 raid 10 nvr nas calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Usable Capacity",
+     12
+    ],
+    [
+     "Raw Capacity",
+     16
+    ],
+    [
+     "Storage Efficiency",
+     75
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Blind Spot Calculator",
+   "category": "CCTV Camera & Lens Calculators",
+   "section": 7,
+   "url": "https://tools.nexorallc.co/cctv-blind-spot-calculator/",
+   "description": "Work out where a camera’s view starts and ends on the ground from its mounting height, tilt and vertical angle of view.",
+   "seo_title": "CCTV Blind Spot Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv blind spot calculator camera mounting height tilt coverage calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Blind Spot Under The Camera",
+     2.16
+    ],
+    [
+     "View Ends At",
+     29.69
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Camera Count Calculator",
+   "category": "CCTV Camera & Lens Calculators",
+   "section": 7,
+   "url": "https://tools.nexorallc.co/cctv-camera-count-calculator/",
+   "description": "Estimate how many cameras are needed to cover a perimeter or a line of frontage.",
+   "seo_title": "CCTV Camera Count Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "how many cctv cameras do i need camera count perimeter coverage calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Cameras Needed",
+     15
+    ],
+    [
+     "Effective Width Per Camera",
+     13.5
+    ],
+    [
+     "Recorder Channels To Buy",
+     16
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Field Of View Calculator",
+   "category": "CCTV Camera & Lens Calculators",
+   "section": 7,
+   "url": "https://tools.nexorallc.co/cctv-field-of-view-calculator/",
+   "description": "Calculate the angle of view and the width and height of the scene a camera sees at any distance.",
+   "seo_title": "CCTV Field Of View Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv field of view calculator fov angle lens camera coverage calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Horizontal Angle Of View",
+     61.93
+    ],
+    [
+     "Vertical Angle Of View",
+     48.46
+    ],
+    [
+     "Scene Width",
+     12
+    ],
+    [
+     "Scene Height",
+     9
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Lens Calculator",
+   "category": "CCTV Camera & Lens Calculators",
+   "section": 7,
+   "url": "https://tools.nexorallc.co/cctv-lens-calculator/",
+   "description": "Find the lens focal length a camera needs to cover a scene of a given width at a given distance.",
+   "seo_title": "CCTV Lens Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv lens calculator focal length camera lens mm field of view distance calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Focal Length Needed",
+     6
+    ],
+    [
+     "Nearest Common Lens",
+     6
+    ],
+    [
+     "Scene Height Covered",
+     6
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Pixel Density Calculator",
+   "category": "CCTV Camera & Lens Calculators",
+   "section": 7,
+   "url": "https://tools.nexorallc.co/cctv-pixel-density-calculator/",
+   "description": "Calculate pixels per metre and per foot across a scene and see which DORI level the camera reaches.",
+   "seo_title": "CCTV Pixel Density Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "pixel density calculator ppm ppf cctv dori pixels per metre calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Pixel Density",
+     160
+    ],
+    [
+     "In Pixels Per Foot",
+     48.8
+    ],
+    [
+     "Widest Scene For Identification",
+     7.68
+    ]
+   ]
+  },
+  {
+   "name": "DORI Distance Calculator",
+   "category": "CCTV Camera & Lens Calculators",
+   "section": 7,
+   "url": "https://tools.nexorallc.co/dori-distance-calculator/",
+   "description": "Calculate how far away a camera can detect, observe, recognise and identify a person.",
+   "seo_title": "DORI Distance Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "dori distance calculator detect observe recognise identify camera range calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Detection Distance",
+     64
+    ],
+    [
+     "Observation Distance",
+     25.8
+    ],
+    [
+     "Recognition Distance",
+     12.8
+    ],
+    [
+     "Identification Distance",
+     6.4
+    ]
+   ]
+  },
+  {
+   "name": "Megapixel Calculator",
+   "category": "CCTV Camera & Lens Calculators",
+   "section": 7,
+   "url": "https://tools.nexorallc.co/megapixel-calculator/",
+   "description": "Convert an image or camera resolution into megapixels and its aspect ratio.",
+   "seo_title": "Megapixel Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "megapixel calculator resolution to mp camera pixels aspect ratio calculator online free",
+   "result_type": "Unit Conversion",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Megapixels",
+     3.69
+    ],
+    [
+     "Total Pixels",
+     3686400
+    ],
+    [
+     "Aspect Ratio",
+     "16 : 9"
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Battery Backup Calculator",
+   "category": "CCTV Power & Networking Tools",
+   "section": 8,
+   "url": "https://tools.nexorallc.co/cctv-battery-backup-calculator/",
+   "description": "Estimate how long a battery will keep a CCTV system running during a power cut.",
+   "seo_title": "CCTV Battery Backup Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv battery backup calculator ups runtime camera power cut calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Backup Time",
+     16
+    ],
+    [
+     "Usable Energy",
+     960
+    ],
+    [
+     "Battery Needed For 8 Hours",
+     50
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Power Supply Calculator",
+   "category": "CCTV Power & Networking Tools",
+   "section": 8,
+   "url": "https://tools.nexorallc.co/cctv-power-supply-calculator/",
+   "description": "Work out the size of the 12 V power supply needed to run a set of cameras with a safety margin.",
+   "seo_title": "CCTV Power Supply Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv power supply calculator 12v amps camera psu size calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Supply To Buy",
+     5
+    ],
+    [
+     "Current With Margin",
+     5
+    ],
+    [
+     "Total Camera Current",
+     4
+    ],
+    [
+     "Power",
+     60
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Voltage Drop Calculator",
+   "category": "CCTV Power & Networking Tools",
+   "section": 8,
+   "url": "https://tools.nexorallc.co/cctv-voltage-drop-calculator/",
+   "description": "Calculate the voltage that reaches a 12 V or 24 V camera at the end of a power cable.",
+   "seo_title": "CCTV Voltage Drop Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv voltage drop calculator 12v camera power cable awg distance calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Voltage At The Camera",
+     11.37
+    ],
+    [
+     "Voltage Drop",
+     0.63
+    ],
+    [
+     "Longest Run For A 10% Drop",
+     57.3
+    ]
+   ]
+  },
+  {
+   "name": "IP Camera Address Planner",
+   "category": "CCTV Power & Networking Tools",
+   "section": 8,
+   "url": "https://tools.nexorallc.co/ip-camera-ip-planner/",
+   "description": "Generate a clean list of static IP addresses for cameras and recorders, and check that they fit inside the subnet.",
+   "seo_title": "IP Camera Address Planner – Free Online Tool | NEXORA Tools",
+   "keywords": "ip camera ip address planner static ip list nvr subnet calculator online free",
+   "result_type": "Planning Utility",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Last Address",
+     "192.168.1.107"
+    ],
+    [
+     "Subnet Mask",
+     "255.255.255.0"
+    ],
+    [
+     "Device 8",
+     "192.168.1.107"
+    ]
+   ]
+  },
+  {
+   "name": "PoE Calculator",
+   "category": "CCTV Power & Networking Tools",
+   "section": 8,
+   "url": "https://tools.nexorallc.co/poe-calculator/",
+   "description": "Add up the PoE power your cameras and devices need and find the switch power budget and PoE standard required.",
+   "seo_title": "PoE Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "poe calculator power budget switch watts 802.3af 802.3at poe+ cameras calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Total PoE Load",
+     56
+    ],
+    [
+     "Switch PoE Budget To Buy",
+     67.2
+    ],
+    [
+     "Nearest Common Switch Budget",
+     120
+    ]
+   ]
+  },
+  {
+   "name": "PoE Voltage Drop Calculator",
+   "category": "CCTV Power & Networking Tools",
+   "section": 8,
+   "url": "https://tools.nexorallc.co/poe-voltage-drop-calculator/",
+   "description": "Calculate the voltage that reaches a PoE device at the end of a cable run, and the power lost in the cable.",
+   "seo_title": "PoE Voltage Drop Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "poe voltage drop calculator cable length awg power loss calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Voltage At The Device",
+     46.11
+    ],
+    [
+     "Voltage Drop",
+     1.89
+    ],
+    [
+     "Loop Resistance",
+     6.74
+    ]
+   ]
+  },
+  {
+   "name": "UPS / Inverter Battery Backup Calculator",
+   "category": "CCTV Power & Networking Tools",
+   "section": 8,
+   "url": "https://tools.nexorallc.co/ups-battery-backup-calculator/",
+   "description": "Find how long your UPS battery will last, or which battery you need for load-shedding.",
+   "seo_title": "UPS / Inverter Battery Backup Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "ups backup time calculator battery backup calculator inverter battery size load shedding",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "CCTV AMC Calculator",
+   "category": "CCTV Installation & Business Tools",
+   "section": 9,
+   "url": "https://tools.nexorallc.co/cctv-amc-calculator/",
+   "description": "Price an annual maintenance contract for a CCTV system from its value, your rate and the number of visits.",
+   "seo_title": "CCTV AMC Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv amc calculator annual maintenance contract price rate calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Yearly AMC Price",
+     121.9
+    ],
+    [
+     "Monthly Price",
+     10.16
+    ],
+    [
+     "Price Per Visit",
+     30.48
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Cable Length Calculator",
+   "category": "CCTV Installation & Business Tools",
+   "section": 9,
+   "url": "https://tools.nexorallc.co/cctv-cable-length-calculator/",
+   "description": "Estimate the cable, boxes and connectors needed for a CCTV installation.",
+   "seo_title": "CCTV Cable Length Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv cable calculator cat6 length boxes rj45 connectors estimate calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Cable Needed",
+     264
+    ],
+    [
+     "Boxes To Buy",
+     1
+    ],
+    [
+     "Connectors To Buy",
+     18
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Installation Cost Calculator",
+   "category": "CCTV Installation & Business Tools",
+   "section": 9,
+   "url": "https://tools.nexorallc.co/cctv-installation-cost-calculator/",
+   "description": "Build a CCTV installation quote from cameras, recorder, drive, cable, accessories, labour and your margin.",
+   "seo_title": "CCTV Installation Cost Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv installation cost calculator quotation estimate price per camera calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Quote To The Customer",
+     1219.2
+    ],
+    [
+     "Your Cost",
+     1016
+    ],
+    [
+     "Materials",
+     856
+    ],
+    [
+     "Labour",
+     160
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Installation Time Calculator",
+   "category": "CCTV Installation & Business Tools",
+   "section": 9,
+   "url": "https://tools.nexorallc.co/cctv-installation-time-calculator/",
+   "description": "Estimate how long a CCTV installation will take from the number of cameras, hours per camera and team size.",
+   "seo_title": "CCTV Installation Time Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv installation time estimate labour hours technicians calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Total Labour",
+     14
+    ],
+    [
+     "Time On Site",
+     7
+    ],
+    [
+     "Working Days",
+     0.88
+    ],
+    [
+     "Days To Book",
+     1
+    ]
+   ]
+  },
+  {
+   "name": "CCTV Port Forwarding Planner",
+   "category": "CCTV Compatibility & Security Utilities",
+   "section": 10,
+   "url": "https://tools.nexorallc.co/cctv-port-forwarding-planner/",
+   "description": "List the ports a recorder uses for remote access, with safer external port numbers and a security checklist.",
+   "seo_title": "CCTV Port Forwarding Planner – Free Online Tool | NEXORA Tools",
+   "keywords": "cctv port forwarding dvr nvr ports hikvision dahua remote access calculator online free",
+   "result_type": "Planning Utility",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Web (HTTP)",
+     "External 8080 → 192.168.1.200 : 80 (TCP)"
+    ],
+    [
+     "RTSP Video",
+     "External 8554"
+    ]
+   ]
+  },
+  {
+   "name": "Camera And NVR Compatibility Checker",
+   "category": "CCTV Compatibility & Security Utilities",
+   "section": 10,
+   "url": "https://tools.nexorallc.co/cctv-nvr-compatibility-checker/",
+   "description": "Check whether a set of IP cameras fits a recorder: channels, resolution per channel, incoming bandwidth and codec.",
+   "seo_title": "Camera And NVR Compatibility Checker – Free Online Tool | NEXORA Tools",
+   "keywords": "nvr compatibility checker ip camera recorder channels bandwidth megapixel calculator online free",
+   "result_type": "Planning Utility",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Overall",
+     "Compatible"
+    ],
+    [
+     "Bandwidth Headroom",
+     47.2
+    ]
+   ]
+  },
+  {
+   "name": "RTSP URL Generator",
+   "category": "CCTV Compatibility & Security Utilities",
+   "section": 10,
+   "url": "https://tools.nexorallc.co/rtsp-url-generator/",
+   "description": "Build the RTSP stream address for Hikvision, Dahua, Uniview, Axis, Reolink and TP-Link cameras and recorders.",
+   "seo_title": "RTSP URL Generator – Free Online Tool | NEXORA Tools",
+   "keywords": "rtsp url generator hikvision dahua rtsp address format vlc stream calculator online free",
+   "result_type": "Planning Utility",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "RTSP Address",
+     "rtsp://admin:PASSWORD@192.168.1.64:554/Streaming/Channels/101"
+    ]
+   ]
+  },
+  {
+   "name": "Bandwidth To Data Usage Calculator",
+   "category": "Internet Calculators & Converters",
+   "section": 11,
+   "url": "https://tools.nexorallc.co/bandwidth-to-data-usage-calculator/",
+   "description": "Convert a connection speed held over time into the total data transferred, in GB and TB.",
+   "seo_title": "Bandwidth To Data Usage Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "mbps to gb per month bandwidth to data transfer calculator calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Data Transferred",
+     3240
+    ],
+    [
+     "Per Day",
+     108
+    ],
+    [
+     "Per Hour",
+     4.5
+    ]
+   ]
+  },
+  {
+   "name": "Download Time Calculator",
+   "category": "Internet Calculators & Converters",
+   "section": 11,
+   "url": "https://tools.nexorallc.co/download-time-calculator/",
+   "description": "Estimate how long a file takes to download or upload at your internet speed.",
+   "seo_title": "Download Time Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "download time calculator how long to download file upload time internet speed",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Kbps To Mbps Converter",
+   "category": "Internet Calculators & Converters",
+   "section": 11,
+   "url": "https://tools.nexorallc.co/kbps-to-mbps/",
+   "description": "Convert kilobits per second to megabits per second instantly. 1 Kilobit Per Second = 0.001 megabits per second.",
+   "seo_title": "Kbps To Mbps Converter – Free Online Tool | NEXORA Tools",
+   "keywords": "kbps Mbps Kilobits Per Second Megabits Per Second Kbps To Mbps",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Mbps To Gbps Converter",
+   "category": "Internet Calculators & Converters",
+   "section": 11,
+   "url": "https://tools.nexorallc.co/mbps-to-gbps/",
+   "description": "Convert megabits per second to gigabits per second instantly. 1 Megabit Per Second = 0.001 gigabits per second.",
+   "seo_title": "Mbps To Gbps Converter – Free Online Tool | NEXORA Tools",
+   "keywords": "Mbps Gbps Megabits Per Second Gigabits Per Second Mbps To Gbps",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Mbps To MB Per Second Converter",
+   "category": "Internet Calculators & Converters",
+   "section": 11,
+   "url": "https://tools.nexorallc.co/mbps-to-mb-per-second/",
+   "description": "Convert megabits per second to megabytes per second instantly. 1 Megabit Per Second = 0.125 megabytes per second.",
+   "seo_title": "Mbps To MB Per Second Converter – Free Online Tool | NEXORA Tools",
+   "keywords": "Mbps MBs Megabits Per Second Megabytes Per Second Mbps To MB Per Second",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Streaming Data Usage Calculator",
+   "category": "Internet Calculators & Converters",
+   "section": 11,
+   "url": "https://tools.nexorallc.co/streaming-data-usage-calculator/",
+   "description": "Estimate how much data video and music streaming uses per day and per month.",
+   "seo_title": "Streaming Data Usage Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "streaming data usage calculator netflix youtube gb per hour calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Data Used",
+     180
+    ],
+    [
+     "Per Day",
+     6
+    ],
+    [
+     "Average Speed While Streaming",
+     6.67
+    ]
+   ]
+  },
+  {
+   "name": "Transfer Speed Calculator",
+   "category": "Internet Calculators & Converters",
+   "section": 11,
+   "url": "https://tools.nexorallc.co/transfer-speed-calculator/",
+   "description": "Work out the real transfer speed from the amount of data moved and the time it took.",
+   "seo_title": "Transfer Speed Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "transfer speed calculator mbps from file size and time calculator online free",
+   "result_type": "Analysis Of Your Own Measurements",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Speed",
+     133.33
+    ],
+    [
+     "In Megabytes Per Second",
+     16.67
+    ]
+   ]
+  },
+  {
+   "name": "Upload Time Calculator",
+   "category": "Internet Calculators & Converters",
+   "section": 11,
+   "url": "https://tools.nexorallc.co/upload-time-calculator/",
+   "description": "Calculate how long a file will take to upload at your upload speed.",
+   "seo_title": "Upload Time Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "upload time calculator how long to upload file mbps calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "In Seconds",
+     800
+    ],
+    [
+     "Transfer Rate",
+     2.5
+    ],
+    [
+     "Uploaded In One Hour",
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Bulk HTTP Status Code Checker",
+   "category": "Web & Server Diagnostic Tools",
+   "section": 12,
+   "url": "https://tools.nexorallc.co/bulk-http-status-checker/",
+   "description": "Check the HTTP status of up to 100 URLs at once — find 404s, 500s and redirects fast.",
+   "seo_title": "Bulk HTTP Status Code Checker – Free Online Tool | NEXORA Tools",
+   "keywords": "bulk http status checker check status code of urls 404 checker bulk url checker",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Concurrent Users Calculator",
+   "category": "Web & Server Diagnostic Tools",
+   "section": 12,
+   "url": "https://tools.nexorallc.co/concurrent-users-calculator/",
+   "description": "Estimate how many visitors are on a website at the same moment from visits per hour and session length.",
+   "seo_title": "Concurrent Users Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "concurrent users calculator simultaneous visitors load testing capacity calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Concurrent Users",
+     180
+    ],
+    [
+     "Requests Per Second",
+     30
+    ]
+   ]
+  },
+  {
+   "name": "Domain WHOIS Lookup",
+   "category": "Web & Server Diagnostic Tools",
+   "section": 12,
+   "url": "https://tools.nexorallc.co/domain-whois-lookup/",
+   "description": "Check who a domain is registered with and when it expires.",
+   "seo_title": "Domain WHOIS Lookup – Free Online Tool | NEXORA Tools",
+   "keywords": "whois lookup domain expiry registrar domain availability",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "HTTP Status Code Lookup",
+   "category": "Web & Server Diagnostic Tools",
+   "section": 12,
+   "url": "https://tools.nexorallc.co/http-status-codes/",
+   "description": "Look up what any HTTP status code means.",
+   "seo_title": "HTTP Status Code Lookup – Free Online Tool | NEXORA Tools",
+   "keywords": "http status 404 500 301",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Log Storage Calculator",
+   "category": "Web & Server Diagnostic Tools",
+   "section": 12,
+   "url": "https://tools.nexorallc.co/log-storage-calculator/",
+   "description": "Estimate the disk space needed to keep server, firewall or syslog data for a retention period.",
+   "seo_title": "Log Storage Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "log storage calculator syslog siem retention disk space eps calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Raw Storage",
+     388.8
+    ],
+    [
+     "After Compression",
+     77.76
+    ],
+    [
+     "Raw Data Per Day",
+     12.96
+    ]
+   ]
+  },
+  {
+   "name": "SSL Certificate Checker",
+   "category": "Web & Server Diagnostic Tools",
+   "section": 12,
+   "url": "https://tools.nexorallc.co/ssl-certificate-checker/",
+   "description": "Check a website’s SSL certificate — issuer, expiry date, days left, covered domains and HTTPS setup.",
+   "seo_title": "SSL Certificate Checker – Free Online Tool | NEXORA Tools",
+   "keywords": "ssl checker free ssl certificate expiry check https checker tls",
+   "result_type": "Existing Tool",
+   "implementation_status": "Published",
+   "test_status": "Earlier Release",
+   "test_values": []
+  },
+  {
+   "name": "Uptime SLA Calculator",
+   "category": "Web & Server Diagnostic Tools",
+   "section": 12,
+   "url": "https://tools.nexorallc.co/uptime-sla-calculator/",
+   "description": "Convert an uptime percentage such as 99.9% into the downtime allowed per day, week, month and year.",
+   "seo_title": "Uptime SLA Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "uptime calculator sla downtime 99.9 percent three nines calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Hours Of Downtime Per Year",
+     8.76
+    ],
+    [
+     "Minutes Of Downtime Per Month",
+     43.2
+    ]
+   ]
+  },
+  {
+   "name": "Website Bandwidth Calculator",
+   "category": "Web & Server Diagnostic Tools",
+   "section": 12,
+   "url": "https://tools.nexorallc.co/website-bandwidth-calculator/",
+   "description": "Estimate the monthly data transfer and peak bandwidth a website needs from page views and page size.",
+   "seo_title": "Website Bandwidth Calculator – Free Online Tool | NEXORA Tools",
+   "keywords": "website bandwidth calculator hosting data transfer page views calculator online free",
+   "result_type": "Calculated Estimate",
+   "implementation_status": "Published",
+   "test_status": "Passed",
+   "test_values": [
+    [
+     "Monthly Transfer From Your Server",
+     250
+    ],
+    [
+     "Average Bandwidth",
+     0.772
+    ],
+    [
+     "Peak Bandwidth",
+     3.86
+    ]
+   ]
+  }
+ ]
+}

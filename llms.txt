@@ -1,6 +1,6 @@
 # NEXORA Tools
 
-> 5433+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
+> 5514+ free online tools by NEXORA LLC. Every tool runs in the browser, needs no sign-up and keeps files on the user’s device.
 
 Site: https://tools.nexorallc.co/
 
@@ -5177,6 +5177,93 @@ Internet speed test, IP lookup, live currency, crypto, weather and prayer times.
 - [Country Calling Codes](https://tools.nexorallc.co/country-calling-codes/): International dialling codes for every major country, with flags and ISO codes — search and copy.
 - [DNS Lookup](https://tools.nexorallc.co/dns-lookup/): Check A, AAAA, MX, TXT, CNAME and NS records of any domain.
 - [Domain WHOIS Lookup](https://tools.nexorallc.co/domain-whois-lookup/): Check who a domain is registered with and when it expires.
+
+### [ISP, Fiber & Network Tools](https://tools.nexorallc.co/isp/)
+GPON and EPON splitters, optical power budgets, fiber loss, OTDR, wireless links, VoIP, subnets and ISP business calculators.
+- [GPON Splitter Calculator](https://tools.nexorallc.co/gpon-splitter-calculator/): Plan a GPON split: total split ratio, splitter loss, remaining optical budget and the nominal bandwidth per subscriber.
+- [EPON Splitter Calculator](https://tools.nexorallc.co/epon-splitter-calculator/): Plan a EPON split: total split ratio, splitter loss, remaining optical budget and the nominal bandwidth per subscriber.
+- [XGS-PON Splitter Calculator](https://tools.nexorallc.co/xgs-pon-splitter-calculator/): Plan a XGS-PON split: total split ratio, splitter loss, remaining optical budget and the nominal bandwidth per subscriber.
+- [Optical Power Budget Calculator](https://tools.nexorallc.co/optical-power-budget-calculator/): Calculate the optical power budget, total link loss, received power and remaining margin of a fiber link.
+- [ONU Optical Power Checker](https://tools.nexorallc.co/onu-rx-power-checker/): Enter the receive power shown on an ONU or ONT and see whether it is within the working range for GPON or EPON.
+- [dBm To mW Converter](https://tools.nexorallc.co/dbm-to-mw-converter/): Convert optical or radio power between dBm, milliwatts and watts in both directions.
+- [Fiber Optic Loss Calculator](https://tools.nexorallc.co/fiber-optic-loss-calculator/): Calculate the expected loss of a fiber link, with both typical values and the TIA-568 worst-case limits used for acceptance testing.
+- [Internet Speed Requirement Calculator](https://tools.nexorallc.co/internet-speed-requirement-calculator/): Estimate the internet speed a home or office needs from the number of streams, calls, gamers and devices used at the same time.
+- [MTU And MSS Calculator](https://tools.nexorallc.co/mtu-mss-calculator/): Calculate the usable MTU and TCP MSS for PPPoE, GRE, VXLAN, WireGuard and other tunnels.
+- [VoIP Bandwidth Calculator](https://tools.nexorallc.co/voip-bandwidth-calculator/): Calculate the bandwidth a VoIP call needs for each codec, including IP, UDP, RTP and Ethernet overhead.
+- [Streaming Data Usage Calculator](https://tools.nexorallc.co/streaming-data-usage-calculator/): Estimate how much data video and music streaming uses per day and per month.
+- [Uptime SLA Calculator](https://tools.nexorallc.co/uptime-sla-calculator/): Convert an uptime percentage such as 99.9% into the downtime allowed per day, week, month and year.
+- [ISP Contention Ratio Calculator](https://tools.nexorallc.co/isp-contention-ratio-calculator/): Work out the contention (oversubscription) ratio of an ISP link from subscribers, plan speed and uplink capacity.
+- [Ping, Jitter And MOS Calculator](https://tools.nexorallc.co/ping-jitter-calculator/): Paste ping times to get minimum, average and maximum latency, jitter, and an estimated voice quality (MOS) score.
+- [Internet Speed Vs Plan Calculator](https://tools.nexorallc.co/internet-speed-percentage-calculator/): Compare a measured speed test result with the speed you pay for and see what percentage of your plan you are getting.
+- [Data Cap Calculator](https://tools.nexorallc.co/data-cap-calculator/): See how long a monthly data cap lasts at a given speed and how much data you can use per day.
+- [FTTH Link Loss Calculator](https://tools.nexorallc.co/ftth-link-loss-calculator/): Calculate downstream and upstream loss of an FTTH PON link and check it against the GPON or EPON class limits.
+- [PON Maximum Distance Calculator](https://tools.nexorallc.co/pon-max-distance-calculator/): Find the longest fiber run a PON link can support from its optical budget, splitter, connectors, splices and safety margin.
+- [PON Bandwidth Per User Calculator](https://tools.nexorallc.co/pon-bandwidth-calculator/): Work out the bandwidth each subscriber gets on a PON port and the oversubscription ratio for the plans you sell.
+- [FTTH PON Port Calculator](https://tools.nexorallc.co/ftth-pon-port-calculator/): Estimate how many PON ports and OLT line cards an FTTH area needs from homes passed, take rate and split ratio.
+- [Fiber Latency Calculator](https://tools.nexorallc.co/fiber-latency-calculator/): Calculate how long light takes to travel through a length of optical fiber, one way and round trip.
+- [OTDR Pulse Width Calculator](https://tools.nexorallc.co/otdr-pulse-width-calculator/): Convert an OTDR pulse width into the length of fiber it covers and the closest two events it can separate.
+- [OTDR Attenuation Calculator](https://tools.nexorallc.co/otdr-attenuation-calculator/): Work out fiber attenuation in dB per km from two points on an OTDR trace.
+- [Chromatic Dispersion Calculator](https://tools.nexorallc.co/chromatic-dispersion-calculator/): Calculate pulse spreading from chromatic dispersion and the distance limit it sets for a given bit rate.
+- [Fiber Bend Radius Calculator](https://tools.nexorallc.co/fiber-bend-radius-calculator/): Find the minimum bend radius of a fiber cable during and after installation from its outside diameter and fiber type.
+- [Splice Loss Calculator (MFD Mismatch)](https://tools.nexorallc.co/splice-loss-calculator/): Estimate the loss of a fusion splice between two single-mode fibers with different mode field diameters.
+- [dB Loss To Percentage Calculator](https://tools.nexorallc.co/db-loss-percentage-calculator/): Convert a loss or gain in decibels into the percentage of power that remains, and back again.
+- [DWDM Channel Calculator](https://tools.nexorallc.co/dwdm-channel-calculator/): Convert an ITU-T C-band DWDM channel number into its exact frequency and wavelength on the 100 GHz grid.
+- [Wavelength To Frequency Converter](https://tools.nexorallc.co/wavelength-frequency-converter/): Convert optical wavelength in nanometres to frequency in terahertz, or frequency back to wavelength.
+- [Fiber Numerical Aperture Calculator](https://tools.nexorallc.co/numerical-aperture-calculator/): Calculate numerical aperture, acceptance angle, V-number and cutoff wavelength of an optical fiber.
+- [Fiber Cable Length Calculator](https://tools.nexorallc.co/fiber-cable-length-calculator/): Work out how much fiber cable to order for a route, including slack at splice points, service loops, sag and wastage.
+- [Free Space Path Loss Calculator](https://tools.nexorallc.co/free-space-path-loss-calculator/): Calculate the free-space path loss of a radio link from distance and frequency.
+- [Wireless Link Budget Calculator](https://tools.nexorallc.co/wireless-link-budget-calculator/): Calculate received signal level and fade margin of a point-to-point wireless link.
+- [Fresnel Zone Calculator](https://tools.nexorallc.co/fresnel-zone-calculator/): Calculate the first Fresnel zone radius, the 60% clearance needed and the earth bulge at the middle of a wireless link.
+- [EIRP Calculator](https://tools.nexorallc.co/eirp-calculator/): Calculate effective isotropic radiated power from transmitter power, antenna gain and cable loss.
+- [Erlang B Calculator](https://tools.nexorallc.co/erlang-b-calculator/): Find how many lines or trunks are needed to carry a given voice traffic at a target blocking probability.
+- [TCP Throughput Calculator](https://tools.nexorallc.co/tcp-throughput-calculator/): Estimate the maximum TCP throughput of a path from round-trip time, packet loss and window size.
+- [Wildcard Mask Calculator](https://tools.nexorallc.co/wildcard-mask-calculator/): Convert a CIDR prefix into its subnet mask, wildcard mask and host count for access lists and OSPF.
+- [Subnet Size Calculator](https://tools.nexorallc.co/subnet-size-calculator/): Find the smallest subnet that fits a number of hosts, with its prefix, mask and spare addresses.
+- [Bandwidth Utilization Calculator](https://tools.nexorallc.co/bandwidth-utilization-calculator/): Turn two interface byte-counter readings into average throughput and link utilisation.
+- [Rack Unit Calculator](https://tools.nexorallc.co/rack-unit-calculator/): Convert rack units to millimetres and inches, and check how much space is left in a rack.
+- [Server Room BTU Calculator](https://tools.nexorallc.co/server-room-btu-calculator/): Estimate the cooling a server room or network cabinet needs from equipment power and the number of people.
+- [ARPU Calculator](https://tools.nexorallc.co/arpu-calculator/): Calculate average revenue per user for an ISP or any subscription business.
+- [ISP Bandwidth Cost Calculator](https://tools.nexorallc.co/isp-bandwidth-cost-calculator/): Work out the monthly cost of upstream bandwidth, the cost per subscriber and its share of your ARPU.
+- [FTTH ROI Calculator](https://tools.nexorallc.co/ftth-roi-calculator/): Estimate the build cost, monthly margin and payback period of an FTTH network area.
+- [Take Rate Calculator](https://tools.nexorallc.co/take-rate-calculator/): Calculate the take rate (penetration) of a network from homes passed and connected subscribers.
+- [ISP Subscriber Growth Calculator](https://tools.nexorallc.co/isp-subscriber-growth-calculator/): Project your subscriber base month by month from new connections and churn.
+- [95th Percentile Billing Calculator](https://tools.nexorallc.co/ninety-fifth-percentile-calculator/): Paste bandwidth samples to find the 95th percentile value that burstable bandwidth is billed on.
+- [ISP Plan Pricing Calculator](https://tools.nexorallc.co/isp-plan-pricing-calculator/): Work out the cost of serving a broadband plan and the price needed to reach your target margin.
+- [Upload Time Calculator](https://tools.nexorallc.co/upload-time-calculator/): Calculate how long a file will take to upload at your upload speed.
+- [Bandwidth To Data Usage Calculator](https://tools.nexorallc.co/bandwidth-to-data-usage-calculator/): Convert a connection speed held over time into the total data transferred, in GB and TB.
+- [Transfer Speed Calculator](https://tools.nexorallc.co/transfer-speed-calculator/): Work out the real transfer speed from the amount of data moved and the time it took.
+- [Website Bandwidth Calculator](https://tools.nexorallc.co/website-bandwidth-calculator/): Estimate the monthly data transfer and peak bandwidth a website needs from page views and page size.
+- [Concurrent Users Calculator](https://tools.nexorallc.co/concurrent-users-calculator/): Estimate how many visitors are on a website at the same moment from visits per hour and session length.
+- [Log Storage Calculator](https://tools.nexorallc.co/log-storage-calculator/): Estimate the disk space needed to keep server, firewall or syslog data for a retention period.
+
+### [CCTV & Security Tools](https://tools.nexorallc.co/cctv/)
+CCTV storage, bitrate, bandwidth, lens, field of view, DORI, PoE, voltage drop, RTSP addresses and installation quotes.
+- [CCTV HDD Storage Calculator](https://tools.nexorallc.co/cctv-hdd-storage-calculator/): Calculate the hard drive space a CCTV system needs from the number of cameras, bitrate, recording hours and days kept.
+- [PoE Calculator](https://tools.nexorallc.co/poe-calculator/): Add up the PoE power your cameras and devices need and find the switch power budget and PoE standard required.
+- [CCTV Bandwidth Calculator](https://tools.nexorallc.co/cctv-bandwidth-calculator/): Calculate the network bandwidth an IP camera system uses for recording and for remote viewing.
+- [CCTV Lens Calculator](https://tools.nexorallc.co/cctv-lens-calculator/): Find the lens focal length a camera needs to cover a scene of a given width at a given distance.
+- [CCTV Recording Days Calculator](https://tools.nexorallc.co/cctv-recording-days-calculator/): Find out how many days of footage a hard drive will hold for your cameras and bitrate.
+- [CCTV Bitrate Calculator](https://tools.nexorallc.co/cctv-bitrate-calculator/): Estimate a sensible bitrate for an IP camera from its resolution, frame rate, codec and how busy the scene is.
+- [RAID Calculator](https://tools.nexorallc.co/raid-calculator/): Calculate usable capacity and fault tolerance of RAID 0, 1, 5, 6 and 10 arrays for an NVR, NAS or server.
+- [CCTV Field Of View Calculator](https://tools.nexorallc.co/cctv-field-of-view-calculator/): Calculate the angle of view and the width and height of the scene a camera sees at any distance.
+- [DORI Distance Calculator](https://tools.nexorallc.co/dori-distance-calculator/): Calculate how far away a camera can detect, observe, recognise and identify a person.
+- [CCTV Installation Cost Calculator](https://tools.nexorallc.co/cctv-installation-cost-calculator/): Build a CCTV installation quote from cameras, recorder, drive, cable, accessories, labour and your margin.
+- [RTSP URL Generator](https://tools.nexorallc.co/rtsp-url-generator/): Build the RTSP stream address for Hikvision, Dahua, Uniview, Axis, Reolink and TP-Link cameras and recorders.
+- [CCTV Pixel Density Calculator](https://tools.nexorallc.co/cctv-pixel-density-calculator/): Calculate pixels per metre and per foot across a scene and see which DORI level the camera reaches.
+- [CCTV Voltage Drop Calculator](https://tools.nexorallc.co/cctv-voltage-drop-calculator/): Calculate the voltage that reaches a 12 V or 24 V camera at the end of a power cable.
+- [H.264 Vs H.265 Storage Calculator](https://tools.nexorallc.co/h264-vs-h265-storage-calculator/): Compare the storage a CCTV system needs with H.264 and H.265 and see how much drive space H.265 saves.
+- [Megapixel Calculator](https://tools.nexorallc.co/megapixel-calculator/): Convert an image or camera resolution into megapixels and its aspect ratio.
+- [CCTV Blind Spot Calculator](https://tools.nexorallc.co/cctv-blind-spot-calculator/): Work out where a camera’s view starts and ends on the ground from its mounting height, tilt and vertical angle of view.
+- [CCTV Camera Count Calculator](https://tools.nexorallc.co/cctv-camera-count-calculator/): Estimate how many cameras are needed to cover a perimeter or a line of frontage.
+- [PoE Voltage Drop Calculator](https://tools.nexorallc.co/poe-voltage-drop-calculator/): Calculate the voltage that reaches a PoE device at the end of a cable run, and the power lost in the cable.
+- [CCTV Power Supply Calculator](https://tools.nexorallc.co/cctv-power-supply-calculator/): Work out the size of the 12 V power supply needed to run a set of cameras with a safety margin.
+- [CCTV Battery Backup Calculator](https://tools.nexorallc.co/cctv-battery-backup-calculator/): Estimate how long a battery will keep a CCTV system running during a power cut.
+- [IP Camera Address Planner](https://tools.nexorallc.co/ip-camera-ip-planner/): Generate a clean list of static IP addresses for cameras and recorders, and check that they fit inside the subnet.
+- [CCTV Cable Length Calculator](https://tools.nexorallc.co/cctv-cable-length-calculator/): Estimate the cable, boxes and connectors needed for a CCTV installation.
+- [CCTV AMC Calculator](https://tools.nexorallc.co/cctv-amc-calculator/): Price an annual maintenance contract for a CCTV system from its value, your rate and the number of visits.
+- [CCTV Installation Time Calculator](https://tools.nexorallc.co/cctv-installation-time-calculator/): Estimate how long a CCTV installation will take from the number of cameras, hours per camera and team size.
+- [Camera And NVR Compatibility Checker](https://tools.nexorallc.co/cctv-nvr-compatibility-checker/): Check whether a set of IP cameras fits a recorder: channels, resolution per channel, incoming bandwidth and codec.
+- [CCTV Port Forwarding Planner](https://tools.nexorallc.co/cctv-port-forwarding-planner/): List the ports a recorder uses for remote access, with safer external port numbers and a security checklist.
 
 ## Learn & Everyday
 Education, Islamic and regional tools, games and daily helpers.

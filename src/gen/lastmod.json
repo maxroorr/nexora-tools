@@ -1,7 +1,7 @@
 {
 "": [
-"daf15e4d68b6",
-"2026-12-10"
+"620fff1e9bb6",
+"2026-12-11"
 ],
 "0-c-to-f/": [
 "7ca34df72336",
@@ -7260,8 +7260,8 @@
 "2026-12-09"
 ],
 "all/": [
-"daf15e4d68b6",
-"2026-12-10"
+"620fff1e9bb6",
+"2026-12-11"
 ],
 "almond-flour-cups-to-grams/": [
 "044f1421c45f",
@@ -7366,6 +7366,10 @@
 "arithmetic-sequence-calculator/": [
 "75eb91b590c0",
 "2026-12-04"
+],
+"arpu-calculator/": [
+"e5a5a2ce9704",
+"2026-12-11"
 ],
 "ars-to-usd/": [
 "c5d033816328",
@@ -7579,6 +7583,14 @@
 "4045b9fac61a",
 "2026-12-04"
 ],
+"bandwidth-to-data-usage-calculator/": [
+"b027a0723237",
+"2026-12-11"
+],
+"bandwidth-utilization-calculator/": [
+"a4059d8b77a7",
+"2026-12-11"
+],
 "bangladesh-vat-calculator/": [
 "470eed6ccf9d",
 "2026-12-09"
@@ -7764,8 +7776,8 @@
 "2026-12-04"
 ],
 "blog/": [
-"f694afcae094",
-"2026-12-10"
+"6769fb0cfd38",
+"2026-12-11"
 ],
 "blog/52-week-savings-challenge-guide/": [
 "69885a1ff33e",
@@ -8131,6 +8143,10 @@
 "70d60ce11097",
 "2026-12-09"
 ],
+"blog/arpu-calculator-guide/": [
+"4723f4c6fd1a",
+"2026-12-11"
+],
 "blog/ars-to-usd-guide/": [
 "05b1bd4014f0",
 "2026-12-09"
@@ -8319,6 +8335,14 @@
 "c1d1e67cab8f",
 "2026-12-09"
 ],
+"blog/bandwidth-to-data-usage-calculator-guide/": [
+"063f714c806d",
+"2026-12-11"
+],
+"blog/bandwidth-utilization-calculator-guide/": [
+"60f788f13aa0",
+"2026-12-11"
+],
 "blog/bangladesh-vat-calculator-guide/": [
 "4cf3892e48fd",
 "2026-12-09"
@@ -8415,6 +8439,10 @@
 "05c645c0b5c3",
 "2026-12-09"
 ],
+"blog/best-free-cctv-tools-online/": [
+"14e0d81b2882",
+"2026-12-11"
+],
 "blog/best-free-construction-tools-online/": [
 "4b8dbb8c0411",
 "2026-12-10"
@@ -8462,6 +8490,10 @@
 "blog/best-free-islamic-regional-tools-online/": [
 "eb05c9956ae4",
 "2026-12-09"
+],
+"blog/best-free-isp-network-tools-online/": [
+"793277849e33",
+"2026-12-11"
 ],
 "blog/best-free-live-network-tools-online/": [
 "d0a28a9c29b5",
@@ -9091,6 +9123,78 @@
 "1ce899e11fee",
 "2026-12-09"
 ],
+"blog/cctv-amc-calculator-guide/": [
+"4469f7a71179",
+"2026-12-11"
+],
+"blog/cctv-bandwidth-calculator-guide/": [
+"b005d5aa5197",
+"2026-12-11"
+],
+"blog/cctv-battery-backup-calculator-guide/": [
+"f8b130a2b50b",
+"2026-12-11"
+],
+"blog/cctv-bitrate-calculator-guide/": [
+"c26e132f2c99",
+"2026-12-11"
+],
+"blog/cctv-blind-spot-calculator-guide/": [
+"b9e29062d98a",
+"2026-12-11"
+],
+"blog/cctv-cable-length-calculator-guide/": [
+"1f6e4062fee6",
+"2026-12-11"
+],
+"blog/cctv-camera-count-calculator-guide/": [
+"3f34171675f3",
+"2026-12-11"
+],
+"blog/cctv-field-of-view-calculator-guide/": [
+"729f6ebda7a3",
+"2026-12-11"
+],
+"blog/cctv-hdd-storage-calculator-guide/": [
+"5c535fed0666",
+"2026-12-11"
+],
+"blog/cctv-installation-cost-calculator-guide/": [
+"d82cbeba1ca6",
+"2026-12-11"
+],
+"blog/cctv-installation-time-calculator-guide/": [
+"a1109d528989",
+"2026-12-11"
+],
+"blog/cctv-lens-calculator-guide/": [
+"c911618dfcb0",
+"2026-12-11"
+],
+"blog/cctv-nvr-compatibility-checker-guide/": [
+"6bdd7465a26d",
+"2026-12-11"
+],
+"blog/cctv-pixel-density-calculator-guide/": [
+"a812b5af9b73",
+"2026-12-11"
+],
+"blog/cctv-port-forwarding-planner-guide/": [
+"469b746a3ad8",
+"2026-12-11"
+],
+"blog/cctv-power-supply-calculator-guide/": [
+"da2e5cd53aee",
+"2026-12-11"
+],
+"blog/cctv-recording-days-calculator-guide/": [
+"bb3fc8ebdc75",
+"2026-12-11"
+],
+"blog/cctv-voltage-drop-calculator-guide/": [
+"3a8836803cfa",
+"2026-12-11"
+],
 "blog/cdf-to-usd-guide/": [
 "a839a0f80af3",
 "2026-12-09"
@@ -9291,6 +9395,10 @@
 "5de4f10b4e6f",
 "2026-12-10"
 ],
+"blog/chromatic-dispersion-calculator-guide/": [
+"5768de6f321d",
+"2026-12-11"
+],
 "blog/churn-rate-calculator-guide/": [
 "a0cf7cd4a2fe",
 "2026-12-09"
@@ -9482,6 +9590,10 @@
 "blog/conception-date-calculator-guide/": [
 "b2e2540c8795",
 "2026-12-09"
+],
+"blog/concurrent-users-calculator-guide/": [
+"b76f9be4e943",
+"2026-12-11"
 ],
 "blog/cone-calculator-guide/": [
 "6ee0de2708c5",
@@ -9923,6 +10035,10 @@
 "5dc62f214039",
 "2026-12-09"
 ],
+"blog/data-cap-calculator-guide/": [
+"bd3684abae5d",
+"2026-12-11"
+],
 "blog/data-storage-converter-guide/": [
 "b565dce82990",
 "2026-12-09"
@@ -10123,6 +10239,14 @@
 "52ed68bc0aad",
 "2026-12-09"
 ],
+"blog/db-loss-percentage-calculator-guide/": [
+"2096f78d2ee9",
+"2026-12-11"
+],
+"blog/dbm-to-mw-converter-guide/": [
+"0c0bec41ca79",
+"2026-12-11"
+],
 "blog/dead-pixel-test-guide/": [
 "95906eeefebf",
 "2026-12-09"
@@ -10315,6 +10439,10 @@
 "16a14cc49214",
 "2026-12-09"
 ],
+"blog/dori-distance-calculator-guide/": [
+"bbad5431a5fc",
+"2026-12-11"
+],
 "blog/down-payment-calculator-guide/": [
 "e425e987bc38",
 "2026-12-09"
@@ -10342,6 +10470,10 @@
 "blog/drum-machine-guide/": [
 "7772bcd16740",
 "2026-12-09"
+],
+"blog/dwdm-channel-calculator-guide/": [
+"c41e85e2ee29",
+"2026-12-11"
 ],
 "blog/dynes-to-newtons-guide/": [
 "5a9258243a59",
@@ -10471,6 +10603,10 @@
 "f5f06a05d686",
 "2026-12-09"
 ],
+"blog/eirp-calculator-guide/": [
+"131dbe787956",
+"2026-12-11"
+],
 "blog/eisenhower-matrix-guide/": [
 "1f14c70948c2",
 "2026-12-10"
@@ -10518,6 +10654,14 @@
 "blog/energy-converter-guide/": [
 "4d4936062059",
 "2026-12-09"
+],
+"blog/epon-splitter-calculator-guide/": [
+"89df960d8379",
+"2026-12-11"
+],
+"blog/erlang-b-calculator-guide/": [
+"fde9322542c5",
+"2026-12-11"
 ],
 "blog/est-to-aest-guide/": [
 "06f6fa98b52f",
@@ -10999,6 +11143,22 @@
 "c92b28c49d3e",
 "2026-12-09"
 ],
+"blog/fiber-bend-radius-calculator-guide/": [
+"b0255b76ddaf",
+"2026-12-11"
+],
+"blog/fiber-cable-length-calculator-guide/": [
+"f87390a131d4",
+"2026-12-11"
+],
+"blog/fiber-latency-calculator-guide/": [
+"e4941c095519",
+"2026-12-11"
+],
+"blog/fiber-optic-loss-calculator-guide/": [
+"13fa8eda5ab2",
+"2026-12-11"
+],
 "blog/fibonacci-calculator-guide/": [
 "d4e00506a20d",
 "2026-12-09"
@@ -11147,13 +11307,33 @@
 "36b9f342fa01",
 "2026-12-09"
 ],
+"blog/free-space-path-loss-calculator-guide/": [
+"58f5a0ee0fbf",
+"2026-12-11"
+],
 "blog/frequency-converter-guide/": [
 "8e110afaf5b1",
 "2026-12-09"
 ],
+"blog/fresnel-zone-calculator-guide/": [
+"5d754a44f047",
+"2026-12-11"
+],
 "blog/ft-s2-to-m-s2-guide/": [
 "33e42b47f049",
 "2026-12-09"
+],
+"blog/ftth-link-loss-calculator-guide/": [
+"53022cd0ed38",
+"2026-12-11"
+],
+"blog/ftth-pon-port-calculator-guide/": [
+"19939897a2cc",
+"2026-12-11"
+],
+"blog/ftth-roi-calculator-guide/": [
+"bfde7d43cae8",
+"2026-12-11"
 ],
 "blog/fuel-economy-converter-guide/": [
 "bb5ac9792044",
@@ -12059,6 +12239,10 @@
 "484b13fc8457",
 "2026-12-09"
 ],
+"blog/gpon-splitter-calculator-guide/": [
+"3592c26b39b3",
+"2026-12-11"
+],
 "blog/gradians-to-degrees-guide/": [
 "3e5e996e5489",
 "2026-12-09"
@@ -12250,6 +12434,10 @@
 "blog/gyd-to-usd-guide/": [
 "8c2ede2503a4",
 "2026-12-09"
+],
+"blog/h264-vs-h265-storage-calculator-guide/": [
+"9bc2be782318",
+"2026-12-11"
 ],
 "blog/half-birthday-calculator-guide/": [
 "663dfccd6db0",
@@ -13431,6 +13619,14 @@
 "27f727a4d31b",
 "2026-12-09"
 ],
+"blog/internet-speed-percentage-calculator-guide/": [
+"37f9b4f82082",
+"2026-12-11"
+],
+"blog/internet-speed-requirement-calculator-guide/": [
+"c6a2b9a33733",
+"2026-12-11"
+],
 "blog/interval-timer-guide/": [
 "cf7163c48606",
 "2026-12-09"
@@ -13467,6 +13663,10 @@
 "974d68e81f2e",
 "2026-12-09"
 ],
+"blog/ip-camera-ip-planner-guide/": [
+"65fe0525a58a",
+"2026-12-11"
+],
 "blog/iqd-to-usd-guide/": [
 "aae4b9924aab",
 "2026-12-09"
@@ -13502,6 +13702,22 @@
 "blog/islamic-inheritance-calculator-guide/": [
 "60144ccd4329",
 "2026-12-09"
+],
+"blog/isp-bandwidth-cost-calculator-guide/": [
+"2c1ff141a66c",
+"2026-12-11"
+],
+"blog/isp-contention-ratio-calculator-guide/": [
+"1c60096f1f36",
+"2026-12-11"
+],
+"blog/isp-plan-pricing-calculator-guide/": [
+"0bf81901a40f",
+"2026-12-11"
+],
+"blog/isp-subscriber-growth-calculator-guide/": [
+"e928260537ec",
+"2026-12-11"
 ],
 "blog/israel-vat-calculator-guide/": [
 "4e3ba59c6a18",
@@ -14723,6 +14939,10 @@
 "4439cf971aae",
 "2026-12-09"
 ],
+"blog/log-storage-calculator-guide/": [
+"08414d019b8f",
+"2026-12-11"
+],
 "blog/long-division-calculator-guide/": [
 "84977623373a",
 "2026-12-09"
@@ -15066,6 +15286,10 @@
 "blog/megabits-to-mb-guide/": [
 "2e913d49b9e4",
 "2026-12-09"
+],
+"blog/megapixel-calculator-guide/": [
+"b15292919e0a",
+"2026-12-11"
 ],
 "blog/megawatts-to-gigawatts-guide/": [
 "18d81b29a801",
@@ -15851,6 +16075,10 @@
 "e2931e9ba103",
 "2026-12-09"
 ],
+"blog/mtu-mss-calculator-guide/": [
+"725ddd4f7242",
+"2026-12-11"
+],
 "blog/mulch-soil-calculator-guide/": [
 "120aea5ff004",
 "2026-12-09"
@@ -16031,6 +16259,10 @@
 "92fac93b33cf",
 "2026-12-09"
 ],
+"blog/ninety-fifth-percentile-calculator-guide/": [
+"f66279674466",
+"2026-12-11"
+],
 "blog/nio-to-usd-guide/": [
 "66ba6c967e92",
 "2026-12-09"
@@ -16086,6 +16318,10 @@
 "blog/number-to-words-guide/": [
 "a7e207f83f6f",
 "2026-12-09"
+],
+"blog/numerical-aperture-calculator-guide/": [
+"4ae4f67e133a",
+"2026-12-11"
 ],
 "blog/nzd-to-aud-guide/": [
 "57f9c43d2022",
@@ -16223,13 +16459,29 @@
 "d83910dfb88f",
 "2026-12-09"
 ],
+"blog/onu-rx-power-checker-guide/": [
+"aefd8791760c",
+"2026-12-11"
+],
 "blog/open-graph-preview-checker-guide/": [
 "d14c1e159aea",
 "2026-12-09"
 ],
+"blog/optical-power-budget-calculator-guide/": [
+"c237bd1c272a",
+"2026-12-11"
+],
 "blog/org-chart-maker-guide/": [
 "2d456381ddb6",
 "2026-12-10"
+],
+"blog/otdr-attenuation-calculator-guide/": [
+"ca3a05dc944d",
+"2026-12-11"
+],
+"blog/otdr-pulse-width-calculator-guide/": [
+"76146b59ec30",
+"2026-12-11"
 ],
 "blog/ounces-force-to-newtons-guide/": [
 "cd1479c45eb7",
@@ -16571,6 +16823,10 @@
 "2a51d3e96ea5",
 "2026-12-09"
 ],
+"blog/ping-jitter-calculator-guide/": [
+"fe671dcc3d26",
+"2026-12-11"
+],
 "blog/pints-to-cups-guide/": [
 "6e05977e510e",
 "2026-12-09"
@@ -16715,9 +16971,25 @@
 "bd9ae64564e5",
 "2026-12-10"
 ],
+"blog/poe-calculator-guide/": [
+"151eff05b609",
+"2026-12-11"
+],
+"blog/poe-voltage-drop-calculator-guide/": [
+"66d6ab89422e",
+"2026-12-11"
+],
 "blog/poland-vat-calculator-guide/": [
 "4d963746f522",
 "2026-12-09"
+],
+"blog/pon-bandwidth-calculator-guide/": [
+"078215b46564",
+"2026-12-11"
+],
+"blog/pon-max-distance-calculator-guide/": [
+"d606f7903118",
+"2026-12-11"
 ],
 "blog/portugal-vat-calculator-guide/": [
 "c9e3586c032a",
@@ -17119,6 +17391,10 @@
 "b0b09ef28f50",
 "2026-12-09"
 ],
+"blog/rack-unit-calculator-guide/": [
+"0c2051286e76",
+"2026-12-11"
+],
 "blog/radians-to-arcminutes-guide/": [
 "6b1601e76fc0",
 "2026-12-09"
@@ -17142,6 +17418,10 @@
 "blog/radians-to-turns-guide/": [
 "74ac69f74641",
 "2026-12-09"
+],
+"blog/raid-calculator-guide/": [
+"191b0f34ce4e",
+"2026-12-11"
 ],
 "blog/rail-fence-cipher-guide/": [
 "a60b5bdbacd7",
@@ -17463,6 +17743,10 @@
 "b0eb09978f47",
 "2026-12-09"
 ],
+"blog/rtsp-url-generator-guide/": [
+"0a802b96bf3f",
+"2026-12-11"
+],
 "blog/rub-to-usd-guide/": [
 "9a82d2c44b84",
 "2026-12-09"
@@ -17662,6 +17946,10 @@
 "blog/serp-snippet-preview-guide/": [
 "87b69d89b687",
 "2026-12-09"
+],
+"blog/server-room-btu-calculator-guide/": [
+"66bbe7ed984c",
+"2026-12-11"
 ],
 "blog/sgd-to-eur-guide/": [
 "4f458a95fc10",
@@ -17930,6 +18218,10 @@
 "blog/sphere-calculator-guide/": [
 "18ef349cfd75",
 "2026-12-09"
+],
+"blog/splice-loss-calculator-guide/": [
+"2463884eba60",
+"2026-12-11"
 ],
 "blog/split-bill-calculator-guide/": [
 "1b53b4e00e54",
@@ -18231,6 +18523,10 @@
 "8547aa09d268",
 "2026-12-09"
 ],
+"blog/streaming-data-usage-calculator-guide/": [
+"b69644d5667e",
+"2026-12-11"
+],
 "blog/strikethrough-text-generator-guide/": [
 "5af1fae8cd7d",
 "2026-12-09"
@@ -18242,6 +18538,10 @@
 "blog/study-timetable-maker-guide/": [
 "2998dbba1451",
 "2026-12-10"
+],
+"blog/subnet-size-calculator-guide/": [
+"cd1de187b145",
+"2026-12-11"
 ],
 "blog/subscription-tracker-guide/": [
 "48b91b4caa16",
@@ -18359,6 +18659,10 @@
 "48f5049d453a",
 "2026-12-09"
 ],
+"blog/take-rate-calculator-guide/": [
+"d945394221e7",
+"2026-12-11"
+],
 "blog/tally-counter-guide/": [
 "aa0759677bc5",
 "2026-12-09"
@@ -18390,6 +18694,10 @@
 "blog/tb-to-tib-guide/": [
 "83aed39b5804",
 "2026-12-09"
+],
+"blog/tcp-throughput-calculator-guide/": [
+"bdd43eee887a",
+"2026-12-11"
 ],
 "blog/team-name-generator-guide/": [
 "8ff7d8fa9f13",
@@ -19571,6 +19879,10 @@
 "9262b9fa847e",
 "2026-12-10"
 ],
+"blog/transfer-speed-calculator-guide/": [
+"0812385e3228",
+"2026-12-11"
+],
 "blog/translator-guide/": [
 "cb7909d514a9",
 "2026-12-09"
@@ -19755,6 +20067,10 @@
 "61e1233f983e",
 "2026-12-09"
 ],
+"blog/upload-time-calculator-guide/": [
+"7ad498e3eac3",
+"2026-12-11"
+],
 "blog/ups-battery-backup-calculator-guide/": [
 "2f936b5b3915",
 "2026-12-09"
@@ -19762,6 +20078,10 @@
 "blog/upside-down-text-guide/": [
 "c7d8279431d1",
 "2026-12-09"
+],
+"blog/uptime-sla-calculator-guide/": [
+"fe4180937244",
+"2026-12-11"
 ],
 "blog/urdu-keyboard-guide/": [
 "249504a5daa9",
@@ -20439,6 +20759,10 @@
 "323543af2ed9",
 "2026-12-10"
 ],
+"blog/voip-bandwidth-calculator-guide/": [
+"81c187518bc6",
+"2026-12-11"
+],
 "blog/voltage-divider-calculator-guide/": [
 "79652cfd76f0",
 "2026-12-09"
@@ -20563,6 +20887,10 @@
 "27ba7996a3ef",
 "2026-12-09"
 ],
+"blog/wavelength-frequency-converter-guide/": [
+"58919713f955",
+"2026-12-11"
+],
 "blog/weather-forecast-guide/": [
 "ed47a4f80a59",
 "2026-12-09"
@@ -20578,6 +20906,10 @@
 "blog/webp-to-png-guide/": [
 "fb107c49b2b3",
 "2026-12-10"
+],
+"blog/website-bandwidth-calculator-guide/": [
+"3140359c8071",
+"2026-12-11"
 ],
 "blog/website-seo-analyzer-guide/": [
 "dc1c3528df66",
@@ -20727,6 +21059,10 @@
 "8a3f29eb9886",
 "2026-12-09"
 ],
+"blog/wildcard-mask-calculator-guide/": [
+"d00b4ace4d99",
+"2026-12-11"
+],
 "blog/wind-chill-calculator-guide/": [
 "2eb17f291233",
 "2026-12-09"
@@ -20734,6 +21070,10 @@
 "blog/wire-size-calculator-guide/": [
 "ca2cc2bf49bf",
 "2026-12-09"
+],
+"blog/wireless-link-budget-calculator-guide/": [
+"952287adee9c",
+"2026-12-11"
 ],
 "blog/word-frequency-counter-guide/": [
 "3ccc2ea88236",
@@ -20786,6 +21126,10 @@
 "blog/xcd-to-usd-guide/": [
 "939a8c673800",
 "2026-12-09"
+],
+"blog/xgs-pon-splitter-calculator-guide/": [
+"4eb865573339",
+"2026-12-11"
 ],
 "blog/xml-formatter-guide/": [
 "84d3d8b67e35",
@@ -21895,6 +22239,82 @@
 "06d5caae0f53",
 "2026-12-09"
 ],
+"cctv-amc-calculator/": [
+"dd47f98ddafd",
+"2026-12-11"
+],
+"cctv-bandwidth-calculator/": [
+"f07bfd27b8cc",
+"2026-12-11"
+],
+"cctv-battery-backup-calculator/": [
+"f74ddc00bc0e",
+"2026-12-11"
+],
+"cctv-bitrate-calculator/": [
+"c43107b9f675",
+"2026-12-11"
+],
+"cctv-blind-spot-calculator/": [
+"b00834b79c24",
+"2026-12-11"
+],
+"cctv-cable-length-calculator/": [
+"21031185b9d5",
+"2026-12-11"
+],
+"cctv-camera-count-calculator/": [
+"370fe327c6b5",
+"2026-12-11"
+],
+"cctv-field-of-view-calculator/": [
+"5f310311c24a",
+"2026-12-11"
+],
+"cctv-hdd-storage-calculator/": [
+"4153b8cf5b37",
+"2026-12-11"
+],
+"cctv-installation-cost-calculator/": [
+"2d1c02008303",
+"2026-12-11"
+],
+"cctv-installation-time-calculator/": [
+"3febf28a9fb7",
+"2026-12-11"
+],
+"cctv-lens-calculator/": [
+"91e61e48c584",
+"2026-12-11"
+],
+"cctv-nvr-compatibility-checker/": [
+"bc190752b2c7",
+"2026-12-11"
+],
+"cctv-pixel-density-calculator/": [
+"9c6a50957246",
+"2026-12-11"
+],
+"cctv-port-forwarding-planner/": [
+"7e389a66e603",
+"2026-12-11"
+],
+"cctv-power-supply-calculator/": [
+"c4b7f1a9a46b",
+"2026-12-11"
+],
+"cctv-recording-days-calculator/": [
+"44b8b9d9e77d",
+"2026-12-11"
+],
+"cctv-voltage-drop-calculator/": [
+"6fd2d9f0089f",
+"2026-12-11"
+],
+"cctv/": [
+"bfd31a0088f0",
+"2026-12-11"
+],
 "cdf-to-usd/": [
 "964bd7640142",
 "2026-12-09"
@@ -22094,6 +22514,10 @@
 "chore-chart-maker/": [
 "afd6cf291318",
 "2026-12-10"
+],
+"chromatic-dispersion-calculator/": [
+"d0693f462548",
+"2026-12-11"
 ],
 "churn-rate-calculator/": [
 "75d5e29d0ad1",
@@ -22322,6 +22746,10 @@
 "concrete-calculator/": [
 "ce5fae3faf4f",
 "2026-12-04"
+],
+"concurrent-users-calculator/": [
+"c1b45522eb8d",
+"2026-12-11"
 ],
 "cone-calculator/": [
 "0b4aacbfbd87",
@@ -22799,6 +23227,10 @@
 "8d794edfc617",
 "2026-12-04"
 ],
+"data-cap-calculator/": [
+"e2f8f36dcbed",
+"2026-12-11"
+],
 "data-storage-converter/": [
 "a3450f2e56d8",
 "2026-12-09"
@@ -23018,6 +23450,14 @@
 "days-until-yoga-day/": [
 "9f19716cc46a",
 "2026-12-09"
+],
+"db-loss-percentage-calculator/": [
+"133f90e79658",
+"2026-12-11"
+],
+"dbm-to-mw-converter/": [
+"81819a19209c",
+"2026-12-11"
 ],
 "dead-pixel-test/": [
 "d12914c573fd",
@@ -23239,6 +23679,10 @@
 "e6ed32f0fb42",
 "2026-12-09"
 ],
+"dori-distance-calculator/": [
+"8457abe53563",
+"2026-12-11"
+],
 "down-payment-calculator/": [
 "f5df0454016c",
 "2026-12-04"
@@ -23270,6 +23714,10 @@
 "duplicate-photo-finder/": [
 "0954acb5cdb2",
 "2026-12-04"
+],
+"dwdm-channel-calculator/": [
+"7c723a5ec551",
+"2026-12-11"
 ],
 "dynes-to-newtons/": [
 "7c53730d6e47",
@@ -23403,6 +23851,10 @@
 "2518444dd0de",
 "2026-12-09"
 ],
+"eirp-calculator/": [
+"6855b4ae8e6e",
+"2026-12-11"
+],
 "eisenhower-matrix/": [
 "315538e2289a",
 "2026-12-10"
@@ -23454,6 +23906,14 @@
 "energy-converter/": [
 "7656835a87b1",
 "2026-12-09"
+],
+"epon-splitter-calculator/": [
+"341d4ebdfd6e",
+"2026-12-11"
+],
+"erlang-b-calculator/": [
+"d5dc80f4bb4e",
+"2026-12-11"
 ],
 "est-to-aest/": [
 "2fd5a2ba996c",
@@ -24743,6 +25203,22 @@
 "97e51798e2f8",
 "2026-12-04"
 ],
+"fiber-bend-radius-calculator/": [
+"27c120c17e40",
+"2026-12-11"
+],
+"fiber-cable-length-calculator/": [
+"6dd05576b269",
+"2026-12-11"
+],
+"fiber-latency-calculator/": [
+"61015a6cc38a",
+"2026-12-11"
+],
+"fiber-optic-loss-calculator/": [
+"26ba6b2b1ba3",
+"2026-12-11"
+],
 "fibonacci-calculator/": [
 "9acacc3ddf5d",
 "2026-12-04"
@@ -24911,6 +25387,10 @@
 "105abecbbcbe",
 "2026-12-04"
 ],
+"free-space-path-loss-calculator/": [
+"82a1ec6335ef",
+"2026-12-11"
+],
 "freelance-rate-calculator/": [
 "081d99e7ec84",
 "2026-12-04"
@@ -24919,9 +25399,25 @@
 "80474b31fad6",
 "2026-12-09"
 ],
+"fresnel-zone-calculator/": [
+"df7cb839f3b8",
+"2026-12-11"
+],
 "ft-s2-to-m-s2/": [
 "0f59be8ff46a",
 "2026-12-09"
+],
+"ftth-link-loss-calculator/": [
+"0c93ae26cc4e",
+"2026-12-11"
+],
+"ftth-pon-port-calculator/": [
+"ce9f57fe5391",
+"2026-12-11"
+],
+"ftth-roi-calculator/": [
+"b3e86bc07b5c",
+"2026-12-11"
 ],
 "fuel-cost-calculator/": [
 "45af11234987",
@@ -25855,6 +26351,10 @@
 "27fd755d5bf5",
 "2026-12-09"
 ],
+"gpon-splitter-calculator/": [
+"9f52c747541a",
+"2026-12-11"
+],
 "grade-calculator/": [
 "48cabf29f340",
 "2026-12-04"
@@ -26054,6 +26554,10 @@
 "gyd-to-usd/": [
 "236f22189a6f",
 "2026-12-09"
+],
+"h264-vs-h265-storage-calculator/": [
+"6a906f01a644",
+"2026-12-11"
 ],
 "habit-tracker/": [
 "210630fbe0aa",
@@ -26687,6 +27191,14 @@
 "fffb31c9287e",
 "2026-12-04"
 ],
+"internet-speed-percentage-calculator/": [
+"d7fb14456add",
+"2026-12-11"
+],
+"internet-speed-requirement-calculator/": [
+"620d409b6e43",
+"2026-12-11"
+],
 "internet-speed-test/": [
 "e54bdb73e729",
 "2026-12-04"
@@ -26731,6 +27243,10 @@
 "88eacd154c33",
 "2026-12-04"
 ],
+"ip-camera-ip-planner/": [
+"0acc4e3c0ec4",
+"2026-12-11"
+],
 "iqd-to-usd/": [
 "f909b6a3ab9a",
 "2026-12-09"
@@ -26766,6 +27282,30 @@
 "islamic-inheritance-calculator/": [
 "b9731e4c92be",
 "2026-12-04"
+],
+"isp-bandwidth-cost-calculator/": [
+"7f48b68907dc",
+"2026-12-11"
+],
+"isp-cctv-tools/": [
+"f2d9641898d8",
+"2026-12-11"
+],
+"isp-contention-ratio-calculator/": [
+"e4d1d8875e3c",
+"2026-12-11"
+],
+"isp-plan-pricing-calculator/": [
+"68db62789078",
+"2026-12-11"
+],
+"isp-subscriber-growth-calculator/": [
+"5a66c7f96824",
+"2026-12-11"
+],
+"isp/": [
+"4f16db181674",
+"2026-12-11"
 ],
 "israel-vat-calculator/": [
 "6f5b96859a8c",
@@ -28051,6 +28591,10 @@
 "470000a1fd0e",
 "2026-12-04"
 ],
+"log-storage-calculator/": [
+"cfe8caf946cd",
+"2026-12-11"
+],
 "logo-maker/": [
 "2262ea139e5a",
 "2026-12-04"
@@ -28410,6 +28954,10 @@
 "megabits-to-mb/": [
 "4fc990cf2863",
 "2026-12-09"
+],
+"megapixel-calculator/": [
+"c9c4472d3cdc",
+"2026-12-11"
 ],
 "megawatts-to-gigawatts/": [
 "9f15b3b8b709",
@@ -29255,6 +29803,10 @@
 "b120a188a3df",
 "2026-12-09"
 ],
+"mtu-mss-calculator/": [
+"7796e70a56de",
+"2026-12-11"
+],
 "mulch-soil-calculator/": [
 "6106faa4294b",
 "2026-12-04"
@@ -29420,8 +29972,8 @@
 "2026-12-09"
 ],
 "new/": [
-"30a4b3b3dc8f",
-"2026-12-10"
+"16c88bbbedec",
+"2026-12-11"
 ],
 "newtons-to-dynes/": [
 "97e3b09c7839",
@@ -29450,6 +30002,10 @@
 "nigeria-vat-calculator/": [
 "18a6e3825614",
 "2026-12-09"
+],
+"ninety-fifth-percentile-calculator/": [
+"32090d97ec1e",
+"2026-12-11"
 ],
 "nio-to-usd/": [
 "2cd0f24a7282",
@@ -29506,6 +30062,10 @@
 "number-to-words/": [
 "dacec89036a3",
 "2026-12-04"
+],
+"numerical-aperture-calculator/": [
+"6e11c735d809",
+"2026-12-11"
 ],
 "nzd-to-aud/": [
 "8d6a638466f4",
@@ -29655,9 +30215,17 @@
 "8644fcb145f3",
 "2026-12-04"
 ],
+"onu-rx-power-checker/": [
+"016a03b4108c",
+"2026-12-11"
+],
 "open-graph-preview-checker/": [
 "714985ffd2ba",
 "2026-12-04"
+],
+"optical-power-budget-calculator/": [
+"1e945cc9ee38",
+"2026-12-11"
 ],
 "org-chart-maker/": [
 "1df64598915c",
@@ -29666,6 +30234,14 @@
 "organize-pdf-pages/": [
 "d047e7b10aea",
 "2026-12-04"
+],
+"otdr-attenuation-calculator/": [
+"d5a89cf26551",
+"2026-12-11"
+],
+"otdr-pulse-width-calculator/": [
+"d18ea8df567a",
+"2026-12-11"
 ],
 "ounces-force-to-newtons/": [
 "4d86e3bb664d",
@@ -30067,6 +30643,10 @@
 "548af027dd9a",
 "2026-12-04"
 ],
+"ping-jitter-calculator/": [
+"83361f7d0018",
+"2026-12-11"
+],
 "pints-to-cups/": [
 "f3df92016e14",
 "2026-12-09"
@@ -30215,6 +30795,14 @@
 "e1e37db9838e",
 "2026-12-04"
 ],
+"poe-calculator/": [
+"ba2104a75beb",
+"2026-12-11"
+],
+"poe-voltage-drop-calculator/": [
+"82f88d335288",
+"2026-12-11"
+],
 "poland-vat-calculator/": [
 "6214751db438",
 "2026-12-09"
@@ -30222,6 +30810,14 @@
 "pomodoro-timer/": [
 "2b8faf71d4a8",
 "2026-12-04"
+],
+"pon-bandwidth-calculator/": [
+"b990f24cdc92",
+"2026-12-11"
+],
+"pon-max-distance-calculator/": [
+"37b88b258b1c",
+"2026-12-11"
 ],
 "portugal-vat-calculator/": [
 "d1d89d3a3c27",
@@ -30659,6 +31255,10 @@
 "a6f8f0859a08",
 "2026-12-04"
 ],
+"rack-unit-calculator/": [
+"65b82204518b",
+"2026-12-11"
+],
 "radians-to-arcminutes/": [
 "cc7448e830cf",
 "2026-12-09"
@@ -30682,6 +31282,10 @@
 "radians-to-turns/": [
 "bb8c4f9f6892",
 "2026-12-09"
+],
+"raid-calculator/": [
+"0cdd170a1c0c",
+"2026-12-11"
 ],
 "rail-fence-cipher/": [
 "22d9278ef5b4",
@@ -31055,6 +31659,10 @@
 "24790288c2c4",
 "2026-12-09"
 ],
+"rtsp-url-generator/": [
+"d4efaf8179b9",
+"2026-12-11"
+],
 "rub-to-usd/": [
 "a64a6ee12e4f",
 "2026-12-09"
@@ -31290,6 +31898,10 @@
 "serp-snippet-preview/": [
 "0c834b2b3e6e",
 "2026-12-04"
+],
+"server-room-btu-calculator/": [
+"05169097896a",
+"2026-12-11"
 ],
 "sgd-to-eur/": [
 "1b3b022e5239",
@@ -31582,6 +32194,10 @@
 "spin-the-wheel/": [
 "6ca915af35b2",
 "2026-12-04"
+],
+"splice-loss-calculator/": [
+"d5dad79882bc",
+"2026-12-11"
 ],
 "split-bill-calculator/": [
 "88803ea439a8",
@@ -32499,6 +33115,10 @@
 "c2659d335baa",
 "2026-12-04"
 ],
+"streaming-data-usage-calculator/": [
+"d6f154835986",
+"2026-12-11"
+],
 "strikethrough-text-generator/": [
 "5e25492b8051",
 "2026-12-04"
@@ -32518,6 +33138,10 @@
 "subnet-calculator/": [
 "d1cbf984a6c1",
 "2026-12-04"
+],
+"subnet-size-calculator/": [
+"44dbbf386bb5",
+"2026-12-11"
 ],
 "subscription-tracker/": [
 "720c302f7038",
@@ -32643,6 +33267,10 @@
 "0eb67177f103",
 "2026-12-04"
 ],
+"take-rate-calculator/": [
+"4d457bc8ec63",
+"2026-12-11"
+],
 "tally-counter/": [
 "e39e07cf8353",
 "2026-12-04"
@@ -32674,6 +33302,10 @@
 "tb-to-tib/": [
 "2002ed5ce14a",
 "2026-12-09"
+],
+"tcp-throughput-calculator/": [
+"b4c505cad591",
+"2026-12-11"
 ],
 "tdee-calculator/": [
 "d0be50069b83",
@@ -33839,6 +34471,10 @@
 "6d4f61ae4709",
 "2026-12-10"
 ],
+"transfer-speed-calculator/": [
+"58cf6d479171",
+"2026-12-11"
+],
 "translator/": [
 "2c9ea3f27571",
 "2026-12-04"
@@ -34043,6 +34679,10 @@
 "5e9b6b495930",
 "2026-12-04"
 ],
+"upload-time-calculator/": [
+"0ad6d9e06af8",
+"2026-12-11"
+],
 "ups-battery-backup-calculator/": [
 "c9734fddd70e",
 "2026-12-04"
@@ -34050,6 +34690,10 @@
 "upside-down-text/": [
 "1d7aeb2eaac4",
 "2026-12-04"
+],
+"uptime-sla-calculator/": [
+"09bc9f9603e1",
+"2026-12-11"
 ],
 "urdu-keyboard-layout-fixer/": [
 "fca733873a95",
@@ -34751,6 +35395,10 @@
 "9203b5364c24",
 "2026-12-04"
 ],
+"voip-bandwidth-calculator/": [
+"fe2b3f84908d",
+"2026-12-11"
+],
 "voltage-divider-calculator/": [
 "0901d806907d",
 "2026-12-04"
@@ -34883,6 +35531,10 @@
 "e4e8305e31d5",
 "2026-12-04"
 ],
+"wavelength-frequency-converter/": [
+"e46c42de1de1",
+"2026-12-11"
+],
 "weather-forecast/": [
 "eb15ce2eb2ee",
 "2026-12-04"
@@ -34898,6 +35550,10 @@
 "webp-to-png/": [
 "9366fc25129e",
 "2026-12-04"
+],
+"website-bandwidth-calculator/": [
+"85b97723cf09",
+"2026-12-11"
 ],
 "website-seo-analyzer/": [
 "df75ead30ef4",
@@ -34999,6 +35655,10 @@
 "0f78b4dfba3d",
 "2026-12-04"
 ],
+"wildcard-mask-calculator/": [
+"1a5a65ef811c",
+"2026-12-11"
+],
 "wind-chill-calculator/": [
 "7e1a1ae028f1",
 "2026-12-04"
@@ -35006,6 +35666,10 @@
 "wire-size-calculator/": [
 "35573288f622",
 "2026-12-04"
+],
+"wireless-link-budget-calculator/": [
+"38b35cdcebfb",
+"2026-12-11"
 ],
 "word-counter/": [
 "7b9fa60de926",
@@ -35074,6 +35738,10 @@
 "xcd-to-usd/": [
 "db0bf2947f25",
 "2026-12-09"
+],
+"xgs-pon-splitter-calculator/": [
+"a2f7800128ab",
+"2026-12-11"
 ],
 "xml-formatter/": [
 "ecd927557b52",

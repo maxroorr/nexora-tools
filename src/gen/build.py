@@ -6,7 +6,7 @@ H = pathlib.Path(__file__).parent
 ROOTDIR = H.parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOTDIR / 'site'
 SITE = 'https://tools.nexorallc.co'
-VER = '6.2.0'
+VER = '6.3.0'
 e = lambda s: html.escape(str(s), quote=True)
 
 CATS = {
@@ -34,6 +34,8 @@ CATS = {
   'seo':     ('SEO & Marketing Tools', 'SEO', 'Page speed, broken links, redirects, keyword ideas, SERP preview and schema markup.'),
   'career':  ('Career & Employment Tools', 'Career', 'ATS resume checker, mock interviews, aptitude and personality tests, job tracker and HR letters.'),
   'build':   ('Construction & Home Calculators', 'Construction', 'Paint, tiles, concrete, bricks, steel, solar, UPS, AC tonnage and home energy calculators.'),
+  'isp':     ('ISP, Fiber & Network Tools', 'ISP & Network', 'GPON and EPON splitters, optical power budgets, fiber loss, OTDR, wireless links, VoIP, subnets and ISP business calculators.'),
+  'cctv':    ('CCTV & Security Tools', 'CCTV', 'CCTV storage, bitrate, bandwidth, lens, field of view, DORI, PoE, voltage drop, RTSP addresses and installation quotes.'),
 }
 GROUPS = [
   ('ai', 'Pro & Office', 'Pro Studio editors and a full office suite — premium tools, free.', ['pro', 'office']),
@@ -41,11 +43,11 @@ GROUPS = [
   ('visual', 'Image & Video', 'Photo, video and audio editing in your browser.', ['image', 'media']),
   ('creator', 'Creators', 'Grow on YouTube, Instagram, TikTok and LinkedIn.', ['youtube', 'social']),
   ('numbers', 'Calculators', 'Maths, money, health, dates, units and construction.', ['calc', 'finance', 'health', 'date', 'units', 'build']),
-  ('work', 'Business & Dev', 'Business documents, career tools, developer utilities, SEO and live data.', ['business', 'career', 'dev', 'seo', 'net']),
+  ('work', 'Business & Dev', 'Business documents, career tools, developer utilities, SEO and live data.', ['business', 'career', 'dev', 'seo', 'net', 'isp', 'cctv']),
   ('more', 'Learn & Everyday', 'Education, Islamic and regional tools, games and daily helpers.', ['edu', 'pk', 'games', 'gen', 'life']),
 ]
 GROUP_OF = {c: g for g in GROUPS for c in g[3]}
-MONO = {'calc': '%', 'finance': '$', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶', 'pro': '★', 'business': 'B', 'social': '#', 'edu': 'E', 'pk': '☾', 'ai': 'AI', 'office': '▦', 'games': '♞', 'seo': '↗', 'build': '⌂', 'career': '✔'}
+MONO = {'isp': '≋', 'cctv': '◉', 'calc': '%', 'finance': '$', 'health': '♥', 'date': '31', 'units': '⇄', 'text': 'Aa', 'dev': '</>', 'image': '▣', 'pdf': 'PDF', 'gen': '✦', 'life': '◷', 'net': '⇅', 'media': '▶', 'youtube': '▶', 'pro': '★', 'business': 'B', 'social': '#', 'edu': 'E', 'pk': '☾', 'ai': 'AI', 'office': '▦', 'games': '♞', 'seo': '↗', 'build': '⌂', 'career': '✔'}
 
 REGIONAL = re.compile(r'urdu|sindhi|pakistan|^pta-|pkr|marla|kanal|tola|maund|(^|-)pkt(-|$)|(^|-)ist(-|$)|^bps-|mdcat|cash-denomination|bank-profit-tax|property-transfer-tax|-inr|inr-|zakat|qibla|sehri|tasbeeh|islamic')
 
@@ -171,6 +173,8 @@ G = {  # white glyphs drawn on the clay icons (24x24, stroke)
  'office': '<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11M13 13h5M13 16.5h3"/>',
  'career': '<rect x="3" y="7.5" width="18" height="12.5" rx="3"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3 13h18M10.5 13v1.5h3V13"/>',
  'build': '<path d="M3 20.5h18M5 20.5V10l7-5.5 7 5.5v10.5M9.5 20.5v-6h5v6M3 11l9-7 9 7"/>',
+ 'isp': '<path d="M3 17c5 0 5-10 10-10h8"/><path d="M3 12c4 0 5-2 8-2h10"/><path d="M3 7c5 0 5 10 10 10h8"/>',
+ 'cctv': '<path d="M4 9l12-3.5 2 6-12 3.5z"/><path d="M8.5 14.3V18H4"/><path d="M4 15.5V20.5"/><path d="M18.6 9.6l2.2-.6"/>',
  'seo': '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M7.5 12.5l2-2.5 2 1.5 2.5-3.5"/>',
  'games': '<path d="M7 8h10a4.5 4.5 0 0 1 4.3 5.8l-1 3.2a2.4 2.4 0 0 1-4 .9L14.5 16h-5l-1.8 1.9a2.4 2.4 0 0 1-4-.9l-1-3.2A4.5 4.5 0 0 1 7 8z"/><path d="M8 11v3M6.5 12.5h3M15.5 12h.01M17.5 13.5h.01"/>',
 }
@@ -397,7 +401,8 @@ self.addEventListener('fetch', e => {
 # ======================= v5 theme: workspace shell (sidebar + boxes), five colours =======================
 EMO = {'pdf': '<svg class=i><use href=/assets/icons.svg#pdf /></svg>', 'image': '<svg class=i><use href=/assets/icons.svg#image /></svg>', 'calc': '<svg class=i><use href=/assets/icons.svg#calc /></svg>', 'finance': '<svg class=i><use href=/assets/icons.svg#finance /></svg>', 'units': '<svg class=i><use href=/assets/icons.svg#units /></svg>', 'text': '<svg class=i><use href=/assets/icons.svg#text /></svg>', 'media': '<svg class=i><use href=/assets/icons.svg#media /></svg>', 'dev': '<svg class=i><use href=/assets/icons.svg#dev /></svg>', 'health': '<svg class=i><use href=/assets/icons.svg#health /></svg>', 'date': '<svg class=i><use href=/assets/icons.svg#date /></svg>', 'business': '<svg class=i><use href=/assets/icons.svg#business /></svg>', 'career': '<svg class=i><use href=/assets/icons.svg#career /></svg>', 'edu': '<svg class=i><use href=/assets/icons.svg#edu /></svg>', 'gen': '<svg class=i><use href=/assets/icons.svg#gen /></svg>', 'seo': '<svg class=i><use href=/assets/icons.svg#seo /></svg>',
        'youtube': '<svg class=i><use href=/assets/icons.svg#youtube /></svg>', 'social': '<svg class=i><use href=/assets/icons.svg#social /></svg>', 'build': '<svg class=i><use href=/assets/icons.svg#build /></svg>', 'office': '<svg class=i><use href=/assets/icons.svg#office /></svg>', 'pro': '<svg class=i><use href=/assets/icons.svg#star /></svg>', 'net': '<svg class=i><use href=/assets/icons.svg#net /></svg>', 'life': '<svg class=i><use href=/assets/icons.svg#life /></svg>', 'games': '<svg class=i><use href=/assets/icons.svg#games /></svg>', 'pk': '<svg class=i><use href=/assets/icons.svg#pk /></svg>'}
-HOME_ORDER = ['pdf', 'image', 'calc', 'finance', 'units', 'text', 'media', 'dev', 'health', 'date', 'business', 'career', 'edu', 'gen', 'seo', 'youtube', 'social', 'build', 'office', 'pro', 'net', 'life', 'games', 'pk']
+EMO.update({k: f'<svg class=i><use href=/assets/icons.svg#{k} /></svg>' for k in ('isp', 'cctv')})
+HOME_ORDER = ['pdf', 'image', 'calc', 'finance', 'units', 'text', 'media', 'dev', 'isp', 'cctv', 'health', 'date', 'business', 'career', 'edu', 'gen', 'seo', 'youtube', 'social', 'build', 'office', 'pro', 'net', 'life', 'games', 'pk']
 CORD = [c for c in HOME_ORDER if c in CATS] + [c for c in CATS if c not in HOME_ORDER]
 def ic(cat, cls=''):
     return f'<i class="em {cls}{" c2" if CORD.index(cat) % 2 else ""}" aria-hidden="true">{EMO.get(cat, "<svg class=i><use href=/assets/icons.svg#gen /></svg>")}</i>'
@@ -424,7 +429,7 @@ def header(root, active=None):
 
 def footer(root):
     cols = ''.join(f'<div><h3>{e(label)}</h3><ul>' + ''.join(f'<li><a href="{root}{k}/">{e(CATS[k][1])}</a></li>' for k in gc) + '</ul></div>' for gid, label, gdesc, gc in GROUPS)
-    return f'''<footer class="ft"><div class="wrap"><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}all/">All Tools A–Z</a></li><li><a href="{root}new/">Newly Added</a></li><li><a href="{root}kits/">Toolkits</a></li><li><a href="{root}workspace/">My Workspace</a></li><li><a href="{root}account/">Sign In</a></li><li><a href="{root}blog/">Blog</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="#" data-x-request>Request A Tool</a></li></ul></div></div>
+    return f'''<footer class="ft"><div class="wrap"><p class="live-box ft-live" hidden><span class="dot"></span><b data-live="online">1</b> people using NEXORA Tools right now · <b data-live="total">0</b> visits so far</p><div class="cols">{cols}<div><h3>NEXORA Tools</h3><ul><li><a href="{root}all/">All Tools A–Z</a></li><li><a href="{root}new/">Newly Added</a></li><li><a href="{root}kits/">Toolkits</a></li><li><a href="{root}isp-cctv-tools/">ISP, Fiber And CCTV Tools</a></li><li><a href="{root}workspace/">My Workspace</a></li><li><a href="{root}account/">Sign In</a></li><li><a href="{root}blog/">Blog</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}contact/">Contact</a></li><li><a href="{root}privacy/">Privacy Policy</a></li><li><a href="{root}terms/">Terms Of Use</a></li><li><a href="#" data-x-request>Request A Tool</a></li></ul></div></div>
 <div class="bar"><span>© {datetime.date.today().year} NEXORA Tools. Free tools, no sign-up, your files never leave your device.</span><span>Made by <a href="https://www.linkedin.com/company/nexorallc-official" rel="noopener">NEXORA LLC</a></span></div></div></footer><button id="top" type="button" aria-label="Back to top">↑</button></div>'''
 
 import ticons as _ti
@@ -542,6 +547,36 @@ def kit_page(k, em, n, d, ts):
     return head(f'{n} – {len(tl)} Free Online Tools In One Place | NEXORA Tools', f'{n}: {d} {len(tl)} free online tools in one place, no sign-up.', f'kits/{k}/', root, _ldj(ld)) + body(root, inner) + '</body></html>'
 
 UICONS = {'user': '<circle cx="12" cy="8" r="4"/><path d="M4 20.5c1.2-3.6 4.2-5.5 8-5.5s6.8 1.9 8 5.5"/>', 'board': '<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/>'}
+def isp_portal():
+    from tools import isp_cctv as IC
+    import json as _j, csv as _csv, io as _io
+    root = '../'; tests = {}
+    from pathlib import Path as _P
+    tp = _P(__file__).parent / 'isp_tests.json'
+    if tp.exists(): tests = _j.loads(tp.read_text())
+    by = {}
+    for r in IC.REG:
+        if r['slug'] in BY: by.setdefault(r['section'], []).append(BY[r['slug']])
+    reg = []
+    for r in IC.REG:
+        if r['slug'] not in BY: continue
+        t = BY[r['slug']]
+        reg.append({'name': t['name'], 'category': r['category'], 'section': r['section'], 'url': f'{SITE}/{t["slug"]}/', 'description': t['desc'], 'seo_title': f'{t["name"]} – Free Online Tool | NEXORA Tools', 'keywords': t.get('kw', ''), 'result_type': r['kind'], 'implementation_status': 'Published', 'test_status': tests.get(r['slug'], 'Not Run'), 'test_values': [[a, b] for a, b in r['tv']]})
+    for sec, slugs in IC.EXISTING.items():
+        for sl in slugs:
+            if sl in BY:
+                t = BY[sl]; by.setdefault(sec, []).append(t)
+                reg.append({'name': t['name'], 'category': IC.SECTIONS[sec], 'section': sec, 'url': f'{SITE}/{sl}/', 'description': t['desc'], 'seo_title': f'{t["name"]} – Free Online Tool | NEXORA Tools', 'keywords': t.get('kw', ''), 'result_type': 'Existing Tool', 'implementation_status': 'Published', 'test_status': 'Earlier Release', 'test_values': []})
+    reg.sort(key=lambda x: (x['section'], x['name']))
+    buf = _io.StringIO(); wr = _csv.writer(buf); wr.writerow(['Section', 'Category', 'Name', 'URL', 'Description', 'Result Type', 'Implementation Status', 'Test Status'])
+    for x in reg: wr.writerow([x['section'], x['category'], x['name'], x['url'], x['description'], x['result_type'], x['implementation_status'], x['test_status']])
+    n = sum(len(v) for v in by.values()); passed = sum(1 for x in reg if x['test_status'] == 'Passed')
+    panels = ''.join(panel(sec, IC.SECTIONS[sec], '', f'{len(by.get(sec, []))} Tools', ''.join(tile(t, root) for t in sorted(by.get(sec, []), key=lambda t: -t.get('pop', 0))), wide=True) for sec in sorted(IC.SECTIONS))
+    ld = _j.dumps({'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'ISP, Fiber Optic And CCTV Tools', 'url': f'{SITE}/isp-cctv-tools/', 'description': f'{n} free calculators and utilities for internet providers, network engineers, FTTH technicians and CCTV installers.', 'hasPart': [{'@type': 'WebApplication', 'name': x['name'], 'url': x['url'], 'applicationCategory': 'UtilitiesApplication', 'operatingSystem': 'Any', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}} for x in reg]})
+    inner = header(root, 'isp-cctv-tools/') + f'<main class="wrap">{ad()}<nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>ISP, Fiber And CCTV Tools</span></nav><div class="phead"><i class="em l"><svg class=i><use href=/assets/icons.svg#isp /></svg></i><div><h1>ISP, Fiber Optic And CCTV Tools</h1><p>{n} free tools for internet providers, network engineers, FTTH technicians, CCTV installers and security companies. Every calculator shows its formula and a worked example, and says clearly whether a figure is calculated, typical or measured.</p></div></div><div class="row" style="margin:0 0 18px"><a class="btn sm" href="{root}isp/">All ISP And Network Tools</a><a class="btn ghost sm" href="{root}cctv/">All CCTV Tools</a><a class="btn ghost sm" href="registry.csv" download>Download The Tool Registry (CSV)</a></div><div class="pns all">{panels}</div><section class="sec"><h2>How These Tools Are Checked</h2><p class="mute" style="max-width:74ch;line-height:1.6;margin-top:8px">Each new calculator in this collection carries a worked example whose answer was computed separately from the page, and an automated test opens the page and compares the two. {passed} of the {len(IC.REG)} new tools pass that check in this release. Live tools such as the Internet Speed Test measure your own connection; everything labelled a calculator is a design estimate and should be confirmed with an instrument on site.</p></section>{ad()}</main><script type="application/ld+json">{ld}</script>' + footer(root)
+    page = head(f'ISP, Fiber Optic And CCTV Tools – {n} Free Calculators | NEXORA Tools', 'Free GPON and EPON splitter, optical power budget, fiber loss, PoE, CCTV storage, bitrate, lens and DORI calculators for ISPs, network engineers and installers.', 'isp-cctv-tools/', root) + body(root, inner) + '</body></html>'
+    return page, _j.dumps({'generated_for': SITE, 'tools': reg}, indent=1, ensure_ascii=False), buf.getvalue()
+
 def workspace_page():
     root = '../'
     inner = header(root, 'workspace/') + f'<main class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="{root}">Home</a><span>/</span><span>My Workspace</span></nav><div class="phead"><i class="em l"><svg class=i><use href=/assets/icons.svg#board /></svg></i><div><h1>My Workspace</h1><p>Your own dashboard of tools. Add the ones you use every day, group them into collections and open any of them in one click.</p></div></div><div id="ws-app"><p class="mute">Loading your workspace…</p></div><noscript><p class="empty">Your workspace needs JavaScript to be turned on.</p></noscript></main>' + footer(root)
@@ -656,6 +691,7 @@ def build():
         w(f'{old}/index.html', f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved | NEXORA Tools</title><link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0;url={u}"><meta name="robots" content="noindex, follow"></head><body><p>This page has moved to <a href="{u}">{u}</a>.</p><script>location.replace("{u}")</script></body></html>')
     w('new/index.html', new_page())
     w('all/index.html', all_page())
+    _pg, _rj, _rc = isp_portal(); w('isp-cctv-tools/index.html', _pg); w('isp-cctv-tools/registry.json', _rj); w('isp-cctv-tools/registry.csv', _rc)
     w('workspace/index.html', workspace_page()); w('account/index.html', account_page())
     w('favourites/index.html', f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved | NEXORA Tools</title><link rel="canonical" href="{SITE}/workspace/"><meta http-equiv="refresh" content="0;url={SITE}/workspace/"><meta name="robots" content="noindex, follow"></head><body><p>Your favourites now live in <a href="{SITE}/workspace/">My Workspace</a>.</p></body></html>'); w('kits/index.html', kits_index())
     for kk in KITS: w(f'kits/{kk[0]}/index.html', kit_page(*kk))
@@ -666,7 +702,7 @@ def build():
     w('404.html', head('Page Not Found | NEXORA Tools', 'This page does not exist.', '404', '/', noindex=True) .replace('href="/assets', 'href="/assets') + body('/', header('/') + '<main class="wrap"><div class="prose-page"><h1>We Could Not Find That Page</h1><p class="mute" style="margin-top:10px">Search above or go back to the <a href="/">home page</a> to see every tool.</p></div></main>' + footer('/')) + '</body></html>')
     w('search.json', json.dumps([{'n': t['name'], 'u': t['slug'] + '/', 'c': t['cat'], 'cn': CATS[t['cat']][1], 'k': t.get('kw', '') + ' ' + t['desc'], 'p': t.get('pop', 0)} for t in TOOLS], separators=(',', ':')))
     today = datetime.date.today().isoformat()
-    urls = ['', 'new/', 'all/', 'kits/'] + [f'kits/{kk[0]}/' for kk in KITS] + ([f'blog/topic/{tslug(tg)}/' for tg in TAGS] if BLOG else []) + (['blog/'] + [f'blog/{p["slug"]}/' for p in BLOG] if BLOG else []) + [k + '/' for k in CATS] + [t['slug'] + '/' for t in TOOLS] + [s + '/' for s in PAGES]
+    urls = ['', 'new/', 'all/', 'kits/', 'isp-cctv-tools/'] + [f'kits/{kk[0]}/' for kk in KITS] + ([f'blog/topic/{tslug(tg)}/' for tg in TAGS] if BLOG else []) + (['blog/'] + [f'blog/{p["slug"]}/' for p in BLOG] if BLOG else []) + [k + '/' for k in CATS] + [t['slug'] + '/' for t in TOOLS] + [s + '/' for s in PAGES]
     import hashlib
     LMF = ROOTDIR / 'gen' / 'lastmod.json'
     LM = json.loads(LMF.read_text()) if LMF.exists() else {}

@@ -76,12 +76,15 @@ T = {
  'chart': '<path d="M4 20.5V4"/><path d="M4 20.5h16.5"/><path d="M8.5 16.5v-5M12.5 16.5V7.5M16.5 16.5v-7"/>',
  'trophy': '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4"/><path d="M12 13v4M8.5 20.5h7M10 17h4v3.5h-4z"/>',
  'mouse': '<rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v4"/>',
+ 'fiber': '<path d="M3 17c5 0 5-10 10-10h8"/><path d="M3 12c4 0 5-2 8-2h10"/><path d="M3 7c5 0 5 10 10 10h8"/>',
+ 'cam': '<path d="M4 9l12-3.5 2 6-12 3.5z"/><path d="M8.5 14.3V18H4"/><path d="M4 15.5V20.5"/><path d="M18.6 9.6l2.2-.6"/>',
+ 'disk': '<ellipse cx="12" cy="6.5" rx="8" ry="3"/><path d="M4 6.5v11c0 1.7 3.6 3 8 3s8-1.3 8-3v-11"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
  'spark': '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.500 2.500M15.500 15.500 18 18M18 6l-2.500 2.500M8.500 15.500 6 18"/>',
 }
 T = {k: re.sub(r'(\.\d)00', r'\1', v) for k, v in T.items()}
 W = lambda alts: re.compile(r'(?:^|-)(?:' + alts + r')[a-z]*(?:-|$)')
 RULES = [(re.compile(p[1:]) if p.startswith('~') else W(p), i) for p, i in [
- ('~^time-in-', 'pin'), ('chart|graph|pie|timeline', 'chart'), ('bracket|scoreboard|score|tournament|chess|bingo', 'trophy'), ('mouse|click|cps', 'mouse'), ('~-c-to-f$|-f-to-c$', 'thermo'), ('qr', 'qr'), ('barcode', 'barcode'), ('password|passphrase|pin', 'lock'), ('hash|md5|sha|checksum|uuid', 'hash'),
+ ('~^time-in-', 'pin'), ('gpon|epon|pon|onu|otdr|optical|splice|dwdm|ftth|fiber|dispersion|aperture|wavelength', 'fiber'), ('raid|hdd|storage', 'disk'), ('lens|dori|megapixel|rtsp|nvr', 'cam'), ('poe|eirp|dbm', 'bolt'), ('fresnel|wireless|path|ping|jitter|contention|bandwidth', 'wifi'), ('subnet|wildcard|mtu|tcp|rack', 'cpu'), ('voip|erlang', 'phone'), ('cctv|camera', 'cam'), ('chart|graph|pie|timeline', 'chart'), ('bracket|scoreboard|score|tournament|chess|bingo', 'trophy'), ('mouse|click|cps', 'mouse'), ('~-c-to-f$|-f-to-c$', 'thermo'), ('qr', 'qr'), ('barcode', 'barcode'), ('password|passphrase', 'lock'), ('hash|md5|sha|checksum|uuid', 'hash'),
  ('encrypt|decrypt|cipher|security|ssl|privacy', 'shield'), ('json|yaml|xml|csv', 'braces'), ('html|css|javascript|code|regex|minif|beautif|sql|markdown|api|cron', 'code'), ('binary|hex|octal|base64|ascii|unicode', 'cpu'),
  ('merge|combine|join', 'merge'), ('split|scissor|remov|eraser|cutter|trim', 'split'), ('compress|reduce|optimi', 'compress'), ('crop', 'crop'), ('resize|resizer|enlarge', 'resize'), ('ocr|scan|scanner|extract', 'search'), ('enhanc|upscal|sharpen|ai|cartoon|filter|effect', 'spark'), ('handwrit|signature|sign|draw|sketch|whiteboard', 'pen'), ('counter|count', 'hash'), ('logo|background|photo|image|picture|jpg|jpeg|png|webp|heic|svg|gif|meme|sticker|collage|watermark|blur|favicon|icon', 'image'), ('color|colour|palette|gradient|rgb', 'palette'),
  ('youtube|thumbnail', 'play'), ('video|mp4|screen|subtitle', 'video'), ('audio|mp3|music|song|sound|bpm|metronome|ringtone', 'music'), ('voice|speech|mic|dictation', 'mic'),
@@ -97,7 +100,7 @@ RULES = [(re.compile(p[1:]) if p.startswith('~') else W(p), i) for p, i in [
  ('factor|prime|fraction|divis|gcd|lcm|ratio|average|mean|median', 'divide'), ('random|dice|coin|spin|picker|lottery|shuffle|wheel|name', 'dice'),
  ('word|character|text|letter|case|font|lorem|paragraph|sentence|typing|translat', 'text'), ('list|sort|duplicate|line', 'list'), ('email|mail|newsletter', 'mail'), ('phone|sms|call', 'phone'),
  ('whatsapp|caption|bio|hashtag|tweet|instagram|facebook|tiktok|social|post|comment|content|linkedin', 'chat'), ('seo|keyword|meta|serp|search|sitemap|robots', 'search'), ('url|link|slug|redirect|utm|domain', 'link'), ('ip|dns|wifi|internet|network|ping|whois|browser', 'wifi'),
- ('prayer|qibla|hijri|islamic|ramadan|quran|tasbih|namaz', 'moon'), ('wedding|guest|marriage', 'ring'), ('gift', 'gift'), ('grocery|shopping|cart|unit|inventory|lead', 'cart'), ('car|fuel|mileage|vehicle|petrol|gas|bike', 'car'), ('travel|flight|trip|packing', 'plane'),
+ ('prayer|qibla|hijri|islamic|ramadan|quran|tasbih|namaz', 'moon'), ('wedding|guest|marriage', 'ring'), ('gift', 'gift'), ('~unit-price', 'cart'), ('grocery|shopping|cart|inventory|lead', 'cart'), ('car|fuel|mileage|vehicle|petrol|gas|bike', 'car'), ('travel|flight|trip|packing', 'plane'),
  ('rent|house|home|room|renovation|cleaning|chore', 'house'), ('paint|tile|brick|concrete|cement|construction|flooring|roof|wall|steel', 'brick'), ('note|memo|sticky|journal|diary|bookmark', 'note'), ('tracker|log|checklist|todo|habit|goal|planner|schedule|timetable|kanban', 'check'),
  ('sign|signature|draw|sketch|edit|whiteboard', 'pen'), ('print', 'print'), ('~-to-|convert', 'swap'), ('calculator|calc', 'calc'), ('generator|maker|creator|builder', 'spark'),
 ]]
