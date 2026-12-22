@@ -129,7 +129,15 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
     <label class="field"><span>Password</span><input class="input" id="lPass" type="password" autocomplete="current-password" required></label>
     <div class="err" id="lErr" role="alert"></div>
     <button class="btn pri" id="lBtn" style="width:100%;justify-content:center">Sign In</button>
-    <p class="small muted" style="margin:14px 0 0">Sign In With Your Sendvora Admin Account. Only Admin Accounts Can Open This Dashboard.</p>
+    <p class="small" style="margin:12px 0 0;text-align:center"><a href="#" id="lForgot">Forgot Password?</a></p>
+    <p class="small muted" style="margin:10px 0 0">Sign In With Your Sendvora Admin Account. Only Admin Accounts Can Open This Dashboard.</p>
+  </form>
+  <form id="newPassForm" class="hide" autocomplete="off">
+    <div class="logo"><img src="mark.svg" alt=""><div><b>Set A New Password</b><span>Sendvora Admin</span></div></div>
+    <label class="field"><span>New Password (At Least 8 Characters)</span><input class="input" id="nPass" type="password" autocomplete="new-password" minlength="8" required></label>
+    <label class="field"><span>Repeat New Password</span><input class="input" id="nPass2" type="password" autocomplete="new-password" minlength="8" required></label>
+    <div class="err" id="nErr" role="alert"></div>
+    <button class="btn pri" id="nBtn" style="width:100%;justify-content:center">Save New Password</button>
   </form>
 </div>
 
@@ -370,7 +378,28 @@ $('#loginForm').onsubmit = async e => { e.preventDefault(); const b = $('#lBtn')
   catch (er) { $('#lErr').textContent = er.message; } b.disabled = false; b.textContent = 'Sign In'; };
 $('#out').onclick = () => { fetch(URL_ + '/auth/v1/logout', { method: 'POST', headers: { apikey: KEY, Authorization: 'Bearer ' + S.access } }).catch(() => {}); S.access = S.refresh = null; store.set(null); location.reload(); };
 $('#refresh').onclick = show;
-(async () => { const s = store.get(); if (s && s.refresh) { try { S.email = s.email; await auth({ refresh_token: s.refresh }, 'refresh_token'); await enter(); } catch (e) { store.set(null); } } })();
+const HERE = location.origin + location.pathname;
+$('#lForgot').onclick = async e => { e.preventDefault(); const em = $('#lEmail').value.trim(); const er = $('#lErr');
+  if (!em) { er.textContent = 'Enter Your Admin Email First'; $('#lEmail').focus(); return; }
+  er.style.color = 'var(--muted)'; er.textContent = 'Sending Reset Email…';
+  try { const r = await fetch(URL_ + '/auth/v1/recover?redirect_to=' + encodeURIComponent(HERE), { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ email: em.toLowerCase() }) });
+    if (!r.ok) throw new Error(msg(await r.json().catch(() => ({})), r.status));
+    er.style.color = 'var(--ok)'; er.textContent = 'Reset Email Sent. Open The Link In It On This Device.'; }
+  catch (x) { er.style.color = ''; er.textContent = x.message; } };
+const hp = new URLSearchParams(location.hash.slice(1));
+if (hp.get('error_description')) { $('#lErr').textContent = title(hp.get('error_description').replace(/\+/g, ' ')) + '. Please Request A New Reset Email.'; try { history.replaceState(null, '', HERE); } catch (e) {} }
+if (hp.get('type') === 'recovery' && hp.get('access_token')) {
+  S.access = hp.get('access_token'); S.refresh = hp.get('refresh_token'); try { history.replaceState(null, '', HERE); } catch (e) {}
+  $('#loginForm').classList.add('hide'); $('#newPassForm').classList.remove('hide'); $('#nPass').focus();
+  $('#newPassForm').onsubmit = async e => { e.preventDefault(); const b = $('#nBtn'), er = $('#nErr'); er.textContent = '';
+    if ($('#nPass').value !== $('#nPass2').value) { er.textContent = 'The Two Passwords Do Not Match'; return; }
+    b.disabled = true;
+    try { const r = await fetch(URL_ + '/auth/v1/user', { method: 'PUT', headers: { apikey: KEY, Authorization: 'Bearer ' + S.access, 'Content-Type': 'application/json' }, body: JSON.stringify({ password: $('#nPass').value }) });
+      const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(msg(d, r.status));
+      S.email = d.email || ''; store.set({ refresh: S.refresh, email: S.email }); $('#nPass').value = $('#nPass2').value = ''; toast('Password Changed'); await enter(); }
+    catch (x) { er.textContent = x.message; b.disabled = false; } };
+}
+(async () => { if (hp.get('type') === 'recovery') return; const s = store.get(); if (s && s.refresh) { try { S.email = s.email; await auth({ refresh_token: s.refresh }, 'refresh_token'); await enter(); } catch (e) { store.set(null); } } })();
 </script>
 </body>
 </html>
