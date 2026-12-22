@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sendvora Admin</title>
+<link rel="icon" href="mark.svg">
+<style>
+:root{--bg:#F5F7FB;--card:#fff;--line:#E4E8F1;--text:#141B2D;--muted:#6B7488;--brand:#3557F0;--brand-ink:#2A47D6;--brand-soft:rgba(53,87,240,.08);--navy:#1B2A4E;--ok:#12A150;--warn:#C77700;--bad:#D92D20;--store:#3557F0;--direct:#12A150;--r:14px}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font:14px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{margin:0;letter-spacing:-.01em}
+a{color:var(--brand-ink)}
+.hide{display:none!important}
+/* login */
+.login{min-height:100%;display:grid;place-items:center;padding:24px;background:radial-gradient(900px 500px at 80% -10%,rgba(91,140,255,.22),transparent 60%),radial-gradient(700px 480px at 0% 110%,rgba(53,87,240,.16),transparent 60%),var(--bg)}
+.login form{width:100%;max-width:400px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;box-shadow:0 24px 60px -30px rgba(27,42,78,.35)}
+.login .logo{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.login .logo img{width:36px;height:36px}
+.login .logo b{font-size:18px}
+.login .logo span{display:block;font-size:12px;color:var(--muted)}
+.field{display:block;margin-bottom:14px}
+.field>span{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px}
+.input{width:100%;height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;outline:none;transition:border-color .15s,box-shadow .15s}
+textarea.input{height:auto;padding:10px 12px;min-height:72px;resize:vertical}
+.input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.btn{height:40px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:#fff;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;transition:transform .08s,background .15s,border-color .15s}
+.btn:hover{border-color:#C9D1E3}
+.btn:active{transform:translateY(1px)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand-ink)}
+.btn.sm{height:32px;padding:0 12px;font-size:13px;border-radius:8px}
+.btn.bad{color:var(--bad)}
+.btn[disabled]{opacity:.55;cursor:default}
+.err{color:var(--bad);font-size:13px;min-height:20px;margin:4px 0 10px}
+/* shell */
+.app{display:grid;grid-template-columns:232px 1fr;min-height:100%}
+.side{background:var(--navy);color:#C9D3EA;padding:20px 14px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh}
+.side .logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:16px;padding:4px 8px 18px}
+.side .logo img{width:30px;height:30px}
+.side .logo small{display:block;font-weight:500;font-size:11px;color:#8FA0C8}
+.nav{all:unset;display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;cursor:pointer;font-weight:600;font-size:13.5px;color:#C9D3EA}
+.nav:hover{background:rgba(255,255,255,.06);color:#fff}
+.nav.on{background:rgba(91,140,255,.22);color:#fff}
+.nav:focus-visible,.btn:focus-visible{outline:2px solid #8FB0FF;outline-offset:2px}
+.nav svg{width:17px;height:17px;flex:none}
+.side .foot{margin-top:auto;font-size:12px;color:#8FA0C8;padding:10px}
+.side .foot b{display:block;color:#fff;font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.side .foot button{all:unset;cursor:pointer;color:#B9C7EA;text-decoration:underline;margin-top:6px}
+.main{padding:26px 30px 60px;min-width:0}
+.head{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.head h1{font-size:22px}
+.head .sp{flex:1}
+.head .upd{font-size:12px;color:var(--muted)}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;min-width:0}
+.card h3{font-size:14px;margin-bottom:12px}
+.card h3 small{font-weight:500;color:var(--muted);margin-left:6px}
+.tile .k{font-size:12px;font-weight:600;color:var(--muted)}
+.tile .v{font-size:28px;font-weight:700;letter-spacing:-.02em;margin-top:2px;font-variant-numeric:tabular-nums}
+.tile .s{font-size:12px;color:var(--muted)}
+.tile.store{border-top:3px solid var(--store)}
+.tile.direct{border-top:3px solid var(--direct)}
+.mt{margin-top:14px}
+.note{font-size:12.5px;color:var(--muted);background:var(--brand-soft);border-radius:10px;padding:10px 12px;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:10px;border-bottom:1px solid #EEF1F7;vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tw{overflow:auto}
+.pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:11.5px;font-weight:700;background:#EEF1F7;color:#4A5468;white-space:nowrap}
+.pill.b{background:var(--brand-soft);color:var(--brand-ink)}
+.pill.g{background:rgba(18,161,80,.1);color:#0B7A3B}
+.pill.r{background:rgba(217,45,32,.1);color:var(--bad)}
+.pill.y{background:rgba(199,119,0,.12);color:var(--warn)}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bars{display:flex;align-items:flex-end;gap:3px;height:150px;padding-top:6px}
+.bars .b{flex:1;min-width:0;display:flex;flex-direction:column-reverse;gap:1px;height:100%;position:relative}
+.bars .b i{display:block;border-radius:3px 3px 0 0;min-height:0;transition:height .5s cubic-bezier(.2,.8,.2,1)}
+.bars .b i+i{border-radius:3px 3px 0 0}
+.bars .b:hover i{filter:brightness(.9)}
+.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:6px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.hb{display:grid;grid-template-columns:110px 1fr 54px;gap:10px;align-items:center;font-size:13px;margin:7px 0}
+.hb .t{height:9px;background:#EEF1F7;border-radius:99px;overflow:hidden}
+.hb .t i{display:block;height:100%;border-radius:99px;background:var(--brand);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.hb b{text-align:right;font-variant-numeric:tabular-nums}
+.act{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #EEF1F7;font-size:13px}
+.act:last-child{border:0}
+.act time{color:var(--muted);font-size:12px;white-space:nowrap;margin-left:auto}
+.empty{padding:26px;text-align:center;color:var(--muted)}
+.modal{position:fixed;inset:0;background:rgba(20,27,45,.45);display:grid;place-items:center;padding:20px;z-index:20}
+.modal .box{background:#fff;border-radius:16px;width:100%;max-width:520px;max-height:90vh;overflow:auto;padding:22px}
+.modal h2{font-size:17px;margin-bottom:14px}
+.modal .acts{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;font-size:13px;z-index:30;box-shadow:0 12px 30px -12px rgba(0,0,0,.5)}
+.toast.bad{background:var(--bad)}
+.codes{font-family:Consolas,ui-monospace,monospace;font-size:13px}
+.mnav{display:none}
+@media (max-width:980px){
+  .app{grid-template-columns:1fr}
+  .side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;padding:10px;gap:4px}
+  .side .logo{padding:4px 8px;width:100%}
+  .side .foot{margin:0 0 0 auto;padding:4px 8px}
+  .side .foot b{display:inline}
+  .main{padding:18px 14px 50px}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3,.g2{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="login" id="login">
+  <form id="loginForm" autocomplete="on">
+    <div class="logo"><img src="mark.svg" alt=""><div><b>Sendvora Admin</b><span>NEXORA LLC</span></div></div>
+    <label class="field"><span>Admin Email</span><input class="input" id="lEmail" type="email" autocomplete="username" required></label>
+    <label class="field"><span>Password</span><input class="input" id="lPass" type="password" autocomplete="current-password" required></label>
+    <div class="err" id="lErr" role="alert"></div>
+    <button class="btn pri" id="lBtn" style="width:100%;justify-content:center">Sign In</button>
+    <p class="small muted" style="margin:14px 0 0">Sign In With Your Sendvora Admin Account. Only Admin Accounts Can Open This Dashboard.</p>
+  </form>
+</div>
+
+<div class="app hide" id="app">
+  <aside class="side">
+    <div class="logo"><img src="mark.svg" alt=""><div>Sendvora<small>Admin Dashboard</small></div></div>
+    <nav id="nav" style="display:contents"></nav>
+    <div class="foot"><b id="who"></b><button id="out">Sign Out</button></div>
+  </aside>
+  <main class="main">
+    <div class="head"><h1 id="title"></h1><div class="sp"></div><span class="upd" id="upd"></span><button class="btn sm" id="refresh">Refresh</button></div>
+    <div id="view"></div>
+  </main>
+</div>
+
+<script>
+const URL_ = 'https://bygqlvbrbgkqnexkjjqw.supabase.co';
+const KEY = 'sb_publishable_k8V68aDOArqdaT2kcudyWg_ik1GD_1L';
+const PARTNER = 'https://partner.microsoft.com/en-us/dashboard/products/9NTL05T2MG58/overview';
+const STORE_PAGE = 'https://apps.microsoft.com/detail/9NTL05T2MG58';
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = n => Number(n || 0).toLocaleString('en-US');
+const money = n => '$' + Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const day = s => s ? new Date(s).toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }) : '—';
+const ago = s => { if (!s) return '—'; const m = Math.round((Date.now() - new Date(s)) / 60000); return m < 1 ? 'Just Now' : m < 60 ? m + ' Min Ago' : m < 1440 ? Math.round(m / 60) + ' Hr Ago' : Math.round(m / 1440) + ' Days Ago'; };
+const title = s => String(s || '').replace(/(^|[\s_-])([a-z])/g, (m, a, b) => (a === '_' ? ' ' : a) + b.toUpperCase());
+const lim = n => Number(n) === -1 ? 'Unlimited' : fmt(n);
+
+let S = { access: null, refresh: null, email: '', tab: 'overview', plans: [] };
+const store = { get() { try { return JSON.parse(sessionStorage.getItem('sv_admin') || 'null'); } catch (e) { return null; } }, set(v) { try { v ? sessionStorage.setItem('sv_admin', JSON.stringify(v)) : sessionStorage.removeItem('sv_admin'); } catch (e) {} } };
+
+function toast(t, bad) { const d = document.createElement('div'); d.className = 'toast' + (bad ? ' bad' : ''); d.setAttribute('role', 'status'); d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 3200); }
+function msg(d, status) { const m = d && (d.msg || d.message || d.error_description || d.error); const map = { 'Invalid login credentials': 'Wrong Email Or Password', 'Email not confirmed': 'Please Confirm Your Email First' }; return map[m] || m || ('Server Error (' + status + ')'); }
+
+async function auth(body, grant) {
+  const r = await fetch(URL_ + '/auth/v1/token?grant_type=' + grant, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(msg(d, r.status));
+  S.access = d.access_token; S.refresh = d.refresh_token; S.email = (d.user && d.user.email) || S.email;
+  store.set({ refresh: S.refresh, email: S.email });
+}
+async function call(path, opt = {}, retry = true) {
+  const r = await fetch(URL_ + path, { ...opt, headers: { apikey: KEY, Authorization: 'Bearer ' + S.access, 'Content-Type': 'application/json', ...(opt.headers || {}) } });
+  if (r.status === 401 && retry && S.refresh) { await auth({ refresh_token: S.refresh }, 'refresh_token'); return call(path, opt, false); }
+  const d = await r.json().catch(() => null);
+  if (!r.ok) throw new Error(msg(d, r.status));
+  return d;
+}
+const rpc = (fn, args) => call('/rest/v1/rpc/' + fn, { method: 'POST', body: JSON.stringify(args || {}) });
+
+/* ---------- charts ---------- */
+function bars(rows, series) {
+  const max = Math.max(1, ...rows.map(r => series.reduce((a, s) => a + Number(r[s.k] || 0), 0)));
+  const b = rows.map(r => `<div class="b" title="${esc(r.d)} — ${series.map(s => s.label + ': ' + (s.money ? money(r[s.k]) : fmt(r[s.k]))).join(', ')}">${series.map(s => `<i style="height:${(Number(r[s.k] || 0) / max * 100).toFixed(2)}%;background:${s.c}"></i>`).join('')}</div>`).join('');
+  const lg = series.length > 1 ? `<div class="legend">${series.map(s => `<span><i style="background:${s.c}"></i>${esc(s.label)}</span>`).join('')}</div>` : '';
+  const f = rows[0] ? rows[0].d.slice(5) : '', l = rows.length ? rows[rows.length - 1].d.slice(5) : '';
+  return `${lg}<div class="bars" role="img" aria-label="Daily Chart, Last 30 Days">${b}</div><div class="axis"><span>${f}</span><span>Peak: ${series.length === 1 && series[0].money ? money(max) : fmt(max)}</span><span>${l}</span></div>`;
+}
+function hbars(obj, color) {
+  const e = Object.entries(obj || {}).sort((a, b) => b[1] - a[1]); const max = Math.max(1, ...e.map(x => Number(x[1])));
+  return e.length ? e.map(([k, v]) => `<div class="hb"><span>${esc(title(k))}</span><div class="t"><i style="width:${(v / max * 100).toFixed(1)}%${color ? ';background:' + color : ''}"></i></div><b>${fmt(v)}</b></div>`).join('') : '<div class="empty">No Data Yet</div>';
+}
+const tile = (k, v, s, cls) => `<div class="card tile ${cls || ''}"><div class="k">${k}</div><div class="v">${v}</div><div class="s">${s || '&nbsp;'}</div></div>`;
+const planPill = p => `<span class="pill ${p === 'free' ? '' : 'b'}">${esc(title(p))}</span>`;
+
+/* ---------- views ---------- */
+const V = {};
+V.overview = async el => {
+  const d = await rpc('sv_admin_stats'); const u = d.usage_today || {};
+  el.innerHTML = `
+  <div class="grid g4">
+    ${tile('Total Users', fmt(d.users), fmt(d.new_7d) + ' New In 7 Days')}
+    ${tile('Paying Users', fmt(d.paid), d.users ? (d.paid / d.users * 100).toFixed(1) + '% Of All Users' : '')}
+    ${tile('Active In 24 Hours', fmt(d.active_24h), 'Opened The App')}
+    ${tile('Revenue (30 Days)', money(d.revenue_30d), money(d.revenue_total) + ' All Time')}
+  </div>
+  <div class="grid g2 mt">
+    <div class="card"><h3>Signups <small>Last 30 Days</small></h3>${bars(d.signups || [], [{ k: 'n', label: 'Signups', c: 'var(--brand)' }])}</div>
+    <div class="card"><h3>Revenue <small>Last 30 Days</small></h3>${bars(d.revenue || [], [{ k: 'n', label: 'Revenue', c: 'var(--ok)', money: true }])}</div>
+  </div>
+  <div class="grid g3 mt">
+    <div class="card"><h3>Users By Plan</h3>${hbars(d.by_plan)}</div>
+    <div class="card"><h3>Usage <small>Current Period</small></h3>${hbars({ 'Emails (Month)': u.emails || 0, 'Leads (Today)': u.leads || 0, 'Searches (Today)': u.searches || 0 }, 'var(--ok)')}</div>
+    <div class="card"><h3>Recent Activity</h3>${(d.activity || []).slice(0, 9).map(a => `<div class="act"><span class="pill">${esc(title(a.kind))}</span><span>${esc(a.text)}${a.email ? ` <span class="muted">· ${esc(a.email)}</span>` : ''}</span><time>${ago(a.created_at)}</time></div>`).join('') || '<div class="empty">No Activity Yet</div>'}</div>
+  </div>`;
+};
+
+V.downloads = async el => {
+  const d = await rpc('sv_admin_downloads'); const i = d.installs || {}, i30 = d.installs_30d || {}, a7 = d.active_7d || {}, c = d.clicks_total || {}, c30 = d.clicks_30d || {};
+  const total = (i.store || 0) + (i.direct || 0) + (i.unknown || 0);
+  el.innerHTML = `
+  <div class="grid g4">
+    ${tile('Microsoft Store Installs', fmt(i.store), fmt(i30.store) + ' In 30 Days · ' + fmt(a7.store) + ' Active In 7 Days', 'store')}
+    ${tile('Direct Installs (Website)', fmt(i.direct), fmt(i30.direct) + ' In 30 Days · ' + fmt(a7.direct) + ' Active In 7 Days', 'direct')}
+    ${tile('Website Download Clicks', fmt(c.website), fmt(c30.website) + ' In 30 Days')}
+    ${tile('Store Button Clicks', fmt(c.store_link), fmt(c30.store_link) + ' In 30 Days')}
+  </div>
+  <div class="grid g2 mt">
+    <div class="card"><h3>New Accounts By Source <small>Last 30 Days</small></h3>${bars(d.signups_daily || [], [{ k: 'store', label: 'Microsoft Store', c: 'var(--store)' }, { k: 'direct', label: 'Direct', c: 'var(--direct)' }])}</div>
+    <div class="card"><h3>Website Clicks <small>Last 30 Days</small></h3>${bars(d.clicks_daily || [], [{ k: 'website', label: 'Download Button', c: 'var(--direct)' }, { k: 'store_link', label: 'Store Button', c: 'var(--store)' }])}</div>
+  </div>
+  <div class="grid g3 mt">
+    <div class="card"><h3>Install Source</h3>${hbars({ 'Microsoft Store': i.store || 0, 'Direct': i.direct || 0, ...(i.unknown ? { 'Unknown': i.unknown } : {}) })}
+      <div class="small muted" style="margin-top:8px">${fmt(d.installs_reported)} Of ${fmt(total)} Accounts Reported Their Source From The App. The Rest Are Estimated From The App Version.</div></div>
+    <div class="card"><h3>App Versions In Use</h3>${hbars(Object.fromEntries((d.versions || []).map(v => [v.v, v.n])), 'var(--navy)')}</div>
+    <div class="card"><h3>Microsoft Store</h3>
+      <div class="hb" style="grid-template-columns:1fr auto"><span>Store Buyers (Paid Through Microsoft)</span><b>${fmt(d.store_buyers)}</b></div>
+      <p class="small muted">Installs Here Count Accounts That Signed In To Sendvora. Microsoft Also Counts People Who Installed But Never Signed In, So Its Number Can Be Higher.</p>
+      <div class="row"><a class="btn sm pri" href="${PARTNER}" target="_blank" rel="noopener">Open Partner Center</a><a class="btn sm" href="${STORE_PAGE}" target="_blank" rel="noopener">View Store Page</a></div></div>
+  </div>
+  <div class="note">Website Clicks Are Counted When A Visitor Presses A Download Button On Your Website. Install Source Is Exact For App Version 5.5.3 And Newer; Older Accounts Are Estimated (5.5.0+ Shipped Only Through The Microsoft Store).</div>`;
+};
+
+V.users = async el => {
+  const st = V.users.st || (V.users.st = { q: '', plan: '', page: 1 });
+  const d = await rpc('sv_admin_users', { p_q: st.q, p_plan: st.plan, p_limit: 50, p_offset: (st.page - 1) * 50 });
+  const pages = Math.max(1, Math.ceil(d.total / 50));
+  el.innerHTML = `
+  <div class="card">
+    <div class="row" style="margin-bottom:12px">
+      <input class="input" id="uQ" placeholder="Search Email, Name Or Company" value="${esc(st.q)}" style="max-width:320px" aria-label="Search Users">
+      <select class="input" id="uP" style="max-width:170px" aria-label="Filter By Plan"><option value="">All Plans</option>${S.plans.map(p => `<option value="${esc(p.code)}" ${st.plan === p.code ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}</select>
+      <button class="btn sm pri" id="uGo">Search</button><span class="muted small" style="margin-left:auto">${fmt(d.total)} Users</span>
+    </div>
+    <div class="tw"><table><thead><tr><th>User</th><th>Plan</th><th>Expires</th><th>Source</th><th>Version</th><th class="num">Emails (Month)</th><th class="num">Paid</th><th>Joined</th><th>Last Seen</th><th></th></tr></thead><tbody>
+    ${d.items.map((u, n) => `<tr><td><b>${esc(u.email)}</b>${u.role === 'admin' ? ' <span class="pill y">Admin</span>' : ''}${u.status === 'banned' ? ' <span class="pill r">Banned</span>' : ''}<div class="small muted">${esc([u.full_name, u.company].filter(Boolean).join(' · '))}</div></td>
+      <td>${planPill(u.plan)}</td><td>${u.plan === 'free' ? '—' : u.plan_expires ? day(u.plan_expires) : 'Lifetime'}</td>
+      <td>${u.install_source ? esc(u.install_source === 'store' ? 'Microsoft Store' : 'Direct') : '<span class="muted">—</span>'}</td><td>${esc(u.app_version || '—')}</td>
+      <td class="num">${fmt(u.emails_month)}</td><td class="num">${money(u.paid_total)}</td><td>${day(u.created_at)}</td><td>${ago(u.last_seen)}</td>
+      <td><button class="btn sm" data-edit="${n}">Edit</button></td></tr>`).join('') || '<tr><td colspan="10" class="empty">No Users Found</td></tr>'}
+    </tbody></table></div>
+    <div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn sm" id="uPrev" ${st.page <= 1 ? 'disabled' : ''}>Previous</button><span class="small muted">Page ${st.page} Of ${pages}</span><button class="btn sm" id="uNext" ${st.page >= pages ? 'disabled' : ''}>Next</button></div>
+  </div>`;
+  const go = () => { st.q = $('#uQ').value.trim(); st.plan = $('#uP').value; st.page = 1; show(); };
+  $('#uGo').onclick = go; $('#uQ').onkeydown = e => { if (e.key === 'Enter') go(); }; $('#uP').onchange = go;
+  $('#uPrev').onclick = () => { st.page--; show(); }; $('#uNext').onclick = () => { st.page++; show(); };
+  el.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => editUser(d.items[b.dataset.edit]));
+};
+function modal(h, body, onSave, saveLabel) {
+  const m = document.createElement('div'); m.className = 'modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true');
+  m.innerHTML = `<div class="box"><h2>${h}</h2>${body}<div class="err" role="alert"></div><div class="acts"><button class="btn" data-x>Cancel</button>${onSave ? `<button class="btn pri" data-ok>${saveLabel || 'Save Changes'}</button>` : ''}</div></div>`;
+  const close = () => { m.remove(); document.removeEventListener('keydown', key); }; const key = e => { if (e.key === 'Escape') close(); };
+  m.onclick = e => { if (e.target === m || e.target.closest('[data-x]')) close(); }; document.addEventListener('keydown', key);
+  if (onSave) $('[data-ok]', m).onclick = async e => { e.target.disabled = true; try { await onSave(m); close(); } catch (er) { $('.err', m).textContent = er.message; e.target.disabled = false; } };
+  document.body.append(m); const f = $('input,select,textarea', m); if (f) f.focus(); return m;
+}
+function editUser(u) {
+  modal('Edit User', `<p class="muted" style="margin-top:-6px">${esc(u.email)}</p>
+    <div class="grid g2"><label class="field"><span>Plan</span><select class="input" id="eP">${S.plans.map(p => `<option value="${esc(p.code)}" ${u.plan === p.code ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}</select></label>
+    <label class="field"><span>Duration In Days (0 = Lifetime)</span><input class="input" id="eD" type="number" min="0" placeholder="Leave Empty To Keep Plan"></label>
+    <label class="field"><span>Role</span><select class="input" id="eR"><option value="user" ${u.role === 'user' ? 'selected' : ''}>User</option><option value="admin" ${u.role === 'admin' ? 'selected' : ''}>Admin</option></select></label>
+    <label class="field"><span>Status</span><select class="input" id="eS"><option value="active" ${u.status === 'active' ? 'selected' : ''}>Active</option><option value="banned" ${u.status === 'banned' ? 'selected' : ''}>Banned</option></select></label></div>
+    <label class="row small"><input type="checkbox" id="eU"> Reset This User's Usage Counters</label>`,
+    async m => { const days = $('#eD', m).value; const plan = $('#eP', m).value;
+      await rpc('sv_admin_update_user', { p_id: u.id, p_plan: (days !== '' || plan === 'free') ? plan : '', p_days: days === '' ? null : Number(days), p_role: $('#eR', m).value, p_status: $('#eS', m).value, p_reset_usage: $('#eU', m).checked });
+      toast('User Updated'); show(); });
+}
+
+V.payments = async el => {
+  const d = await rpc('sv_admin_payments', { p_limit: 200 }); const pay = d.payments || [], inv = d.invoices || [];
+  const by = {}; pay.filter(p => p.status === 'approved').forEach(p => by[p.method || 'Other'] = (by[p.method || 'Other'] || 0) + Number(p.amount || 0));
+  el.innerHTML = `
+  <div class="grid g3">${Object.entries(by).map(([k, v]) => tile(esc(k), money(v), 'Approved Payments (Latest 200)')).join('') || tile('Payments', money(0), 'No Payments Yet')}</div>
+  ${inv.length ? `<div class="card mt"><h3>Open Invoices <small>${inv.length}</small></h3><div class="tw"><table><thead><tr><th>User</th><th>Plan</th><th class="num">Amount</th><th>Created</th><th></th></tr></thead><tbody>${inv.map(i => `<tr><td>${esc(i.email)}</td><td>${planPill(i.plan)} <span class="muted small">${esc(title(i.cycle))}</span></td><td class="num">${fmt(i.amount)} USDT</td><td>${ago(i.created_at)}</td><td><button class="btn sm" data-appr="${esc(i.id)}">Approve Manually</button></td></tr>`).join('')}</tbody></table></div></div>` : ''}
+  <div class="card mt"><h3>Payment History</h3><div class="tw"><table><thead><tr><th>Date</th><th>User</th><th>Plan</th><th>Method</th><th class="num">Amount</th><th>Status</th><th>Note</th></tr></thead><tbody>
+  ${pay.map(p => `<tr><td>${day(p.created_at)}</td><td>${esc(p.email || '—')}</td><td>${planPill(p.plan)} <span class="muted small">${esc(title(p.cycle))}</span></td><td>${esc(p.method)}</td><td class="num">${money(p.amount)}</td><td><span class="pill ${p.status === 'approved' ? 'g' : 'r'}">${esc(title(p.status))}</span></td><td class="small muted">${esc(p.note)}</td></tr>`).join('') || '<tr><td colspan="7" class="empty">No Payments Yet</td></tr>'}
+  </tbody></table></div></div>`;
+  el.querySelectorAll('[data-appr]').forEach(b => b.onclick = () => modal('Approve Invoice', '<p>This Activates The Plan For The User Without A Verified Payment.</p><label class="field"><span>Note</span><input class="input" id="aN" placeholder="Reason (Optional)"></label>', async m => { await rpc('sv_admin_approve_invoice', { p_invoice: b.dataset.appr, p_note: $('#aN', m).value }); toast('Invoice Approved'); show(); }, 'Approve Invoice'));
+};
+
+V.plans = async el => {
+  S.plans = await call('/rest/v1/sv_plans?select=*&order=sort');
+  el.innerHTML = `<div class="card"><div class="tw"><table><thead><tr><th>Plan</th><th class="num">Monthly</th><th class="num">Yearly</th><th class="num">Lifetime</th><th class="num">Emails / Month</th><th class="num">Leads / Day</th><th class="num">Searches / Day</th><th class="num">Accounts</th><th class="num">Contacts</th><th>Status</th><th></th></tr></thead><tbody>
+  ${S.plans.map((p, n) => { const l = p.limits || {}; const pr = v => v == null ? '—' : money(v); return `<tr><td><b>${esc(p.name)}</b>${p.badge ? ` <span class="pill b">${esc(p.badge)}</span>` : ''}<div class="small muted">${esc(p.tagline)}</div></td><td class="num">${pr(p.price_month)}</td><td class="num">${pr(p.price_year)}</td><td class="num">${pr(p.price_lifetime)}</td><td class="num">${lim(l.emails_month)}</td><td class="num">${lim(l.leads_day)}</td><td class="num">${lim(l.searches_day)}</td><td class="num">${lim(l.accounts)}</td><td class="num">${lim(l.contacts)}</td><td><span class="pill ${p.active ? 'g' : ''}">${p.active ? 'Active' : 'Hidden'}</span></td><td><button class="btn sm" data-plan="${n}">Edit</button></td></tr>`; }).join('')}
+  </tbody></table></div></div><div class="note">Changes Apply To All Users Immediately, With No App Update. Use -1 For Unlimited. Microsoft Store Prices Are Set In Partner Center; Keep Them In Sync With The Prices Shown Here.</div>`;
+  el.querySelectorAll('[data-plan]').forEach(b => b.onclick = () => editPlan(S.plans[b.dataset.plan]));
+};
+function editPlan(p) {
+  const l = p.limits || {}; const f = (id, label, v, t = 'number') => `<label class="field"><span>${label}</span><input class="input" id="${id}" type="${t}" step="any" value="${esc(v ?? '')}"></label>`;
+  modal('Edit Plan: ' + esc(p.name), `<div class="grid g2">${f('pN', 'Name', p.name, 'text')}${f('pB', 'Badge', p.badge, 'text')}</div>${f('pT', 'Tagline', p.tagline, 'text')}
+    <div class="grid g3">${f('pM', 'Monthly Price ($)', p.price_month)}${f('pY', 'Yearly Price ($)', p.price_year)}${f('pL', 'Lifetime Price ($)', p.price_lifetime)}</div>
+    <div class="grid g3">${f('lE', 'Emails / Month', l.emails_month)}${f('lL', 'Leads / Day', l.leads_day)}${f('lS', 'Searches / Day', l.searches_day)}${f('lA', 'Sending Accounts', l.accounts)}${f('lC', 'Contacts', l.contacts)}
+    <label class="field"><span>Status</span><select class="input" id="pA"><option value="true" ${p.active ? 'selected' : ''}>Active</option><option value="false" ${p.active ? '' : 'selected'}>Hidden</option></select></label></div>
+    <label class="field"><span>Features (One Per Line)</span><textarea class="input" id="pF" rows="5">${esc((p.features || []).join('\n'))}</textarea></label>`,
+    async m => { const g = id => $('#' + id, m).value.trim(); const n = id => { const v = g(id); if (v === '' || isNaN(Number(v))) throw new Error('Please Enter A Number For Every Limit'); return Number(v); };
+      await rpc('sv_admin_save_plan', { p: { code: p.code, name: g('pN'), badge: g('pB'), tagline: g('pT'), price_month: g('pM'), price_year: g('pY'), price_lifetime: g('pL'), active: g('pA'),
+        limits: { ...l, emails_month: n('lE'), leads_day: n('lL'), searches_day: n('lS'), accounts: n('lA'), contacts: n('lC') }, features: g('pF').split('\n').map(s => s.trim()).filter(Boolean) } });
+      toast('Plan Saved'); show(); });
+}
+
+V.codes = async el => {
+  const list = await rpc('sv_admin_codes');
+  el.innerHTML = `
+  <div class="card"><h3>Create Redeem Codes</h3><div class="row">
+    <label class="field" style="margin:0"><span>Plan</span><select class="input" id="cP">${S.plans.filter(p => p.code !== 'free').map(p => `<option value="${esc(p.code)}">${esc(p.name)}</option>`).join('')}</select></label>
+    <label class="field" style="margin:0"><span>Days (0 = Lifetime)</span><input class="input" id="cD" type="number" min="0" value="30" style="width:150px"></label>
+    <label class="field" style="margin:0"><span>How Many</span><input class="input" id="cN" type="number" min="1" max="500" value="1" style="width:110px"></label>
+    <label class="field" style="margin:0"><span>Uses Per Code</span><input class="input" id="cU" type="number" min="1" value="1" style="width:120px"></label>
+    <label class="field" style="margin:0;flex:1;min-width:160px"><span>Note</span><input class="input" id="cO" placeholder="Giveaway, Reseller Name…"></label>
+    <button class="btn pri" id="cGo" style="align-self:flex-end">Create Codes</button></div></div>
+  <div class="card mt"><h3>Codes <small>${list.length}</small></h3><div class="tw"><table><thead><tr><th>Code</th><th>Plan</th><th class="num">Days</th><th class="num">Used</th><th>Note</th><th>Created</th></tr></thead><tbody>
+  ${list.map(c => `<tr><td class="codes">${esc(c.code)}</td><td>${planPill(c.plan)}</td><td class="num">${c.days === 0 ? 'Lifetime' : fmt(c.days)}</td><td class="num">${fmt(c.used)} / ${fmt(c.max_uses)}</td><td class="small muted">${esc(c.note)}</td><td>${day(c.created_at)}</td></tr>`).join('') || '<tr><td colspan="6" class="empty">No Codes Yet</td></tr>'}
+  </tbody></table></div></div>`;
+  $('#cGo').onclick = async e => { e.target.disabled = true; try { const r = await rpc('sv_admin_create_codes', { p_plan: $('#cP').value, p_days: Number($('#cD').value), p_count: Number($('#cN').value), p_uses: Number($('#cU').value), p_note: $('#cO').value });
+      const m = modal('Codes Created', `<textarea class="input codes" rows="${Math.min(12, r.codes.length + 1)}" readonly>${esc(r.codes.join('\n'))}</textarea>`); $('[data-x]', m).textContent = 'Close'; show(); } catch (er) { toast(er.message, true); e.target.disabled = false; } };
+};
+
+const SETTINGS = [['announcement', 'Announcement Banner (Shown In The App)'], ['maintenance', 'Maintenance Message (Blocks The App When Set)'], ['latest_version', 'Latest Version'], ['download_url', 'Download Link'], ['support_email', 'Support Email'], ['usdt_wallet', 'USDT Wallet Address (BEP20)'], ['owner_email', 'Owner Email (Always Admin)']];
+V.settings = async el => {
+  const s = await rpc('sv_admin_settings') || {};
+  el.innerHTML = `<div class="card" style="max-width:720px">${SETTINGS.filter(([k]) => k in s).map(([k, l]) => `<label class="field"><span>${l}</span><input class="input" data-k="${k}" value="${esc(s[k])}"></label>`).join('')}<button class="btn pri" id="sGo">Save Settings</button></div>`;
+  $('#sGo').onclick = async e => { e.target.disabled = true; const p = {}; el.querySelectorAll('[data-k]').forEach(i => { if (i.value !== String(s[i.dataset.k] ?? '')) p[i.dataset.k] = i.value; });
+    try { if (Object.keys(p).length) await rpc('sv_admin_save_settings', { p }); toast('Settings Saved'); show(); } catch (er) { toast(er.message, true); e.target.disabled = false; } };
+};
+
+/* ---------- shell ---------- */
+const TABS = [['overview', 'Overview', 'M3 12l9-8 9 8M5 10v10h14V10'], ['downloads', 'Downloads & Installs', 'M12 3v12m0 0l-4-4m4 4l4-4M4 19h16'], ['users', 'Users', 'M16 19v-1a4 4 0 00-8 0v1M12 11a3 3 0 100-6 3 3 0 000 6M20 19v-1a3 3 0 00-2-2.8M4 19v-1a3 3 0 012-2.8'], ['payments', 'Payments', 'M3 7h18v10H3zM3 10h18M7 14h3'], ['plans', 'Plans & Pricing', 'M4 6h16M4 12h16M4 18h10'], ['codes', 'Redeem Codes', 'M4 9V6h16v3a2 2 0 000 4v3H4v-3a2 2 0 000-4zM10 6v10'], ['settings', 'App Settings', 'M12 15a3 3 0 100-6 3 3 0 000 6zM19 12l2-1-2-4-2 1-2-1-1-2H10L9 7 7 8 5 7 3 11l2 1v2l-2 1 2 4 2-1 2 1 1 2h4l1-2 2-1 2 1 2-4-2-1z']];
+function nav() { $('#nav').innerHTML = TABS.map(([k, l, p]) => `<button class="nav ${S.tab === k ? 'on' : ''}" data-tab="${k}" ${S.tab === k ? 'aria-current="page"' : ''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg>${l}</button>`).join('');
+  $('#nav').querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { S.tab = b.dataset.tab; try { history.replaceState(null, '', '#' + S.tab); } catch (e) {} show(); }); }
+let seq = 0;
+async function show() {
+  nav(); const my = ++seq; const el = $('#view'); $('#title').textContent = TABS.find(t => t[0] === S.tab)[1];
+  if (!el.dataset.tab || el.dataset.tab !== S.tab) el.innerHTML = '<div class="card empty">Loading…</div>';
+  try { await V[S.tab](el); if (my !== seq) return; el.dataset.tab = S.tab; $('#upd').textContent = 'Updated ' + new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }); }
+  catch (e) { if (my !== seq) return; el.dataset.tab = '';
+    el.innerHTML = `<div class="card empty"><b style="color:var(--bad)">${esc(e.message)}</b><div style="margin-top:8px">${/Admins Only/i.test(e.message) ? 'This Account Is Not A Sendvora Admin.' : /sv_admin_downloads|schema cache|function/i.test(e.message) ? 'The Downloads Report Is Not Installed On The Server Yet.' : 'Please Check Your Connection And Press Refresh.'}</div></div>`; }
+}
+async function enter() {
+  const me = await rpc('sv_me', {});
+  if (me.role !== 'admin') { S.access = S.refresh = null; store.set(null); throw new Error('This Account Is Not A Sendvora Admin'); }
+  S.email = me.email || S.email; S.plans = await call('/rest/v1/sv_plans?select=*&order=sort');
+  $('#who').textContent = S.email; $('#login').classList.add('hide'); $('#app').classList.remove('hide');
+  const h = location.hash.slice(1); if (V[h]) S.tab = h; show();
+}
+$('#loginForm').onsubmit = async e => { e.preventDefault(); const b = $('#lBtn'); b.disabled = true; b.textContent = 'Signing In…'; $('#lErr').textContent = '';
+  try { await auth({ email: $('#lEmail').value.trim(), password: $('#lPass').value }, 'password'); $('#lPass').value = ''; await enter(); }
+  catch (er) { $('#lErr').textContent = er.message; } b.disabled = false; b.textContent = 'Sign In'; };
+$('#out').onclick = () => { fetch(URL_ + '/auth/v1/logout', { method: 'POST', headers: { apikey: KEY, Authorization: 'Bearer ' + S.access } }).catch(() => {}); S.access = S.refresh = null; store.set(null); location.reload(); };
+$('#refresh').onclick = show;
+(async () => { const s = store.get(); if (s && s.refresh) { try { S.email = s.email; await auth({ refresh_token: s.refresh }, 'refresh_token'); await enter(); } catch (e) { store.set(null); } } })();
+</script>
+</body>
+</html>
