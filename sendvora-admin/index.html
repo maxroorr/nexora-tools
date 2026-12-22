@@ -224,16 +224,16 @@ V.downloads = async el => {
   el.innerHTML = `
   <div class="grid g4">
     ${tile('Microsoft Store Installs', fmt(i.store), fmt(i30.store) + ' In 30 Days · ' + fmt(a7.store) + ' Active In 7 Days', 'store')}
-    ${tile('Direct Installs (Website)', fmt(i.direct), fmt(i30.direct) + ' In 30 Days · ' + fmt(a7.direct) + ' Active In 7 Days', 'direct')}
-    ${tile('Website Download Clicks', fmt(c.website), fmt(c30.website) + ' In 30 Days')}
-    ${tile('Store Button Clicks', fmt(c.store_link), fmt(c30.store_link) + ' In 30 Days')}
+    ${tile('Direct Installer (Older Versions)', fmt(i.direct), fmt(i30.direct) + ' In 30 Days · ' + fmt(a7.direct) + ' Active In 7 Days', 'direct')}
+    ${tile('Store Button Clicks (Website)', fmt(c.store_link), fmt(c30.store_link) + ' In 30 Days')}
+    ${tile('Store Buyers', fmt(d.store_buyers), 'Paid Through Microsoft')}
   </div>
   <div class="grid g2 mt">
-    <div class="card"><h3>New Accounts By Source <small>Last 30 Days</small></h3>${bars(d.signups_daily || [], [{ k: 'store', label: 'Microsoft Store', c: 'var(--store)' }, { k: 'direct', label: 'Direct', c: 'var(--direct)' }])}</div>
-    <div class="card"><h3>Website Clicks <small>Last 30 Days</small></h3>${bars(d.clicks_daily || [], [{ k: 'website', label: 'Download Button', c: 'var(--direct)' }, { k: 'store_link', label: 'Store Button', c: 'var(--store)' }])}</div>
+    <div class="card"><h3>New Accounts By Source <small>Last 30 Days</small></h3>${bars(d.signups_daily || [], [{ k: 'store', label: 'Microsoft Store', c: 'var(--store)' }, { k: 'direct', label: 'Direct Installer', c: 'var(--direct)' }])}</div>
+    <div class="card"><h3>Website Clicks <small>Last 30 Days</small></h3>${bars(d.clicks_daily || [], [{ k: 'store_link', label: 'Store Button Clicks', c: 'var(--store)' }])}</div>
   </div>
   <div class="grid g3 mt">
-    <div class="card"><h3>Install Source</h3>${hbars({ 'Microsoft Store': i.store || 0, 'Direct': i.direct || 0, ...(i.unknown ? { 'Unknown': i.unknown } : {}) })}
+    <div class="card"><h3>Install Source</h3>${hbars({ 'Microsoft Store': i.store || 0, 'Direct Installer': i.direct || 0, ...(i.unknown ? { 'Unknown': i.unknown } : {}) })}
       <div class="small muted" style="margin-top:8px">${fmt(d.installs_reported)} Of ${fmt(total)} Accounts Reported Their Source From The App. The Rest Are Estimated From The App Version.</div></div>
     <div class="card"><h3>App Versions In Use</h3>${hbars(Object.fromEntries((d.versions || []).map(v => [v.v, v.n])), 'var(--navy)')}</div>
     <div class="card"><h3>Microsoft Store</h3>
@@ -241,7 +241,7 @@ V.downloads = async el => {
       <p class="small muted">Installs Here Count Accounts That Signed In To Sendvora. Microsoft Also Counts People Who Installed But Never Signed In, So Its Number Can Be Higher.</p>
       <div class="row"><a class="btn sm pri" href="${PARTNER}" target="_blank" rel="noopener">Open Partner Center</a><a class="btn sm" href="${STORE_PAGE}" target="_blank" rel="noopener">View Store Page</a></div></div>
   </div>
-  <div class="note">Website Clicks Are Counted When A Visitor Presses A Download Button On Your Website. Install Source Is Exact For App Version 5.5.3 And Newer; Older Accounts Are Estimated (5.5.0+ Shipped Only Through The Microsoft Store).</div>`;
+  <div class="note">Store Button Clicks Are Counted On nexorallc.co/sendvora When A Visitor Presses The Microsoft Store Button. Sendvora Is Now Offered Only Through The Microsoft Store. Install Source Is Exact For App Version 5.5.3 And Newer; Older Accounts Are Estimated (5.5.0+ Shipped Only Through The Microsoft Store).</div>`;
 };
 
 V.users = async el => {
